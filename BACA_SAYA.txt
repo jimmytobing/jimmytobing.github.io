@@ -1,0 +1,1 @@
+Buka index.html. Jangan memisahkannya dari folder foto. Semua file foto lulus validasi decode dan ukuran. Kecocokan lokasi alternatif perlu pemeriksaan visual. Google Maps dan tautan situs membutuhkan internet. Foto asli Sho belum tersedia.
