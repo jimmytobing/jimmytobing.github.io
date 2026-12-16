@@ -1,0 +1,46 @@
+name: Localize and curate family photos
+on:
+  workflow_dispatch:
+    inputs:
+      search_new:
+        description: Search for additional high-resolution photos
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: family-photo-curation
+  cancel-in-progress: false
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4 pillow imagehash
+      - name: Localize and deduplicate
+        env:
+          PHOTO_SEARCH: ${{ inputs.search_new && '1' || '0' }}
+        run: python scripts/localize_photos.py
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html foto PHOTO_REPORT.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Localize and curate itinerary photos"
+            git push origin HEAD:master
+          fi
+      - name: Save verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: photo-validation-report
+          path: PHOTO_REPORT.csv
+          if-no-files-found: warn
