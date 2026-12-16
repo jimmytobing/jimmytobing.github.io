@@ -1,0 +1,528 @@
+{
+  "day": 3,
+  "date": "2027-07-15",
+  "title": "A beautiful day in the Japanese countryside",
+  "activities": [
+    {
+      "id": "s15-4",
+      "title": "[Oshino] Wakuike Pond",
+      "tasks": [
+        {
+          "id": "s14-21-0",
+          "text": "14 Jul · 21.55–22.05 JST · 10 menit🚶 MEGA Don Quijote → JR Shibuya; jalan 7–10 menit."
+        },
+        {
+          "id": "s14-21-1",
+          "text": "14 Jul · 22.05–22.30 JST · 25 menit🚆 JR Yamanote → Shinagawa (13–17 menit di kereta).Kembali dengan kereta reguler; cek kereta terakhir. Gracia🦋 dan Angel⭐ siap istirahat.IC dewasa/orang: JR ¥199–209 (Rp22.686–23.826)"
+        },
+        {
+          "id": "s14-21-2",
+          "text": "14 Jul · 22.30–22.35 JST · 5 menit🔁 Transit Shinagawa ke Keikyu."
+        },
+        {
+          "id": "s14-21-2-sub1",
+          "text": "14 Jul · 22.35–22.53 JST · 18 menit🚆 Keikyu menuju Kōjiya; transit jika diperlukan.IC dewasa/orang: Keikyu ¥200–300 (Rp22.800–34.200)"
+        },
+        {
+          "id": "s14-21-3",
+          "text": "14 Jul · 22.53–23.00 JST · 7 menit🚶 Jalan 7 menit ke apartemen Sho; konfirmasi alamat."
+        },
+        {
+          "id": "s14-21-booking",
+          "text": "H-1 · sebelum tidur — Cek e-ticket bus PP Oshino besok, halte, jam dan QR offline; jika belum punya tiket, cek ketersediaan segera."
+        },
+        {
+          "id": "s15-0-0",
+          "text": "15 Jul · 06.10–06.40 JST · 30 menit🍽️ Sarapan di apartemen, siapkan bekal dan perlengkapan perjalanan.Sarapan lebih awal. Siapkan bekal, power bank, sunscreen, topi, air minum dan payung lipat untuk perjalanan ke desa Gunung Fuji.Biaya: ¥1.200–2.000 (Rp136.800–228.000)"
+        },
+        {
+          "id": "s15-1-0",
+          "text": "15 Jul · 06.40–06.47 JST · 7 menit🚶 Jalan ke Kōjiya.Naik kereta reguler, bukan taksi, agar hemat. Vina🌷 menyimpan e-ticket bus."
+        },
+        {
+          "id": "s15-1-1",
+          "text": "15 Jul · 06.47–07.10 JST · 23 menit🚆 Keikyu menuju Shinagawa, termasuk tunggu.IC dewasa/orang: Keikyu ¥200–300 (Rp22.800–34.200)"
+        },
+        {
+          "id": "s15-1-2",
+          "text": "15 Jul · 07.10–07.15 JST · 5 menit🔁 Transit JR."
+        },
+        {
+          "id": "s15-1-3",
+          "text": "15 Jul · 07.15–07.37 JST · 22 menit🚆 JR Yamanote menuju Shinjuku.IC dewasa/orang: JR ¥253 (Rp28.842)"
+        },
+        {
+          "id": "s15-1-4",
+          "text": "15 Jul · 07.37–07.55 JST · 18 menit🚶 Keluar melalui JR New South Exit dan menuju terminal Busta Shinjuku lantai 4."
+        },
+        {
+          "id": "s15-2-1",
+          "text": "15 Jul · 07.55–08.15 JST · 20 menit🎫 Cek tiket dan platform, ke toilet, lalu bersiap naik bus.Menuju lantai 4 terminal highway bus, cek platform dan tiket reservasi empat penumpang, toilet serta beli air minum.Tiket bus: dihitung pada perjalanan bus, bukan biaya tambahan"
+        },
+        {
+          "id": "s15-3-0",
+          "text": "15 Jul · 08.15–10.26 JST · 2 jam 11 menit🚌 Naik highway bus langsung menuju Oshino dan turun di halte sesuai tiket.Target jadwal langsung. Pesan PP mulai 15 Juni 2027 jika jendela 1 bulan tetap berlaku. Hindari pindah bus di Kawaguchiko. Fuji mungkin tertutup awan."
+        },
+        {
+          "id": "s15-3-2",
+          "text": "15 Jul · 10.26–10.35 JST · 9 menit🚶 Berjalan dari halte Oshino Hakkai menuju Wakuike Pond.Biaya reservasi: ¥8.750 (Rp997.500) keluarga estimasiBiaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s15-4-1",
+          "text": "15 Jul · 10.35–10.40 JST · 5 menit📍 Lihat kolam Wakuike dan foto keluarga."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/external-67601298285daaeb3d1ae525.jpg.webp",
+          "full": "foto/external-67601298285daaeb3d1ae525.jpg",
+          "alt": "Panorama kawasan kolam Oshino Hakkai dan Gunung Fuji — referensi musim berbeda",
+          "credit": "ezTravel/Klook — panorama kawasan Oshino; titik kolam belum dipastikan",
+          "source": "https://activity.eztravel.com.tw/detail/TKNKL-100747"
+        },
+        {
+          "src": "foto/thumb/external-22eb03ef039f7999e434f843.jpg.webp",
+          "full": "foto/external-22eb03ef039f7999e434f843.jpg",
+          "alt": "Wakuike Pond — foto lokasi sebenarnya",
+          "credit": "663highland — Wikimedia Commons, CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:231028_Waku-ike_Oshino_Hakkai_springs_Oshino_Yamanashi_pref_Japan01s3.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-26d893d00aeeebe9eb19fa9c.jpg.webp",
+          "full": "foto/chat-26d893d00aeeebe9eb19fa9c.jpg",
+          "alt": "Keikyu-Type1000-501.jpg",
+          "credit": "MaedaAkihiko — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Keikyu-Type1000-501.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-2ffb9a9e09fbf70c021bb00a.jpg.webp",
+          "full": "foto/chat-2ffb9a9e09fbf70c021bb00a.jpg",
+          "alt": "Keikyu series 1000(II) and 1000(I).jpg",
+          "credit": "Kirin7739 — CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Keikyu_series_1000(II)_and_1000(I).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-b7591089af3acf81119c6db0.jpg.webp",
+          "full": "foto/chat-b7591089af3acf81119c6db0.jpg",
+          "alt": "Keikyu 1000 series Train simulator (53415237761).jpg",
+          "credit": "km30192002 — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Keikyu_1000_series_Train_simulator_(53415237761).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-ed73723481acb482776d8bc6.jpg.webp",
+          "full": "foto/chat-ed73723481acb482776d8bc6.jpg",
+          "alt": "Shinjuku Expressway Bus Terminal 2020.JPG",
+          "credit": "江戸前鰻 at Japanese Wikipedia This photo was taken with iPhone 11 — CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Expressway_Bus_Terminal_2020.JPG"
+        },
+        {
+          "src": "foto/thumb/chat-76e70d6d48d8739ee2469962.jpg.webp",
+          "full": "foto/chat-76e70d6d48d8739ee2469962.jpg",
+          "alt": "Shinjuku-Expressway-Bus-Terminal Taxi-stop.jpg",
+          "credit": "MaedaAkihiko — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Shinjuku-Expressway-Bus-Terminal_Taxi-stop.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-5930b4cf96381d31c6894f16.jpg.webp",
+          "full": "foto/chat-5930b4cf96381d31c6894f16.jpg",
+          "alt": "Shinjuku-Expressway-Bus-Terminal C-Platforms.jpg",
+          "credit": "MaedaAkihiko — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Shinjuku-Expressway-Bus-Terminal_C-Platforms.jpg"
+        },
+        {
+          "src": "foto/thumb/030.jpg.webp",
+          "full": "foto/030.jpg",
+          "alt": "[Shinjuku] Busta Shinjuku 4F",
+          "credit": "Wikimedia Commons: Front view of an illuminated outdoor escalator, Shinjuku Station, Tokyo.jpg — Basile Morin — CC BY-SA 4.0",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/chat-e4a9f2d757f2aea39231eebd.jpg.webp",
+          "full": "foto/chat-e4a9f2d757f2aea39231eebd.jpg",
+          "alt": "Chuo-Highway-Bus-Fujikyu-K2103.jpg",
+          "credit": "Cassiopeia sweet — Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Chuo-Highway-Bus-Fujikyu-K2103.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-085fdab9bd9829d11ba7bde9.jpg.webp",
+          "full": "foto/chat-085fdab9bd9829d11ba7bde9.jpg",
+          "alt": "Chuo-Highway-Bus-Fujikyu-Y1902.jpg",
+          "credit": "Cassiopeia sweet — Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Chuo-Highway-Bus-Fujikyu-Y1902.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-9e44c0d31b6e62e5ad0afe76.jpg.webp",
+          "full": "foto/chat-9e44c0d31b6e62e5ad0afe76.jpg",
+          "alt": "Chuo-Highway-Bus-Fujikyu-Y1901.jpg",
+          "credit": "Cassiopeia sweet — Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Chuo-Highway-Bus-Fujikyu-Y1901.jpg"
+        },
+        {
+          "src": "foto/thumb/031.jpg.webp",
+          "full": "foto/031.jpg",
+          "alt": "[Shinjuku → Oshino] Highway bus",
+          "credit": "Gala8372 / Ameblo — contoh bus highway Fujikyu Resort Express; kendaraan aktual dapat berbeda",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/chat-8a50c0c1ece2557d8287cbb1.jpg.webp",
+          "full": "foto/chat-8a50c0c1ece2557d8287cbb1.jpg",
+          "alt": "Onigiri Bought at a Convenience Store.jpg",
+          "credit": "user:Amagase — CC BY-SA 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Onigiri_Bought_at_a_Convenience_Store.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-13cf7a1464d816746c31178a.jpg.webp",
+          "full": "foto/chat-13cf7a1464d816746c31178a.jpg",
+          "alt": "Onigiri (6959188603).jpg",
+          "credit": "Brice Argenson from Paris, France — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Onigiri_(6959188603).jpg"
+        },
+        {
+          "src": "foto/thumb/027.jpg.webp",
+          "full": "foto/027.jpg",
+          "alt": "[Shibuya → Kōjiya] Pulang Sho",
+          "credit": "Nexture — kereta di stasiun Kōjiya",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s15-101",
+      "title": "[Oshino] Waterwheel & rumah jerami",
+      "tasks": [
+        {
+          "id": "s15-101-0",
+          "text": "15 Jul · 10.40–10.45 JST · 5 menit🚶 Jalan 2–5 menit dalam desa. (Wakuike Pond Oshino → Oshino Hakkai Waterwheel).Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s15-101-1",
+          "text": "15 Jul · 10.45–10.50 JST · 5 menit📷 Foto kincir air dan rumah jerami."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/external-5253cfcde95a80fe86feb75b.jpg.webp",
+          "full": "foto/external-5253cfcde95a80fe86feb75b.jpg",
+          "alt": "Kincir air, rumah jerami dan Fuji di Oshino Hakkai",
+          "credit": "andy_travel / Lemon8 — referensi musim berbeda",
+          "source": "https://www.lemon8-app.com/andy_travel/7242282933212561925?region=jp"
+        }
+      ]
+    },
+    {
+      "id": "s15-5",
+      "title": "[Oshino] Village Road & kolam pusat",
+      "tasks": [
+        {
+          "id": "s15-5-0",
+          "text": "15 Jul · 10.50–11.00 JST · 10 menit🚶 Jalan 5–10m. (Oshino Hakkai Waterwheel → Oshino Hakkai village).Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s15-5-1",
+          "text": "15 Jul · 11.00–11.10 JST · 10 menit📷 Jelajahi jalan desa dan kolam pusat; foto Fuji jika terlihat."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/external-56cfe7993426aba68b5dce72.jpg.webp",
+          "full": "foto/external-56cfe7993426aba68b5dce72.jpg",
+          "alt": "Oshino Hakkai — kolam, rumah tradisional dan Fuji (foto referensi KKday; musim berbeda)",
+          "credit": "Oshino Hakkai — kolam, rumah tradisional dan Fuji (foto referensi KKday; musim berbeda)",
+          "source": "https://www.kkday.com/ja/product/270771"
+        },
+        {
+          "src": "foto/thumb/chat-ab5c5212522a27e4cbdc64a2.jpg.webp",
+          "full": "foto/chat-ab5c5212522a27e4cbdc64a2.jpg",
+          "alt": "Kagamiike Pond, Oshino Hakkai.JPG",
+          "credit": "Snap55 — CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kagamiike_Pond,_Oshino_Hakkai.JPG"
+        },
+        {
+          "src": "foto/thumb/033.jpg.webp",
+          "full": "foto/033.jpg",
+          "alt": "[Oshino] Village Road & kolam pusat",
+          "credit": "www.japan.travel — gambar utama halaman (perlu tinjau)",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s15-6",
+      "title": "[Oshino] Ikemoto Chaya / soba",
+      "tasks": [
+        {
+          "id": "s15-6-0",
+          "text": "15 Jul · 11.10–11.15 JST · 5 menit🚶 Jalan 3–5m. (Oshino Hakkai village → Ikemoto Chaya Oshino)."
+        },
+        {
+          "id": "s15-6-1",
+          "text": "15 Jul · 11.15–12.00 JST · 45 menit🍽️ Lunch soba/udon atau hōtō.Biaya: hemat ¥3.200–4.800 (Rp364.800–547.200) / hōtō ¥4.800–6.800 (Rp547.200–775.200) (4 porsi)"
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/external-d16c030fe1e0fb6b34cc1c1a.jpg.webp",
+          "full": "foto/external-d16c030fe1e0fb6b34cc1c1a.jpg",
+          "alt": "Zaru soba dan ikan bakar di Ikemoto Chaya",
+          "credit": "Tsuku2 — foto menu Ikemoto Chaya",
+          "source": "https://gourmet.tsuku2.jp/shop/0000174120"
+        },
+        {
+          "src": "foto/thumb/external-029b8c756f3cbfcc13cca412.jpg.webp",
+          "full": "foto/external-029b8c756f3cbfcc13cca412.jpg",
+          "alt": "Fasad Ikemoto Chaya di Oshino",
+          "credit": "Ameblo — foto kunjungan Ikemoto Chaya 2021",
+          "source": "https://ameblo.jp/mojimojimakiji/entry-12690007988.html"
+        },
+        {
+          "src": "foto/thumb/chat-2cc1f8f3b7311d395a0cdd7b.jpg.webp",
+          "full": "foto/chat-2cc1f8f3b7311d395a0cdd7b.jpg",
+          "alt": "Zaru Bento.jpg",
+          "credit": "Godfrey Ong — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Zaru_Bento.jpg"
+        },
+        {
+          "src": "foto/thumb/034.jpg.webp",
+          "full": "foto/034.jpg",
+          "alt": "[Oshino] Ikemoto Chaya / soba",
+          "credit": "Referensi foto sebelumnya — www.tripadvisor.jp",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s15-7",
+      "title": "[Oshino] Local food shops",
+      "tasks": [
+        {
+          "id": "s15-7-0",
+          "text": "15 Jul · 12.00–12.05 JST · 5 menit🚶 Jalan singkat 2–5m antar toko. (Ikemoto Chaya Oshino → Oshino Hakkai souvenir shops)."
+        },
+        {
+          "id": "s15-7-1",
+          "text": "15 Jul · 12.05–13.00 JST · 55 menit📍 Cicipi jajanan dan lihat souvenir.Biaya: ¥800–1.500 (Rp91.200–171.000)"
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/035.jpg.webp",
+          "full": "foto/035.jpg",
+          "alt": "[Oshino] Local food shops",
+          "credit": "www.jalan.net — gambar utama halaman (perlu tinjau)",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s15-8",
+      "title": "[Oshino] Fresh fruit hunting",
+      "tasks": [
+        {
+          "id": "s15-8-0",
+          "text": "15 Jul · 13.00–13.10 JST · 10 menit🍽️ Cari toko buah lokal"
+        },
+        {
+          "id": "s15-8-1",
+          "text": "15 Jul · 13.10–13.35 JST · 25 menit📍 Pilih dan beli buah musim panas.Biaya: ¥1.000–2.000 (Rp114.000–228.000)"
+        },
+        {
+          "id": "s15-8-2",
+          "text": "15 Jul · 13.35–13.45 JST · 10 menit🍽️ Cicipi buah dan bersiap istirahat"
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/036.jpg.webp",
+          "full": "foto/036.jpg",
+          "alt": "[Oshino] Fresh fruit hunting",
+          "credit": "Wikimedia Commons: Japan red fruit peach packed products Yen1050 Aug-2012.jpg — Sonneifer — CC BY-SA 3.0",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/chat-55793aeddf1d9be8fd77e0ce.jpg.webp",
+          "full": "foto/chat-55793aeddf1d9be8fd77e0ce.jpg",
+          "alt": "Yummy peach - Flickr - skyseeker.jpg",
+          "credit": "skyseeker — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Yummy_peach_-_Flickr_-_skyseeker.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s15-9",
+      "title": "[Oshino] Indoor rest",
+      "tasks": [
+        {
+          "id": "s15-9-0",
+          "text": "15 Jul · 13.45–14.00 JST · 15 menit☕ Pesan minuman di kafeBiaya: ¥150–500 (Rp17.100–57.000)/porsi"
+        },
+        {
+          "id": "s15-9-1",
+          "text": "15 Jul · 14.00–15.20 JST · 1 jam 20 menit🛏️ Istirahat di dalam ruangan"
+        },
+        {
+          "id": "s15-9-2",
+          "text": "15 Jul · 15.20–15.35 JST · 15 menit🚿 Ke toilet dan bersiap meninggalkan kafe."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/037.jpg.webp",
+          "full": "foto/037.jpg",
+          "alt": "[Oshino] Indoor rest",
+          "credit": "Jalan — Oshino food stalls",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s15-11",
+      "title": "[Oshino] Deguchi Pond",
+      "tasks": [
+        {
+          "id": "s15-10-0",
+          "text": "15 Jul · 15.35–16.00 JST · 25 menit🚶 Jalan dari kafe melalui jalan desa menuju Deguchi Pond; bawa air minum dan topi.Dari area Ohashi Bridge mengikuti jalan desa ke arah Deguchi-ike, sekitar 1 km/20 menit menurut peta resmi. Lewat rumah, sungai dan persawahan; gunakan trotoar bila tersedia.Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s15-11-1",
+          "text": "15 Jul · 16.00–16.10 JST · 10 menit📷 Foto kolam dan torii kecil, lalu berangkat tepat waktu."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/039.jpg.webp",
+          "full": "foto/039.jpg",
+          "alt": "[Oshino] Deguchi Pond",
+          "credit": "Referensi foto sebelumnya — www.guidoor.jp",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/chat-a5fe176f2d671adfbc367616.jpg.webp",
+          "full": "foto/chat-a5fe176f2d671adfbc367616.jpg",
+          "alt": "231028 Deguchi-ike Oshino Hakkai springs Oshino Yamanashi pref Japan06s3.jpg",
+          "credit": "663highland — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:231028_Deguchi-ike_Oshino_Hakkai_springs_Oshino_Yamanashi_pref_Japan06s3.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-ef5a66bc881f488c50fa4263.jpg.webp",
+          "full": "foto/chat-ef5a66bc881f488c50fa4263.jpg",
+          "alt": "231028 Deguchi-ike Oshino Hakkai springs Oshino Yamanashi pref Japan04s3.jpg",
+          "credit": "663highland — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:231028_Deguchi-ike_Oshino_Hakkai_springs_Oshino_Yamanashi_pref_Japan04s3.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-3a782b4253dbbd226710234f.jpg.webp",
+          "full": "foto/chat-3a782b4253dbbd226710234f.jpg",
+          "alt": "231028 Deguchi-ike Oshino Hakkai springs Oshino Yamanashi pref Japan02s3.jpg",
+          "credit": "663highland — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:231028_Deguchi-ike_Oshino_Hakkai_springs_Oshino_Yamanashi_pref_Japan02s3.jpg"
+        },
+        {
+          "src": "foto/thumb/040.jpg.webp",
+          "full": "foto/040.jpg",
+          "alt": "[Oshino] Jalan kembali ke halte",
+          "credit": "sightunpacked.com — gambar utama halaman (perlu tinjau)",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s15-15",
+      "title": "[Shinjuku] Dinner Matsuya",
+      "tasks": [
+        {
+          "id": "s15-12-0",
+          "text": "15 Jul · 16.10–16.35 JST · 25 menit🚶 Kembali ke halte bus. — Deguchiike Pond Oshino — Jalan 20–25 menit → Oshino Hakkai highway bus stop KanzurubashiKembali melalui jalan desa; peta resmi menunjukkan halte arah Shinjuku di sisi Kanzurubashi Bridge, berbeda dari beberapa halte arah Tokyo Station. Ikuti tiket.Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s15-13-0",
+          "text": "15 Jul · 16.35–17.00 JST · 25 menit🚌 Cek tiket dan lokasi halte, lalu tunggu bus.Tiba minimal 20–30m sebelum bus. Target 17.00 hanya jika sudah dipesan. Jika panas ekstrem, Deguchi tetap direncanakan tetapi keselamatan didahulukan; pesan bus lebih sore bila perlu.Biaya: tidak ada biaya tambahan"
+        },
+        {
+          "id": "s15-14-0",
+          "text": "15 Jul · 17.00–19.30 JST · 2 jam 30 menit🚌 Naik highway bus pulang sesuai tiket dan turun di Busta Shinjuku.Pulang langsung; bila jadwal aktual berbeda, geser semua slot. Jangan ambil destinasi tambahan yang berisiko.Biaya reservasi: ¥8.750 (Rp997.500) estimasi"
+        },
+        {
+          "id": "s15-15-0",
+          "text": "15 Jul · 19.30–19.40 JST · 10 menit🚶 Jalan 5–10m ke cabang terdekat. (Busta Shinjuku → Matsuya Shinjuku)."
+        },
+        {
+          "id": "s15-15-1",
+          "text": "15 Jul · 19.40–20.15 JST · 35 menit🍽️ Dinner hemat.Biaya: ¥1.920 (Rp218.880) empat porsi"
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-176468aeea811960640c78e8.jpg.webp",
+          "full": "foto/chat-176468aeea811960640c78e8.jpg",
+          "alt": "Gyumeshi and miso soup and so on, in Matsuya 01.jpg",
+          "credit": "ノボホショコロトソ — CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gyumeshi_and_miso_soup_and_so_on,_in_Matsuya_01.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-500286831470ef0e72fd0bd8.jpg.webp",
+          "full": "foto/chat-500286831470ef0e72fd0bd8.jpg",
+          "alt": "Gyumeshi and miso soup and so on, in Matsuya 02.jpg",
+          "credit": "ノボホショコロトソ — CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gyumeshi_and_miso_soup_and_so_on,_in_Matsuya_02.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-8dfb7aa8e20c5c903704e469.jpg.webp",
+          "full": "foto/chat-8dfb7aa8e20c5c903704e469.jpg",
+          "alt": "Yaki Gyumeshi of Matsuya.jpg",
+          "credit": "毒島みるく — CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Yaki_Gyumeshi_of_Matsuya.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-81573f2bbf2097f7b9e9a018.jpg.webp",
+          "full": "foto/chat-81573f2bbf2097f7b9e9a018.jpg",
+          "alt": "Umatoma Cheese Gyumeshi set.jpg",
+          "credit": "ノボホショコロトソ — CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Umatoma_Cheese_Gyumeshi_set.jpg"
+        },
+        {
+          "src": "foto/thumb/040.jpg.webp",
+          "full": "foto/040.jpg",
+          "alt": "[Oshino] Jalan kembali ke halte",
+          "credit": "sightunpacked.com — gambar utama halaman (perlu tinjau)",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/041.jpg.webp",
+          "full": "foto/041.jpg",
+          "alt": "[Oshino] Buffer bus pulang",
+          "credit": "e-aruki — foto halte Oshino Hakkai; pastikan halte keberangkatan sesuai tiket",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/chat-b071a26f263d6c3775a46e17.jpg.webp",
+          "full": "foto/chat-b071a26f263d6c3775a46e17.jpg",
+          "alt": "Fujikyu City Bus (Resort Express).JPG",
+          "credit": "ja:User:かもめ2号 — CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Fujikyu_City_Bus_(Resort_Express).JPG"
+        },
+        {
+          "src": "foto/thumb/chat-d515d0a142b0edeb86a5fe65.jpg.webp",
+          "full": "foto/chat-d515d0a142b0edeb86a5fe65.jpg",
+          "alt": "Fujikyu Resort Express for Shizuoka ＆ Fuji-Goko at Abeno.jpg",
+          "credit": "Mr.ちゅらさん — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Fujikyu_Resort_Express_for_Shizuoka_%EF%BC%86_Fuji-Goko_at_Abeno.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-a314b163d1b1f3c14fbb6ecb.jpg.webp",
+          "full": "foto/chat-a314b163d1b1f3c14fbb6ecb.jpg",
+          "alt": "FUJIKYU SHIZUOKA Kaguyahime express.jpg",
+          "credit": "NOZO — CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:FUJIKYU_SHIZUOKA_Kaguyahime_express.jpg"
+        },
+        {
+          "src": "foto/thumb/042.jpg.webp",
+          "full": "foto/042.jpg",
+          "alt": "[Oshino → Shinjuku] Highway bus",
+          "credit": "Openverse: Fujikyu-shinjuku-numazuline-20060722 — Linearcity — by-sa — 3.0",
+          "source": ""
+        }
+      ]
+    }
+  ]
+}

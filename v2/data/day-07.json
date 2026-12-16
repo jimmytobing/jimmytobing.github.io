@@ -1,0 +1,807 @@
+{
+  "day": 7,
+  "date": "2027-07-19",
+  "title": "Goodbye Japan, hello Singapore!",
+  "activities": [
+    {
+      "id": "s19-8",
+      "title": "[Jewel] Rain Vortex",
+      "tasks": [
+        {
+          "id": "s19-0-0",
+          "text": "19 Jul · 03.35–04.05 JST · 30 menit🔑 Bangun, mandi, periksa paspor, koper dan bukti belanja tax-free.Susun kosmetik agar mudah ditunjukkan kepada Customs.Sudah termasuk/dibayar: Termasuk sewa"
+        },
+        {
+          "id": "s19-101-0",
+          "text": "19 Jul · 04.05–04.20 JST · 15 menit🔑 Check-out hotel satu kali, menuju halte dan tunggu shuttle pukul 04.20.Gunakan taksi cadangan jika shuttle penuh.Sudah termasuk/dibayar: Termasuk sewa"
+        },
+        {
+          "id": "s19-1-0",
+          "text": "19 Jul · 04.20–04.55 JST · 35 menit🔑 Naik shuttle hotel paling awal menuju Narita Terminal 1; target berangkat 04.20.Biaya: Gratis (Rp0) jika hotel menyediakan"
+        },
+        {
+          "id": "s19-1-2",
+          "text": "19 Jul · 04.55–05.00 JST · 5 menit📍 Turun di Narita Terminal 1 dan berjalan menuju terminal.Target shuttle paling awal; konfirmasi kembali jadwal aktual. Turun Terminal 1, bukan T2/T3."
+        },
+        {
+          "id": "s19-2-0",
+          "text": "19 Jul · 05.00–05.10 JST · 10 menit🚶 Menuju area Customs Tax Refund, Central Building lantai 4, sebelum security."
+        },
+        {
+          "id": "s19-2-1",
+          "text": "19 Jul · 05.10–05.30 JST · 20 menit🛂 Siapkan dokumen dan barang tax-free; tunggu Customs buka pukul 05.30.Biaya: Proses refund, bukan biaya baruJika H-1 sudah berhasil dan petugas memastikan konfirmasi masih berlaku, periksa bukti konfirmasi dan lanjutkan persiapan check-in tanpa mengulang. Jika belum, siapkan paspor pembeli, bukti belanja dan metode refund. Visit Japan Web dapat digunakan melalui Wi-Fi khusus Customs; jangan mengandalkan proses sebelum jam buka."
+        },
+        {
+          "id": "s19-102-1",
+          "text": "19 Jul · 05.30–06.00 JST · 30 menit🛂 Cadangan: selesaikan konfirmasi ekspor dan pemeriksaan Customs sebelum bag drop.Biaya: Refund sesuai metode terdaftarBiaya: Refund diproses tokoHanya diperlukan jika H-1 belum berhasil atau petugas meminta konfirmasi ulang. Jika berhasil H-1 dan tetap berlaku, gunakan slot ini sebagai buffer menuju Scoot. Jika antre panjang, minta arahan petugas dan prioritaskan batas check-in."
+        },
+        {
+          "id": "s19-3-0",
+          "text": "19 Jul · 06.00–06.30 JST · 30 menit📍 Check-in Scoot TR895, serahkan bagasi dan verifikasi boarding pass/gate satu kali. Target selesai 06.30; batas pada tiket 06.50.Sudah termasuk/dibayar: Tiket dibeliSerahkan koper berisi barang tax-free hanya setelah konfirmasi Customs selesai dan masih berlaku. Refund non-tunai mengikuti metode toko; refund tunai dapat diproses di kiosk setelah konfirmasi jika operator mendukung."
+        },
+        {
+          "id": "s19-4-0",
+          "text": "19 Jul · 06.30–06.55 JST · 25 menit🚶 Jalan 10–25m. (Narita Airport Terminal 1 check in → Narita Airport Terminal 1 departures).Biaya: Sesuai kebutuhan"
+        },
+        {
+          "id": "s19-4-1",
+          "text": "19 Jul · 06.55–07.35 JST · 40 menit🎫 Security, imigrasi, sarapan dan menuju gate.Security, imigrasi, sarapan ringan atau onigiri, kemudian menuju gate dan bersiap boarding."
+        },
+        {
+          "id": "s19-4-boarding",
+          "text": "19 Jul · 07.35–08.20 JST · 45 menit🎫 Buffer di gate dan boarding TR895 sesuai panggilan maskapai.Sudah berada di gate sebelum boarding; ikuti batas boarding pada boarding pass, jangan menunggu hingga pukul 08.20."
+        },
+        {
+          "id": "s19-5-0",
+          "text": "19 Jul · 08.20–08.45 JST · 25 menit✈️ Takeoff Narita T1Sudah termasuk/dibayar: Tiket dibeli"
+        },
+        {
+          "id": "s19-5-1",
+          "text": "19 Jul · 08.45–09.30 JST · 45 menit🍽️ Sarapan jika tersedia"
+        },
+        {
+          "id": "s19-5-2",
+          "text": "19 Jul · 09.30–13.30 JST · 4 jam🛏️ Tidur atau istirahatIstirahat di pesawat dan siapkan energi untuk wisata sore dan malam. Pastikan kepada Scoot apakah bagasi diteruskan ke Jakarta atau harus diambil di Singapura."
+        },
+        {
+          "id": "s19-5-3",
+          "text": "19 Jul · 13.30 JST–14.05 SGT · 1 jam 35 menit🍽️ Bangun, makan ringan dan persiapan tiba"
+        },
+        {
+          "id": "s19-5-4",
+          "text": "19 Jul · 14.05–14.35 SGT · 30 menit✈️ Persiapan mendarat dan tiba Changi T1"
+        },
+        {
+          "id": "s19-6-0",
+          "text": "19 Jul · 14.35–14.55 SGT · 20 menit🚶 Jalan 10–20m. (Changi Airport Terminal 1 → Changi Airport Terminal 1 arrival).Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s19-6-1",
+          "text": "19 Jul · 14.55–15.35 SGT · 40 menit🛂 Imigrasi dan ambil bagasi bila diperlukan.Imigrasi Singapura dan pengambilan koper apabila diperlukan. Lengkapi SG Arrival Card gratis pada 17–19 Juli 2027 untuk masuk Singapura.🕒 Singapura: mundurkan 1 jam dari JST (SGT/UTC+8)."
+        },
+        {
+          "id": "s19-7-0",
+          "text": "19 Jul · 15.35–15.45 SGT · 10 menit🚶 Jalan 5–10m. (Changi Airport Terminal 1 arrival → Jewel Changi baggage storage)."
+        },
+        {
+          "id": "s19-7-1",
+          "text": "19 Jul · 15.45–15.55 SGT · 10 menit🧳 Titip barang dan simpan bukti.Titipkan tas kabin atau koper yang tidak perlu dibawa berwisata. Jika bagasi diteruskan langsung ke Jakarta, cukup titip tas yang diperlukan. Jangan tinggalkan paspor.Cadangan penitipan: S$30–70 (Rp426.000–994.000) (keluarga)"
+        },
+        {
+          "id": "s19-8-0",
+          "text": "19 Jul · 15.55–16.05 SGT · 10 menit🚶 Berjalan dari penitipan bagasi ke Rain Vortex melalui penghubung T1–Jewel.Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s19-8-1",
+          "text": "19 Jul · 16.05–16.15 SGT · 10 menit📷 Foto Rain Vortex."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/117.jpg.webp",
+          "full": "foto/117.jpg",
+          "alt": "[Jewel] Rain Vortex & Forest Valley",
+          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/112.jpg.webp",
+          "full": "foto/112.jpg",
+          "alt": "[Narita] Scoot check-in",
+          "credit": "LCCjp — foto counter Scoot Narita T1, 2022",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/chat-c30ce5f62d02ede8c1a2789a.jpg.webp",
+          "full": "foto/chat-c30ce5f62d02ede8c1a2789a.jpg",
+          "alt": "Departure lobby of Tokyo-Narita Airport Terminal 2.JPG",
+          "credit": "Nanashinodensyaku — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Departure_lobby_of_Tokyo-Narita_Airport_Terminal_2.JPG"
+        },
+        {
+          "src": "foto/thumb/chat-7f8fb180a9f6b7f84c12cf96.jpg.webp",
+          "full": "foto/chat-7f8fb180a9f6b7f84c12cf96.jpg",
+          "alt": "The crowded departure lobby of Tokyo-Narita Airport Terminal 2.JPG",
+          "credit": "Nanashinodensyaku — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_crowded_departure_lobby_of_Tokyo-Narita_Airport_Terminal_2.JPG"
+        },
+        {
+          "src": "foto/thumb/chat-252f77822915154a43319c7b.jpg.webp",
+          "full": "foto/chat-252f77822915154a43319c7b.jpg",
+          "alt": "Terminal 1 Departure Lobby of Tokyo Narita Airport (South Wing).JPG",
+          "credit": "名無し野電車区 — CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Terminal_1_Departure_Lobby_of_Tokyo_Narita_Airport_(South_Wing).JPG"
+        },
+        {
+          "src": "foto/thumb/113.jpg.webp",
+          "full": "foto/113.jpg",
+          "alt": "[Narita] Security, imigrasi & gate",
+          "credit": "Openverse: Narita Airport Terminal 1 - departure board showing flights from satellite 5 — NewbieRunner — by-nc-nd — 2.0",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/chat-41b80a86b41a8b98d765c057.jpg.webp",
+          "full": "foto/chat-41b80a86b41a8b98d765c057.jpg",
+          "alt": "Boeing 787-8 ‘9V-OFD’ Scoot - 48275415272.jpg",
+          "credit": "Alan Wilson — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_%E2%80%989V-OFD%E2%80%99_Scoot_-_48275415272.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-da02c34765a3e971afbbcb19.jpg.webp",
+          "full": "foto/chat-da02c34765a3e971afbbcb19.jpg",
+          "alt": "Scoot, Boeing 787-9 9V-OJA NRT (20553686814).jpg",
+          "credit": "Masakatsu Ukon — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Scoot,_Boeing_787-9_9V-OJA_NRT_(20553686814).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-8853f822c8c911d47cae5358.jpg.webp",
+          "full": "foto/chat-8853f822c8c911d47cae5358.jpg",
+          "alt": "Boeing 787-8 ‘9V-OFD’ Scoot.jpg",
+          "credit": "Alan Wilson — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_%E2%80%989V-OFD%E2%80%99_Scoot.jpg"
+        },
+        {
+          "src": "foto/thumb/115.jpg.webp",
+          "full": "foto/115.jpg",
+          "alt": "[Changi] Terminal 1 Arrival",
+          "credit": "Openverse: Ma Mum to-go — chooyutshing — by-nc-sa — 2.0",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/116.jpg.webp",
+          "full": "foto/116.jpg",
+          "alt": "[Changi] Left Baggage",
+          "credit": "Referensi foto sebelumnya — www.nomadicnotes.com",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/110.jpg.webp",
+          "full": "foto/110.jpg",
+          "alt": "[Narita] Shuttle menuju T1",
+          "credit": "Toyoko Inn — shuttle Narita",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/109.jpg.webp",
+          "full": "foto/109.jpg",
+          "alt": "[Narita] Hotel check-out",
+          "credit": "4travel — lobi Toyoko Inn Narita",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/111.jpg.webp",
+          "full": "foto/111.jpg",
+          "alt": "[Narita] Tax-free Customs Confirmation",
+          "credit": "All About Japan — ilustrasi foto terminal deklarasi Customs Narita 2019 (kedatangan T3), BUKAN kiosk tax refund baru T1",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/110.jpg.webp",
+          "full": "foto/110.jpg",
+          "alt": "[Narita] Shuttle menuju T1",
+          "credit": "Toyoko Inn — shuttle Narita",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/external-bdafab798185c59fcf4a1913.jpg.webp",
+          "full": "foto/external-bdafab798185c59fcf4a1913.jpg",
+          "alt": "Customs Narita — foto arsip 2019, bukan kiosk baru",
+          "credit": "Customs Narita — foto arsip 2019, bukan kiosk baru",
+          "source": "https://www.tabitowatashi.com/entry/tax-free/"
+        },
+        {
+          "src": "foto/thumb/external-bc474185bce96ed01206c900.jpg.webp",
+          "full": "foto/external-bc474185bce96ed01206c900.jpg",
+          "alt": "Departure hall Narita — Travel Pockets (foto referensi)",
+          "credit": "Departure hall Narita — Travel Pockets (foto referensi)",
+          "source": "https://www.thetravelpockets.com/new-blog/jal-economy-seat-review-roundtrip-from-lax-to-nrt"
+        }
+      ]
+    },
+    {
+      "id": "s19-104",
+      "title": "[Jewel] Shiseido Forest Valley",
+      "tasks": [
+        {
+          "id": "s19-104-0",
+          "text": "19 Jul · 16.15–16.25 SGT · 10 menit🚶 Jalan 5–10 menit; gunakan lift bila perlu. (Jewel Changi Rain Vortex → Jewel Changi Shiseido Forest Valley).Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s19-104-1",
+          "text": "19 Jul · 16.25–16.30 SGT · 5 menit📍 Jelajahi taman tropis indoor."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/external-8c9ccd8c8b72d07bfe6e03fc.jpg.webp",
+          "full": "foto/external-8c9ccd8c8b72d07bfe6e03fc.jpg",
+          "alt": "Forest Valley — Moodie Davitt Report",
+          "credit": "Forest Valley — Moodie Davitt Report",
+          "source": "https://moodiedavittreport.com/shiseido-travel-retail-celebrates-renewed-jewel-changi-airport-partnership-with-free-trinity-forum-tickets-to-jewel-canopy-park/"
+        }
+      ]
+    },
+    {
+      "id": "s19-9",
+      "title": "[Jewel] Pokémon Center Singapore",
+      "tasks": [
+        {
+          "id": "s19-9-0",
+          "text": "19 Jul · 16.30–16.38 SGT · 8 menit🚶 Jalan 5–8m. (Jewel Changi Shiseido Forest Valley → Pokemon Center Singapore Jewel).Biaya: Gratis (Rp0) masuk"
+        },
+        {
+          "id": "s19-9-1",
+          "text": "19 Jul · 16.38–16.50 SGT · 12 menit📍 Lihat merchandise Pokémon."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-cc456130e8a7500dbc8cb9c7.jpg.webp",
+          "full": "foto/chat-cc456130e8a7500dbc8cb9c7.jpg",
+          "alt": "Pokemon Center Singapore.jpg",
+          "credit": "A339 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pokemon_Center_Singapore.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-1f041a1d99b8f7102a88aa81.jpg.webp",
+          "full": "foto/chat-1f041a1d99b8f7102a88aa81.jpg",
+          "alt": "At Jewel Changi, Singapore 2023 67.jpg",
+          "credit": "Photograph by Mike Peel ( www.mikepeel.net ). — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:At_Jewel_Changi,_Singapore_2023_67.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-f0baf9b415a10347b618b26d.jpg.webp",
+          "full": "foto/chat-f0baf9b415a10347b618b26d.jpg",
+          "alt": "At Jewel Changi, Singapore 2023 68.jpg",
+          "credit": "Photograph by Mike Peel ( www.mikepeel.net ). — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:At_Jewel_Changi,_Singapore_2023_68.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-b5e7af44826ed8d0cd310f28.jpg.webp",
+          "full": "foto/chat-b5e7af44826ed8d0cd310f28.jpg",
+          "alt": "At Jewel Changi, Singapore 2023 69.jpg",
+          "credit": "Photograph by Mike Peel ( www.mikepeel.net ). — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:At_Jewel_Changi,_Singapore_2023_69.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s19-105",
+      "title": "[Downtown] Raffles Place",
+      "tasks": [
+        {
+          "id": "s19-10-0",
+          "text": "19 Jul · 16.50–17.10 SGT · 20 menit🚶 Berjalan dari Jewel ke stasiun MRT Changi Airport dan tunggu kereta.Perjalanan dari Jewel menuju pusat kota Singapura untuk memulai wisata Marina Bay."
+        },
+        {
+          "id": "s19-10-2",
+          "text": "19 Jul · 17.10–17.22 SGT · 12 menit🚆 MRT ke Tanah Merah"
+        },
+        {
+          "id": "s19-10-3",
+          "text": "19 Jul · 17.22–17.45 SGT · 23 menit🔁 Transit di Tanah Merah ke East West Line menuju Raffles Place."
+        },
+        {
+          "id": "s19-10-5",
+          "text": "19 Jul · 17.45–17.50 SGT · 5 menit🚉 Keluar dari stasiun Raffles Place.Biaya: S$8–12 (Rp113.600–170.400) keluarga"
+        },
+        {
+          "id": "s19-105-0",
+          "text": "19 Jul · 17.50–18.00 SGT · 10 menit🚶 Jalan menuju Merlion.Biaya: Gratis (Rp0)"
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/external-2bce746d83f58947e51c1b39.jpg.webp",
+          "full": "foto/external-2bce746d83f58947e51c1b39.jpg",
+          "alt": "Raffles Place MRT — SMRT (foto contoh pintu keluar)",
+          "credit": "Raffles Place MRT — SMRT (foto contoh pintu keluar)",
+          "source": "https://journey.smrt.com.sg/journey/station_info/raffles-place/exits/"
+        },
+        {
+          "src": "foto/thumb/119.jpg.webp",
+          "full": "foto/119.jpg",
+          "alt": "[Changi → Raffles Place] MRT",
+          "credit": "Wikimedia Commons: Changi Airport MRT Station 202407.jpg — Fanz226 — CC BY-SA 4.0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s19-11",
+      "title": "[Marina Bay] Merlion Park",
+      "tasks": [
+        {
+          "id": "s19-11-0",
+          "text": "19 Jul · 18.00–18.05 SGT · 5 menit🚶 Jalan 2–5m. (Raffles Place MRT Station Singapore → Merlion Park Singapore).Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s19-11-1",
+          "text": "19 Jul · 18.05–18.20 SGT · 15 menit📷 Foto Merlion dan Marina Bay Sands."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-88c3acc22da39138ee0bb58e.jpg.webp",
+          "full": "foto/chat-88c3acc22da39138ee0bb58e.jpg",
+          "alt": "Merlión, Marina Bay, Singapur, 2023-08-18, DD 45-47 HDR.jpg",
+          "credit": "Diego Delso — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Merli%C3%B3n,_Marina_Bay,_Singapur,_2023-08-18,_DD_45-47_HDR.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-422491b49246bfbe7fbfd9e0.jpg.webp",
+          "full": "foto/chat-422491b49246bfbe7fbfd9e0.jpg",
+          "alt": "Singapore (SG), Merlion -- 2019 -- 4496.jpg",
+          "credit": "Dietmar Rabich — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Merlion_--_2019_--_4496.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-4c6d9e17d043ec8c5abf6986.jpg.webp",
+          "full": "foto/chat-4c6d9e17d043ec8c5abf6986.jpg",
+          "alt": "Singapore (SG), Merlion -- 2019 -- 4692.jpg",
+          "credit": "Dietmar Rabich — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Merlion_--_2019_--_4692.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-5cbb55f49e58e5ab7f320a0c.jpg.webp",
+          "full": "foto/chat-5cbb55f49e58e5ab7f320a0c.jpg",
+          "alt": "Singapore Merlion-at-Marina-Bay-02.jpg",
+          "credit": "CEphoto, Uwe Aranas — CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Singapore_Merlion-at-Marina-Bay-02.jpg"
+        },
+        {
+          "src": "foto/thumb/120.jpg.webp",
+          "full": "foto/120.jpg",
+          "alt": "[Marina Bay] Merlion Park",
+          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/121.jpg.webp",
+          "full": "foto/121.jpg",
+          "alt": "[Marina Bay] Fullerton Hotel",
+          "credit": "Dominik Gehl Photography — Fullerton",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s19-12",
+      "title": "[Marina Bay] Fullerton Hotel",
+      "tasks": [
+        {
+          "id": "s19-12-0",
+          "text": "19 Jul · 18.20–18.25 SGT · 5 menit🚶 Jalan 3–5m. (Merlion Park Singapore → Fullerton Hotel Singapore).Biaya: Gratis (Rp0) area luar"
+        },
+        {
+          "id": "s19-12-1",
+          "text": "19 Jul · 18.25–18.30 SGT · 5 menit📷 Foto Fullerton dan skyline."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-53f01fcc10bc69e2bf11ee4b.jpg.webp",
+          "full": "foto/chat-53f01fcc10bc69e2bf11ee4b.jpg",
+          "alt": "Aerial photographs of The Fullerton Hotel of Singapore at night.jpg",
+          "credit": "Basile Morin — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_The_Fullerton_Hotel_of_Singapore_at_night.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-240a3ac7943bd30fd8cc176a.jpg.webp",
+          "full": "foto/chat-240a3ac7943bd30fd8cc176a.jpg",
+          "alt": "Symmetric view of the staircase at The Fullerton Hotel Singapore.jpg",
+          "credit": "Basile Morin — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Symmetric_view_of_the_staircase_at_The_Fullerton_Hotel_Singapore.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-efdae878f11cd742ba43fc0f.jpg.webp",
+          "full": "foto/chat-efdae878f11cd742ba43fc0f.jpg",
+          "alt": "Lobby hall with couches and chandelier at The Fullerton Bay Hotel Singapore.jpg",
+          "credit": "Basile Morin — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lobby_hall_with_couches_and_chandelier_at_The_Fullerton_Bay_Hotel_Singapore.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-878c86405379598d7e358a1a.jpg.webp",
+          "full": "foto/chat-878c86405379598d7e358a1a.jpg",
+          "alt": "2016 Singapur, Downtown Core, Hotel Fullerton (01).jpg",
+          "credit": "Marcin Konsek — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Downtown_Core,_Hotel_Fullerton_(01).jpg"
+        },
+        {
+          "src": "foto/thumb/122.jpg.webp",
+          "full": "foto/122.jpg",
+          "alt": "[Marina Bay] Jubilee Bridge & Esplanade",
+          "credit": "Roots Singapore — Jubilee Bridge",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s19-13",
+      "title": "[Marina Bay] Jubilee Bridge & Esplanade",
+      "tasks": [
+        {
+          "id": "s19-13-0",
+          "text": "19 Jul · 18.30–18.46 SGT · 16 menit🚶 Jalan 15–20m. (Fullerton Hotel Singapore → Esplanade Jubilee Bridge Singapore).Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s19-13-1",
+          "text": "19 Jul · 18.46–18.50 SGT · 4 menit🚶 Jalan Jubilee Bridge dan Esplanade."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-3c82ac51f1475fdc36fe7bee.jpg.webp",
+          "full": "foto/chat-3c82ac51f1475fdc36fe7bee.jpg",
+          "alt": "Jubilee Bridge, Singapore 12-05-2024(4).jpg",
+          "credit": "LN9267 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Bridge,_Singapore_12-05-2024(4).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-a6e63ff5552a21705dc4f279.jpg.webp",
+          "full": "foto/chat-a6e63ff5552a21705dc4f279.jpg",
+          "alt": "Jubilee Bridge, Singapore 12-05-2024(3).jpg",
+          "credit": "LN9267 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Bridge,_Singapore_12-05-2024(3).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-c5f6bf4ef8539ae39b895248.jpg.webp",
+          "full": "foto/chat-c5f6bf4ef8539ae39b895248.jpg",
+          "alt": "Jubilee Bridge, Singapore 12-05-2024(2).jpg",
+          "credit": "LN9267 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Bridge,_Singapore_12-05-2024(2).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-eed6bfe65c46be6e055ff653.jpg.webp",
+          "full": "foto/chat-eed6bfe65c46be6e055ff653.jpg",
+          "alt": "Jubilee Bridge, Singapore 12-05-2024(1).jpg",
+          "credit": "LN9267 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Bridge,_Singapore_12-05-2024(1).jpg"
+        },
+        {
+          "src": "foto/thumb/123.jpg.webp",
+          "full": "foto/123.jpg",
+          "alt": "[Marina Bay] Helix Bridge",
+          "credit": "Triple Guide — Helix Bridge",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s19-14",
+      "title": "[Marina Bay] Helix Bridge",
+      "tasks": [
+        {
+          "id": "s19-14-0",
+          "text": "19 Jul · 18.50–19.06 SGT · 16 menit🚶 Jalan 15–20m termasuk pendekatan. (Esplanade Jubilee Bridge Singapore → Helix Bridge Singapore).Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s19-14-1",
+          "text": "19 Jul · 19.06–19.10 SGT · 4 menit🚶 Susuri Helix Bridge."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/123.jpg.webp",
+          "full": "foto/123.jpg",
+          "alt": "[Marina Bay] Helix Bridge",
+          "credit": "Triple Guide — Helix Bridge",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s19-15",
+      "title": "[Marina Bay Sands] ArtScience exterior",
+      "tasks": [
+        {
+          "id": "s19-15-0",
+          "text": "19 Jul · 19.10–19.15 SGT · 5 menit🚶 Jalan 3–5m. (Helix Bridge Singapore → ArtScience Museum Singapore).Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s19-15-1",
+          "text": "19 Jul · 19.15–19.20 SGT · 5 menit📷 Foto gedung lotus dari luar."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/124.jpg.webp",
+          "full": "foto/124.jpg",
+          "alt": "[Marina Bay Sands] ArtScience exterior",
+          "credit": "GlobalTix — ArtScience Museum",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s19-16",
+      "title": "[Marina Bay Sands] The Shoppes",
+      "tasks": [
+        {
+          "id": "s19-16-0",
+          "text": "19 Jul · 19.20–19.25 SGT · 5 menit🚶 Jalan 3–5m. (ArtScience Museum Singapore → The Shoppes Marina Bay Sands).Biaya: Gratis (Rp0) masuk"
+        },
+        {
+          "id": "s19-16-1",
+          "text": "19 Jul · 19.25–19.35 SGT · 10 menit📍 Lihat kanal dan interior mall."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-1d3a820f12cd8f78ff959a1c.jpg.webp",
+          "full": "foto/chat-1d3a820f12cd8f78ff959a1c.jpg",
+          "alt": "Canal inside Marina Bay Sands.JPG",
+          "credit": "Prateek Karandikar — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Canal_inside_Marina_Bay_Sands.JPG"
+        },
+        {
+          "src": "foto/thumb/chat-b065565b012ca58f58cdd65c.jpg.webp",
+          "full": "foto/chat-b065565b012ca58f58cdd65c.jpg",
+          "alt": "TheShoppesatMarinaBaySands-canal-Singapore-20100730-03.jpg",
+          "credit": "Jacklee — CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:TheShoppesatMarinaBaySands-canal-Singapore-20100730-03.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-32c442212ad6554d74b23f01.jpg.webp",
+          "full": "foto/chat-32c442212ad6554d74b23f01.jpg",
+          "alt": "TheShoppesatMarinaBaySands-canal-Singapore-20100730-01.jpg",
+          "credit": "Jacklee — CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:TheShoppesatMarinaBaySands-canal-Singapore-20100730-01.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-b77fd8160cf5cd3d726ac11a.jpg.webp",
+          "full": "foto/chat-b77fd8160cf5cd3d726ac11a.jpg",
+          "alt": "TheShoppesatMarinaBaySands-canal-Singapore-20100730-02.jpg",
+          "credit": "Jacklee — CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:TheShoppesatMarinaBaySands-canal-Singapore-20100730-02.jpg"
+        },
+        {
+          "src": "foto/thumb/125.jpg.webp",
+          "full": "foto/125.jpg",
+          "alt": "[Marina Bay Sands] The Shoppes",
+          "credit": "Vietjet — The Shoppes",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s19-17",
+      "title": "[Marina Bay Sands] Dinner cepat",
+      "tasks": [
+        {
+          "id": "s19-17-0",
+          "text": "19 Jul · 19.35–19.45 SGT · 10 menit🚶 Jalan 5–10m dalam mall. (The Shoppes Marina Bay Sands → Rasapura Masters Marina Bay Sands)."
+        },
+        {
+          "id": "s19-17-1",
+          "text": "19 Jul · 19.45–19.55 SGT · 10 menit🍽️ Makan malam cepat di MBS jika memungkinkan; jika antre, langsung lanjut dan makan di Lau Pa Sat.Biaya: S$28–48 (Rp397.600–681.600) bila makan di MBS"
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/126.jpg.webp",
+          "full": "foto/126.jpg",
+          "alt": "[Marina Bay Sands] Dinner cepat",
+          "credit": "Openverse: Rasapura Masters Food Court cold — Majiscup Paper Cup 紙コップ美術館 — by-nc-nd — 2.0",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/131.jpg.webp",
+          "full": "foto/131.jpg",
+          "alt": "[Downtown] Lau Pa Sat & Satay Street",
+          "credit": "Unsplash — Lau Pa Sat",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/148.jpg.webp",
+          "full": "foto/148.jpg",
+          "alt": "CoCo Ichibanya — Curry",
+          "credit": "Livedoor — contoh menu CoCo Curry (foto lama)",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/134.jpg.webp",
+          "full": "foto/134.jpg",
+          "alt": "[Singapore] Sarapan kaya toast",
+          "credit": "Referensi foto sebelumnya — danielfooddiary.com",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s19-18",
+      "title": "[Marina Bay Sands] Spectra",
+      "tasks": [
+        {
+          "id": "s19-18-0",
+          "text": "19 Jul · 19.55–20.00 SGT · 5 menit📍 Rasapura Masters → Event Plaza Spectra; cari posisi.Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s19-18-1",
+          "text": "19 Jul · 20.00–20.15 SGT · 15 menit🎆 Tonton Spectra Light & Water Show sesuai jadwal aktual."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-a43df1fe958f2e53222f6db9.jpg.webp",
+          "full": "foto/chat-a43df1fe958f2e53222f6db9.jpg",
+          "alt": "Spectra night show",
+          "credit": "Referensi internet — hak penggunaan perlu diperiksa: https://www.tourhq.com/tours/902847/singapore-by-night-river-cruise-light-shows-the-iconic-lau-pa-sat",
+          "source": "https://www.tourhq.com/tours/902847/singapore-by-night-river-cruise-light-shows-the-iconic-lau-pa-sat"
+        },
+        {
+          "src": "foto/thumb/chat-47573fb25234dafd42e9aee8.jpg.webp",
+          "full": "foto/chat-47573fb25234dafd42e9aee8.jpg",
+          "alt": "Marina Bay Sands and the Spectra Light & Water Show.jpg",
+          "credit": "ScribblingGeek — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_and_the_Spectra_Light_%26_Water_Show.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-cc682015a7119c6fca7e459d.jpg.webp",
+          "full": "foto/chat-cc682015a7119c6fca7e459d.jpg",
+          "alt": "Singapore (SG), Spectra -- 2019 -- 4711.jpg",
+          "credit": "Dietmar Rabich — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Spectra_--_2019_--_4711.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-699542b6fc95a24e23ac09cc.jpg.webp",
+          "full": "foto/chat-699542b6fc95a24e23ac09cc.jpg",
+          "alt": "The Marina Bay Sands proudly showing off its lasers.jpg",
+          "credit": "Rocks n' Scapes — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Marina_Bay_Sands_proudly_showing_off_its_lasers.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s19-20",
+      "title": "[Gardens by the Bay] Garden Rhapsody",
+      "tasks": [
+        {
+          "id": "s19-19-0",
+          "text": "19 Jul · 20.15–20.45 SGT · 30 menit🚶 Berjalan dari Spectra menuju Supertree Grove dan cari posisi menonton.Jika terlambat, nikmati taman tanpa mengejar pertunjukan.Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s19-20-0",
+          "text": "19 Jul · 20.45–21.00 SGT · 15 menit🚶 Nikmati Garden Rhapsody sesuai jadwal aktual di Supertree Grove.Biaya: Gratis (Rp0)"
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-decd826aa19ec45c0d67ca85.jpg.webp",
+          "full": "foto/chat-decd826aa19ec45c0d67ca85.jpg",
+          "alt": "Supertree night",
+          "credit": "Referensi internet — hak penggunaan perlu diperiksa: https://www.getyourguide.com/tr-tr/singapur-l170/singapur-yildizli-gece-gemi-turu-rhapsody-spectra-ve-satay-t712172/",
+          "source": "https://www.getyourguide.com/tr-tr/singapur-l170/singapur-yildizli-gece-gemi-turu-rhapsody-spectra-ve-satay-t712172/"
+        },
+        {
+          "src": "foto/thumb/128.jpg.webp",
+          "full": "foto/128.jpg",
+          "alt": "[MBS → Gardens by the Bay] Jalan",
+          "credit": "Openverse: The Big Picture.. — Ferry Octavian — by-nc-nd — 2.0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s19-106",
+      "title": "[Gardens by the Bay] Night Photo Session",
+      "tasks": [
+        {
+          "id": "s19-106-0",
+          "text": "19 Jul · 21.00–21.10 SGT · 10 menit🚶 Jalan 5–10 menit di taman.Biaya: Gratis (Rp0)"
+        },
+        {
+          "id": "s19-106-1",
+          "text": "19 Jul · 21.10–21.15 SGT · 5 menit📷 Foto keluarga di bawah Supertree."
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-5f9ccaa9165d1f080875e150.jpg.webp",
+          "full": "foto/chat-5f9ccaa9165d1f080875e150.jpg",
+          "alt": "Supertree Grove, Singapore, augusti 2023 04.jpg",
+          "credit": "Johan Jönsson ( Julle ) — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Singapore,_augusti_2023_04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s19-22",
+      "title": "[Downtown] Lau Pa Sat",
+      "tasks": [
+        {
+          "id": "s19-21-0",
+          "text": "19 Jul · 21.15–21.36 SGT · 21 menit🚆 Berjalan ke Bayfront, naik Downtown Line satu stasiun dan turun di Downtown.IC dewasa/orang: MRT S$1.20–1.80 (Rp17.040–25.560)"
+        },
+        {
+          "id": "s19-21-3",
+          "text": "19 Jul · 21.36–21.45 SGT · 9 menit🚶 Berjalan dari stasiun Downtown menuju Lau Pa Sat."
+        },
+        {
+          "id": "s19-22-1",
+          "text": "19 Jul · 21.45–21.55 SGT · 10 menit🍽️ Lihat hawker centre; dinner jika belum makan.Biaya: S$20–32 (Rp284.000–454.400) bila makan"
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/131.jpg.webp",
+          "full": "foto/131.jpg",
+          "alt": "[Downtown] Lau Pa Sat & Satay Street",
+          "credit": "Unsplash — Lau Pa Sat",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/chat-f34e8acf996522e6af2d5a49.jpg.webp",
+          "full": "foto/chat-f34e8acf996522e6af2d5a49.jpg",
+          "alt": "Tunnel with infinity mirrors linking the Bayfront MRT station to Gardens By The Bay Singapore.jpg",
+          "credit": "Basile Morin — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tunnel_with_infinity_mirrors_linking_the_Bayfront_MRT_station_to_Gardens_By_The_Bay_Singapore.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-a9637b36c746155bbf0cac51.jpg.webp",
+          "full": "foto/chat-a9637b36c746155bbf0cac51.jpg",
+          "alt": "CE1 DT16 Bayfront MRT platforms 20201201 153135.jpg",
+          "credit": "ZKang123 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:CE1_DT16_Bayfront_MRT_platforms_20201201_153135.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-a60f204f4c7c35a9e19ee9d0.jpg.webp",
+          "full": "foto/chat-a60f204f4c7c35a9e19ee9d0.jpg",
+          "alt": "CE1 DT16 Bayfront MRT Concourse 20201201 151855.jpg",
+          "credit": "ZKang123 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:CE1_DT16_Bayfront_MRT_Concourse_20201201_151855.jpg"
+        },
+        {
+          "src": "foto/thumb/130.jpg.webp",
+          "full": "foto/130.jpg",
+          "alt": "[Gardens → Downtown] MRT",
+          "credit": "Wikimedia Commons: Bayfront MRT Station - Platform Level.jpg — HagenPapa2014 — CC BY-SA 4.0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "s19-107",
+      "title": "[Downtown] Satay Street",
+      "tasks": [
+        {
+          "id": "s19-107-0",
+          "text": "19 Jul · 21.55–21.58 SGT · 3 menit🚶 Jalan 1–3 menit di samping Lau Pa Sat. (Downtown Lau Pa Sat Singapore → Satay Street Lau Pa Sat Singapore)."
+        },
+        {
+          "id": "s19-107-1",
+          "text": "19 Jul · 21.58–22.15 SGT · 17 menit📍 Cicipi sate jika masih lapar.Biaya: Opsional S$15–30 (Rp213.000–426.000)"
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/external-0055fc5921c6d06d3c4ac421.jpg.webp",
+          "full": "foto/external-0055fc5921c6d06d3c4ac421.jpg",
+          "alt": "Satay Street — Wikimedia Commons",
+          "credit": "Satay Street — Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Satay_Street_Lau_Pa_Sat_Singapore.jpg"
+        }
+      ]
+    }
+  ]
+}
