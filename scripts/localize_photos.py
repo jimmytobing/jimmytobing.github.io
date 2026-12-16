@@ -50,7 +50,9 @@ def download(url):
     return name
 
 def resolve(img):
-    src=img.get("src","")
+    src=img.get("data-full-src",img.get("src",""))
+    img["src"]=src
+    img.attrs.pop("data-full-src",None)
     if src.startswith("https://"):
         try:
             p=download(src)
