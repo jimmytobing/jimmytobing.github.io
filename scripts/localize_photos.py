@@ -1,3 +1,11 @@
+# Use the CSV refresh only when explicitly selected by the manifest.
+import json as _json
+from pathlib import Path as _Path
+if _json.loads(_Path("photo_manifest.json").read_text(encoding="utf-8")).get("refresh_from_chat_csv"):
+    import runpy as _runpy
+    _runpy.run_path("scripts/refresh_chat_photos.py",run_name="__main__")
+    raise SystemExit(0)
+
 """Localize images and curate each gallery by image content, not URL."""
 from pathlib import Path
 from io import BytesIO
