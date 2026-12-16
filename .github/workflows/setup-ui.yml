@@ -1,0 +1,59 @@
+name: Provision standard UI assets
+on:
+  push:
+    branches: [v2-pwa]
+    paths:
+      - '.github/workflows/setup-ui.yml'
+      - 'v2/assets/tailwind.input.css'
+      - 'v2/src/**'
+      - 'v2/index.html'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: v2-ui-provision
+  cancel-in-progress: false
+jobs:
+  provision:
+    if: github.ref == 'refs/heads/v2-pwa'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: v2-pwa
+      - name: Download pinned UI distributions
+        run: |
+          set -eu
+          curl --fail --location --retry 3 https://github.com/tailwindlabs/tailwindcss/releases/download/v4.1.11/tailwindcss-linux-x64 -o /tmp/tailwindcss
+          chmod +x /tmp/tailwindcss
+          curl --fail --location --retry 3 https://cdn.jsdelivr.net/npm/daisyui@5.0.43/daisyui.css -o v2/vendor/daisyui.css
+          curl --fail --location --retry 3 https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js -o v2/vendor/lucide.min.js
+          curl --fail --location --retry 3 https://cdn.jsdelivr.net/npm/daisyui@5.0.43/LICENSE -o v2/vendor/LICENSE-daisyui
+          curl --fail --location --retry 3 https://cdn.jsdelivr.net/npm/lucide@0.468.0/LICENSE -o v2/vendor/LICENSE-lucide
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/tailwindlabs/tailwindcss/v4.1.11/LICENSE -o v2/vendor/LICENSE-tailwind
+          /tmp/tailwindcss -i v2/assets/tailwind.input.css -o v2/assets/tailwind.min.css --minify
+          cp fonts/Quicksand.woff2 v2/assets/Quicksand.woff2
+          cp fonts/OFL-Quicksand.txt v2/assets/OFL-Quicksand.txt
+      - name: Record asset integrity
+        run: |
+          python3 - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          root=Path('v2')
+          paths=['vendor/daisyui.css','vendor/lucide.min.js','vendor/LICENSE-daisyui','vendor/LICENSE-lucide','vendor/LICENSE-tailwind','assets/tailwind.min.css','assets/Quicksand.woff2','assets/OFL-Quicksand.txt']
+          manifest={}
+          for name in paths:
+              data=(root/name).read_bytes()
+              assert len(data)>100 and not data.lstrip().startswith(b'<'), name
+              manifest[name]={'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)}
+          (root/'assets/ui-manifest.json').write_text(json.dumps({'versions':{'tailwind':'4.1.11','daisyui':'5.0.43','lucide':'0.468.0'},'files':manifest},indent=2)+'\n')
+          PY
+      - name: Commit generated assets
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add v2/vendor/daisyui.css v2/vendor/lucide.min.js v2/vendor/LICENSE-* v2/assets/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Provision pinned Tailwind, daisyUI, Lucide and local font"
+          git push origin HEAD:refs/heads/v2-pwa

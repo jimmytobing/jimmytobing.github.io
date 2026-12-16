@@ -1,9 +1,5 @@
 # Family Adventure 2.0 — migration preview
 
-This is an initial migration, not a replacement for the production itinerary. The original index.html remains authoritative. Source snapshot: 981e6572f08a8683c444c72be872a67a75232327.
-
-- Run `python3 v2/vendor/download.py` once on a network-enabled machine, review the downloaded files and recorded hashes, then commit vendor files. No Node.js or runtime CDN. React 18.3.1 UMD and HTM 3.1.1 are used as a browser-ready interim distribution; no JSX compiler. CSS is hand-written static CSS (Tailwind not yet provisioned).
-- Serve repository root over HTTP, open /v2/. No build required. Until vendor files exist the page offers a link to the legacy site.
-- Extracted eight days, 102 activity summaries, local photo metadata and timeline task IDs from existing HTML. Full descriptions, detailed budget, prep, photo gallery behavior and migration aliases remain in the legacy site and are not yet migrated. New progress is stored in a separate preview key; existing timeline progress is read, never modified. No cross-device sync.
-- Service worker is scoped to /v2/; caches text and vendor assets after successful installation. Existing photos outside scope are not guaranteed offline. Install icons and offline photo pack pending.
-- Before release: verify vendor hashes against trusted source, compare all source content and checklist aliases, migrate remaining features, test online/offline, iOS/Android, CSP and data preservation. Do not merge as production replacement.
+Standard UI: Tailwind CSS 4.1.11, daisyUI 5.0.43 (precompiled CSS), Lucide 0.468.0, Quicksand local font. React 18.3.1 + HTM 3.1.1. No JavaScript build or external runtime CDN. GitHub Actions setup-ui.yml generates static CSS with Tailwind standalone CLI and commits pinned UI assets to v2-pwa. Asset provisioning and browser tests must pass before release. 
+Original index.html remains authoritative. 8 days, 102 activity summaries, 376 timeline tasks. Full descriptions, budget, prep, gallery behavior and checklist migration aliases still pending. Preview writes progress separately and reads legacy timeline state.
+Serve repository root over HTTP and visit /v2/. Offline service worker scoped to v2; photos outside scope not guaranteed offline. Do not merge as production replacement.
