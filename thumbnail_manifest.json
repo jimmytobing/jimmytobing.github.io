@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "format": "webp",
+  "max_width": 720,
+  "max_height": 720,
+  "quality": 76,
+  "original_folder": "foto",
+  "thumbnail_folder": "foto/thumb",
+  "zoom_attribute": "data-full-src",
+  "trigger": "Generate thumbnails for all current local photos"
+}
