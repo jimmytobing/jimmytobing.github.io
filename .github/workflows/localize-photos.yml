@@ -1,5 +1,8 @@
 name: Localize and curate family photos
 on:
+  push:
+    branches: [master]
+    paths: ['photo_manifest.json']
   workflow_dispatch:
     inputs:
       search_new:
@@ -26,7 +29,7 @@ jobs:
         run: pip install requests beautifulsoup4 pillow imagehash
       - name: Localize and deduplicate
         env:
-          PHOTO_SEARCH: ${{ inputs.search_new && '1' || '0' }}
+          PHOTO_SEARCH: ${{ (github.event_name == 'push' || inputs.search_new) && '1' || '0' }}
         run: python scripts/localize_photos.py
       - name: Save changes
         run: |
