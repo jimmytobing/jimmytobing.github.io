@@ -1051,5 +1051,6 @@
     }
   ],
   "refresh_from_chat_csv": true,
-  "refresh_request": "2026-12-16; preserve current 139 activity order; refresh from CHAT_PHOTO_URLS.csv, global deduplication, keep verified local fallback if needed"
+  "refresh_request": "Localize remaining external photos; preserve 168 activities and gallery order",
+  "external_only": true
 }
