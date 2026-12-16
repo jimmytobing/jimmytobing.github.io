@@ -109,10 +109,12 @@ def new_figure(path,row,info):
     fig.append(button)
     return fig
 
+manifest=json.loads(Path("photo_manifest.json").read_text(encoding="utf-8"))
+entries={e["id"]:e for e in manifest["activities"]}
 groups=soup.select(".activity-collage, .cover-gallery, .food-card")
 for g in groups:
     parent=g.find_parent("article")
-    ident=parent.get("id","") if parent else "cover/home/food"
+    ident=parent.get("id","") if parent else ("cover" if "cover-gallery" in g.get("class",[]) else "home" if g.find_parent(class_="home-section") else "food-guide")
     initial=g.select(".photo-open img")
     query=next((p.get("data-query") for p in initial if p.get("data-query")),"")
     seen=[]
@@ -126,11 +128,30 @@ for g in groups:
         seen.append(info)
         kept.append((img,info))
     ispoi=parent and "poi-expanded" in parent.get("class",[])
+    entry=entries.get(ident,{})
+    target=entry.get("target",9 if ispoi else len(kept))
+    query=entry.get("query",query)
+    for candidate in entry.get("images",[]):
+        if len(kept)>=target:break
+        try:
+            p=download(candidate["url"])
+            h=inspect(p)
+            if duplicate(h,seen):continue
+            fig=new_figure(p,{"title":candidate["title"]},{"descriptionurl":candidate["source"]})
+            fig.img["data-credit"]=candidate["source"]
+            fig.img["data-source"]=candidate["url"]
+            fig.img.attrs.pop("data-auto-candidate",None)
+            g.append(fig)
+            seen.append(h)
+            kept.append((fig.img,h))
+            report.append(["added_curated_candidate",ident,p.as_posix()])
+        except Exception as e:
+            report.append(["curated_failed",ident,str(e)])
     # Preserve existing selection; add distinct high-resolution candidates, not filler repeats.
     # Set PHOTO_SEARCH=0 for local-only verification.
-    if ispoi and len(kept)<9 and os.getenv("PHOTO_SEARCH","1")=="1":
+    if entry and len(kept)<target and os.getenv("PHOTO_SEARCH","1")=="1":
         for row,info in candidates(query):
-            if len(kept)>=9:break
+            if len(kept)>=target:break
             try:
                 time.sleep(1)
                 p=download(info.get("thumburl") or info["url"])
@@ -161,12 +182,16 @@ for g in groups:
             if i>=limit:cs.append("gallery-extra")
             fig["class"]=cs
     report.append(["gallery_count",ident,str(len(kept))])
+    if len(kept)<target:report.append(["below_target",ident,f"{len(kept)}/{target}"])
 # Resolve any remaining standalone image elements.
 for img in soup.select(".photo-open img"):
     if img.get("src","").startswith("https://") and resolve(img) is None:
         img.find_parent("figure").decompose()
 for img in soup.select(".photo-open img"):
     if img.get("src","").startswith("foto/"):img.attrs.pop("data-fallback",None)
+assert len(soup.select("article.slot"))==139, "Unexpected itinerary count"
+for img in soup.select(".photo-open img"):
+    assert img.get("src","").startswith("foto/") and Path(img["src"]).is_file(), "Nonlocal or missing image"
 HTML.write_text(str(soup),encoding="utf-8")
 with open("PHOTO_REPORT.csv","w",encoding="utf-8-sig",newline="") as f:
     w=csv.writer(f);w.writerow(["status","gallery_or_url","detail"]);w.writerows(report)
