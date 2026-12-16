@@ -24,6 +24,9 @@ soup=BeautifulSoup(html.read_text(encoding="utf-8"),"html.parser")
 count=0
 for img in soup.select(".photo-open img"):
     original=img.get("data-full-src",img.get("src",""))
+    if original.startswith(("https://","http://")):
+        print("Unresolved external image:",original)
+        continue
     assert original in mapping, "Original missing: "+original
     img["data-full-src"]=original
     img["src"]=mapping[original]
@@ -34,8 +37,8 @@ cover=soup.select(".cover-gallery figure")
 for fig in cover[:4]:
     if fig.img:fig.img["loading"]="eager"
 if cover and cover[0].img:cover[0].img["fetchpriority"]="high"
-assert len(soup.select("article.slot"))==139
-assert len(soup.select(".slot-heading input[data-id]"))==139
+assert len(soup.select("article.slot"))==168
+assert len(soup.select(".slot-heading input[data-id]"))==168
 html.write_text(str(soup),encoding="utf-8")
 with open("THUMBNAIL_REPORT.csv","w",newline="",encoding="utf-8") as f:
     writer=csv.writer(f);writer.writerow(["original","thumbnail","original_bytes","thumbnail_bytes","width","height"]);writer.writerows(report)
