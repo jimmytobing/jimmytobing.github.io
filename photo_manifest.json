@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "notes": "Six visually reviewed web search candidates; other entries contain targeted search queries for automated candidate discovery, not manually verified URLs. Actual download and visual relevance require review.",
   "activities": [
     {
@@ -1049,5 +1049,7 @@
         }
       ]
     }
-  ]
+  ],
+  "refresh_from_chat_csv": true,
+  "refresh_request": "2026-12-16; preserve current 139 activity order; refresh from CHAT_PHOTO_URLS.csv, global deduplication, keep verified local fallback if needed"
 }
