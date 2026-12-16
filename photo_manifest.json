@@ -1051,6 +1051,6 @@
     }
   ],
   "refresh_from_chat_csv": true,
-  "refresh_request": "Localize remaining external photos; preserve 168 activities and gallery order",
+  "refresh_request": "Retry external localization using corrected workflow after failed run 49752189815",
   "external_only": true
 }
