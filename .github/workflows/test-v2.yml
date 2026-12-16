@@ -11,7 +11,7 @@ permissions:
 jobs:
   smoke:
     if: github.ref == 'refs/heads/v2-pwa'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
@@ -38,12 +38,13 @@ jobs:
           PY
       - name: Install browser test tooling
         run: |
-          python3 -m pip install playwright==1.51.0
-          python3 -m playwright install --with-deps chromium
+          python3 -m venv /tmp/v2-test-env
+          /tmp/v2-test-env/bin/python -m pip install playwright==1.51.0
+          /tmp/v2-test-env/bin/python -m playwright install --with-deps chromium
       - name: Browser smoke test
         run: |
           python3 -m http.server 8765 > /tmp/v2-http.log 2>&1 &
-          python3 - <<'PY'
+          /tmp/v2-test-env/bin/python - <<'PY'
           from playwright.sync_api import sync_playwright, expect
           import time, urllib.request
           url='http://localhost:8765/v2/'
