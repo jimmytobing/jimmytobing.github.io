@@ -1,0 +1,1053 @@
+{
+  "version": 1,
+  "notes": "Six visually reviewed web search candidates; other entries contain targeted search queries for automated candidate discovery, not manually verified URLs. Actual download and visual relevance require review.",
+  "activities": [
+    {
+      "id": "s13-0",
+      "title": "🧳 [Jakarta] Terminal 3 Soekarno-Hatta",
+      "query": "Soekarno Hatta International Airport Terminal 3 check in",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s13-1",
+      "title": "🧳 [Jakarta] Departure Hall",
+      "query": "Soekarno Hatta Airport Terminal 3 departure hall",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s13-2",
+      "title": "✈️ [Penerbangan] Jakarta–Singapura",
+      "query": "Scoot Boeing 787 economy cabin",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s13-3",
+      "title": "✨ [Changi] Terminal 1 transit",
+      "query": "Singapore Changi Airport Terminal 1 transit",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s13-4",
+      "title": "✈️ [Penerbangan] Singapura–Haneda",
+      "query": "Scoot Boeing 787 Dreamliner aircraft",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s14-0",
+      "title": "🧳 [Haneda] Terminal 3 Arrival",
+      "query": "Haneda Airport Terminal 3 arrival lobby",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s14-1",
+      "title": "🧳 [Kōjiya] Apartemen Sho",
+      "query": "Kojiya Station Ota Tokyo exterior",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s14-2",
+      "title": "🍜 [Kōjiya] Tidur & sarapan",
+      "query": "Japanese convenience store onigiri sandwich",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-3",
+      "title": "🚆 [Meguro] Perjalanan taman bambu",
+      "query": "Tokyu Bus Meguro Tokyo",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s14-4",
+      "title": "📸 [Meguro] Suzume-no-Oyado Ryokuchi Park",
+      "query": "Suzume no oyado ryokuchi park Meguro bamboo",
+      "target": 9,
+      "images": [
+        {
+          "url": "https://smtrc.jp/drr/city/tokyo-meguro/images/original/008.jpg",
+          "title": "Suzume-no-Oyado bamboo path",
+          "source": "https://smtrc.jp/drr/city/tokyo-meguro/index.html"
+        }
+      ]
+    },
+    {
+      "id": "s14-5",
+      "title": "🚆 [Meguro → Harajuku] Kereta dan bus",
+      "query": "Meguro Station Yamanote Line",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s14-6",
+      "title": "🍜 [Harajuku] Lunch hemat",
+      "query": "Matsuya gyumeshi beef bowl",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-7",
+      "title": "📸 [Harajuku] Harakado Mall",
+      "query": "Tokyu Plaza Harakado",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-8",
+      "title": "📸 [Omotesando] Omotesando Hills",
+      "query": "Omotesando Hills interior",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-9",
+      "title": "📸 [Harajuku] Kiddy Land",
+      "query": "Kiddy Land Harajuku",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-10",
+      "title": "📸 [Harajuku] HOKA / ABC-Mart",
+      "query": "Hoka Harajuku Tokyo",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-11",
+      "title": "🍜 [Harajuku] Istirahat AC / sakura buatan",
+      "query": "Japanese matcha green tea bottle",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-12",
+      "title": "📸 [Harajuku] Meiji Jingu",
+      "query": "Meiji Jingu shrine",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-13",
+      "title": "📸 [Harajuku] Takeshita Street",
+      "query": "Takeshita Street Harajuku",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-14",
+      "title": "📸 [Shibuya] Hachiko & Scramble Crossing",
+      "query": "Hachiko statue Shibuya",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-15",
+      "title": "🎟️ [Shibuya] Ichiran Spain-zaka — antrean",
+      "query": "Ichiran Shibuya Spain zaka",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s14-16",
+      "title": "🍜 [Shibuya] Ichiran — dinner",
+      "query": "Ichiran ramen bowl",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-17",
+      "title": "📸 [Shibuya] PARCO 6F",
+      "query": "Shibuya Parco",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-18",
+      "title": "📸 [Shibuya] Starbucks TSUTAYA 2F",
+      "query": "Starbucks Shibuya Tsutaya",
+      "target": 9,
+      "images": [
+        {
+          "url": "https://assets.japantravel.com/photo/poi-783-243667/1440x960%21/tokyo-shibuya-scramble-crossing-243667.webp",
+          "title": "Starbucks crossing view, archival reference",
+          "source": "https://jal.japantravel.com/places/tokyo/shibuya-scramble-crossing/783"
+        }
+      ]
+    },
+    {
+      "id": "s14-19",
+      "title": "📸 [Shibuya] Matsumoto Kiyoshi",
+      "query": "Matsumoto Kiyoshi Shibuya",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-20",
+      "title": "📸 [Shibuya] MEGA Don Quijote",
+      "query": "Don Quijote Shibuya",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s14-21",
+      "title": "🍜 [Shibuya → Kōjiya] Pulang Sho",
+      "query": "Kojiya Station Keikyu train",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s15-0",
+      "title": "🍜 [Kōjiya] Sarapan Sho",
+      "query": "Onigiri Japan convenience store",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s15-1",
+      "title": "🚆 [Kōjiya → Shinjuku] Komuter",
+      "query": "Keikyu 1000 series train",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s15-2",
+      "title": "🚌 [Shinjuku] Busta Shinjuku 4F",
+      "query": "Shinjuku Expressway Bus Terminal",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s15-3",
+      "title": "🚌 [Shinjuku → Oshino] Highway bus",
+      "query": "Fujikyu highway bus",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s15-4",
+      "title": "📸 [Oshino] Wakuike Pond & waterwheel",
+      "query": "Oshino Hakkai Wakuike Pond",
+      "target": 9,
+      "images": [
+        {
+          "url": "https://cdn-imgix.headout.com/media/images/66671558151a6631b1a7b5d9b46fc927-4.jpg?auto=compress%2Cformat&crop=faces&fit=crop&q=90",
+          "title": "Oshino village and Fuji, seasonal reference",
+          "source": "https://www.mount-fuji.com/best-views/"
+        }
+      ]
+    },
+    {
+      "id": "s15-5",
+      "title": "📸 [Oshino] Village Road & kolam pusat",
+      "query": "Oshino Hakkai Kagamiike pond",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s15-6",
+      "title": "🍜 [Oshino] Ikemoto Chaya / soba",
+      "query": "Zaru soba Japanese noodles",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s15-7",
+      "title": "📸 [Oshino] Local food shops",
+      "query": "Kusa mochi Japanese sweets",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s15-8",
+      "title": "📸 [Oshino] Fresh fruit hunting",
+      "query": "Yamanashi peaches fruit",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s15-9",
+      "title": "🍜 [Oshino] Indoor rest",
+      "query": "Oshino Hakkai souvenir shops",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s15-10",
+      "title": "📸 [Oshino] Jalan menuju Deguchi Pond",
+      "query": "Oshino Hakkai village street",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s15-11",
+      "title": "📸 [Oshino] Deguchi Pond",
+      "query": "Deguchi ike Oshino Hakkai",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s15-12",
+      "title": "🚆 [Oshino] Jalan kembali ke halte",
+      "query": "Oshino Hakkai village road",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s15-13",
+      "title": "🚌 [Oshino] Buffer bus pulang",
+      "query": "Oshino Hakkai bus stop",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s15-14",
+      "title": "🚌 [Oshino → Shinjuku] Highway bus",
+      "query": "Fujikyu express bus",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s15-15",
+      "title": "🍜 [Shinjuku] Dinner Matsuya",
+      "query": "Matsuya gyumeshi",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s15-16",
+      "title": "🍜 [Shinjuku → Kōjiya] Pulang",
+      "query": "Shinagawa Station Keikyu platform",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s16-0",
+      "title": "🍜 [Kōjiya] Sarapan",
+      "query": "Japanese breakfast rice miso soup egg",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-1",
+      "title": "🚆 [Kōjiya → Akasaka] Komuter",
+      "query": "Tameike Sanno Station Ginza Line",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s16-2",
+      "title": "📸 [Akasaka] Hie Shrine",
+      "query": "Hie Shrine Tokyo torii",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-3",
+      "title": "🚆 [Akasaka → Tsukiji] Metro",
+      "query": "Tokyo Metro Hibiya Line train",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s16-4",
+      "title": "📸 [Tsukiji] Outer Market",
+      "query": "Tsukiji Outer Market",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-5",
+      "title": "🍜 [Tsukiji] Lunch hemat",
+      "query": "Yoshinoya gyudon",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-6",
+      "title": "📸 [Ginza] GINZA SIX",
+      "query": "Ginza Six interior",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-7",
+      "title": "📸 [Ginza] UNIQLO Flagship",
+      "query": "Uniqlo Ginza store",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-8",
+      "title": "📸 [Ginza] MUJI Ginza",
+      "query": "MUJI Ginza",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-9",
+      "title": "📸 [Ginza] Mitsukoshi",
+      "query": "Ginza Mitsukoshi",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-10",
+      "title": "🍜 [Ginza] Istirahat murah",
+      "query": "Japanese bottled green tea",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-11",
+      "title": "🚆 [Ginza → Daimon] Metro",
+      "query": "Daimon Station Tokyo Asakusa Line",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s16-12",
+      "title": "📸 [Minato] Zojoji Temple",
+      "query": "Zojoji temple Tokyo Tower",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-13",
+      "title": "📸 [Minato] Tokyo Tower & FootTown",
+      "query": "Tokyo Tower FootTown",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-14",
+      "title": "📸 [Roppongi] Roppongi Hills",
+      "query": "Maman Roppongi Hills",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-15",
+      "title": "🍜 [Shinjuku] Dinner hemat / Sushiro",
+      "query": "Sushiro sushi restaurant Japan",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-16",
+      "title": "🧳 [Shinjuku] Government Building — antrean",
+      "query": "Tokyo Metropolitan Government Building entrance",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s16-17",
+      "title": "📸 [Shinjuku] South Observatory 45F",
+      "query": "Tokyo Metropolitan Government Building observatory view",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-18",
+      "title": "📸 [Shinjuku] TOKYO Night & Light",
+      "query": "Tokyo Night Light projection mapping Tokyo",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-19",
+      "title": "📸 [Shinjuku] Godzilla Head & Kabukicho Gate",
+      "query": "Godzilla Head Shinjuku",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s16-20",
+      "title": "🚆 [Shinjuku → Kōjiya] Pulang",
+      "query": "Shinjuku Station Yamanote line",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s17-0",
+      "title": "🍜 [Kōjiya] Sarapan",
+      "query": "Japanese breakfast toast egg",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-1",
+      "title": "🚆 [Kōjiya → Shibamata] Kereta",
+      "query": "Keisei Kanamachi Line train",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s17-2",
+      "title": "📸 [Shibamata] Tora-san Statue",
+      "query": "Shibamata Station Tora san statue",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-3",
+      "title": "📸 [Shibamata] Taishakuten Sando",
+      "query": "Shibamata Taishakuten Sando",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-4",
+      "title": "📸 [Shibamata] Taishakuten Temple",
+      "query": "Shibamata Taishakuten Nitenmon",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-5",
+      "title": "📸 [Shibamata] Yamamoto-Tei",
+      "query": "Yamamoto Tei Shibamata",
+      "target": 9,
+      "images": [
+        {
+          "url": "https://www.gotokyo.org/shared/images/pages/destinations/northern-tokyo/shibamata/images/yamamoto_naikan.jpg",
+          "title": "Yamamoto-Tei tatami and garden",
+          "source": "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"
+        }
+      ]
+    },
+    {
+      "id": "s17-6",
+      "title": "🍜 [Shibamata] Kusa dango",
+      "query": "Kusa dango Shibamata",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-7",
+      "title": "🚆 [Shibamata → Oshiage] Kereta",
+      "query": "Keisei Takasago Station",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s17-8",
+      "title": "🍜 [Oshiage] Solamachi Tabe-Terrace 3F",
+      "query": "Tokyo Solamachi food court",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-9",
+      "title": "📸 [Oshiage] Pokémon Center Skytree Town",
+      "query": "Pokemon Center Skytree Town",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-10",
+      "title": "📸 [Oshiage] Solamachi Mall",
+      "query": "Tokyo Solamachi mall",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-11",
+      "title": "📸 [Oshiage] Skytree Plaza",
+      "query": "Tokyo Skytree base plaza",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-12",
+      "title": "🚆 [Oshiage → Asakusa] Metro",
+      "query": "Oshiage Station Asakusa Line",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s17-13",
+      "title": "📸 [Asakusa] Yukata Rental wargo / VASARA",
+      "query": "Wargo Asakusa kimono rental",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-14",
+      "title": "📸 [Asakusa] Kaminarimon",
+      "query": "Kaminarimon Asakusa",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-15",
+      "title": "📸 [Asakusa] Nakamise-dori",
+      "query": "Nakamise Asakusa",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-16",
+      "title": "📸 [Asakusa] Hozomon & Sensoji",
+      "query": "Hozomon Sensoji",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-17",
+      "title": "📸 [Asakusa] Denboin-dori",
+      "query": "Denboin dori Asakusa",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-18",
+      "title": "👘 [Asakusa] Kembali yukata",
+      "query": "Japanese yukata obi sandals",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s17-19",
+      "title": "🚆 [Asakusa → Akihabara] Metro",
+      "query": "Tokyo Metro Ginza Line train",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s17-20",
+      "title": "📸 [Akihabara] Radio Kaikan",
+      "query": "Akihabara Radio Kaikan",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-21",
+      "title": "🍜 [Akihabara] Dinner Hidakaya",
+      "query": "Hidakaya Chuka soba",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-22",
+      "title": "📸 [Akihabara] Yodobashi Akiba & Electric Town",
+      "query": "Yodobashi Akiba",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-23",
+      "title": "📸 [Marunouchi] Tokyo Station & KITTE",
+      "query": "Tokyo Station Marunouchi night",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-24",
+      "title": "🚆 [Marunouchi → Kamata] Kereta",
+      "query": "Tokyo Station Keihin Tohoku Line",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s17-25",
+      "title": "📸 [Kamata] Don Quijote Keikyu-Kamata",
+      "query": "Don Quijote Keikyu Kamata",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s17-26",
+      "title": "🚆 [Kamata → Kōjiya] Pulang Sho",
+      "query": "Kojiya Station sign",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s18-0",
+      "title": "🧳 [Kōjiya] Check-out Sho",
+      "query": "Travel suitcase packing",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s18-1",
+      "title": "🧳 [Kōjiya → Ueno] Kereta & loker",
+      "query": "Keisei Ueno Station coin lockers",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s18-2",
+      "title": "📸 [Ueno] Shinobazu Pond & Bentendo",
+      "query": "Shinobazu Pond lotus",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s18-3",
+      "title": "📸 [Ueno] Hanazono Inari Shrine",
+      "query": "Hanazono Inari Shrine Ueno",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s18-4",
+      "title": "📸 [Nezu] Nezu Shrine",
+      "query": "Nezu Shrine torii",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s18-5",
+      "title": "📸 [Yanaka] Gang tradisional & Yanaka Ginza",
+      "query": "Yanaka Ginza street",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s18-6",
+      "title": "🚆 [Yanaka → Ueno] Kereta",
+      "query": "Nippori Station Yamanote",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s18-7",
+      "title": "🍜 [Ueno] Lunch hemat",
+      "query": "Marugame Seimen udon",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s18-8",
+      "title": "📸 [Ueno] Ameyoko",
+      "query": "Ameyoko Ueno shopping street",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s18-9",
+      "title": "🚆 [Ueno → Narita] Ambil koper & kereta",
+      "query": "Keisei Main Line limited express train",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s18-10",
+      "title": "🏨 [Narita] Loker & istirahat",
+      "query": "Keisei Narita Station",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s18-11",
+      "title": "📸 [Narita] Naritasan Shinshoji",
+      "query": "Naritasan Shinshoji temple",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s18-12",
+      "title": "📸 [Narita] Omotesando",
+      "query": "Naritasan Omotesando street",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s18-13",
+      "title": "🍜 [Narita] Dinner hemat",
+      "query": "Japanese soba noodles restaurant",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s18-14",
+      "title": "🏨 [Narita] Ke hotel airport",
+      "query": "Narita Airport Terminal 2 railway station",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s18-15",
+      "title": "🧳 [Narita] Hotel dekat bandara",
+      "query": "Toyoko Inn Narita Airport Shinkan",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-0",
+      "title": "🧳 [Narita] Hotel check-out",
+      "query": "Toyoko Inn Narita Airport hotel lobby",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-1",
+      "title": "🚆 [Narita] Shuttle menuju T1",
+      "query": "Toyoko Inn Narita Airport shuttle bus",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-2",
+      "title": "🛂 [Narita] Tax-free Customs Confirmation",
+      "query": "Japan Customs tax free airport kiosk",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-3",
+      "title": "🧳 [Narita] Scoot check-in",
+      "query": "Scoot check in Narita Airport",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-4",
+      "title": "🧳 [Narita] Security, imigrasi & gate",
+      "query": "Narita Airport Terminal 1 departure lobby",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-5",
+      "title": "✈️ [Penerbangan] TR895 Narita–Singapura",
+      "query": "Scoot aircraft Boeing 787 Narita",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-6",
+      "title": "🧳 [Changi] Terminal 1 Arrival",
+      "query": "Changi Airport Terminal 1 arrival hall",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-7",
+      "title": "🏨 [Changi] Left Baggage",
+      "query": "Changi Airport baggage storage",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-8",
+      "title": "📸 [Jewel] Rain Vortex & Forest Valley",
+      "query": "Jewel Changi Rain Vortex",
+      "target": 9,
+      "images": [
+        {
+          "url": "https://media.timeout.com/images/105745363/1372/772/image.jpg",
+          "title": "Rain Vortex and Forest Valley",
+          "source": "https://www.timeout.com/singapore/things-to-do/the-ultimate-guide-to-jewel-changi-airport"
+        }
+      ]
+    },
+    {
+      "id": "s19-9",
+      "title": "📸 [Jewel] Pokémon Center Singapore",
+      "query": "Pokemon Center Singapore Jewel",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s19-10",
+      "title": "🚆 [Changi → Raffles Place] MRT",
+      "query": "Changi Airport MRT station",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-11",
+      "title": "📸 [Marina Bay] Merlion Park",
+      "query": "Merlion Park Singapore",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s19-12",
+      "title": "📸 [Marina Bay] Fullerton Hotel",
+      "query": "Fullerton Hotel Singapore",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s19-13",
+      "title": "📸 [Marina Bay] Jubilee Bridge & Esplanade",
+      "query": "Jubilee Bridge Esplanade Singapore",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s19-14",
+      "title": "📸 [Marina Bay] Helix Bridge",
+      "query": "Helix Bridge Singapore",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s19-15",
+      "title": "📸 [Marina Bay Sands] ArtScience exterior",
+      "query": "ArtScience Museum Singapore",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s19-16",
+      "title": "📸 [Marina Bay Sands] The Shoppes",
+      "query": "The Shoppes Marina Bay Sands canal",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s19-17",
+      "title": "🍜 [Marina Bay Sands] Dinner cepat",
+      "query": "Rasapura Masters food court Singapore",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s19-18",
+      "title": "📸 [Marina Bay Sands] Spectra",
+      "query": "Spectra Marina Bay Sands light show",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s19-19",
+      "title": "🚆 [MBS → Gardens by the Bay] Jalan",
+      "query": "Marina Bay Sands Gardens by the Bay connecting bridge",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-20",
+      "title": "📸 [Gardens by the Bay] Garden Rhapsody",
+      "query": "Supertree Grove night",
+      "target": 9,
+      "images": [
+        {
+          "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/53/bd/19/garden-rhapsody-light.jpg?h=-1&s=1&w=1800",
+          "title": "Garden Rhapsody purple Supertrees",
+          "source": "https://www.tripadvisor.com/Attraction_Review-g294265-d8634325-Reviews-Supertree_Grove-Singapore.html"
+        }
+      ]
+    },
+    {
+      "id": "s19-21",
+      "title": "🚆 [Gardens → Downtown] MRT",
+      "query": "Bayfront MRT station",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-22",
+      "title": "📸 [Downtown] Lau Pa Sat & Satay Street",
+      "query": "Lau Pa Sat Satay Street",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s19-23",
+      "title": "🚆 [Downtown → Changi] MRT pulang",
+      "query": "Raffles Place MRT station",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s19-24",
+      "title": "🏨 [Singapore] Ambil tas & hotel transit",
+      "query": "Changi Airport hotel exterior",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s20-0",
+      "title": "🍜 [Singapore] Sarapan kaya toast",
+      "query": "Singapore kaya toast",
+      "target": 9,
+      "images": []
+    },
+    {
+      "id": "s20-1",
+      "title": "✨ [Changi] Terminal 1",
+      "query": "Singapore Changi Airport Terminal 1 entrance",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s20-2",
+      "title": "🧳 [Changi] Scoot check-in",
+      "query": "Scoot check in Changi Airport",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s20-3",
+      "title": "🧳 [Changi] Departure Lounge",
+      "query": "Changi Airport Terminal 1 departure gates",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s20-4",
+      "title": "✈️ [Penerbangan] Singapore–Jakarta",
+      "query": "Scoot Airbus aircraft",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "s20-5",
+      "title": "🧳 [Jakarta] Terminal 3 Arrival",
+      "query": "Soekarno Hatta Airport Terminal 3 baggage claim",
+      "target": 4,
+      "images": []
+    },
+    {
+      "id": "cover",
+      "title": "Family adventure cover",
+      "query": "Tokyo Shibuya skyline night Japan",
+      "target": 18,
+      "images": [
+        {
+          "url": "https://smtrc.jp/drr/city/tokyo-meguro/images/original/008.jpg",
+          "title": "Suzume-no-Oyado bamboo path",
+          "source": "https://smtrc.jp/drr/city/tokyo-meguro/index.html"
+        },
+        {
+          "url": "https://www.gotokyo.org/shared/images/pages/destinations/northern-tokyo/shibamata/images/yamamoto_naikan.jpg",
+          "title": "Yamamoto-Tei tatami and garden",
+          "source": "https://www.gotokyo.org/en/destinations/northern-tokyo/shibamata/index.html"
+        },
+        {
+          "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/53/bd/19/garden-rhapsody-light.jpg?h=-1&s=1&w=1800",
+          "title": "Garden Rhapsody purple Supertrees",
+          "source": "https://www.tripadvisor.com/Attraction_Review-g294265-d8634325-Reviews-Supertree_Grove-Singapore.html"
+        },
+        {
+          "url": "https://media.timeout.com/images/105745363/1372/772/image.jpg",
+          "title": "Rain Vortex and Forest Valley",
+          "source": "https://www.timeout.com/singapore/things-to-do/the-ultimate-guide-to-jewel-changi-airport"
+        },
+        {
+          "url": "https://cdn-imgix.headout.com/media/images/66671558151a6631b1a7b5d9b46fc927-4.jpg?auto=compress%2Cformat&crop=faces&fit=crop&q=90",
+          "title": "Oshino village and Fuji, seasonal reference",
+          "source": "https://www.mount-fuji.com/best-views/"
+        },
+        {
+          "url": "https://assets.japantravel.com/photo/poi-783-243667/1440x960%21/tokyo-shibuya-scramble-crossing-243667.webp",
+          "title": "Starbucks crossing view, archival reference",
+          "source": "https://jal.japantravel.com/places/tokyo/shibuya-scramble-crossing/783"
+        }
+      ]
+    }
+  ]
+}
