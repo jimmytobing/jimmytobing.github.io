@@ -243,7 +243,7 @@
           "id": "s13-4-0",
           "text": "✈️ Lepas landas dari Changi dan persiapan kabin.",
           "clock": "13 Jul · 16.55–17.20 SGT · 25 menit",
-          "detail": "✈️ Lepas landas dari Changi dan persiapan kabin. Sudah termasuk/dibayar: Tiket dibeli",
+          "detail": "✈️ Lepas landas dari Changi dan persiapan kabin. Sudah termasuk/dibayar: Tiket dibeli Durasi terbang terjadwal sekitar 7 jam 5 menit, memperhitungkan perbedaan zona waktu.",
           "links": [
             {
               "url": "https://www.google.com/maps/search/?api=1&query=Haneda%20Airport%20Terminal%203",
@@ -808,17 +808,6 @@
                     "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "source-table-tip",
-            "type": "tips",
-            "title": "Catatan praktis",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Pastikan taksi resmi dapat memuat empat penumpang beserta koper."
               }
             ]
           }
