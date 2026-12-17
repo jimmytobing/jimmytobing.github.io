@@ -4,9 +4,8 @@ on:
     branches: [v2-pwa]
     paths:
       - '.github/workflows/setup-ui.yml'
-      - 'v2/assets/tailwind.input.css'
-      - 'v2/src/**'
-      - 'v2/index.html'
+      - '.github/workflows/test-v2.yml'
+      - 'v2/**'
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,6 +17,8 @@ jobs:
     if: github.ref == 'refs/heads/v2-pwa'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    outputs:
+      tested_sha: ${{ steps.commit.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,10 +51,20 @@ jobs:
           (root/'assets/ui-manifest.json').write_text(json.dumps({'versions':{'tailwind':'4.1.11','daisyui':'5.0.43','lucide':'0.468.0'},'files':manifest},indent=2)+'\n')
           PY
       - name: Commit generated assets
+        id: commit
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add v2/vendor/daisyui.css v2/vendor/lucide.min.js v2/vendor/LICENSE-* v2/assets/
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Provision pinned Tailwind, daisyUI, Lucide and local font"
-          git push origin HEAD:refs/heads/v2-pwa
+          if ! git diff --cached --quiet; then
+            git commit -m "Provision pinned Tailwind, daisyUI, Lucide and local font"
+            git push origin HEAD:refs/heads/v2-pwa
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  smoke:
+    needs: provision
+    permissions:
+      contents: read
+    uses: ./.github/workflows/test-v2.yml
+    with:
+      target_sha: ${{ needs.provision.outputs.tested_sha }}

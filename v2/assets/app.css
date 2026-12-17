@@ -1,6 +1,9 @@
 @font-face{font-family:Quicksand;src:url('./Quicksand.woff2') format('woff2');font-weight:300 700;font-display:swap}
 body{font-family:Quicksand,system-ui,sans-serif}
-#root{padding-bottom:env(safe-area-inset-bottom)}
+#root{padding-bottom:calc(5.5rem + env(safe-area-inset-bottom))}
+.app-dock{padding-bottom:env(safe-area-inset-bottom);z-index:20}
+.app-dock svg{flex:none}
+.day-nav{scrollbar-width:thin}
 .day-nav{top:0;z-index:10}
 .activity-photo{aspect-ratio:4/3;object-fit:cover;width:100%}
-@media print{.day-nav,.theme-toggle,.legacy-link{display:none!important}article{break-inside:avoid;box-shadow:none!important}}
+@media print{.day-nav,.theme-toggle,.legacy-link,.app-dock{display:none!important}article{break-inside:avoid;box-shadow:none!important}}

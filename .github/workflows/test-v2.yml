@@ -1,10 +1,10 @@
 name: Test v2 PWA preview
 on:
-  push:
-    branches: [v2-pwa]
-    paths:
-      - 'v2/**'
-      - '.github/workflows/test-v2.yml'
+  workflow_call:
+    inputs:
+      target_sha:
+        required: true
+        type: string
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,6 +15,9 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.target_sha || github.sha }}
+          persist-credentials: false
       - name: Validate JSON and vendor integrity
         run: |
           python3 - <<'PY'
@@ -24,6 +27,10 @@ jobs:
           manifest=json.loads((root/'vendor/manifest.json').read_text())
           for name, item in manifest.items():
               assert hashlib.sha256((root/'vendor'/name).read_bytes()).hexdigest()==item['sha256'], name
+          ui=json.loads((root/'assets/ui-manifest.json').read_text())['files']
+          for name, item in ui.items():
+              data=(root/name).read_bytes()
+              assert len(data)==item['bytes'] and hashlib.sha256(data).hexdigest()==item['sha256'], name
           days=json.loads((root/'data/days.json').read_text())
           assert len(days)==8
           activities=[]; tasks=[]
@@ -62,7 +69,18 @@ jobs:
               errors=[]; external=[]
               page.on('pageerror', lambda e: errors.append(str(e)))
               page.on('request', lambda r: external.append(r.url) if not r.url.startswith('http://localhost:8765/') and not r.url.startswith('data:') else None)
+              asset_failures=[]
+              page.on('response', lambda r: asset_failures.append(r.url) if r.status>=400 and any(x in r.url for x in ('/v2/vendor/','/v2/assets/','/v2/src/','/v2/data/')) else None)
               page.goto(url)
+              expect(page.get_by_test_id('day-count')).to_have_text('8')
+              expect(page.get_by_test_id('activity-count')).to_have_text('102')
+              expect(page.get_by_test_id('task-count')).to_have_text('1/376')
+              expect(page.locator('.app-dock svg')).to_have_count(4)
+              assert page.locator('.app-dock').evaluate("(el)=>getComputedStyle(el).position") == 'fixed'
+              assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+              page.get_by_role('button',name='Ganti tema').click()
+              expect(page.locator('html')).to_have_attribute('data-theme','dark')
+              page.get_by_role('link',name='Itinerary',exact=True).click()
               expect(page.get_by_role('button',name='Day 01')).to_be_visible()
               expect(page.locator('article').first).to_be_visible()
               first=page.get_by_role('checkbox').first
@@ -75,7 +93,17 @@ jobs:
                   page.get_by_role('button',name=f'Day {n:02}').click()
                   expect(page.get_by_role('button',name=f'Day {n:02}')).to_have_attribute('aria-pressed','true')
                   expect(page.locator('article').first).to_be_visible()
-              page.evaluate("navigator.serviceWorker.ready")
+              page.get_by_role('link',name='Checklist',exact=True).click()
+              expect(page.get_by_role('heading',name='Checklist timeline')).to_be_visible()
+              page.get_by_role('button',name='Day 01').click()
+              page.get_by_role('button',name='Selesai',exact=True).click()
+              expect(page.get_by_text('Tidak ada task dalam filter ini.')).to_be_visible()
+              page.get_by_role('link',name='Lainnya',exact=True).click()
+              expect(page.get_by_role('heading',name='Tampilan')).to_be_visible()
+              page.get_by_role('link',name='Beranda',exact=True).click()
+              expect(page.get_by_test_id('task-count')).to_have_text('0/376')
+              page.get_by_role('link',name='Itinerary',exact=True).click()
+              page.evaluate("Promise.race([navigator.serviceWorker.ready,new Promise((_,reject)=>setTimeout(()=>reject(Error('service worker not ready')),15000))])"
               page.reload()
               page.wait_for_function("navigator.serviceWorker.controller !== null")
               context.set_offline(True)
@@ -83,6 +111,7 @@ jobs:
               expect(page.get_by_role('button',name='Day 01')).to_be_visible()
               page.get_by_role('button',name='Day 08').click()
               expect(page.get_by_text('Home sweet home',exact=True)).to_be_visible()
+              assert not asset_failures, asset_failures
               assert not errors, errors
               assert not external, external
               browser.close()
