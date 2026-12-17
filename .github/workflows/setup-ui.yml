@@ -36,13 +36,15 @@ jobs:
           /tmp/tailwindcss -i v2/assets/tailwind.input.css -o v2/assets/tailwind.min.css --minify
           cp fonts/Quicksand.woff2 v2/assets/Quicksand.woff2
           cp fonts/OFL-Quicksand.txt v2/assets/OFL-Quicksand.txt
+      - name: Generate PWA PNG icons
+        run: python3 v2/tools/icons.py
       - name: Record asset integrity
         run: |
           python3 - <<'PY'
           import hashlib,json
           from pathlib import Path
           root=Path('v2')
-          paths=['vendor/daisyui.css','vendor/lucide.min.js','vendor/LICENSE-daisyui','vendor/LICENSE-lucide','vendor/LICENSE-tailwind','assets/tailwind.min.css','assets/Quicksand.woff2','assets/OFL-Quicksand.txt']
+          paths=['vendor/daisyui.css','vendor/lucide.min.js','vendor/LICENSE-daisyui','vendor/LICENSE-lucide','vendor/LICENSE-tailwind','assets/tailwind.min.css','assets/Quicksand.woff2','assets/OFL-Quicksand.txt','assets/icon-192.png','assets/icon-512.png','assets/icon-maskable-512.png','assets/apple-touch-icon.png']
           manifest={}
           for name in paths:
               data=(root/name).read_bytes()
