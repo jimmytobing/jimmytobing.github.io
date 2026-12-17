@@ -3059,6 +3059,17 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "source-shuttle",
+            "type": "information",
+            "title": "Referensi shuttle",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Referensi jadwal awal: shuttle menuju bandara pukul 04.20, 04.50, 05.10 dan seterusnya. Kursi berdasarkan urutan kedatangan; tunggu di lobi sebelum keberangkatan dan konfirmasi jadwal hotel terpilih."
+              }
+            ]
           }
         ]
       }
@@ -3130,12 +3141,6 @@
   "narrative": {
     "records": [
       {
-        "id": "topic-1",
-        "type": "information",
-        "title": "The last day in Tokyo",
-        "blocks": []
-      },
-      {
         "id": "topic-2",
         "type": "information",
         "title": "Ueno → Nezu Shrine → Yanaka → Naritasan",
@@ -3184,14 +3189,6 @@
           {
             "type": "paragraph",
             "text": "Sore harinya kita akan menikmati kota tua Narita, yang memiliki suasana tradisional mirip beberapa jalan di Kyoto, sebelum pindah ke hotel dekat bandara."
-          },
-          {
-            "type": "paragraph",
-            "text": "Nikmati hari terakhir di Jepang sambil mempersiapkan perjalanan esok pagi."
-          },
-          {
-            "type": "paragraph",
-            "text": "DAY 06 — Minggu · 18 Juli 2027 Menikmati suasana Jepang tempo dulu dan mengabadikan foto keluarga terakhir sebelum meninggalkan Jepang."
           }
         ]
       }
