@@ -545,7 +545,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "3. Siang: Harajuku & Omotesando",
             "blocks": [
               {
                 "type": "paragraph",
@@ -2736,5 +2735,62 @@
         ]
       }
     ]
-  }
+  },
+  "groups": [
+    {
+      "id": "day-2-group-1",
+      "title": "Pagi: hutan bambu dan rumah tradisional Jepang",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s14-4",
+        "s14-102"
+      ]
+    },
+    {
+      "id": "day-2-group-2",
+      "title": "Siang: Harajuku & Omotesando",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s14-6",
+        "s14-7",
+        "s14-8",
+        "s14-9",
+        "s14-10",
+        "s14-11"
+      ]
+    },
+    {
+      "id": "day-2-group-3",
+      "title": "Sore: Meiji Jingu & Takeshita Street",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s14-12",
+        "s14-103",
+        "s14-104",
+        "s14-13"
+      ]
+    },
+    {
+      "id": "day-2-group-4",
+      "title": "Malam: Shibuya, special for Vina, Gracia & Angel",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s14-105",
+        "s14-106",
+        "s14-16",
+        "s14-17",
+        "s14-18",
+        "s14-19",
+        "s14-20"
+      ]
+    }
+  ]
 }
