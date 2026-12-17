@@ -168,78 +168,8 @@
           "photoMatch": "context"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/online-85d63dfdadebaf478f514e60.jpg.webp",
-          "full": "foto/online-85d63dfdadebaf478f514e60.jpg",
-          "alt": "Suzume-no-Oyado bamboo path",
-          "credit": "https://smtrc.jp/drr/city/tokyo-meguro/index.html",
-          "source": "https://smtrc.jp/drr/city/tokyo-meguro/images/original/008.jpg"
-        },
-        {
-          "src": "foto/thumb/009.jpg.webp",
-          "full": "foto/009.jpg",
-          "alt": "[Meguro] Perjalanan taman bambu",
-          "credit": "Wikimedia Commons: Tokyu Bus Meguro San-ma Bus Naka-meguro Square Bus Stop.jpg — Comyu — CC0",
-          "source": "https://commons.wikimedia.org/wiki/File:Tokyu_Bus_Meguro_San-ma_Bus_Naka-meguro_Square_Bus_Stop.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/029.jpg.webp",
-          "full": "foto/029.jpg",
-          "alt": "[Kōjiya → Shinjuku] Komuter",
-          "credit": "Openverse: Keikyu 1000 Series (2nd Generation) : 京急1000形電車 (2代) — Dakiny — by-nc-nd — 2.0",
-          "source": "https://www.flickr.com/photos/55658968@N00/16157625598",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/027.jpg.webp",
-          "full": "foto/027.jpg",
-          "alt": "[Shibuya → Kōjiya] Pulang Sho",
-          "credit": "Nexture — kereta di stasiun Kōjiya",
-          "source": "https://cdn.img-asp.jp/cms/577037_4_0_0_1.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/007.jpg.webp",
-          "full": "foto/007.jpg",
-          "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
-          "credit": "Wikimedia Commons — Kōjiya south station building",
-          "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
-          "full": "foto/chat-ca6319cb73f10068e996169b.jpg",
-          "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg",
-          "credit": "othree — CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:2013-04-04_Platforms_of_Shinagawa_Station_(Keikyu).jpg"
-        },
-        {
-          "src": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
-          "full": "foto/chat-9e8eb9ef109fd1de6ccd073a.jpg",
-          "alt": "JR Yamanote-Line Meguro Station Central Gates.jpg",
-          "credit": "Mister0124 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Central_Gates.jpg"
-        },
-        {
-          "src": "foto/thumb/011.jpg.webp",
-          "full": "foto/011.jpg",
-          "alt": "[Meguro → Harajuku] Kereta dan bus",
-          "credit": "Wikimedia Commons: JR Yamanote-Line Meguro Station Platform.jpg — Mister0124 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Platform.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Foto Vina🌷 , Gracia🦋 dan Angel⭐ di antara batang bambu hijau. Cari sudut jalan yang tidak ramai. Taman ini memberikan nuansa Arashiyama Kyoto dalam skala yang jauh lebih kecil.",
       "cost": "Total: sarapan + transport opsional ¥3.500–4.600 (Rp399.000–524.400)",
       "optional": true,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Suzume-no-Oyado%20Ryokuchi%20Park%20Meguro",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -414,24 +344,8 @@
           "photoMatch": "context"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/external-5aaf847d9e840c3baef185a7.jpg.webp",
-          "full": "foto/external-5aaf847d9e840c3baef185a7.jpg",
-          "alt": "Former Kuriyama House — NAVITIME",
-          "credit": "Former Kuriyama House — NAVITIME",
-          "source": "https://travel.navitime.com/ja/area/jp/spot/02301-pn0002415/"
-        }
-      ],
-      "description": "Rumah tradisional Jepang yang dipertahankan di dalam taman. Lihat tatami, pintu geser dan arsitektur kayunya jika buka. Nikmati suasana rumah Jepang tempo dulu tanpa harus pergi ke Kyoto.",
       "cost": "Total: Gratis (Rp0)",
       "optional": true,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Former%20Kuriyama%20House%20Suzume-no-Oyado%20Meguro",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -596,78 +510,8 @@
           "stepCost": "Biaya: ¥1.560–4.000 (Rp177.840–456.000)"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/012.jpg.webp",
-          "full": "foto/012.jpg",
-          "alt": "[Harajuku] Lunch hemat",
-          "credit": "Matsuya — gyumeshi lunch set",
-          "source": "https://matsuyafoods.life/matsuya/menu/lunch/lunch_gyu_hp_260407.html",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/043.jpg.webp",
-          "full": "foto/043.jpg",
-          "alt": "[Shinjuku] Dinner Matsuya",
-          "credit": "Referensi foto sebelumnya — prtimes.jp",
-          "source": "https://prcdn.freetls.fastly.net/release_image/47538/920/47538-920-7a287915e4678b101e08f6919fedbb79-2268x2268.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/050.jpg.webp",
-          "full": "foto/050.jpg",
-          "alt": "[Tsukiji] Lunch hemat",
-          "credit": "www.yoshinoya.com — gambar utama halaman (perlu tinjau)",
-          "source": "https://www.yoshinoya.com/menu/gyudon/gyu-don/",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/140.jpg.webp",
-          "full": "foto/140.jpg",
-          "alt": "Saizeriya — Milano-style Doria",
-          "credit": "Wikimedia Commons — Milano-style Doria",
-          "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Saizeriya_Milano_style_Doria_-_1.jpg?width=960",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
-          "full": "foto/chat-9e8eb9ef109fd1de6ccd073a.jpg",
-          "alt": "JR Yamanote-Line Meguro Station Central Gates.jpg",
-          "credit": "Mister0124 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Central_Gates.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-abc7c017fbaaa1e3f32dcc5e.jpg.webp",
-          "full": "foto/chat-abc7c017fbaaa1e3f32dcc5e.jpg",
-          "alt": "JREast-Yamanote-line-JY22-Meguro-station-platform-20200608-144654.jpg",
-          "credit": "LERK — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:JREast-Yamanote-line-JY22-Meguro-station-platform-20200608-144654.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-24d2994698058c2e0a4353b2.jpg.webp",
-          "full": "foto/chat-24d2994698058c2e0a4353b2.jpg",
-          "alt": "JREast-Yamanote-line-JY22-Meguro-station-sign-20170907-152022.jpg",
-          "credit": "LERK — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:JREast-Yamanote-line-JY22-Meguro-station-sign-20170907-152022.jpg"
-        },
-        {
-          "src": "foto/thumb/011.jpg.webp",
-          "full": "foto/011.jpg",
-          "alt": "[Meguro → Harajuku] Kereta dan bus",
-          "credit": "Wikimedia Commons: JR Yamanote-Line Meguro Station Platform.jpg — Mister0124 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Platform.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Cari udon, nasi set atau makanan Jepang di Harakado. Pilihan hemat: Matsuya Gyumeshi ¥480 (Rp54.720) atau Marugame Kake Udon ¥390 (Rp44.460) jika cabang sesuai rute. Anggaran food hall ¥700–1.000 (Rp79.800–114.000) per porsi.",
       "cost": "Total: ¥1.560–4.000 (Rp177.840–456.000) + IC ¥429–449 (Rp48.906–51.186) / dewasa",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Harajuku%20Matsuya%20restaurant",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -846,46 +690,8 @@
           "photoMatch": "context"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-8527c6905d451fab81856afd.jpg.webp",
-          "full": "foto/chat-8527c6905d451fab81856afd.jpg",
-          "alt": "Harajuku harakado (53946033526).jpg",
-          "credit": "lazy fri13th — CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Harajuku_harakado_(53946033526).jpg"
-        },
-        {
-          "src": "foto/thumb/chat-9261bfdb31253c6395adb53d.jpg.webp",
-          "full": "foto/chat-9261bfdb31253c6395adb53d.jpg",
-          "alt": "Omotesando-Harajuku-Tokyo---2024-06-15 012.jpg",
-          "credit": "RuinDig/Yuki Uchida — CC BY 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Omotesando-Harajuku-Tokyo---2024-06-15_012.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-6180c850f3449adcf92ee6fb.jpg.webp",
-          "full": "foto/chat-6180c850f3449adcf92ee6fb.jpg",
-          "alt": "Omotesando-Harajuku-Tokyo---2024-06-15 011.jpg",
-          "credit": "RuinDig/Yuki Uchida — CC BY 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Omotesando-Harajuku-Tokyo---2024-06-15_011.jpg"
-        },
-        {
-          "src": "foto/thumb/013.jpg.webp",
-          "full": "foto/013.jpg",
-          "alt": "[Harajuku] Harakado Mall",
-          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-          "source": "https://commons.wikimedia.org/wiki/File:Tokyu_plaza_omote-sando_%22Harakado%22.jpg",
-          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-        }
-      ],
-      "description": "Lihat interior modern Tokyu Plaza Harakado, fasad bersudut, toko kreatif dan area bersantai. Vina🌷 dan anak-anak bisa beristirahat di ruangan ber-AC sebelum wisata sore.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Tokyu%20Plaza%20Harakado",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1001,53 +807,8 @@
           "photoMatch": "context"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-0eeb76152ad40bc7b56a4974.jpg.webp",
-          "full": "foto/chat-0eeb76152ad40bc7b56a4974.jpg",
-          "alt": "Omotesando Hills-1.jpg",
-          "credit": "江戸村のとくぞう — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Omotesando_Hills-1.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-f05fc5b74e5eaa3a76b907d5.jpg.webp",
-          "full": "foto/chat-f05fc5b74e5eaa3a76b907d5.jpg",
-          "alt": "Omotesando Hills-2.jpg",
-          "credit": "江戸村のとくぞう — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Omotesando_Hills-2.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-a68d90826f422a400a25174d.jpg.webp",
-          "full": "foto/chat-a68d90826f422a400a25174d.jpg",
-          "alt": "Omotesando Hills-3.jpg",
-          "credit": "江戸村のとくぞう — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Omotesando_Hills-3.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-cc68f15fd1e683aefb0eb3e4.jpg.webp",
-          "full": "foto/chat-cc68f15fd1e683aefb0eb3e4.jpg",
-          "alt": "Omotesando Hills inside.jpg",
-          "credit": "Syced — CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Omotesando_Hills_inside.jpg"
-        },
-        {
-          "src": "foto/thumb/014.jpg.webp",
-          "full": "foto/014.jpg",
-          "alt": "[Omotesando] Omotesando Hills",
-          "credit": "Businessclass — Omotesando Hills",
-          "source": "https://www.businessclass.com/bc_assets/img/1c11ce9e6d7d2c91c694967d6c12bd6f.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Mall dengan arsitektur bertingkat dan atrium spiral karya Tadao Ando. Vina🌷 bisa melihat fashion dan produk Jepang tanpa harus membeli barang premium.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Omotesando%20Hills%20Tokyo",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1170,53 +931,8 @@
           "stepCost": "Biaya: Belanja pribadi"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-23cdcc19ff98e44d9b04f48d.jpg.webp",
-          "full": "foto/chat-23cdcc19ff98e44d9b04f48d.jpg",
-          "alt": "Funassyi @ Kiddy Land Toy store @ Harajuku (11931783823).jpg",
-          "credit": "Guilhem Vellut from Annecy, France — CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Funassyi_@_Kiddy_Land_Toy_store_@_Harajuku_(11931783823).jpg"
-        },
-        {
-          "src": "foto/thumb/chat-9640cf3bd16e32c9ba0d7fc4.jpg.webp",
-          "full": "foto/chat-9640cf3bd16e32c9ba0d7fc4.jpg",
-          "alt": "Kiddy Land 001.jpg",
-          "credit": "Ocdp — CC0",
-          "source": "https://commons.wikimedia.org/wiki/File:Kiddy_Land_001.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-4382b1a7cf5631a9476d61dc.jpg.webp",
-          "full": "foto/chat-4382b1a7cf5631a9476d61dc.jpg",
-          "alt": "Kiddy Land.jpg",
-          "credit": "Syced — CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Kiddy_Land.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-a23fd07cd808dd9f49bb4fbc.jpg.webp",
-          "full": "foto/chat-a23fd07cd808dd9f49bb4fbc.jpg",
-          "alt": "Toy store @ Harajuku (11931782523).jpg",
-          "credit": "Guilhem Vellut from Annecy, France — CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Toy_store_@_Harajuku_(11931782523).jpg"
-        },
-        {
-          "src": "foto/thumb/015.jpg.webp",
-          "full": "foto/015.jpg",
-          "alt": "[Harajuku] Kiddy Land",
-          "credit": "Referensi foto sebelumnya — livejapan.com",
-          "source": "https://rimage.gnst.jp/livejapan.com/public/article/detail/a/00/02/a0002416/img/en/a0002416_parts_5b3f25760c722.jpg?20181207141415=&q=80&rh=490&rw=686",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Gracia🦋 dan Angel⭐ mencari Hello Kitty, Sanrio, Snoopy, Rilakkuma, figurine dan karakter favorit lainnya. Tentukan batas belanja sebelum masuk.",
       "cost": "Total: Belanja pribadi",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Kiddy%20Land%20Harajuku",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1342,41 +1058,8 @@
           "stepCost": "Biaya: Belanja pribadi"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/016.jpg.webp",
-          "full": "foto/016.jpg",
-          "alt": "[Harajuku] HOKA / ABC-Mart",
-          "credit": "Fashion Press — HOKA Harajuku",
-          "source": "https://www.fashion-press.net/img/news/114961/THA.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/052.jpg.webp",
-          "full": "foto/052.jpg",
-          "alt": "[Ginza] UNIQLO Flagship",
-          "credit": "Japantrips — UNIQLO Ginza",
-          "source": "https://cdn.shopify.com/s/files/1/0680/4094/9989/files/inside_uniqlo_ginza.jpg?v=1772869766",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/019.jpg.webp",
-          "full": "foto/019.jpg",
-          "alt": "[Harajuku] Takeshita Street",
-          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-          "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Takeshita_Street_at_Harajuku.jpg",
-          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-        }
-      ],
-      "description": "Coba sepatu HOKA atau lihat pilihan ABC-Mart dan bandingkan harga dengan Indonesia. Jangan menghabiskan banyak waktu jika tidak berniat membeli.",
       "cost": "Total: Belanja pribadi",
       "optional": true,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=HOKA%20Harajuku",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1488,49 +1171,8 @@
           "stepCost": "Biaya: Minuman ¥150–350 (Rp17.100–39.900)/porsi"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/017.jpg.webp",
-          "full": "foto/017.jpg",
-          "alt": "[Harajuku] Istirahat AC / sakura buatan",
-          "credit": "Rakuten / ITO EN — contoh minuman matcha botolan, bukan foto kafe Harajuku",
-          "source": "https://product.rakuten.co.jp/product/-/25de971d6fd2988425c7f5b6eb09c83a/",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/055.jpg.webp",
-          "full": "foto/055.jpg",
-          "alt": "[Ginza] Istirahat murah",
-          "credit": "Openverse: green tea — tamaki — by-nc-nd — 2.0",
-          "source": "https://www.flickr.com/photos/44124420092@N01/5807214",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/151.jpg.webp",
-          "full": "foto/151.jpg",
-          "alt": "Matcha hemat",
-          "credit": "Ameblo — es krim matcha",
-          "source": "https://stat.ameba.jp/user_images/20200816/13/junskynet/5e/d8/j/o0640064014804977909.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/145.jpg.webp",
-          "full": "foto/145.jpg",
-          "alt": "Sukiya — Gyudon",
-          "credit": "KADOKAWA / PR Times — variasi Sukiya",
-          "source": "https://prcdn.freetls.fastly.net/release_image/7006/12181/7006-12181-b33290a8d07e1072c42d39a13170e548-600x424.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85&width=1950",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Foto bersama dekorasi sakura buatan di Ohina Café hanya jika dekorasinya masih tersedia pada 2027. Sakura asli tidak mekar pada Juli. Alternatif hemat: minuman konbini atau istirahat di kafe murah.",
       "cost": "Total: Minuman ¥150–350 (Rp17.100–39.900)/porsi / (Rp17–40 rb)",
       "optional": true,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Ohina%20Cafe%20Harajuku",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1636,24 +1278,8 @@
           "photoSrc": "foto/thumb/chat-33fe16ec6e7d7be423057ae1.jpg.webp"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-33fe16ec6e7d7be423057ae1.jpg.webp",
-          "full": "foto/chat-33fe16ec6e7d7be423057ae1.jpg",
-          "alt": "Meiji-jingu-pathway.jpg",
-          "credit": "Nightcrafter — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Meiji-jingu-pathway.jpg"
-        }
-      ],
-      "description": "Menuju gerbang torii kayu raksasa dan menyusuri hutan Meiji Jingu. Mulai eksplorasi outdoor sekitar pukul 16.00 agar tidak terlalu panas.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Meiji%20Jingu%20Ichino%20Torii%20Harajuku",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1748,24 +1374,8 @@
           "photoSrc": "foto/thumb/external-474818a3531219f95642c7a7.jpg.webp"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/external-474818a3531219f95642c7a7.jpg.webp",
-          "full": "foto/external-474818a3531219f95642c7a7.jpg",
-          "alt": "Tong sake Meiji Jingu — THE GATE",
-          "credit": "Tong sake Meiji Jingu — THE GATE",
-          "source": "https://thegate12.com/cn/article/336"
-        }
-      ],
-      "description": "Deretan tong sake tradisional dengan tulisan dan desain khas Jepang. Ambil foto keluarga di sepanjang jalur hutan.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Meiji%20Jingu%20Sake%20Barrels%20Tokyo",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1870,53 +1480,8 @@
           "photoMatch": "context"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-b2d523b33043493e7cdeb948.jpg.webp",
-          "full": "foto/chat-b2d523b33043493e7cdeb948.jpg",
-          "alt": "Meiji Jingu Stadium aerial view.jpg",
-          "credit": "Arne Müseler — CC BY-SA 3.0 de",
-          "source": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_Stadium_aerial_view.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-4daa636d4460c7d6ff70bee1.jpg.webp",
-          "full": "foto/chat-4daa636d4460c7d6ff70bee1.jpg",
-          "alt": "September 2024 Meiji Jingu 10.jpg",
-          "credit": "Syced — CC0",
-          "source": "https://commons.wikimedia.org/wiki/File:September_2024_Meiji_Jingu_10.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-4d97277b40768744d8e95e4b.jpg.webp",
-          "full": "foto/chat-4d97277b40768744d8e95e4b.jpg",
-          "alt": "September 2024 Meiji Jingu 14.jpg",
-          "credit": "Syced — CC0",
-          "source": "https://commons.wikimedia.org/wiki/File:September_2024_Meiji_Jingu_14.jpg"
-        },
-        {
-          "src": "foto/thumb/018.jpg.webp",
-          "full": "foto/018.jpg",
-          "alt": "[Harajuku] Meiji Jingu",
-          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-          "source": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_Shrine.jpg",
-          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-        },
-        {
-          "src": "foto/thumb/external-967cce93901ae8c13a4cd7f2.jpg.webp",
-          "full": "foto/external-967cce93901ae8c13a4cd7f2.jpg",
-          "alt": "Meiji Jingu Main Hall — IGOcompany",
-          "credit": "Meiji Jingu Main Hall — IGOcompany",
-          "source": "https://note.com/igocompany_u/n/nc16d6b751cff"
-        }
-      ],
-      "description": "Lihat bangunan kuil utama, pohon besar dan suasana sakral. Hormati aturan setempat dan pengunjung yang sedang beribadah, kemudian kembali ke pintu keluar.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Meiji%20Jingu%20Main%20Shrine%20Tokyo",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -2046,61 +1611,8 @@
           "stepCost": "Biaya: Crepe opsional ¥400–800 (Rp45.600–91.200)/porsi"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-0e7a6938b5a23554566bf9d2.jpg.webp",
-          "full": "foto/chat-0e7a6938b5a23554566bf9d2.jpg",
-          "alt": "Marion Crêpes in Harajuku Takeshita 2.jpg",
-          "credit": "Syced — CC0",
-          "source": "https://commons.wikimedia.org/wiki/File:Marion_Cr%C3%AApes_in_Harajuku_Takeshita_2.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-a419546ea178ac7914667910.jpg.webp",
-          "full": "foto/chat-a419546ea178ac7914667910.jpg",
-          "alt": "Takeshita Street.jpg",
-          "credit": "Syced — CC0",
-          "source": "https://commons.wikimedia.org/wiki/File:Takeshita_Street.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-0993d68caf0c58ab12846d89.jpg.webp",
-          "full": "foto/chat-0993d68caf0c58ab12846d89.jpg",
-          "alt": "Marion Crêpes in Harajuku Takeshita.jpg",
-          "credit": "Syced — CC0",
-          "source": "https://commons.wikimedia.org/wiki/File:Marion_Cr%C3%AApes_in_Harajuku_Takeshita.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-bda04b5f338bfa6245c243f4.jpg.webp",
-          "full": "foto/chat-bda04b5f338bfa6245c243f4.jpg",
-          "alt": "Crêpes - Takeshita street - Tokyo - DSC07885.JPG",
-          "credit": "Daderot — CC0",
-          "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%AApes_-_Takeshita_street_-_Tokyo_-_DSC07885.JPG"
-        },
-        {
-          "src": "foto/thumb/101.jpg.webp",
-          "full": "foto/101.jpg",
-          "alt": "[Ueno] Ameyoko",
-          "credit": "Good Luck Trip — Ameyoko",
-          "source": "https://www.gltjp.com/en/article/item/20183/",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/098.jpg.webp",
-          "full": "foto/098.jpg",
-          "alt": "[Yanaka] Gang tradisional & Yanaka Ginza",
-          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-          "source": "https://commons.wikimedia.org/wiki/File:Yanaka_Ginza_entrance.jpg",
-          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-        }
-      ],
-      "description": "Foto gerbang terkenal, lihat fashion remaja untuk Gracia🦋 , toko aksesori, Daiso dan crepes yang disukai Angel⭐ . Nikmati suasana khas Harajuku.",
       "cost": "Total: Crepe opsional ¥400–800 (Rp45.600–91.200)/porsi",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Takeshita%20Street%20Harajuku",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -2288,39 +1800,8 @@
           "photoSrc": "foto/thumb/external-11d197dae5f4583ac124bb53.jpg.webp"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/external-11d197dae5f4583ac124bb53.jpg.webp",
-          "full": "foto/external-11d197dae5f4583ac124bb53.jpg",
-          "alt": "Patung Hachiko — foto arsip",
-          "credit": "Patung Hachiko — foto arsip",
-          "source": "https://www.zhizhuxueyuan.com/article/571"
-        },
-        {
-          "src": "foto/thumb/011.jpg.webp",
-          "full": "foto/011.jpg",
-          "alt": "[Meguro → Harajuku] Kereta dan bus",
-          "credit": "Wikimedia Commons: JR Yamanote-Line Meguro Station Platform.jpg — Mister0124 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Platform.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
-          "full": "foto/chat-9e8eb9ef109fd1de6ccd073a.jpg",
-          "alt": "JR Yamanote-Line Meguro Station Central Gates.jpg",
-          "credit": "Mister0124 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Central_Gates.jpg"
-        }
-      ],
-      "description": "Foto keluarga bersama patung anjing legendaris yang terkenal karena kesetiaannya kepada sang pemilik.",
       "cost": "Total: IC ¥155 (Rp17.670) / dewasa",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Hachiko%20Statue%20Shibuya",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -2416,39 +1897,8 @@
           "photoSrc": "foto/thumb/020.jpg.webp"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/online-c3b129b66d6c9ec0d742aba9.jpg.webp",
-          "full": "foto/online-c3b129b66d6c9ec0d742aba9.jpg",
-          "alt": "Shibuya Crossing malam — GetYourGuide",
-          "credit": "Shibuya Crossing malam — GetYourGuide",
-          "source": "https://cdn.getyourguide.com/img/tour/b8c147ec98cb3748a0b47e2e6c95fc5b3cc6527384a23c3318e1e88f21335650.jpg/155.jpg"
-        },
-        {
-          "src": "foto/thumb/020.jpg.webp",
-          "full": "foto/020.jpg",
-          "alt": "[Shibuya] Hachiko & Scramble Crossing",
-          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-          "source": "https://commons.wikimedia.org/wiki/File:Shibuya_crossing_at_night.jpg",
-          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-        },
-        {
-          "src": "foto/thumb/online-72d58afd2132a8d48526bbf1.jpg.webp",
-          "full": "foto/online-72d58afd2132a8d48526bbf1.jpg",
-          "alt": "Shibuya dari atas — JNTO",
-          "credit": "Shibuya dari atas — JNTO",
-          "source": "https://res.cloudinary.com/jnto/image/upload/w_600%2Cfl_lossy%2Cf_auto%2Cq_auto%2Cc_scale/v1/media/filer_public/e6/77/e677316d-2fc9-424c-8b75-90ccb38ba3fe/ij8xtxmq_srovvl"
-        }
-      ],
-      "description": "Ikut menyeberangi persimpangan ikonik Shibuya. Ambil foto dan video dari trotoar; jangan berhenti di tengah penyeberangan.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Shibuya%20Scramble%20Crossing",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -2587,55 +2037,8 @@
           "photoSrc": "foto/thumb/chat-7cc339bfd6140e5b74fd8e0f.jpg.webp"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-7cc339bfd6140e5b74fd8e0f.jpg.webp",
-          "full": "foto/chat-7cc339bfd6140e5b74fd8e0f.jpg",
-          "alt": "A bowl of tonkotsu ramen at Ichiran in Tokyo in July 2026.jpg",
-          "credit": "Gatorfan252525 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:A_bowl_of_tonkotsu_ramen_at_Ichiran_in_Tokyo_in_July_2026.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-5ca561dfcd9e03fd49ac1e66.jpg.webp",
-          "full": "foto/chat-5ca561dfcd9e03fd49ac1e66.jpg",
-          "alt": "Ichiran Ramen-Takasaki-shi 2.jpg",
-          "credit": "Terabita34 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Ichiran_Ramen-Takasaki-shi_2.jpg"
-        },
-        {
-          "src": "foto/thumb/021.jpg.webp",
-          "full": "foto/021.jpg",
-          "alt": "[Shibuya] Ichiran Spain-zaka — antrean",
-          "credit": "Retty — antrean Ichiran Spain-zaka",
-          "source": "https://ximg.retty.me/crop/s400x400/q80/das/-/retty/img_repo/2l/01/17509562.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/022.jpg.webp",
-          "full": "foto/022.jpg",
-          "alt": "[Shibuya] Ichiran — dinner",
-          "credit": "Referensi foto sebelumnya — tabelog.com",
-          "source": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/231679/cd178692489f6e5cafb8188c95410fd7.jpg?api=v2&token=83f761e",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/150.jpg.webp",
-          "full": "foto/150.jpg",
-          "alt": "Ichiran — Tonkotsu Ramen",
-          "credit": "ICHIRAN — foto resmi Classic Tonkotsu Ramen, mi diangkat dengan sumpit",
-          "source": "https://en.ichiran.com/ramen/",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Makan ramen tonkotsu berkaldu babi di bilik pribadi. Pilih tingkat kekentalan kuah, tekstur mi dan kepedasan. Alternatif hemat jika antre terlalu lama: Hidakaya Chuka Soba ¥430 (Rp49.020).",
       "cost": "Total: Ichiran ¥4.000–6.000 (Rp456.000–684.000) / Hidakaya ¥1.720 (Rp196.080)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Ichiran%20Shibuya%20Spain-zaka",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -2780,41 +2183,8 @@
           "photoMatch": "context"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/023.jpg.webp",
-          "full": "foto/023.jpg",
-          "alt": "[Shibuya] PARCO 6F",
-          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-          "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Parco.jpg",
-          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-        },
-        {
-          "src": "foto/thumb/026.jpg.webp",
-          "full": "foto/026.jpg",
-          "alt": "[Shibuya] MEGA Don Quijote",
-          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-          "source": "https://commons.wikimedia.org/wiki/File:Product_display_in_Don_Quijote_Shibuya_branch.jpg",
-          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-        },
-        {
-          "src": "foto/thumb/118.jpg.webp",
-          "full": "foto/118.jpg",
-          "alt": "[Jewel] Pokémon Center Singapore",
-          "credit": "CNA — Pokémon Center Singapore",
-          "source": "https://dam.mediacorp.sg/image/upload/s--kfa3dy0e--/c_crop%2Ch_1200%2Cw_1600%2Cx_0%2Cy_4/c_fill%2Cg_auto%2Ch_523%2Cw_693/fl_relative%2Cg_south_east%2Cl_mediacorp%3Acna%3Awatermark%3A2021-08%3Acna%2Cw_0.1/f_auto%2Cq_auto/v1/mediacorp/cna/image/2026/06/29/plush_pokemons_front_space_pokemon_center_lindsay_jialin.jpg?itok=EYx3Y1iR",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Pokémon Center, Nintendo TOKYO, Capcom Store, karakter game dan merchandise Jepang untuk Gracia🦋 dan Angel⭐ . Lihat Mario dan Mewtwo; cek timed entry jika ramai dan jam tutup toko.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Shibuya%20PARCO",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -2948,45 +2318,8 @@
           "stepCost": "Biaya: ¥1.800–3.000 (Rp205.200–342.000) untuk 4 minuman"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-d1780bb97190885efe6ada2f.jpg.webp",
-          "full": "foto/chat-d1780bb97190885efe6ada2f.jpg",
-          "alt": "Starbucks TSUTAYA 2F window",
-          "credit": "Referensi internet — hak penggunaan perlu diperiksa: https://www.shibukei.com/photoflash/17541/",
-          "source": "https://www.shibukei.com/photoflash/17541/"
-        },
-        {
-          "src": "foto/thumb/chat-93405606fce47c011cf46af9.jpg.webp",
-          "full": "foto/chat-93405606fce47c011cf46af9.jpg",
-          "alt": "Starbucks Coffee Shibuya Tsutaya (53333892810).jpg",
-          "credit": "Dick Thomas Johnson from Tokyo, Japan — CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Starbucks_Coffee_Shibuya_Tsutaya_(53333892810).jpg"
-        },
-        {
-          "src": "foto/thumb/chat-5941ddc4e9256883ec1299a1.jpg.webp",
-          "full": "foto/chat-5941ddc4e9256883ec1299a1.jpg",
-          "alt": "Starbucks Coffee Shibuya Tsutaya (53333867624).jpg",
-          "credit": "Dick Thomas Johnson from Tokyo, Japan — CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Starbucks_Coffee_Shibuya_Tsutaya_(53333867624).jpg"
-        },
-        {
-          "src": "foto/thumb/chat-815305d47607c76425b3ba4e.jpg.webp",
-          "full": "foto/chat-815305d47607c76425b3ba4e.jpg",
-          "alt": "Starbucks Coffee Shibuya Tsutaya (53333663513).jpg",
-          "credit": "Dick Thomas Johnson from Tokyo, Japan — CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Starbucks_Coffee_Shibuya_Tsutaya_(53333663513).jpg"
-        }
-      ],
-      "description": "Waktu santai Vina🌷 melihat arus manusia menyeberang dari balik jendela lantai 2 SHIBUYA TSUTAYA sambil menikmati kopi. Tempat duduk di dekat jendela tidak dijamin.",
       "cost": "Total: ¥1.800–3.000 (Rp205.200–342.000)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Starbucks%20Shibuya%20Tsutaya",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -3101,32 +2434,8 @@
           "stepCost": "Biaya: Belanja pribadi"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-c5c2ac6850b9e30b4aee4c3d.jpg.webp",
-          "full": "foto/chat-c5c2ac6850b9e30b4aee4c3d.jpg",
-          "alt": "Tokyo Shibuya Matsumoto Kiyoshi - panoramio.jpg",
-          "credit": "Yoshio Kohara — CC BY 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Shibuya_Matsumoto_Kiyoshi_-_panoramio.jpg"
-        },
-        {
-          "src": "foto/thumb/025.jpg.webp",
-          "full": "foto/025.jpg",
-          "alt": "[Shibuya] Matsumoto Kiyoshi",
-          "credit": "Referensi foto sebelumnya — prtimes.jp",
-          "source": "https://prcdn.freetls.fastly.net/release_image/31551/78/31551-78-e6f7027962a7f8063c4f875540d96c42-2134x1600.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Waktu belanja kosmetik Vina🌷 : Anessa, Biore, Skin Aqua, Hada Labo, Melano CC, Senka, Canmake, Cezanne dan KATE. Foto ukuran serta harga, bandingkan dengan Donki dan Indonesia. Loft untuk kosmetik tren jika masih buka.",
       "cost": "Total: Belanja pribadi",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Matsumoto%20Kiyoshi%20Shibuya%20Scramble%20Flag",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -3322,45 +2631,8 @@
           "stepCost": "Biaya: Belanja pribadi"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-6fa66e0cd598e3d43b871498.jpg.webp",
-          "full": "foto/chat-6fa66e0cd598e3d43b871498.jpg",
-          "alt": "Don Quixote in Akihabara.jpg",
-          "credit": "Steve Nagata from Tokyo, Japan — CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Don_Quixote_in_Akihabara.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-1c13451a403435c17dd55c86.jpg.webp",
-          "full": "foto/chat-1c13451a403435c17dd55c86.jpg",
-          "alt": "ドンキの階段 (2977170284).jpg",
-          "credit": "Jeremy Hall — CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:%E3%83%89%E3%83%B3%E3%82%AD%E3%81%AE%E9%9A%8E%E6%AE%B5_(2977170284).jpg"
-        },
-        {
-          "src": "foto/thumb/chat-0e19841920863a58109959a6.jpg.webp",
-          "full": "foto/chat-0e19841920863a58109959a6.jpg",
-          "alt": "Shibuyamegadonkihonten.jpg",
-          "credit": "WhisperToMe — CC0",
-          "source": "https://commons.wikimedia.org/wiki/File:Shibuyamegadonkihonten.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-02c735c7cef6b7da158e4c8d.jpg.webp",
-          "full": "foto/chat-02c735c7cef6b7da158e4c8d.jpg",
-          "alt": "渋谷センター街 2026年1月13日の渋谷 202601131448 IMG 2813.jpg",
-          "credit": "ウィ貴公子 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%8B%E8%B0%B7%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E8%A1%97_2026%E5%B9%B41%E6%9C%8813%E6%97%A5%E3%81%AE%E6%B8%8B%E8%B0%B7_202601131448_IMG_2813.jpg"
-        }
-      ],
-      "description": "Lihat kosmetik, skincare, KitKat, snack Jepang dan souvenir. Bandingkan harga dengan Matsukiyo dan catat produk yang akan dibeli saat belanja utama di Donki Kamata.",
       "cost": "Total: Belanja pribadi",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Mega%20Don%20Quijote%20Shibuya%20Honten",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -3444,7 +2716,6 @@
       }
     }
   ],
-  "intro": "DAY 02 — Rabu · 14 Juli 2027 Hari khusus kosmetik Vina🌷 , fashion Gracia🦋 dan dunia karakter Angel⭐ .",
   "narrative": {
     "records": [
       {
