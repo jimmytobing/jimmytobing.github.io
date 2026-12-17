@@ -1,8 +1,5 @@
 name: Localize and curate family photos
 on:
-  push:
-    branches: [master]
-    paths: ['photo_manifest.json']
   workflow_dispatch:
     inputs:
       search_new:

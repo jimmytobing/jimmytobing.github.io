@@ -1,9 +1,6 @@
 name: Install local Quicksand font
 on:
   workflow_dispatch:
-  push:
-    branches: [master]
-    paths: ['fonts/font-manifest.json']
 permissions:
   contents: write
 concurrency:

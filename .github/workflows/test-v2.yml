@@ -10,7 +10,6 @@ permissions:
   contents: read
 jobs:
   smoke:
-    if: github.ref == 'refs/heads/v2-pwa'
     runs-on: ubuntu-24.04
     timeout-minutes: 18
     strategy:

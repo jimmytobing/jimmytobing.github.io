@@ -1,9 +1,6 @@
 name: Generate website photo thumbnails
 on:
   workflow_dispatch:
-  push:
-    branches: [master]
-    paths: ['scripts/create_thumbnails.py', 'thumbnail_manifest.json']
 permissions:
   contents: write
 concurrency:

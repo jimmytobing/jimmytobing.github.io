@@ -1,10 +1,5 @@
 name: Setup local PWA vendor libraries
 on:
-  push:
-    branches: [v2-pwa]
-    paths:
-      - '.github/workflows/setup-vendor.yml'
-      - 'v2/vendor/download.py'
   workflow_dispatch:
 permissions:
   contents: write
