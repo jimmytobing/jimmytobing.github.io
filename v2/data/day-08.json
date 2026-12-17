@@ -668,54 +668,6 @@
     }
   ],
   "narrative": {
-    "records": [
-      {
-        "id": "topic-1",
-        "type": "information",
-        "blocks": [
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/MS1ST2E5t1QhmRPwet728peWJOYOXQDh5zSi-OX0Qui6kRvRCCVzoK2wC2HdRvzxzkVoSk7UDNpioGCVT-CObMT5NtdbipTDCh0X4ruJ484K2N1dKk0GvxjcLLLiyqVywbxJD2CtYOsC81IOzy_KNhx8cVA0HIpKuL76bOOHLv0?purpose=inline",
-                "alt": "Singapore's Changi Airport Has Contactless Check-In Kiosks and Cleaning Robots | Condé Nast Traveler"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/4HeCMrWGW4vQ7_2soJEL6NX12PtP9S7ePkhepYHnxWi5kbvR--JAZ0kPMaA01C85PjrOzM-TjYGwb1nV8F4s6vQm06tVD_zHAuyhFlxf0OfnfWMywEYOt9Zfkoip-hfS8JHXi_DAPtoPzD5z7j6hJzhfRE8E24RgjVajbY2Eino?purpose=inline",
-                "alt": "スクート、シンガポール・チャンギ国際空港の発着をターミナル1に変更  - トラベル Watch"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/7te63iqM3H0lACG3pETZaQlvhIGl4iQqtwsy7fRa70meS6tipdmZZpal-l6eFlF0jIIL5Y1d4rSFUwpDYF01V0lF1vUQpPbkEg8rrY1Meqf8WGHVRSORRdaj4pi9J1zbItSo8j0CmN7Xr_PCKrzkGcGOS4pSEMeBIyzTFMvODbU?purpose=inline",
-                "alt": "Survei Wisatawan Indonesia Paling Siap Manfaatkan Teknologi AI untuk Pengalaman Menginap di Hotel"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/tW8pmaygLRQYxc2Na2Xp7rymdkqrnZ-thS7iw6P72gq_cU97sV6Y-ATlPki7t6KihQbGrQu5S710tr4Wn1ro1QwAmQbk5nCYJ44wdw19i9kl35s0UJOMh0Mi1mxkMzJm6VreHT_TGB5ZYdVurD8QZnMnvBxggMEf85OsgkQqFTs?purpose=inline",
-                "alt": "Emerging trends in the aviation sector - how are airports becoming compelling destinations? | Design + Insights | Benoy"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/yilpF5lyNb-oNOI7oBfgYWrpVP5-cF83gNmv5zIIm9H9pj_db9XUFoKq3GtdgHOQa6yp4E3C8YfMLgkOP9nA9I1tq01VJPlLpHymkOvXpqjZKopo92GAmLcxgUK4k5pIHhWEcRMBExQswraoODLUwI0ESRmxyDMYFDAy65zs8QM?purpose=inline",
-                "alt": "#飛行紀錄 新加坡|酷航TR896 787-9 新加坡SIN-台北TPE 飛行紀錄 - 航空板 | Dcard"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/oInpn_lz3WzSqcW27bcIXgS2-veXW2I_vzOc_fok4wXuRpl-A0KVI3BGQZr_RjuAE_Yb6k4CCGlJeqoAKwQcqYt0Umr9E9yKAl3s48rXAaF9zFLylk6CyWgVVawRORyazcihXulxhcTLIPGSFKWDH0M0tt_bebHALJMnkwyf4SA?purpose=inline",
-                "alt": "Soekarno-Hatta International Airport Terminal 3 (2026) – Best of TikTok, Instagram & Reddit Travel Guide"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/AOyvAx8pzVfoely-PMZynBjH5YFYzmJbY5E_oulBRNvGvPUHcrvvnKnVao8kXehgO4Pf4GBAP8YNGHpad1e-Ek7_ZfiEiE6uCvjt1CKkg2JWqA4B9td9aky1Xo4mEfyIqsiM9xJtftXPha2kq6hEl02a2vLf4E6lhzsIkP9bzxE?purpose=inline",
-                "alt": "Imigrasi Kembali Aktifkan Autogate di Terminal Bandara Soekarno-Hatta | Republika Online"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/sDaBmiJs-eqDF4McvgoHOPNj-O0IZvpky12idWbxk-s603Sn9QEfatVk4iG5LHeSFRAZlCc14w3AuWvF9WwP30CgKy-J0uPEUAmskTic5dAHxXAS-sR_RE0TeWaGIEOzS7eka4vf8xGJsNnOjJ7XFZCBd2Hd1cp-oXCbbrnbiLM?purpose=inline",
-                "alt": "Changi Airport Terminal 4 - Arup"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Setelah menikmati Jepang dan malam yang indah di Singapura, waktunya kembali ke Indonesia dengan koper berisi oleh-oleh, kosmetik Vina, hadiah untuk anak-anak dan kenangan perjalanan bersama."
-          }
-        ]
-      }
-    ]
+    "records": []
   }
 }
