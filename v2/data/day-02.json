@@ -2739,6 +2739,17 @@
   "groups": [
     {
       "id": "day-2-group-1",
+      "title": "Kedatangan dan istirahat",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [],
+      "relatedActivityIds": [
+        "day1-journey"
+      ]
+    },
+    {
+      "id": "day-2-group-2",
       "title": "Pagi: hutan bambu dan rumah tradisional Jepang",
       "narrative": {
         "records": []
@@ -2749,7 +2760,7 @@
       ]
     },
     {
-      "id": "day-2-group-2",
+      "id": "day-2-group-3",
       "title": "Siang: Harajuku & Omotesando",
       "narrative": {
         "records": []
@@ -2764,7 +2775,7 @@
       ]
     },
     {
-      "id": "day-2-group-3",
+      "id": "day-2-group-4",
       "title": "Sore: Meiji Jingu & Takeshita Street",
       "narrative": {
         "records": []
@@ -2777,7 +2788,7 @@
       ]
     },
     {
-      "id": "day-2-group-4",
+      "id": "day-2-group-5",
       "title": "Malam: Shibuya, special for Vina, Gracia & Angel",
       "narrative": {
         "records": []
