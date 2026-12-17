@@ -205,22 +205,6 @@
                     "sourceArchive": "KREDIT_FOTO.csv"
                   },
                   {
-                    "src": "foto/thumb/070.jpg.webp",
-                    "full": "foto/070.jpg",
-                    "alt": "[Shibamata] Taishakuten Temple",
-                    "credit": "Ameblo — gerbang Taishakuten",
-                    "source": "https://stat.ameba.jp/user_images/20250120/13/mamano-tubuyaki/3f/42/j/o1080081015535184709.jpg",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/069.jpg.webp",
-                    "full": "foto/069.jpg",
-                    "alt": "[Shibamata] Taishakuten Sando",
-                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                    "source": "https://commons.wikimedia.org/wiki/File:Taishakuten_Sando_-02.jpg",
-                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-                  },
-                  {
                     "src": "foto/thumb/chat-afcfaef558de494864f2c1b3.jpg.webp",
                     "full": "foto/chat-afcfaef558de494864f2c1b3.jpg",
                     "alt": "Keisei-Takasago-STA Kanamachi-line-Gate.jpg",
@@ -414,6 +398,14 @@
                     "alt": "Taishakuten Sando -04.jpg",
                     "credit": "Aimaimyi — CC BY-SA 3.0",
                     "source": "https://commons.wikimedia.org/wiki/File:Taishakuten_Sando_-04.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/069.jpg.webp",
+                    "full": "foto/069.jpg",
+                    "alt": "[Shibamata] Taishakuten Sando",
+                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                    "source": "https://commons.wikimedia.org/wiki/File:Taishakuten_Sando_-02.jpg",
+                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
                   }
                 ]
               },
@@ -449,8 +441,8 @@
           "critical": false,
           "optional": false,
           "fixed": false,
-          "photoSrc": "foto/thumb/071.jpg.webp",
-          "photoMatch": "metadata"
+          "photoSrc": "foto/thumb/070.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s17-4-1",
@@ -461,7 +453,7 @@
           "critical": false,
           "optional": false,
           "fixed": false,
-          "photoSrc": "foto/thumb/071.jpg.webp",
+          "photoSrc": "foto/thumb/070.jpg.webp",
           "photoMatch": "context"
         }
       ],
@@ -504,12 +496,12 @@
                 "type": "photos",
                 "items": [
                   {
-                    "src": "foto/thumb/071.jpg.webp",
-                    "full": "foto/071.jpg",
-                    "alt": "[Shibamata] Yamamoto-Tei",
-                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                    "source": "https://commons.wikimedia.org/wiki/File:Yamamototei_-02.jpg",
-                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+                    "src": "foto/thumb/070.jpg.webp",
+                    "full": "foto/070.jpg",
+                    "alt": "[Shibamata] Taishakuten Temple",
+                    "credit": "Ameblo — gerbang Taishakuten",
+                    "source": "https://stat.ameba.jp/user_images/20250120/13/mamano-tubuyaki/3f/42/j/o1080081015535184709.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
               },
@@ -600,6 +592,19 @@
               {
                 "type": "paragraph",
                 "text": "Shibamata bukan museum atau kawasan replika. Di sini terdapat kuil, toko keluarga, jalan tradisional dan bangunan bersejarah yang masih dipertahankan."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/071.jpg.webp",
+                    "full": "foto/071.jpg",
+                    "alt": "[Shibamata] Yamamoto-Tei",
+                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                    "source": "https://commons.wikimedia.org/wiki/File:Yamamototei_-02.jpg",
+                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+                  }
+                ]
               }
             ]
           },
@@ -914,10 +919,6 @@
                     "alt": "Tokyo Solamachi | Japanistry"
                   },
                   {
-                    "url": "https://images.openai.com/static-rsc-4/LGPbKkICMTZ9NPUrL1dQaLxf9mEjCehuVuMjjP1twafyL0exBIHCA561O1JuGtGyUuc9Dbv0BxwHoVrF21movcoqXlmZXcx_zpXhPkyxPK6SMWCMr2kioBvmegLMLO5kseUTRZqZTg7rhy8qd2DTd4yDZFdNZ47y3LDeykk51tg?purpose=inline",
-                    "alt": "Pokemon Center SKYTREE TOWN | 잡화 & 패션 | 도쿄 소라마치"
-                  },
-                  {
                     "url": "https://images.openai.com/static-rsc-4/AgKOQLJqU4KO9t9ZPoxT8mph_Xc9FaBK8DEE4_FC_dxxipnVAWnGMOiQ0ZHGrF1-gGknvHE_T3CtMZopYqnomzQvmIkn0L3u5jaw9htNMKler4hFY_m9TnCVEZTZSAYLZsijhNhIpdXkBT76ln9QSpZ_imZVae6qIWyrADlJ68M?purpose=inline",
                     "alt": "Enjoy TOKYO SKYTREE TOWN to the fullest! Travel from Asakusa to Nikko, Tochigi Prefecture using the NIKKO PASS!│Tobu Railway Global Website"
                   },
@@ -932,10 +933,6 @@
                   {
                     "url": "https://images.openai.com/static-rsc-4/hPLtRuYo2eAYQRuW2Ll6byaTnsBSwgzyoSZWr_4obmfNdD2RE6dhDxiyQOr1k5Nim775eevqThO1Tu8WBX8UbTtMxabM3MNPwh7zJSQJHYC4tYmx4pHSJ3IG_HPj7YgTpOD6uRFV6J013lu7umTi7YIXO7NSK_eHt3kGg5kEfM0?purpose=inline",
                     "alt": "Tokyo Solamachi (R) Travel Guides (Tokyo Sumida-ku Oshiage 1-1-2)| Japan Travel by NAVITIME - Guides, Transit Search and Itinerary Planner"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/vrVVckizg9sgpYnjK-ZPDGeBSYA6LP-qZSU7L3EpkKBxUxpKoxJ4Q_EtHIlLE4poHeKCyVfGgtbkBIoE-9rJJILkHVrYsb8v12RIvwXQQSnBwTeX9wwmtEvHiA8vQFXKfXwr7MnHflASQTpFTs4502upthry9Ad8W_vYFyEXkSE?purpose=inline",
-                    "alt": "『ソラマチに入っているポケモンセンター』by gardenia｜ポケモンセンタースカイツリータウンのクチコミ - フォートラベル"
                   },
                   {
                     "url": "https://images.openai.com/static-rsc-4/_nZrMlgRL2uHogQggAXOJFvsOrI792X34d-RQlaKaR12qsowycWmEmr-WFjd7VujiMxhh6rH6NhzDvsY8uL7ZLircfBXRgJm9Hd-aMVBIXt9ig0nGmAJGdIbIEEvKVAxpw3DDYyXmn3IL_x_5gA9tzlrY7zZpu5Xtov0uIBEiU0?purpose=inline",
@@ -1007,8 +1004,7 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/118.jpg.webp"
+          "fixed": false
         },
         {
           "id": "s17-9-1",
@@ -1018,9 +1014,7 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/118.jpg.webp",
-          "photoMatch": "category"
+          "fixed": false
         }
       ],
       "cost": "Total: Gratis (Rp0)",
@@ -1062,12 +1056,12 @@
                 "type": "photos",
                 "items": [
                   {
-                    "src": "foto/thumb/118.jpg.webp",
-                    "full": "foto/118.jpg",
-                    "alt": "[Jewel] Pokémon Center Singapore",
-                    "credit": "CNA — Pokémon Center Singapore",
-                    "source": "https://dam.mediacorp.sg/image/upload/s--kfa3dy0e--/c_crop%2Ch_1200%2Cw_1600%2Cx_0%2Cy_4/c_fill%2Cg_auto%2Ch_523%2Cw_693/fl_relative%2Cg_south_east%2Cl_mediacorp%3Acna%3Awatermark%3A2021-08%3Acna%2Cw_0.1/f_auto%2Cq_auto/v1/mediacorp/cna/image/2026/06/29/plush_pokemons_front_space_pokemon_center_lindsay_jialin.jpg?itok=EYx3Y1iR",
-                    "sourceArchive": "KREDIT_FOTO.csv"
+                    "url": "https://images.openai.com/static-rsc-4/LGPbKkICMTZ9NPUrL1dQaLxf9mEjCehuVuMjjP1twafyL0exBIHCA561O1JuGtGyUuc9Dbv0BxwHoVrF21movcoqXlmZXcx_zpXhPkyxPK6SMWCMr2kioBvmegLMLO5kseUTRZqZTg7rhy8qd2DTd4yDZFdNZ47y3LDeykk51tg?purpose=inline",
+                    "alt": "Pokemon Center SKYTREE TOWN | 잡화 & 패션 | 도쿄 소라마치"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/vrVVckizg9sgpYnjK-ZPDGeBSYA6LP-qZSU7L3EpkKBxUxpKoxJ4Q_EtHIlLE4poHeKCyVfGgtbkBIoE-9rJJILkHVrYsb8v12RIvwXQQSnBwTeX9wwmtEvHiA8vQFXKfXwr7MnHflASQTpFTs4502upthry9Ad8W_vYFyEXkSE?purpose=inline",
+                    "alt": "『ソラマチに入っているポケモンセンター』by gardenia｜ポケモンセンタースカイツリータウンのクチコミ - フォートラベル"
                   }
                 ]
               },
@@ -1591,30 +1585,6 @@
                     "source": "https://media.triple.guide/triple-cms/q_70%2Cf_auto/74bfbff2-6088-44e6-aef7-ae03972b2035"
                   },
                   {
-                    "src": "foto/thumb/080.jpg.webp",
-                    "full": "foto/080.jpg",
-                    "alt": "[Asakusa] Kaminarimon",
-                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                    "source": "https://commons.wikimedia.org/wiki/File:Kaminarimon.jpg",
-                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-                  },
-                  {
-                    "src": "foto/thumb/081.jpg.webp",
-                    "full": "foto/081.jpg",
-                    "alt": "[Asakusa] Nakamise-dori",
-                    "credit": "flat — Nakamise",
-                    "source": "https://fl-at.jp/images/prep/pp57bb4ca65ff7031/f7550e04303f1901224709567f28ec3c.jpeg",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/083.jpg.webp",
-                    "full": "foto/083.jpg",
-                    "alt": "[Asakusa] Denboin-dori",
-                    "credit": "Viator — Denboin-dori malam",
-                    "source": "https://www.viator.com/Asakusa-attractions/Denboin-Street-Denboin-dori/d59194-a101908",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
                     "src": "foto/thumb/078.jpg.webp",
                     "full": "foto/078.jpg",
                     "alt": "[Oshiage → Asakusa] Metro",
@@ -1709,6 +1679,14 @@
                   {
                     "url": "https://images.openai.com/static-rsc-4/VFuD05VmkZ4Q_YRa4JveJKyOD8VN9CS5jjLEgxV-72o296UIZIy7LS5b952CAQTxhSd7p7Js9TMCgmNDbAzOCktAlHHkeEsIWECO2vfvz3IsVYd8qcOCR4PqOoMj156baH6W95LLpPJMK6Sb0CEZvEyVTlvJvWVvE2gqRH9wZ1k?purpose=inline",
                     "alt": "HOTEL AMANEK ASAKUSA EKIMAE - Prices &  Reviews (Tokyo, Japan)"
+                  },
+                  {
+                    "src": "foto/thumb/080.jpg.webp",
+                    "full": "foto/080.jpg",
+                    "alt": "[Asakusa] Kaminarimon",
+                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                    "source": "https://commons.wikimedia.org/wiki/File:Kaminarimon.jpg",
+                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
                   }
                 ]
               }
@@ -1844,6 +1822,14 @@
                     "alt": "Asakusa sensoji07s3200.jpg",
                     "credit": "663highland — CC BY 2.5",
                     "source": "https://commons.wikimedia.org/wiki/File:Asakusa_sensoji07s3200.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/081.jpg.webp",
+                    "full": "foto/081.jpg",
+                    "alt": "[Asakusa] Nakamise-dori",
+                    "credit": "flat — Nakamise",
+                    "source": "https://fl-at.jp/images/prep/pp57bb4ca65ff7031/f7550e04303f1901224709567f28ec3c.jpeg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
               },
@@ -2137,6 +2123,19 @@
                   {
                     "url": "https://www.google.com/maps/search/?api=1&query=Denboin%20Street%20Asakusa",
                     "label": "Buka lokasi di Google Maps"
+                  }
+                ]
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/083.jpg.webp",
+                    "full": "foto/083.jpg",
+                    "alt": "[Asakusa] Denboin-dori",
+                    "credit": "Viator — Denboin-dori malam",
+                    "source": "https://www.viator.com/Asakusa-attractions/Denboin-Street-Denboin-dori/d59194-a101908",
+                    "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
               }
