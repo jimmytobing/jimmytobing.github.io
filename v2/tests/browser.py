@@ -154,6 +154,19 @@ with sync_playwright() as p:
         photo.click()
         page.wait_for_function("document.querySelector('dialog[open] img')?.naturalWidth > 0")
         page.locator('dialog[open]').get_by_role('button',name='Tutup foto').click()
+    # Uncached photos must return an intentional local placeholder, never reject.
+    # The opt-in download must instead return the actual image bytes.
+    photo_state=page.evaluate("""async () => {
+      const data=await (await fetch('./data/day-01.json')).json();
+      const path='../'+data.activities[0].photos[0].src;
+      const response=await fetch(path);
+      return {ok:response.ok,type:response.headers.get('Content-Type'),fallback:response.headers.get('X-Family-Photo-Fallback')};
+    }""")
+    assert photo_state['ok'], photo_state
+    if engine=='chromium' and os.environ.get('TEST_WIDTH','390')=='390':
+        assert photo_state['fallback'] is None and photo_state['type'].startswith('image/'),photo_state
+    else:
+        assert photo_state['fallback']=='1' and photo_state['type']=='image/svg+xml',photo_state
     page.get_by_role('button',name='Day 08').click()
     expect(page.get_by_text('Home sweet home',exact=True)).to_be_visible()
     assert not asset_failures, asset_failures

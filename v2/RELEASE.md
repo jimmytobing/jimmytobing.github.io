@@ -2,7 +2,7 @@
 Production root remains the legacy site. Draft PR #1 is not a deployment. All checks must be recorded for the exact generated-assets commit.
 
 ## Gates
-- CI: vendor/UI integrity, source parity, Chromium mobile/desktop, WebKit mobile emulation, backup/restore including malformed input, localStorage legacy preservation, photo dialog, guides, CSP, offline core with origin server stopped on each engine (Chromium additionally uses browser offline emulation), and cached thumbnail. WebKit Linux is an engine test, not proof of physical Safari installability.
+- CI: vendor/UI integrity, source parity, Chromium mobile/desktop, WebKit mobile emulation, backup/restore including malformed input, localStorage legacy preservation, photo dialog, guides, CSP, offline core with origin server stopped on each engine (Chromium additionally uses browser offline emulation), and cached thumbnail. Uncached optional photos must render an explicit local placeholder; placeholder responses must not be stored as downloaded photos. WebKit Linux is an engine test, not proof of physical Safari installability.
 - Confirm actual iOS Safari and Android Chrome install/add-to-home-screen on physical devices; browser emulation is not equivalent.
 - Review all photo usage rights: credits are not permission. Run `python3 v2/tests/photo_audit.py` for inventory. All 398 unique thumbnail records remain unverified; 131 lack a source URL. Do not claim permission or release without rights review. Preserve legacy references; use approved replacements or omit unlicensed assets before release.
 - Review public repository exposure of family details, lodging and itinerary. No new third-party services or data exports.
