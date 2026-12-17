@@ -36,6 +36,22 @@
     "assets/OFL-Quicksand.txt": {
       "sha256": "14d28541780d90f6577bb7abcc6f005bf6969614294e75c82abb8758a696ad46",
       "bytes": 4445
+    },
+    "assets/icon-192.png": {
+      "sha256": "9929dfab9440b9c097905d04bb4df3bfd08755198c985f47c8e4030ed80ad52f",
+      "bytes": 856
+    },
+    "assets/icon-512.png": {
+      "sha256": "ede03e3326f60bc26f3f3b0380113f94bb1ca96f60de3048f1f1ac1ae6d0bbca",
+      "bytes": 2950
+    },
+    "assets/icon-maskable-512.png": {
+      "sha256": "53f5ac7a674cfe2c6a75a3ea82fbafedce090ab3303955e9bc13929b48972872",
+      "bytes": 2553
+    },
+    "assets/apple-touch-icon.png": {
+      "sha256": "d21371a73a0762fa446351f11818da245a4fd988e6c5a22d08edd3464dcc057c",
+      "bytes": 818
     }
   }
 }
