@@ -159,14 +159,18 @@ with sync_playwright() as p:
     photo_state=page.evaluate("""async () => {
       const data=await (await fetch('./data/day-01.json')).json();
       const path='../'+data.activities[0].photos[0].src;
-      const response=await fetch(path);
-      return {ok:response.ok,type:response.headers.get('Content-Type'),fallback:response.headers.get('X-Family-Photo-Fallback')};
+      const cache=await caches.open('family-trip-v2-thumbnails-1');
+      const cached=await cache.match(path);
+      // Bypass the browser HTTP cache, not the explicit service-worker cache.
+      // A previously viewed photo may otherwise remain in the HTTP cache.
+      const response=await fetch(path,{cache:'no-store'});
+      return {cached:!!cached,ok:response.ok,type:response.headers.get('Content-Type'),fallback:response.headers.get('X-Family-Photo-Fallback')};
     }""")
     assert photo_state['ok'], photo_state
     if engine=='chromium' and os.environ.get('TEST_WIDTH','390')=='390':
-        assert photo_state['fallback'] is None and photo_state['type'].startswith('image/'),photo_state
+        assert photo_state['cached'] and photo_state['fallback'] is None and photo_state['type'].startswith('image/'),photo_state
     else:
-        assert photo_state['fallback']=='1' and photo_state['type']=='image/svg+xml',photo_state
+        assert not photo_state['cached'] and photo_state['fallback']=='1' and photo_state['type']=='image/svg+xml',photo_state
     page.get_by_role('button',name='Day 08').click()
     expect(page.get_by_text('Home sweet home',exact=True)).to_be_visible()
     assert not asset_failures, asset_failures
