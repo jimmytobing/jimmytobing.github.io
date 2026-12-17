@@ -831,6 +831,17 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "source-village",
+            "type": "information",
+            "title": "Catatan kunjungan",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Area umum Oshino Hakkai gratis. Tidak perlu masuk museum berbayar atau membayar atraksi tambahan. Pesan bus antarkota untuk empat penumpang terlebih dahulu dan konfirmasi jadwal 2027; jangan mengambil risiko tertinggal bus kembali ke Tokyo."
+              }
+            ]
           }
         ]
       }
@@ -2244,7 +2255,6 @@
       {
         "id": "topic-1",
         "type": "information",
-        "title": "A beautiful day in the Japanese countryside",
         "blocks": [
           {
             "type": "photos",
@@ -2290,14 +2300,6 @@
           {
             "type": "paragraph",
             "text": "Semoga Gunung Fuji terlihat dengan jelas saat kunjungan kita. Pada musim panas, awan sering menutupi puncaknya, sehingga pemandangan Fuji tidak dapat dijamin."
-          },
-          {
-            "type": "paragraph",
-            "text": "Hari untuk menikmati udara pedesaan dan beristirahat dari keramaian kota."
-          },
-          {
-            "type": "paragraph",
-            "text": "DAY 03 — Kamis · 15 Juli 2027 Menikmati keindahan pedesaan Jepang, berburu buah musim panas dan mengabadikan foto keluarga di kaki Gunung Fuji."
           }
         ]
       }
