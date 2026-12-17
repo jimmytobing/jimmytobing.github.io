@@ -2406,7 +2406,6 @@
           {
             "id": "topic-2",
             "type": "information",
-            "title": "[Marina Bay Sands] The Shoppes",
             "blocks": [
               {
                 "type": "paragraph",
@@ -3147,6 +3146,17 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "source-show",
+            "type": "information",
+            "title": "Sambungan pertunjukan",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Referensi awal: jalan kaki dari Marina Bay Sands menuju Gardens by the Bay sekitar 15–25 menit. Kombinasi Spectra pukul 20.00 dan Garden Rhapsody pukul 20.45 perlu dikonfirmasi untuk Juli 2027."
+              }
+            ]
           }
         ]
       }
@@ -3759,7 +3769,6 @@
       {
         "id": "topic-1",
         "type": "information",
-        "title": "Goodbye Japan, hello Singapore!",
         "blocks": [
           {
             "type": "photos",
@@ -3817,27 +3826,6 @@
           {
             "type": "paragraph",
             "text": "Sejak 1 November 2026, Jepang menerapkan metode pengembalian pajak yang baru. Ketika membeli kosmetik di toko tax-free yang berpartisipasi, Vina membayar harga termasuk pajak terlebih dahulu. Pengembalian diproses setelah Customs memastikan barang yang dibeli benar-benar dibawa keluar Jepang."
-          }
-        ]
-      },
-      {
-        "id": "topic-3",
-        "type": "information",
-        "title": "Checklist belanja Vina",
-        "blocks": []
-      },
-      {
-        "id": "topic-4",
-        "type": "information",
-        "title": "Tax-free preparation",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Satu malam terakhir untuk menikmati suasana kota sebelum pulang."
-          },
-          {
-            "type": "paragraph",
-            "text": "DAY 07 — Senin · 19 Juli 2027 Petualangan malam bersama Vina🌷 dan anak-anak di bawah gemerlap Marina Bay dan Supertree."
           }
         ]
       }
