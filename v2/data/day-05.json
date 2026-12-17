@@ -1574,7 +1574,7 @@
               },
               {
                 "type": "paragraph",
-                "text": "Inilah kesempatan membuat foto keluarga yang berbeda. Vina dapat memilih motif elegan, Gracia warna sesuai seleranya, dan Angel motif bunga yang ceria. Ayah siap menjadi fotografer keluarga."
+                "text": "Inilah kesempatan membuat foto keluarga yang berbeda. Vina dapat memilih motif elegan, Gracia warna sesuai seleranya, dan Angel motif bunga yang ceria. Ayah menjadi fotografer keluarga, sehingga tidak perlu menyewa fotografer profesional atau yukata untuk empat orang."
               },
               {
                 "type": "paragraph",
@@ -3057,76 +3057,6 @@
     }
   ],
   "narrative": {
-    "records": [
-      {
-        "id": "topic-2",
-        "type": "information",
-        "title": "Shibamata → Skytree → Asakusa → Akihabara → Tokyo Station",
-        "blocks": [
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/WLohL_-vH6zriHPwkd2cDeM5ulVXrxnfF834S3R2uxHRhk6Wt_JiPT_SI32MsbmeuiyfLFIXPG8N66CheH0aQJp4jhrmCKX2ETu2Mb15VnBMW93aZ99r9IsDNtVafuelybujLpQnANXBxDzy-A49-3O6QXMqqMmN1Wbnh7g_kp8?purpose=inline",
-                "alt": "Rincones secretos de Tokio para descubrir la cultura más auténtica de la ciudad | Inout Viajes"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/y1pmG8QHPklR7vR6Na7JWYpjxnnlKfpFj9xG6kHJAyuK0e4HXuiZWG6jfq7jnrtq5buD3ZJr_z5JIvL3lYEm2rFN4p4kn35JMsnPEwC_Oeg75-GWKCtYP8JHDBHMWdgJUbDTawKWZblDMEbBPENtSi0J0YbnntIAf2oXxSHZUnr1uN3MAuAOc8AivnqWNnQn?purpose=inline",
-                "alt": "Asian mom and daughters wearing traditional Japanese clothing in Japan. Attractive family traveler feel happy and relax enjoy wearing kimono traveling and visiting Asakusa during holiday vacation trip"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/1ed6GeoREc75MuAqiK4b9WuCYmH8EmVUZSVzWIiA95cKM2XGmfGdNkH5GpKpqDiw9FzWmG8ipu8WKx2DM5WG6FeB692QRL_cLxdeJKVpb7rWNgmTql5mUXoQ5faG2SCeaWA7Jm5tYkk-A2gpjBjZbrB9id7Fsn5C8Oo5512pNOKzKs9HuBZu8rbxw9zbbABe?purpose=inline",
-                "alt": "Akihabara, Tokyo, Japan"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/jdbNLZzZjKJb5KxSV-pH5O4xSZS1ibDyl3oSchvKCmzL2JkUsZVsbv2InWe84wfcZbgB_Fl36jqG2p7JsJdZjq1Gs0Wesby2zBAaB4gqoUnvmNlzxdGdWdiDNvitV0cRskrU9c8dL-NkYZP8z6m0DvgaDpcG6QbByL7jTllmFV8?purpose=inline",
-                "alt": "VASARA Kimono Rental Asakusa Flagship Store"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/K7QBtGbYoB2anQEaO5bBQy6rtaTeBLvrzguzdExI3xIbkzixFpoEgCxscdKQ8fCxf18AWpOOpqUeS0OIuKZqFyyPV6NM7-0W90i8gFymbvDiOcYdWBEC-rdh_jto2sBkcL1_-2FJXAX_t_6JXgeGTmlq3aZ0P4gtjKaS8TIOhhQ?purpose=inline",
-                "alt": "ギャップ東京　〜柴又で見つける幸せなもの〜｜誰かの散歩マガジン サンポー"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/yzd6JNbepihrOInl6xQKU8lp2_4lLP9HOrsbPU0SnV7k1Jt8nFQgbLJOPZ7K8GxsIXqs2MNJC9l9kzo2-REh7omo4yPP9yQ_5Y0QtaWdKCdP7-iXO9fX9PCOD64TQc9FQUL8Apxs1Xw_xuXwAesXeYYcXd2qwptQ6YnF5Iv1Alg?purpose=inline",
-                "alt": "Tokyo Family Photo Experience (Paare und Freunde können ebenfalls fotografiert werden) zur Verfügung gestellt von 東京の地元のプロの写真家との写真撮影 | Asakusa, Japan - Tripadvisor"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/ArRHXppvZDmCvAyypsce9WB7OUyMY0uOU0co7Def_Oo7r2kZo0RUqwcZ7k_CPeBmLV2t6TMJFmeMV1AzH_88F_-PTMXDnH-s8_2Oj4uFabsIZ2hhdWOgUbt4f1V0EA9VQjZC1jLBeZ_fkGhIIfjmvn6D5jVEPzZv_Ch-w44X0HQ?purpose=inline",
-                "alt": "Anime Lifestyle - Nipino.com - Bridging Japan and the Philippines Online"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/5ESEZlE5E6voaIsX2Ei_PKqLWLjSObGyshIeu4T9jkKXpHc2nMXvd2H36Hf8n26gBKryWynzWsR_t2ZThY2KvPoVx0hxMEwjJkH2E6g2U_HPQd18ZjQ0Jq5U_suGZwODz2ke7hbK_uYc39Ea7IZJt7VXutM4wqE01GFKT0cbS5Y?purpose=inline",
-                "alt": "【淺草和服拍照景點2025】避開雷門人潮！攝影師推薦4個絕美秘境 (淺草寺後方及東側機位)"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/TpcuMSLv-U8tEcQsV8wUYQBniQ-9c3hCuU9MqsMYzG6IpO8EwtwkwF7k5srdEmd533pIrevrPSvK5kcK0bNHnHPzGodH6N9ZpedxoVs5OMLAnpXGREI46eujvnc_m0Pbp9LNtcpwAr0Kvq8OKi4dfkBzNyFyBn0DBUPshnnl7JI?purpose=inline",
-                "alt": "Sensoji Temple"
-              }
-            ]
-          },
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/LPiqRehx9_FAGtqN9alnpO-Nt2RKKfXEyUqwy47NY7geilJLieEKeKjvk5KUnMfUCCc-a0uM_SNqGakQwHuD-1FDSQ2MG_LzBtCgNdGGi0pGsxyR4eLHndaFLkqKSt73WkLXBIeUUVjas4xv3MnE73MtmDob7fXsJyNKonYrxW0?purpose=inline",
-                "alt": "柴又のパワースポットと寅さんの名言巡り"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/9aTWaTKcnYUCiAchCAiPPd7x8iqbRSqHHgEPkzvqbG7OuaoOOSnUNb6lU8HhTP9U_UdCU97jL80a0152Z7yme0OSVg1HV8bHGyvxtp1NUKrjHA50BCQ3l3c546eaJ_9ocXnHPNgYoarH1B1fNjEYNmlEEMaK7y2QvCPjKrjIWWE?purpose=inline",
-                "alt": "まだまだ暑い夏の浅草を満喫するなら！大吉の「浴衣レンタル」が 断然 おすすめ！ | kimono-daikichiのブログ"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Hari ini akan menjadi salah satu hari paling spesial untuk **Vina, Gracia dan Angel**. Kita mulai dengan menikmati jalanan Jepang tempo dulu, mengunjungi rumah tradisional asli, lalu sore hari ketiganya akan mengenakan yukata dan berfoto bersama di Asakusa."
-          },
-          {
-            "type": "paragraph",
-            "text": "Ayah menjadi fotografer keluarga. Kita tidak perlu mengeluarkan biaya fotografer profesional atau menyewa yukata untuk empat orang."
-          }
-        ]
-      }
-    ]
+    "records": []
   }
 }
