@@ -1646,17 +1646,6 @@
                 ]
               }
             ]
-          },
-          {
-            "id": "source-table-tip",
-            "type": "tips",
-            "title": "Catatan praktis",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Cukup foto eksterior berbentuk bunga lotus; tidak perlu membeli tiket museum."
-              }
-            ]
           }
         ]
       }
