@@ -587,7 +587,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "1. Pagi: Shibamata, kota kecil bernuansa Kyoto",
             "blocks": [
               {
                 "type": "paragraph",
@@ -905,7 +904,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "2. Siang: Tokyo Skytree & Solamachi Mall",
             "blocks": [
               {
                 "type": "photos",
@@ -1469,7 +1467,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "3. Yukata khusus Vina, Gracia & Angel",
             "blocks": [
               {
                 "type": "photos",
@@ -1671,7 +1668,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "4. Sore: photo session Asakusa",
             "blocks": [
               {
                 "type": "photos",
@@ -2275,7 +2271,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "5. Malam: Akihabara & Tokyo Station",
             "blocks": [
               {
                 "type": "paragraph",
@@ -3057,5 +3052,84 @@
   ],
   "narrative": {
     "records": []
-  }
+  },
+  "groups": [
+    {
+      "id": "day-5-group-1",
+      "title": "Pagi: Shibamata, kota kecil bernuansa Kyoto",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s17-2",
+        "s17-3",
+        "s17-4",
+        "s17-5",
+        "s17-6"
+      ]
+    },
+    {
+      "id": "day-5-group-2",
+      "title": "Siang: Tokyo Skytree & Solamachi Mall",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s17-8",
+        "s17-9",
+        "s17-10",
+        "s17-101",
+        "s17-11"
+      ]
+    },
+    {
+      "id": "day-5-group-3",
+      "title": "Yukata khusus Vina, Gracia & Angel",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s17-13"
+      ]
+    },
+    {
+      "id": "day-5-group-4",
+      "title": "Sore: photo session Asakusa",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s17-14",
+        "s17-15",
+        "s17-16",
+        "s17-102",
+        "s17-17"
+      ]
+    },
+    {
+      "id": "day-5-group-5",
+      "title": "Malam: Akihabara & Tokyo Station",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s17-20",
+        "s17-21",
+        "s17-22",
+        "s17-103",
+        "s17-23",
+        "s17-104"
+      ]
+    },
+    {
+      "id": "day-5-group-6",
+      "title": "Belanja terakhir di Kamata",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s17-25"
+      ]
+    }
+  ]
 }
