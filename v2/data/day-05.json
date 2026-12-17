@@ -292,9 +292,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Foto patung Tora-san dan Sakura, karakter dari seri film Jepang yang sangat populer, di depan stasiun Shibamata."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -523,9 +520,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Jalan kecil dengan toko-toko kayu, papan nama Jepang, lentera dan bangunan tradisional. Cari sudut yang belum ramai untuk foto keluarga; sebagian toko mungkin belum buka."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -659,9 +653,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Lihat gerbang Nitenmon, ukiran kayu dan kuil utama. Tidak perlu masuk galeri ukiran berbayar."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -799,50 +790,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Nikmati tatami, shoji dan pemandangan taman dari rumah bersejarah dengan perpaduan arsitektur Jepang dan Barat.",
-        "editorial": [
-          {
-            "title": "1. Pagi: Shibamata, kota kecil bernuansa Kyoto",
-            "blocks": [
-              {
-                "type": "line",
-                "text": "Shibamata bukan museum atau kawasan replika. Di sini terdapat kuil, toko keluarga, jalan tradisional dan bangunan bersejarah yang masih dipertahankan."
-              },
-              {
-                "type": "line",
-                "text": "**Detail menarik untuk foto keluarga**"
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/eIp4zGEzyaeipOjKZ7iQiHupbpn6wKshkoWkEkvuEjDhjF9uyDHXB-cUgBE_f7O_wFDMzvNINFRElPdlsCFzYAuzaPAnimmXY9iMNZteNkPPMtfA7s4J87qYr1-Jl-EioEBvq1lqOGR67MO3dWkh7ta44FrsyZ2cLziVQn5yJRw?purpose=inline",
-                    "alt": "TOKYOふたりおでかけスポット"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "**Tatami & shoji**"
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/GF_TslzBtrAPoLUOx3nY7aXZ4PiuR9NVNHj5cZc3_wtXASvo-5u18z-vWP9vJMXHbPejphtMCDErizxEJrb-M_G0jpinILcsNkdHcsXC8sI0Ys8MVVLBiKnWjkhFKZ5WBVh9EUsmDTqGuh9rFv8-9caQdwBlEIbIiL7wghxWCA0?purpose=inline",
-                    "alt": "日本庭園の美学を学ぶ＿「山本邸」庭と家とが一体となる穏やかな景観とともに｜T's Web 2023 WINTER"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "**Japanese garden**"
-              }
-            ]
-          }
-        ]
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1034,9 +981,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Cicipi mochi mugwort tradisional Jepang dengan pasta kacang merah. Cek toko yang sudah buka."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1193,65 +1137,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Lunch di food court. Miyatake Sanuki Udon: kake/bukkake udon ¥500–850 (Rp57.000–96.900). Bisa menambahkan tempura atau memilih Gindaco takoyaki ¥650–900 (Rp74.100–102.600).",
-        "editorial": [
-          {
-            "title": "2. Siang: Tokyo Skytree & Solamachi Mall",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/hdTOXN5icARNR7g6oNMhucztJjEy_tOOBntXXMH9_FC63TPA-nFqkFWR5oeTOn_KI32A_-kD9eEVu0-BMX6rxkCpLIOV3CKNPy26CJ3CqGBVIg1mCUNUliC1OHyc6iKo4D-caO_S-s38l_rK5XaWjI1GuqWPjfFcnVb5leAKx-U?purpose=inline",
-                    "alt": "現在地近くの最新のおトクな買い物情報をチェック｜くふう ショッピング"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/aD3UJlZG0w33aKMxOngpr81ByFPPJ0dDn5PjozCUBSUlfCtOpHiBKkrvMP88dQgDriloPMi7uDRKzajOpmDnx4ZrLSg2oaTnTCGDyxG2YYoZXkExS_GlM0eAUSs5gbneZlAJZotr1SN1i5JuQXUFIw7XFvd7EuZnvTk_5tRKptA?purpose=inline",
-                    "alt": "Tokyo Solamachi | Japanistry"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/LGPbKkICMTZ9NPUrL1dQaLxf9mEjCehuVuMjjP1twafyL0exBIHCA561O1JuGtGyUuc9Dbv0BxwHoVrF21movcoqXlmZXcx_zpXhPkyxPK6SMWCMr2kioBvmegLMLO5kseUTRZqZTg7rhy8qd2DTd4yDZFdNZ47y3LDeykk51tg?purpose=inline",
-                    "alt": "Pokemon Center SKYTREE TOWN | 잡화 & 패션 | 도쿄 소라마치"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/AgKOQLJqU4KO9t9ZPoxT8mph_Xc9FaBK8DEE4_FC_dxxipnVAWnGMOiQ0ZHGrF1-gGknvHE_T3CtMZopYqnomzQvmIkn0L3u5jaw9htNMKler4hFY_m9TnCVEZTZSAYLZsijhNhIpdXkBT76ln9QSpZ_imZVae6qIWyrADlJ68M?purpose=inline",
-                    "alt": "Enjoy TOKYO SKYTREE TOWN to the fullest! Travel from Asakusa to Nikko, Tochigi Prefecture using the NIKKO PASS!│Tobu Railway Global Website"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/ppQ0K_M0kNtdGFSwWB1eTrPHBl_gJV3b3E7GpY57gepul9kdRzNOujJWUe1DSDYSWnJR5SU_7uzEjxPAx1clCCdC0jLLURJSkcVlWz9idSK59CJXsOb1jrxLsRoYTmuknlbyNj-95M3zQ-0bs16q3se58cffB4SLa5BtzBnywgw?purpose=inline",
-                    "alt": "｢再開発？金太郎飴ビルを作るだけでしょ｣と思われがちだが…\"東東京\"を｢吸引力のある街｣に変えた施設の実態 | ライフ | 東洋経済オンライン"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/--blIuzzYkUya_cS9iAnRlI38eZv7bfgtBgdwdcMhIp5_JUTTyICcgmJeR7q0Wz1vzxRucIYdee0r0-IbyawcdMv3NgQK9iD2tkS_zLyFb73W7d4rL12JydKfFTOUmq1oLkx4f-dTSYipxzlqsI_v_6rqDuyjmrImq-mhfXgPn0?purpose=inline",
-                    "alt": "도쿄 스카이트리(R)라는 거대한 전파탑 밑에 위치한 소라마치(R)의 볼거리와 맛집 - LIVE JAPAN ( 일본여행·추천명소·지역정보 )"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/hPLtRuYo2eAYQRuW2Ll6byaTnsBSwgzyoSZWr_4obmfNdD2RE6dhDxiyQOr1k5Nim775eevqThO1Tu8WBX8UbTtMxabM3MNPwh7zJSQJHYC4tYmx4pHSJ3IG_HPj7YgTpOD6uRFV6J013lu7umTi7YIXO7NSK_eHt3kGg5kEfM0?purpose=inline",
-                    "alt": "Tokyo Solamachi (R) Travel Guides (Tokyo Sumida-ku Oshiage 1-1-2)| Japan Travel by NAVITIME - Guides, Transit Search and Itinerary Planner"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/vrVVckizg9sgpYnjK-ZPDGeBSYA6LP-qZSU7L3EpkKBxUxpKoxJ4Q_EtHIlLE4poHeKCyVfGgtbkBIoE-9rJJILkHVrYsb8v12RIvwXQQSnBwTeX9wwmtEvHiA8vQFXKfXwr7MnHflASQTpFTs4502upthry9Ad8W_vYFyEXkSE?purpose=inline",
-                    "alt": "『ソラマチに入っているポケモンセンター』by gardenia｜ポケモンセンタースカイツリータウンのクチコミ - フォートラベル"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/_nZrMlgRL2uHogQggAXOJFvsOrI792X34d-RQlaKaR12qsowycWmEmr-WFjd7VujiMxhh6rH6NhzDvsY8uL7ZLircfBXRgJm9Hd-aMVBIXt9ig0nGmAJGdIbIEEvKVAxpw3DDYyXmn3IL_x_5gA9tzlrY7zZpu5Xtov0uIBEiU0?purpose=inline",
-                    "alt": "JAPANKURU: # Shopping ♪ Let's take a closer look at TOKYO SKYTREE! Tokyo SKYTREE TOWN and TOKYO SOLAMACHI  - TOUR PLAN"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/_Wj5AqakRGaBje2aV3wuIzdTHyLhojn8E5JC-mgA_i8qfAxJBLILGuB0gtDzijTcVMtg-wOEKMjxWP44RhHAh_ifeeT22LBXt6bOBMB8TU4hmJAfEcR7zwMJHPhoictUbcaHmM1_iIWQIOQw-BNkU_heT65fxhxsP1N_buF5YdM?purpose=inline",
-                    "alt": "도쿄 소라마치"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "Kita akan menikmati Tokyo Skytree tanpa membeli tiket observatorium. Sudah cukup melihat menaranya dari area dasar, terutama karena malam sebelumnya kita mengunjungi observatorium gratis Shinjuku."
-              }
-            ]
-          }
-        ]
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1422,9 +1307,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Cari Pokémon bertema Skytree, plush toys dan merchandise eksklusif. Waktu khusus Gracia🦋 dan Angel⭐ ; cek pembatasan masuk jika ramai."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1537,9 +1419,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Matcha soft serve khas Kyoto, lebih ekonomis daripada parfait premium di Ginza. Pesan satu atau dua untuk dicicipi bersama; tidak wajib."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1665,9 +1544,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Gashapon, toko karakter, oleh-oleh Jepang dan waktu istirahat AC. Tambah waktu di mall jika kegiatan matcha dilewati."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1780,9 +1656,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Kita cukup menikmati menara dari area dasar tanpa membeli tiket observatorium."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1954,108 +1827,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Inilah kesempatan membuat foto keluarga yang berbeda. Vina dapat memilih motif elegan, Gracia warna sesuai seleranya, dan Angel motif bunga yang ceria. Ayah siap menjadi fotografer keluarga.",
-        "editorial": [
-          {
-            "title": "3. Yukata khusus Vina, Gracia & Angel",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/aITP_Az9t-vSOBsc8eqErcPLainIaiwT4Si9XQj5T4cvCN4rKKTY0SksRUTaDuIy5kAGxSMU0DVUZ1-u7fY5rN6Lsz-17zQFsdAkLoqwc_vDL2p_ad-BFrI7cTLEadd58HMmURsH1i4Eqqg5L1F3US4ysTrHkJcAiT4ZZB5n9IA?purpose=inline",
-                    "alt": "�y�󑐃����^�������a�y�z�A�N�Z�X�E�c�Ǝ��ԁE������� - ������net"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/2P_DsSEJrqVekVkm43bPY-Pkq6fuP1sD9OZ-j5g0_UnoWF89SmNB-EWZb8C56N5KAapJMuanlMuumdA2U4ckSDJC-4A47thpNBmesYIQC5rM00_0h4AATAR3bf4btRH2bo5lqhlAoyvg33tWh7M6_uKkyvbz2SClQXy615Yxp6DYSnEuNSvyisA65wWohKEo?purpose=inline",
-                    "alt": "Japanese woman choosing Yukata in rental kimono shop"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/FolfCM_R_ZkIJsbc_CIC6JClGhm1qBXILmasqzuQGwLaIh7gK5n1TEBXh1hAAuaOqZaTKn3Bs7Qx7s2k3Oe8cua2eQ8550RI6WMjGzNsxCFiY-noMGdHEvYOq-gbEQwUjVcC1y-ygn-uayhYodQU66hmVr6-HTL1I6qidxLUVBU?purpose=inline",
-                    "alt": "Introducing Hairstyles and Hair Accessories That Go Well with Yukata! Make Your Summer Festival Even Cuter｜二十歳振袖館Az 横浜港南店"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/mQFt2CrsVEIc7szM7X8k0XdS7mTDxZVVSelmXD0lWVRKG8juYeyu4am49OmaVAbyPDtnbtgtpCiLR4l--dHRqHW0UpHELJvKk0g4GKIaIJX74hzQi4Zr5rSu5Xednaubq2doTZs4TBekJoBuM5iSfnGQz_r3sRXT5hLjP_Ob8Oo?purpose=inline",
-                    "alt": "Asakusa: Kimono Walk with Japanese Traditions & Street Food 2026 - Tokyo - BOOK NOW"
-                  }
-                ]
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/TcozOuf-HA-ZKGq9Uw2b7A2ccyZ0dCm74WYZZm4xCgbDbLF_nHp1je_LjB7nU6h9EJenJ3SPB92kJs9--vD3sRhUVfjl95AbMUdY1j-iWDKyKYjEyyR60gBlsBgQ-IvRj6VZ5N2FHZzQhUPsE58hJMCVchYQxjR37iNVZfnWwoc?purpose=inline",
-                    "alt": "Rexby"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/3mYNOLVZkuxB895zQolGryBlS07NIlr6jYq537q3uZxAWI4kxoX_cumqnqiHwIxkl0n1t9R6566tt3zztkTVl_sFuWjmzQ6TQ_3s5FeoETsZ5cPT6ymd1xCC5CyIkAgOF-4ceTDuJlIQtCa8Y4XEjydu5xvbFzYjEy16QyqRick?purpose=inline",
-                    "alt": "シアーフラワークリップ: 浴衣｜ハニーズ公式通販"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/XlloVqPpD8x-1aI8yU6B8V_G_QQEQxlXk-2LDLuckFutbwfk7M4yDqrrHRnwWI81SP0VuCNd7sVursAeRuepppAgWaFWEuNWCJDYzqa8yMTnoV7hqyPOEty6fiunSopebPWi6XEJfTmDjCvSyeCncsYQH2a_v6zdmPgbpIZ6Flo?purpose=inline",
-                    "alt": "Popular Kimono Rental Shops in Tokyo: Where to Rent Authentic Attire & How to Make It Unforgettable (Local Recommended) | LIVE JAPAN travel guide"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/QUAiiXgoAjItokZqimw-H5BNqIdp55tatxPMty0sSJKhDOB4tlgeiM5zjDRu4CtkBxV1naxAQRe9h9LlC17yCdftJBrlMiDZNVrQ3bvNgyJIFjX7WdWBRxHx9jxobo4SIxLFq8JJLpzTbVgr77MSlDoS9N_RDTEVx-vddZ-lytM?purpose=inline",
-                    "alt": "Walk around Asakusa in a cute yukata! Same-day booking available | Get a student discount at Yui! | column | For kimonos in Asakusa, try Asakusa Kimono Rental Yui"
-                  }
-                ]
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/NPa9wBQjo9uR7IXyF7P1CLAUBG2T5e6EB_4zP0UAT8PjngBGmOA7DFRCSc7kQC1x_JAGsetcA_fCay3RJh6NKzENOeFOWp8DjIcjYw0hFnr3W4pI7d01ZHItURlS_rOdgl0yVJjoevSvYi3rcFJRkr1_tqvkVJ_lx45ED3y59Pg?purpose=inline",
-                    "alt": "【楽天市場】浴衣 > 青系浴衣：utatane"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/Pp2AOBY2UWol5474UH_kmTvUCmtZbKb_6zmBMxwYUaT31cBIFF8Ime4FLMOiS1NXM2ptZagcVDbm9LTJB68wYUFb8fmIPEnlL2ys1mBv-ZrTe1zHtdq_Ig4RkPkOrS94QdIccbDEXYRUH1cbuM4RXR9fffcM9mkBMVXSPS2zJIs?purpose=inline",
-                    "alt": "着物レンタルVASARA浅草本店2017年９月22日（金）グランドオープン | 株式会社バサラホールディングスのプレスリリース"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/nbki-O223z4xgjHmWPV2ZLdNbATX7EKCIsxFarPLhspU4tNVO4HhWXQyu8yKA2K1bUYv4zZ9Lfhxz1mU-sEKL4ibr7bkxqD9Swnk9JcbVOCdTz-rphU5dAgAiby1klxiM87LSRX-9d6J91jKJ5SyDCGedABijBB7Xvs0rh-b1y8?purpose=inline",
-                    "alt": "Introducing Hairstyles and Hair Accessories That Go Well with Yukata! Make Your Summer Festival Even Cuter｜二十歳振袖館Az 横浜港南店"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "Inilah kesempatan kita membuat foto keluarga yang berbeda dari hari-hari lainnya. Vina dapat memilih yukata dengan motif yang elegan, Gracia bisa memilih warna sesuai seleranya, dan Angel memilih motif bunga yang ceria."
-              },
-              {
-                "type": "line",
-                "text": "Yukata merupakan pakaian tradisional berbahan lebih ringan yang cocok untuk musim panas. Tidak perlu menyewa kimono berlapis-lapis yang lebih tebal."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/LmsJF-BJ_C6Vb6PXmFnSbEdYMkvpWRAvB1_fku94E55IXU4ziEIemQqE6ZSW28LHQ_kxmq1Z2XUwgp5MtqHsoEJTR7lVloxzs62rV403iX_04crPSYCECjSIiY0eREYETLyo6pDIonNQQO5NBaKIiPe7aPC6P1saTUIzu1FoXC8?purpose=inline",
-                    "alt": "Tokyo Asakusa: Traditional Kimono Rental Experience at Wargo"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "**[Asakusa] Asakusa Kimono Rental wargo**"
-              },
-              {
-                "type": "line",
-                "text": "Kandidat penyewaan yukata untuk Vina, Gracia dan Angel. Lokasinya berada di kawasan Asakusa, sehingga mudah dilanjutkan ke Sensoji."
-              },
-              {
-                "type": "line",
-                "text": "[Lihat paket yukata resmi](https://kyotokimonorental.com/en/shop/8/yukata?utm_source=chatgpt.com)"
-              },
-              {
-                "type": "line",
-                "text": "Siapkan anggaran hingga Rp1,8 juta apabila perlu tambahan hair styling, aksesori atau paket anak tertentu. Angka di atas adalah target anggaran, bukan harga reservasi yang sudah dikonfirmasi."
-              }
-            ]
-          }
-        ]
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2299,37 +2070,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Foto Vina🌷 , Gracia🦋 dan Angel⭐ dengan yukata di depan lentera merah besar Kaminarimon.",
-        "editorial": [
-          {
-            "title": "4. Sore: photo session Asakusa",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/VFuD05VmkZ4Q_YRa4JveJKyOD8VN9CS5jjLEgxV-72o296UIZIy7LS5b952CAQTxhSd7p7Js9TMCgmNDbAzOCktAlHHkeEsIWECO2vfvz3IsVYd8qcOCR4PqOoMj156baH6W95LLpPJMK6Sb0CEZvEyVTlvJvWVvE2gqRH9wZ1k?purpose=inline",
-                    "alt": "HOTEL AMANEK ASAKUSA EKIMAE - Prices &  Reviews (Tokyo, Japan)"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "**[Asakusa] Azumabashi & Sumida River — tambahan jika waktu cukup**"
-              },
-              {
-                "type": "line",
-                "text": "Jalan sekitar 5–10 menit dari Kaminarimon untuk melihat Tokyo Skytree, sungai dan Asahi Golden Flame."
-              },
-              {
-                "type": "line",
-                "text": "Durasi foto 15–20 menit. Jika kunjungan ini mengganggu pengembalian yukata, lakukan setelah mengembalikannya atau dilewati."
-              }
-            ]
-          }
-        ]
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2475,9 +2215,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Foto berjalan bersama melewati toko tradisional, lihat souvenir dan cicipi ningyo-yaki atau senbei."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2609,9 +2346,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Foto pagoda lima tingkat, gerbang besar dan sandal jerami raksasa dengan yukata."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2736,9 +2470,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Foto keluarga, lihat bangunan kuil, dupa dan arsitektur Jepang. Jika ingin masuk ruang utama, usahakan sebelum pukul 17.00 dan perhatikan jam tutup."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2851,9 +2582,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Foto tambahan berlatar toko dan jalan bernuansa Edo sebelum kembali ke tempat sewa yukata."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -3065,24 +2793,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Lihat anime figures, collectible, action figure dan toko karakter Jepang. Gracia🦋 dan Angel⭐ memilih toko yang disukai sebelum jam tutup.",
-        "editorial": [
-          {
-            "title": "5. Malam: Akihabara & Tokyo Station",
-            "blocks": [
-              {
-                "type": "line",
-                "text": "Setelah menikmati Jepang tradisional, sekarang giliran anak-anak menjelajahi kawasan teknologi, anime dan game Jepang."
-              },
-              {
-                "type": "line",
-                "text": "Setelah kembali, mulai pisahkan pakaian kotor, oleh-oleh, kosmetik dan barang tax-free. Besok kita akan check-out dan membawa semua koper langsung menuju Ueno, lalu Narita."
-              }
-            ]
-          }
-        ]
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -3257,9 +2967,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Hidakaya Chuka Soba ¥430 (Rp49.020). Tambahkan gyoza sekitar ¥300 (Rp34.200) sesuai kebutuhan. Alternatif Tenya Tendon ¥650–900 (Rp74.100–102.600) atau Saizeriya."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -3400,9 +3107,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Lihat kamera, headphone, gadget, mainan, LEGO dan peralatan elektronik. Periksa kompatibilitas sebelum membeli."
-      },
       "selection": {
         "mode": "optional",
         "defaultEnabled": false,
@@ -3536,9 +3240,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Foto papan iklan anime dan jalan penuh lampu di kawasan Electric Town dan Chuo-dori."
-      },
       "selection": {
         "mode": "optional",
         "defaultEnabled": true,
@@ -3668,9 +3369,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Foto stasiun bata merah yang bersejarah dan Marunouchi Plaza. Nikmati arsitektur Tokyo pada malam hari."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -3782,9 +3480,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Foto arsitektur gedung KITTE dan suasana Tokyo malam. Tidak perlu masuk jika toko sudah tutup."
-      },
       "selection": {
         "mode": "optional",
         "defaultEnabled": true,
@@ -3974,9 +3669,6 @@
           "calendarDate": "2027-07-17"
         }
       ],
-      "experience": {
-        "narrative": "Belanja utama Vina🌷 : kosmetik, skincare, KitKat, souvenir. Bandingkan catatan hari pertama; sisakan waktu kasir dan registrasi tax-free. Referensi tutup 23.00. Stok belum dijamin."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -4050,85 +3742,6 @@
     }
   ],
   "intro": "DAY 05 — Sabtu · 17 Juli 2027 Hari spesial Vina🌷 , Gracia🦋 dan Angel⭐ mengenakan yukata, dengan Papa📷 sebagai fotografer keluarga.",
-  "experience": {
-    "intro": [
-      "Hari untuk membuat kenangan keluarga dengan suasana Jepang tradisional."
-    ],
-    "photos": [],
-    "editorial": [
-      {
-        "title": "Traditional Japan & Yukata Day",
-        "blocks": [
-          {
-            "type": "line",
-            "text": "**Shibamata → Skytree → Asakusa → Akihabara → Tokyo Station**"
-          },
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/WLohL_-vH6zriHPwkd2cDeM5ulVXrxnfF834S3R2uxHRhk6Wt_JiPT_SI32MsbmeuiyfLFIXPG8N66CheH0aQJp4jhrmCKX2ETu2Mb15VnBMW93aZ99r9IsDNtVafuelybujLpQnANXBxDzy-A49-3O6QXMqqMmN1Wbnh7g_kp8?purpose=inline",
-                "alt": "Rincones secretos de Tokio para descubrir la cultura más auténtica de la ciudad | Inout Viajes"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/y1pmG8QHPklR7vR6Na7JWYpjxnnlKfpFj9xG6kHJAyuK0e4HXuiZWG6jfq7jnrtq5buD3ZJr_z5JIvL3lYEm2rFN4p4kn35JMsnPEwC_Oeg75-GWKCtYP8JHDBHMWdgJUbDTawKWZblDMEbBPENtSi0J0YbnntIAf2oXxSHZUnr1uN3MAuAOc8AivnqWNnQn?purpose=inline",
-                "alt": "Asian mom and daughters wearing traditional Japanese clothing in Japan. Attractive family traveler feel happy and relax enjoy wearing kimono traveling and visiting Asakusa during holiday vacation trip"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/1ed6GeoREc75MuAqiK4b9WuCYmH8EmVUZSVzWIiA95cKM2XGmfGdNkH5GpKpqDiw9FzWmG8ipu8WKx2DM5WG6FeB692QRL_cLxdeJKVpb7rWNgmTql5mUXoQ5faG2SCeaWA7Jm5tYkk-A2gpjBjZbrB9id7Fsn5C8Oo5512pNOKzKs9HuBZu8rbxw9zbbABe?purpose=inline",
-                "alt": "Akihabara, Tokyo, Japan"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/jdbNLZzZjKJb5KxSV-pH5O4xSZS1ibDyl3oSchvKCmzL2JkUsZVsbv2InWe84wfcZbgB_Fl36jqG2p7JsJdZjq1Gs0Wesby2zBAaB4gqoUnvmNlzxdGdWdiDNvitV0cRskrU9c8dL-NkYZP8z6m0DvgaDpcG6QbByL7jTllmFV8?purpose=inline",
-                "alt": "VASARA Kimono Rental Asakusa Flagship Store"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/K7QBtGbYoB2anQEaO5bBQy6rtaTeBLvrzguzdExI3xIbkzixFpoEgCxscdKQ8fCxf18AWpOOpqUeS0OIuKZqFyyPV6NM7-0W90i8gFymbvDiOcYdWBEC-rdh_jto2sBkcL1_-2FJXAX_t_6JXgeGTmlq3aZ0P4gtjKaS8TIOhhQ?purpose=inline",
-                "alt": "ギャップ東京　〜柴又で見つける幸せなもの〜｜誰かの散歩マガジン サンポー"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/yzd6JNbepihrOInl6xQKU8lp2_4lLP9HOrsbPU0SnV7k1Jt8nFQgbLJOPZ7K8GxsIXqs2MNJC9l9kzo2-REh7omo4yPP9yQ_5Y0QtaWdKCdP7-iXO9fX9PCOD64TQc9FQUL8Apxs1Xw_xuXwAesXeYYcXd2qwptQ6YnF5Iv1Alg?purpose=inline",
-                "alt": "Tokyo Family Photo Experience (Paare und Freunde können ebenfalls fotografiert werden) zur Verfügung gestellt von 東京の地元のプロの写真家との写真撮影 | Asakusa, Japan - Tripadvisor"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/ArRHXppvZDmCvAyypsce9WB7OUyMY0uOU0co7Def_Oo7r2kZo0RUqwcZ7k_CPeBmLV2t6TMJFmeMV1AzH_88F_-PTMXDnH-s8_2Oj4uFabsIZ2hhdWOgUbt4f1V0EA9VQjZC1jLBeZ_fkGhIIfjmvn6D5jVEPzZv_Ch-w44X0HQ?purpose=inline",
-                "alt": "Anime Lifestyle - Nipino.com - Bridging Japan and the Philippines Online"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/5ESEZlE5E6voaIsX2Ei_PKqLWLjSObGyshIeu4T9jkKXpHc2nMXvd2H36Hf8n26gBKryWynzWsR_t2ZThY2KvPoVx0hxMEwjJkH2E6g2U_HPQd18ZjQ0Jq5U_suGZwODz2ke7hbK_uYc39Ea7IZJt7VXutM4wqE01GFKT0cbS5Y?purpose=inline",
-                "alt": "【淺草和服拍照景點2025】避開雷門人潮！攝影師推薦4個絕美秘境 (淺草寺後方及東側機位)"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/TpcuMSLv-U8tEcQsV8wUYQBniQ-9c3hCuU9MqsMYzG6IpO8EwtwkwF7k5srdEmd533pIrevrPSvK5kcK0bNHnHPzGodH6N9ZpedxoVs5OMLAnpXGREI46eujvnc_m0Pbp9LNtcpwAr0Kvq8OKi4dfkBzNyFyBn0DBUPshnnl7JI?purpose=inline",
-                "alt": "Sensoji Temple"
-              }
-            ]
-          },
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/LPiqRehx9_FAGtqN9alnpO-Nt2RKKfXEyUqwy47NY7geilJLieEKeKjvk5KUnMfUCCc-a0uM_SNqGakQwHuD-1FDSQ2MG_LzBtCgNdGGi0pGsxyR4eLHndaFLkqKSt73WkLXBIeUUVjas4xv3MnE73MtmDob7fXsJyNKonYrxW0?purpose=inline",
-                "alt": "柴又のパワースポットと寅さんの名言巡り"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/9aTWaTKcnYUCiAchCAiPPd7x8iqbRSqHHgEPkzvqbG7OuaoOOSnUNb6lU8HhTP9U_UdCU97jL80a0152Z7yme0OSVg1HV8bHGyvxtp1NUKrjHA50BCQ3l3c546eaJ_9ocXnHPNgYoarH1B1fNjEYNmlEEMaK7y2QvCPjKrjIWWE?purpose=inline",
-                "alt": "まだまだ暑い夏の浅草を満喫するなら！大吉の「浴衣レンタル」が 断然 おすすめ！ | kimono-daikichiのブログ"
-              }
-            ]
-          },
-          {
-            "type": "line",
-            "text": "Hari ini akan menjadi salah satu hari paling spesial untuk **Vina, Gracia dan Angel**. Kita mulai dengan menikmati jalanan Jepang tempo dulu, mengunjungi rumah tradisional asli, lalu sore hari ketiganya akan mengenakan yukata dan berfoto bersama di Asakusa."
-          },
-          {
-            "type": "line",
-            "text": "Ayah menjadi fotografer keluarga. Kita tidak perlu mengeluarkan biaya fotografer profesional atau menyewa yukata untuk empat orang."
-          }
-        ]
-      }
-    ]
-  },
   "narrative": {
     "records": [
       {
