@@ -487,84 +487,6 @@
           "calendarDate": "2027-07-15"
         }
       ],
-      "experience": {
-        "narrative": "Kolam mata air jernih dari kawasan Gunung Fuji. Ajak anak-anak memperhatikan ikan dan pantulan rumah tradisional di air.",
-        "editorial": [
-          {
-            "title": "2. Oshino Hakkai — suasana desa Jepang",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/uviMTt3DNQe7FB_qJk1asqIYqksn99JZgnowbwZHlbXkokuW4tkPV4sF9X44e6-BnJU_3pAFg21ITqWAvSmoXOF8SVwRDKyHEppX4TEdK5xbuSv43kEaJyUq6vaFSh2KELNZzm3UdE1vQSFY5i7r3j_1f9AtyTCavKS9VMYWHBc?purpose=inline",
-                    "alt": "【日本忍野八海攻略】2026富士山周邊景點、美食、住宿推薦 - Klook 客路部落格"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "**[Oshino Hakkai] Wakuike Pond**"
-              },
-              {
-                "type": "line",
-                "text": "Kolam mata air jernih yang berasal dari kawasan Gunung Fuji."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/vfQF-BNWz6l5xRqL3_d-iOjCautDPL86jtKGwMdiLPwGUwkmPCOTvs6M8dolpcy-ZeLX4jY4AG488V4sL4YKJICxurxPQwqkHza7y6BnIyILJHUCu7FH5oSdU3rfxHz7vB0Infos1Pj7_nfTi3TWRNoptR6Sms0wFrOQjMYG6xs?purpose=inline",
-                    "alt": "Discover the Serenity of Oshino Hakkai Village: A Complete Guide"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "**[Oshino Hakkai] Waterwheel**"
-              },
-              {
-                "type": "line",
-                "text": "Kincir air dengan latar rumah tradisional beratap jerami."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/A0n886Ye8Svi3AuzjwX-fNesuvvaC3-aX9CMfoHnITamf2rU_w-c2bIRgdqEz4wkkUeRd1jK6dbqO7WhdfCViX1_-y6kK9ZMSKAl5n0N7YUCIzm-VuzYW_3Y6B_Yn98fAPNRt6HUOfdgaplXjMZPW6ZssWyXDQMvx07cmsD9Wfg?purpose=inline",
-                    "alt": "Mt. Fuji dagstur: Shinkura, Oshino Hakkai, Oishi Park & Lawson - Klook"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "**[Oshino Hakkai] Village Road**"
-              },
-              {
-                "type": "line",
-                "text": "Jalan kecil desa, aliran air dan rumah-rumah Jepang."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/-7OAwH-XW-LLaMt4oWv71GmCfK2OJ6sKBo2oEo_GgMmkk5RzJF1pJ35tCbOpIstgNPBxcIf-S8opNKoBQzN2yzMgnZlYO9jFyUsSiW6AKuRiKxn6lRxT5RVFY1BggvS02Oo0YEgytmVnXAU4rk2lLkt8j6omilPyynZHXUTb9iY?purpose=inline",
-                    "alt": "外国人観光客に人気の観光スポット「忍野八海」へのアクセス向上富士山の玄関口「河口湖駅」から「忍野八海」行き特急バス4月7日（月）より運行開始 | 富士急行株式会社のプレスリリース"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "**[Oshino Hakkai] Fuji View**"
-              },
-              {
-                "type": "line",
-                "text": "Spot foto keluarga apabila cuaca cerah."
-              }
-            ]
-          }
-        ]
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -914,9 +836,6 @@
           "calendarDate": "2027-07-15"
         }
       ],
-      "experience": {
-        "narrative": "Kincir air dengan latar rumah tradisional beratap jerami menjadi salah satu spot foto keluarga yang menarik."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1045,9 +964,6 @@
           "calendarDate": "2027-07-15"
         }
       ],
-      "experience": {
-        "narrative": "Jalan kecil desa, rumah Jepang, jembatan dan aliran air. Lihat Kagamiike, Nigoriike atau Okamaike sesuai waktu. Ambil foto berlatar Fuji jika cuaca cerah."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1196,41 +1112,6 @@
           "calendarDate": "2027-07-15"
         }
       ],
-      "experience": {
-        "narrative": "Coba hōtō, mi tebal khas Yamanashi dengan labu, sayuran dan kuah miso, anggaran ¥1.200–1.700 (Rp136.800–193.800). Alternatif hemat zaru soba (mi dingin)/udon ¥800–1.200 (Rp91.200–136.800). Harga dan cabang belum terkonfirmasi; foto soba contoh Men Dokoro Biwa.",
-        "editorial": [
-          {
-            "title": "3. Kuliner khas Yamanashi",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/jPJn8FblDTUJPu1L6PrYoKRDGi5TrZQOmETERMW87vP_3J62U8D0YEsMY6TPXHSfH7sOmqY9rW4MyYgO09tIHKNS8qxrSj8wH0TJznPdj1V6_7CJrAXmiIi5_8G4ZsDuMB2vAyg2gMogsExl_-BJpwbXbMg_vRBUYhcfuvYxzXY?purpose=inline",
-                    "alt": "Lake Kawaguchiko — Complete Travel Guide to Mt. Fuji's Mirror Lake | Fujikawaguchiko Japan"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "**[Oshino Hakkai] Hōtō noodles**"
-              },
-              {
-                "type": "line",
-                "text": "Anggaran ¥1.200–1.700 (Rp136.800–193.800) per mangkuk."
-              },
-              {
-                "type": "line",
-                "text": "Untuk alternatif lebih hemat, pilih restoran soba atau udon sekitar desa dengan anggaran ¥800–1.200 per porsi."
-              },
-              {
-                "type": "line",
-                "text": "Target lunch keluarga sekitar ¥3.200–6.800 (Rp364.800–775.200). Restoran spesifik perlu disesuaikan dengan lokasi halte, jam operasional dan menu yang tersedia pada hari kunjungan."
-              }
-            ]
-          }
-        ]
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1394,9 +1275,6 @@
           "calendarDate": "2027-07-15"
         }
       ],
-      "experience": {
-        "narrative": "Tofu, kusamochi panggang, souvenir dan snack. Angel⭐ bisa memilih satu jajanan; istirahat di toko teduh/AC bila ada."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1519,9 +1397,6 @@
           "calendarDate": "2027-07-15"
         }
       ],
-      "experience": {
-        "narrative": "Cari summer strawberry (夏いちご) jika ada. Stroberi biasa di luar musim; belum ada penjual Oshino terkonfirmasi. Persik dan blueberry Yamanashi alternatif yang lebih realistis."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1644,9 +1519,6 @@
           "calendarDate": "2027-07-15"
         }
       ],
-      "experience": {
-        "narrative": "Minuman teh dingin atau air konbini. Jika ingin matcha, cukup soft serve atau minuman murah, bukan kafe premium. Tunggu suhu nyaman sebelum jalan jauh."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1799,9 +1671,6 @@
           "calendarDate": "2027-07-15"
         }
       ],
-      "experience": {
-        "narrative": "Kolam paling besar di antara delapan kolam, lebih sepi dan dikelilingi pohon. Ada kuil kecil/torii dekat kolam; spot foto Vina🌷 dan anak-anak yang berbeda dari pusat desa. Jangan masuk area privat. Perhatikan waktu bus pulang."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2100,9 +1969,6 @@
           "calendarDate": "2027-07-15"
         }
       ],
-      "experience": {
-        "narrative": "Matsuya Gyumeshi ¥480 (Rp54.720) untuk makan malam hemat. Alternatif CoCo Ichibanya Japanese Curry ¥650–1.100 (Rp74.100–125.400) per porsi atau Hidakaya Chuka Soba ¥430 (Rp49.020). Hindari antre panjang."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2212,64 +2078,6 @@
     }
   ],
   "intro": "DAY 03 — Kamis · 15 Juli 2027 Menikmati keindahan pedesaan Jepang, berburu buah musim panas dan mengabadikan foto keluarga di kaki Gunung Fuji.",
-  "experience": {
-    "intro": [
-      "Hari untuk menikmati udara pedesaan dan beristirahat dari keramaian kota."
-    ],
-    "photos": [],
-    "editorial": [
-      {
-        "title": "A beautiful day in the Japanese countryside",
-        "blocks": [
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/sFOaSTL0C7Ec8wZR899TvSn1-7CYHgyq2ZHVkX-6TIEDhHK8L6uxpBBnBsKNHjztABEQuT1JIdUeJIU1GFGMlx4JqUjjdDlT3RBMqbFlWlkXfVZSJY9s6znbCarQP33p1K6OuUee4YzdmHZiwny23j_LzSP0MEzaj5mHj3ul2Mk?purpose=inline",
-                "alt": "From Tokyo: Mount Fuji Full-Day Private Tour (Customizable) | GetYourGuide"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/8vSgh4x3MOoA31p-yOaX9cSy_cO4iEC91qVxhnAJsIwgtaofx502w1A674rnecSIadI3ZRc17FdEyXTqZO6hyzhxoSbvW5PBBMiuXcLMM40wvg_a7-JSZCA6CySdl-5zk-YDB-OBdt1rHKC3AZhfou7rKSOFNp8g34hdenGSRWk?purpose=inline",
-                "alt": "그림 같은 풍경이 가득! 차량 여행에 알맞은 야마나시 현의 여름에 꼭 방문해야 할 꽃 명소 맛있는 일본을 찾자 - SAVOR JAPAN 일본의 맛 -일본 맛집 예약 가이드-"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/9kIVErxdobSSzUl15230hqWLNWHa79MRhz9Ats8U_5VgByEcP2PQBRiNmTo7hzTGfcE9b365OOX5OjpEq96ZDzEXRogJAdxwSzHlkKi7lltHpH0Yx5HUfQuz9fmOKQEo9_sBA8RyXTugHTkyqXhH8_dpuzG5kd4x0Rd1TT_KfD83yzKOy2LIHKHp-io8tLe6?purpose=inline",
-                "alt": "Mount Fuji with Lavender Garden in Summer Morning at Oishi Park, Kawaguchiko Lake, Japan"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/A73yyaFplqsNBH6cJs6WbtZxbnVpVGGeNNaTSTy9rKIwT1tlwLmspmuQn2xbu91P5HiwPIkhiGPRTSB5B9G4XxnIxsSvVxjzcHW1oyB66_YHQCHPDUtAo89wrj1Iq3IkjMT6RkmbBDFGODZoAabW5mVxJCn42By37GIEXp7mVHo?purpose=inline",
-                "alt": "One-day tour of Mount Fuji, Oshino Hakkai, and Lake Kawaguchi in Tokyo - Klook"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/OtQbcDMqCU_LNoFfFbVdQwBLDc7RkQW8ywkafx-4saJmkJXlO2_p-czS0A4RJnIMrJVpmFsTk-84jmSPDEkgQXa0MOXMWs-tyPat0Ht5O9bqM3IJcYxuKX5SRGdX8lES-skomKVoDu2YRmmdhxLFm1bJ_3v9CylUEXDKHCfnmPk?purpose=inline",
-                "alt": "Fuji Bike Tour: Kawaguchiko Pine Ridge Bike and Hike Tour"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/53OzfeMYZqh2ClyokAg-lIWYT-D_iF1sEk0hXjBzdAEAburlpuakpMx3eiAQbEFm4CztY0iuM8OKG6TsirLx10qAHct4fBtcCkO1qZgSn_gqfpdYKuHjco5MKDwVnf2XuDE7ETmqOKfTPZUZMObom-OANqI83u5CWA_sUDT-jz2H4liOTBcmrCMVSpjokt0R?purpose=inline",
-                "alt": "Fuji Mountain and Lavender Field at Oishi Park, Kawaguchiko Lake"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/YvEKEWs9PzaAX1dxrauaZdFuufG70cq4pqvsW5pTnVlD5Dd-vJJRxxax5jTie15xvIl6GHj1bH_HEmYpDYfrQHrroNqBt9tOVBGxB3rQ2-Zru8s_2a6UdmMTPtKH5oW7xgmSydB_bH5chzYJNeOrm8EULG98MYnkzv7QmeMGAGY?purpose=inline",
-                "alt": "Fuji Bike Tour: Mt Fuji Five Lakes Bike Tour"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/-838_nG5tu1RJclvt74Yi4mD0H3K1rj2idAIp_n54hG3A6rk-_xK9uERlqYQzS9tpsWo7foMPKDnYrJVo-XIxpnJNkrpngnr1PM5pgg2ctnSxrbxX5E1G8ik_viwACw15M2u99-yFvDIwUCbv29m-kTRJ7SwD083zZNzBwGAHXE12K6rIkO4x-jYQA82CluY?purpose=inline",
-                "alt": "Bird's-eye view of Lake Kawaguchi and the town of Fujikawaguchiko (Japan)"
-              }
-            ]
-          },
-          {
-            "type": "line",
-            "text": "Hari ini kita keluar dari Tokyo dan menikmati sisi Jepang yang lebih tenang. Vina, Gracia dan Angel bisa melihat rumah tradisional beratap jerami, kolam dengan air jernih, jalan desa, danau dan bunga musim panas."
-          },
-          {
-            "type": "line",
-            "text": "Semoga Gunung Fuji terlihat dengan jelas saat kunjungan kita. Pada musim panas, awan sering menutupi puncaknya, sehingga pemandangan Fuji tidak dapat dijamin."
-          }
-        ]
-      }
-    ]
-  },
   "narrative": {
     "records": [
       {
