@@ -363,152 +363,8 @@
           "photoSrc": "foto/thumb/117.jpg.webp"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/117.jpg.webp",
-          "full": "foto/117.jpg",
-          "alt": "[Jewel] Rain Vortex & Forest Valley",
-          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-          "source": "https://commons.wikimedia.org/wiki/File:Rain_Vortex_Jewel_Changi_Airport.jpg",
-          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-        },
-        {
-          "src": "foto/thumb/112.jpg.webp",
-          "full": "foto/112.jpg",
-          "alt": "[Narita] Scoot check-in",
-          "credit": "LCCjp — foto counter Scoot Narita T1, 2022",
-          "source": "https://zh-cn.dsk.ne.jp/boarding/scoot_tr809_202208.html",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/chat-c30ce5f62d02ede8c1a2789a.jpg.webp",
-          "full": "foto/chat-c30ce5f62d02ede8c1a2789a.jpg",
-          "alt": "Departure lobby of Tokyo-Narita Airport Terminal 2.JPG",
-          "credit": "Nanashinodensyaku — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Departure_lobby_of_Tokyo-Narita_Airport_Terminal_2.JPG"
-        },
-        {
-          "src": "foto/thumb/chat-7f8fb180a9f6b7f84c12cf96.jpg.webp",
-          "full": "foto/chat-7f8fb180a9f6b7f84c12cf96.jpg",
-          "alt": "The crowded departure lobby of Tokyo-Narita Airport Terminal 2.JPG",
-          "credit": "Nanashinodensyaku — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:The_crowded_departure_lobby_of_Tokyo-Narita_Airport_Terminal_2.JPG"
-        },
-        {
-          "src": "foto/thumb/chat-252f77822915154a43319c7b.jpg.webp",
-          "full": "foto/chat-252f77822915154a43319c7b.jpg",
-          "alt": "Terminal 1 Departure Lobby of Tokyo Narita Airport (South Wing).JPG",
-          "credit": "名無し野電車区 — CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Terminal_1_Departure_Lobby_of_Tokyo_Narita_Airport_(South_Wing).JPG"
-        },
-        {
-          "src": "foto/thumb/113.jpg.webp",
-          "full": "foto/113.jpg",
-          "alt": "[Narita] Security, imigrasi & gate",
-          "credit": "Openverse: Narita Airport Terminal 1 - departure board showing flights from satellite 5 — NewbieRunner — by-nc-nd — 2.0",
-          "source": "https://www.flickr.com/photos/26284978@N02/4886989251",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/chat-41b80a86b41a8b98d765c057.jpg.webp",
-          "full": "foto/chat-41b80a86b41a8b98d765c057.jpg",
-          "alt": "Boeing 787-8 ‘9V-OFD’ Scoot - 48275415272.jpg",
-          "credit": "Alan Wilson — CC BY-SA 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_%E2%80%989V-OFD%E2%80%99_Scoot_-_48275415272.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-da02c34765a3e971afbbcb19.jpg.webp",
-          "full": "foto/chat-da02c34765a3e971afbbcb19.jpg",
-          "alt": "Scoot, Boeing 787-9 9V-OJA NRT (20553686814).jpg",
-          "credit": "Masakatsu Ukon — CC BY-SA 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Scoot,_Boeing_787-9_9V-OJA_NRT_(20553686814).jpg"
-        },
-        {
-          "src": "foto/thumb/chat-8853f822c8c911d47cae5358.jpg.webp",
-          "full": "foto/chat-8853f822c8c911d47cae5358.jpg",
-          "alt": "Boeing 787-8 ‘9V-OFD’ Scoot.jpg",
-          "credit": "Alan Wilson — CC BY-SA 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_%E2%80%989V-OFD%E2%80%99_Scoot.jpg"
-        },
-        {
-          "src": "foto/thumb/115.jpg.webp",
-          "full": "foto/115.jpg",
-          "alt": "[Changi] Terminal 1 Arrival",
-          "credit": "Openverse: Ma Mum to-go — chooyutshing — by-nc-sa — 2.0",
-          "source": "https://www.flickr.com/photos/25802865@N08/48130527068",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/116.jpg.webp",
-          "full": "foto/116.jpg",
-          "alt": "[Changi] Left Baggage",
-          "credit": "Referensi foto sebelumnya — www.nomadicnotes.com",
-          "source": "https://photos.nomadicnotes.com/img/s/v-3/p3376323785-4.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/110.jpg.webp",
-          "full": "foto/110.jpg",
-          "alt": "[Narita] Shuttle menuju T1",
-          "credit": "Toyoko Inn — shuttle Narita",
-          "source": "https://www.toyoko-inn.com/search/detail/00288/",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/109.jpg.webp",
-          "full": "foto/109.jpg",
-          "alt": "[Narita] Hotel check-out",
-          "credit": "4travel — lobi Toyoko Inn Narita",
-          "source": "https://4travel.jp/travelogue/12045285",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/111.jpg.webp",
-          "full": "foto/111.jpg",
-          "alt": "[Narita] Tax-free Customs Confirmation",
-          "credit": "All About Japan — ilustrasi foto terminal deklarasi Customs Narita 2019 (kedatangan T3), BUKAN kiosk tax refund baru T1",
-          "source": "https://allabout-japan.com/en/article/8479/",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/external-bdafab798185c59fcf4a1913.jpg.webp",
-          "full": "foto/external-bdafab798185c59fcf4a1913.jpg",
-          "alt": "Customs Narita — foto arsip 2019, bukan kiosk baru",
-          "credit": "Customs Narita — foto arsip 2019, bukan kiosk baru",
-          "source": "https://www.tabitowatashi.com/entry/tax-free/"
-        },
-        {
-          "src": "foto/thumb/external-bc474185bce96ed01206c900.jpg.webp",
-          "full": "foto/external-bc474185bce96ed01206c900.jpg",
-          "alt": "Departure hall Narita — Travel Pockets (foto referensi)",
-          "credit": "Departure hall Narita — Travel Pockets (foto referensi)",
-          "source": "https://www.thetravelpockets.com/new-blog/jal-economy-seat-review-roundtrip-from-lax-to-nrt"
-        },
-        {
-          "src": "foto/thumb/114.jpg.webp",
-          "full": "foto/114.jpg",
-          "alt": "[Penerbangan] TR895 Narita–Singapura",
-          "credit": "Openverse: Scoot, Boeing 787-9 9V-OJE 'Happy 50th Birthday Singapore!!' NRT — masak2_ukon — by-sa — 2.0",
-          "source": ""
-        },
-        {
-          "src": "foto/thumb/028.jpg.webp",
-          "full": "foto/028.jpg",
-          "alt": "Contoh onigiri konbini untuk sarapan",
-          "credit": "Wikimedia Commons: Onigiri at a convenience store by typester in Kamakura.jpg — typester from Kamakura , Kanagawa — CC BY-SA 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Onigiri_at_a_convenience_store_by_typester_in_Kamakura.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Foto Vina🌷 dan anak-anak di depan air terjun indoor yang menjadi ikon Changi. Lihat Rain Vortex dari area publik Jewel dan periksa jam operasional.",
       "cost": "Total: S$30–70 (Rp426.000–994.000)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Jewel%20Changi%20Rain%20Vortex",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -897,24 +753,8 @@
           "photoMatch": "context"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/external-8c9ccd8c8b72d07bfe6e03fc.jpg.webp",
-          "full": "foto/external-8c9ccd8c8b72d07bfe6e03fc.jpg",
-          "alt": "Forest Valley — Moodie Davitt Report",
-          "credit": "Forest Valley — Moodie Davitt Report",
-          "source": "https://moodiedavittreport.com/shiseido-travel-retail-celebrates-renewed-jewel-changi-airport-partnership-with-free-trinity-forum-tickets-to-jewel-canopy-park/"
-        }
-      ],
-      "description": "Lihat taman tropis indoor bertingkat dan air terjun dari sudut berbeda. Gunakan lift bila perlu untuk mengurangi berjalan.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Jewel%20Changi%20Shiseido%20Forest%20Valley",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1007,45 +847,8 @@
           "photoMatch": "category"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-cc456130e8a7500dbc8cb9c7.jpg.webp",
-          "full": "foto/chat-cc456130e8a7500dbc8cb9c7.jpg",
-          "alt": "Pokemon Center Singapore.jpg",
-          "credit": "A339 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Pokemon_Center_Singapore.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-1f041a1d99b8f7102a88aa81.jpg.webp",
-          "full": "foto/chat-1f041a1d99b8f7102a88aa81.jpg",
-          "alt": "At Jewel Changi, Singapore 2023 67.jpg",
-          "credit": "Photograph by Mike Peel ( www.mikepeel.net ). — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:At_Jewel_Changi,_Singapore_2023_67.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-f0baf9b415a10347b618b26d.jpg.webp",
-          "full": "foto/chat-f0baf9b415a10347b618b26d.jpg",
-          "alt": "At Jewel Changi, Singapore 2023 68.jpg",
-          "credit": "Photograph by Mike Peel ( www.mikepeel.net ). — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:At_Jewel_Changi,_Singapore_2023_68.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-b5e7af44826ed8d0cd310f28.jpg.webp",
-          "full": "foto/chat-b5e7af44826ed8d0cd310f28.jpg",
-          "alt": "At Jewel Changi, Singapore 2023 69.jpg",
-          "credit": "Photograph by Mike Peel ( www.mikepeel.net ). — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:At_Jewel_Changi,_Singapore_2023_69.jpg"
-        }
-      ],
-      "description": "Gracia🦋 dan Angel⭐ membandingkan merchandise Pokémon Singapura dengan toko Pokémon di Tokyo.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Pokemon%20Center%20Singapore%20Jewel",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1198,32 +1001,8 @@
           "photoMatch": "context"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/external-2bce746d83f58947e51c1b39.jpg.webp",
-          "full": "foto/external-2bce746d83f58947e51c1b39.jpg",
-          "alt": "Raffles Place MRT — SMRT (foto contoh pintu keluar)",
-          "credit": "Raffles Place MRT — SMRT (foto contoh pintu keluar)",
-          "source": "https://journey.smrt.com.sg/journey/station_info/raffles-place/exits/"
-        },
-        {
-          "src": "foto/thumb/119.jpg.webp",
-          "full": "foto/119.jpg",
-          "alt": "[Changi → Raffles Place] MRT",
-          "credit": "Wikimedia Commons: Changi Airport MRT Station 202407.jpg — Fanz226 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Changi_Airport_MRT_Station_202407.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Keluar dari stasiun menuju kawasan Fullerton dan Merlion Park; ikuti jalur pejalan kaki ke waterfront.",
       "cost": "Total: S$8–12 (Rp113.600–170.400)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Place%20MRT%20Station%20Singapore",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1319,61 +1098,8 @@
           "photoSrc": "foto/thumb/chat-88c3acc22da39138ee0bb58e.jpg.webp"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-88c3acc22da39138ee0bb58e.jpg.webp",
-          "full": "foto/chat-88c3acc22da39138ee0bb58e.jpg",
-          "alt": "Merlión, Marina Bay, Singapur, 2023-08-18, DD 45-47 HDR.jpg",
-          "credit": "Diego Delso — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Merli%C3%B3n,_Marina_Bay,_Singapur,_2023-08-18,_DD_45-47_HDR.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-422491b49246bfbe7fbfd9e0.jpg.webp",
-          "full": "foto/chat-422491b49246bfbe7fbfd9e0.jpg",
-          "alt": "Singapore (SG), Merlion -- 2019 -- 4496.jpg",
-          "credit": "Dietmar Rabich — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Merlion_--_2019_--_4496.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-4c6d9e17d043ec8c5abf6986.jpg.webp",
-          "full": "foto/chat-4c6d9e17d043ec8c5abf6986.jpg",
-          "alt": "Singapore (SG), Merlion -- 2019 -- 4692.jpg",
-          "credit": "Dietmar Rabich — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Merlion_--_2019_--_4692.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-5cbb55f49e58e5ab7f320a0c.jpg.webp",
-          "full": "foto/chat-5cbb55f49e58e5ab7f320a0c.jpg",
-          "alt": "Singapore Merlion-at-Marina-Bay-02.jpg",
-          "credit": "CEphoto, Uwe Aranas — CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Singapore_Merlion-at-Marina-Bay-02.jpg"
-        },
-        {
-          "src": "foto/thumb/120.jpg.webp",
-          "full": "foto/120.jpg",
-          "alt": "[Marina Bay] Merlion Park",
-          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-          "source": "https://commons.wikimedia.org/wiki/File:Merlion_and_Marina_Bay_Sands.jpg",
-          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-        },
-        {
-          "src": "foto/thumb/121.jpg.webp",
-          "full": "foto/121.jpg",
-          "alt": "[Marina Bay] Fullerton Hotel",
-          "credit": "Dominik Gehl Photography — Fullerton",
-          "source": "https://cdn.myportfolio.com/645ef5b2f82fdeaf819364ecd9d55d6c/5408c6b6-3ed8-4f15-838f-f4eaecdb0571_rw_1920.jpg?h=9f7b1472194d6de3cb32a82cf95fd993",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Foto Vina🌷 , Gracia🦋 dan Angel⭐ dengan patung Merlion berkepala singa dan Marina Bay Sands sebagai latar di seberang teluk.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Merlion%20Park%20Singapore",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1545,53 +1271,8 @@
           "photoMatch": "metadata"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-53f01fcc10bc69e2bf11ee4b.jpg.webp",
-          "full": "foto/chat-53f01fcc10bc69e2bf11ee4b.jpg",
-          "alt": "Aerial photographs of The Fullerton Hotel of Singapore at night.jpg",
-          "credit": "Basile Morin — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_The_Fullerton_Hotel_of_Singapore_at_night.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-240a3ac7943bd30fd8cc176a.jpg.webp",
-          "full": "foto/chat-240a3ac7943bd30fd8cc176a.jpg",
-          "alt": "Symmetric view of the staircase at The Fullerton Hotel Singapore.jpg",
-          "credit": "Basile Morin — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Symmetric_view_of_the_staircase_at_The_Fullerton_Hotel_Singapore.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-efdae878f11cd742ba43fc0f.jpg.webp",
-          "full": "foto/chat-efdae878f11cd742ba43fc0f.jpg",
-          "alt": "Lobby hall with couches and chandelier at The Fullerton Bay Hotel Singapore.jpg",
-          "credit": "Basile Morin — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Lobby_hall_with_couches_and_chandelier_at_The_Fullerton_Bay_Hotel_Singapore.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-878c86405379598d7e358a1a.jpg.webp",
-          "full": "foto/chat-878c86405379598d7e358a1a.jpg",
-          "alt": "2016 Singapur, Downtown Core, Hotel Fullerton (01).jpg",
-          "credit": "Marcin Konsek — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Downtown_Core,_Hotel_Fullerton_(01).jpg"
-        },
-        {
-          "src": "foto/thumb/122.jpg.webp",
-          "full": "foto/122.jpg",
-          "alt": "[Marina Bay] Jubilee Bridge & Esplanade",
-          "credit": "Roots Singapore — Jubilee Bridge",
-          "source": "https://www.roots.gov.sg/-/media/Roots/Images/landmarks/jubilee-walk/020-jubilee-bridge/020-jubilee-bridge.png",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Foto bangunan klasik The Fullerton Hotel dan pemandangan gedung pencakar langit di sekitar teluk.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Fullerton%20Hotel%20Singapore",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1716,53 +1397,8 @@
           ]
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-3c82ac51f1475fdc36fe7bee.jpg.webp",
-          "full": "foto/chat-3c82ac51f1475fdc36fe7bee.jpg",
-          "alt": "Jubilee Bridge, Singapore 12-05-2024(4).jpg",
-          "credit": "LN9267 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Bridge,_Singapore_12-05-2024(4).jpg"
-        },
-        {
-          "src": "foto/thumb/chat-a6e63ff5552a21705dc4f279.jpg.webp",
-          "full": "foto/chat-a6e63ff5552a21705dc4f279.jpg",
-          "alt": "Jubilee Bridge, Singapore 12-05-2024(3).jpg",
-          "credit": "LN9267 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Bridge,_Singapore_12-05-2024(3).jpg"
-        },
-        {
-          "src": "foto/thumb/chat-c5f6bf4ef8539ae39b895248.jpg.webp",
-          "full": "foto/chat-c5f6bf4ef8539ae39b895248.jpg",
-          "alt": "Jubilee Bridge, Singapore 12-05-2024(2).jpg",
-          "credit": "LN9267 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Bridge,_Singapore_12-05-2024(2).jpg"
-        },
-        {
-          "src": "foto/thumb/chat-eed6bfe65c46be6e055ff653.jpg.webp",
-          "full": "foto/chat-eed6bfe65c46be6e055ff653.jpg",
-          "alt": "Jubilee Bridge, Singapore 12-05-2024(1).jpg",
-          "credit": "LN9267 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Bridge,_Singapore_12-05-2024(1).jpg"
-        },
-        {
-          "src": "foto/thumb/123.jpg.webp",
-          "full": "foto/123.jpg",
-          "alt": "[Marina Bay] Helix Bridge",
-          "credit": "Triple Guide — Helix Bridge",
-          "source": "https://media.triple.guide/triple-cms/q_70%2Cf_auto/138c4a7a-a285-4543-b14d-9a018dcd360b",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Lihat bangunan teater berbentuk durian dan panorama Marina Bay dari Jubilee Bridge serta kawasan Esplanade.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Esplanade%20Jubilee%20Bridge%20Singapore",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1876,25 +1512,8 @@
           "photoSrc": "foto/thumb/123.jpg.webp"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/123.jpg.webp",
-          "full": "foto/123.jpg",
-          "alt": "[Marina Bay] Helix Bridge",
-          "credit": "Triple Guide — Helix Bridge",
-          "source": "https://media.triple.guide/triple-cms/q_70%2Cf_auto/138c4a7a-a285-4543-b14d-9a018dcd360b",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Menyeberang menuju Marina Bay Sands. Foto struktur jembatan berbentuk DNA dan skyline Singapura bersama keluarga.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Helix%20Bridge%20Singapore",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -1969,25 +1588,8 @@
           "photoMatch": "context"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/124.jpg.webp",
-          "full": "foto/124.jpg",
-          "alt": "[Marina Bay Sands] ArtScience exterior",
-          "credit": "GlobalTix — ArtScience Museum",
-          "source": "https://www.makemytrip.com/activities/museum-in-singapore/art-and-science-museum-singapore.html",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Foto gedung ArtScience Museum berbentuk bunga lotus dan kolam refleksi. Tidak perlu masuk museum.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=ArtScience%20Museum%20Singapore",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -2081,53 +1683,8 @@
           "photoMatch": "context"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-1d3a820f12cd8f78ff959a1c.jpg.webp",
-          "full": "foto/chat-1d3a820f12cd8f78ff959a1c.jpg",
-          "alt": "Canal inside Marina Bay Sands.JPG",
-          "credit": "Prateek Karandikar — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Canal_inside_Marina_Bay_Sands.JPG"
-        },
-        {
-          "src": "foto/thumb/chat-b065565b012ca58f58cdd65c.jpg.webp",
-          "full": "foto/chat-b065565b012ca58f58cdd65c.jpg",
-          "alt": "TheShoppesatMarinaBaySands-canal-Singapore-20100730-03.jpg",
-          "credit": "Jacklee — CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:TheShoppesatMarinaBaySands-canal-Singapore-20100730-03.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-32c442212ad6554d74b23f01.jpg.webp",
-          "full": "foto/chat-32c442212ad6554d74b23f01.jpg",
-          "alt": "TheShoppesatMarinaBaySands-canal-Singapore-20100730-01.jpg",
-          "credit": "Jacklee — CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:TheShoppesatMarinaBaySands-canal-Singapore-20100730-01.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-b77fd8160cf5cd3d726ac11a.jpg.webp",
-          "full": "foto/chat-b77fd8160cf5cd3d726ac11a.jpg",
-          "alt": "TheShoppesatMarinaBaySands-canal-Singapore-20100730-02.jpg",
-          "credit": "Jacklee — CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:TheShoppesatMarinaBaySands-canal-Singapore-20100730-02.jpg"
-        },
-        {
-          "src": "foto/thumb/125.jpg.webp",
-          "full": "foto/125.jpg",
-          "alt": "[Marina Bay Sands] The Shoppes",
-          "credit": "Vietjet — The Shoppes",
-          "source": "https://vj-prod-website-cms.s3.ap-southeast-1.amazonaws.com/depositphotos352811208xl-1747216600452.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Mall dengan interior mewah, kanal indoor, jembatan kecil dan toko fashion. Cukup menikmati suasana tanpa membeli barang premium atau tiket SkyPark.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=The%20Shoppes%20Marina%20Bay%20Sands",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -2360,49 +1917,8 @@
           "stepCost": "Biaya: S$28–48 (Rp397.600–681.600) bila makan di MBS"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/126.jpg.webp",
-          "full": "foto/126.jpg",
-          "alt": "[Marina Bay Sands] Dinner cepat",
-          "credit": "Openverse: Rasapura Masters Food Court cold — Majiscup Paper Cup 紙コップ美術館 — by-nc-nd — 2.0",
-          "source": "https://www.flickr.com/photos/8333744@N05/8273495425",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/131.jpg.webp",
-          "full": "foto/131.jpg",
-          "alt": "[Downtown] Lau Pa Sat & Satay Street",
-          "credit": "Unsplash — Lau Pa Sat",
-          "source": "https://unsplash.com/photos/crowded-outdoor-market-with-people-eating-at-tables-fdYER6det_E",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/148.jpg.webp",
-          "full": "foto/148.jpg",
-          "alt": "CoCo Ichibanya — Curry",
-          "credit": "Livedoor — contoh menu CoCo Curry (foto lama)",
-          "source": "https://livedoor.blogimg.jp/nsg3/imgs/b/c/bc27d71e.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/134.jpg.webp",
-          "full": "foto/134.jpg",
-          "alt": "[Singapore] Sarapan kaya toast",
-          "credit": "Referensi foto sebelumnya — danielfooddiary.com",
-          "source": "https://danielfooddiary.com/wp-content/uploads/2020/06/kayatoast12.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Dinner cepat di Rasapura Masters: Hainanese chicken rice, laksa atau nasi lemak, anggaran S$7–12 (Rp99.400–170.400) per porsi. Jika antre panjang, makan setelah pertunjukan atau di Lau Pa Sat.",
       "cost": "Total: S$28–48 (Rp397.600–681.600) bila makan di MBS",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Rasapura%20Masters%20Marina%20Bay%20Sands",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -2523,45 +2039,8 @@
           ]
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-a43df1fe958f2e53222f6db9.jpg.webp",
-          "full": "foto/chat-a43df1fe958f2e53222f6db9.jpg",
-          "alt": "Spectra night show",
-          "credit": "Referensi internet — hak penggunaan perlu diperiksa: https://www.tourhq.com/tours/902847/singapore-by-night-river-cruise-light-shows-the-iconic-lau-pa-sat",
-          "source": "https://www.tourhq.com/tours/902847/singapore-by-night-river-cruise-light-shows-the-iconic-lau-pa-sat"
-        },
-        {
-          "src": "foto/thumb/chat-47573fb25234dafd42e9aee8.jpg.webp",
-          "full": "foto/chat-47573fb25234dafd42e9aee8.jpg",
-          "alt": "Marina Bay Sands and the Spectra Light & Water Show.jpg",
-          "credit": "ScribblingGeek — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_and_the_Spectra_Light_%26_Water_Show.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-cc682015a7119c6fca7e459d.jpg.webp",
-          "full": "foto/chat-cc682015a7119c6fca7e459d.jpg",
-          "alt": "Singapore (SG), Spectra -- 2019 -- 4711.jpg",
-          "credit": "Dietmar Rabich — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Spectra_--_2019_--_4711.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-699542b6fc95a24e23ac09cc.jpg.webp",
-          "full": "foto/chat-699542b6fc95a24e23ac09cc.jpg",
-          "alt": "The Marina Bay Sands proudly showing off its lasers.jpg",
-          "credit": "Rocks n' Scapes — CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:The_Marina_Bay_Sands_proudly_showing_off_its_lasers.jpg"
-        }
-      ],
-      "description": "Pertunjukan air, laser, cahaya dan musik di Event Plaza depan Marina Bay Sands. Vina🌷 , Gracia🦋 dan Angel⭐ menikmati pertunjukan gratis selama 15 menit; cari posisi dengan pandangan terbuka.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Spectra%20Marina%20Bay%20Sands",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -2743,32 +2222,8 @@
           ]
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-decd826aa19ec45c0d67ca85.jpg.webp",
-          "full": "foto/chat-decd826aa19ec45c0d67ca85.jpg",
-          "alt": "Supertree night",
-          "credit": "Referensi internet — hak penggunaan perlu diperiksa: https://www.getyourguide.com/tr-tr/singapur-l170/singapur-yildizli-gece-gemi-turu-rhapsody-spectra-ve-satay-t712172/",
-          "source": "https://www.getyourguide.com/tr-tr/singapur-l170/singapur-yildizli-gece-gemi-turu-rhapsody-spectra-ve-satay-t712172/"
-        },
-        {
-          "src": "foto/thumb/128.jpg.webp",
-          "full": "foto/128.jpg",
-          "alt": "[MBS → Gardens by the Bay] Jalan",
-          "credit": "Openverse: The Big Picture.. — Ferry Octavian — by-nc-nd — 2.0",
-          "source": "https://www.flickr.com/photos/15739586@N08/16334528548",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Pertunjukan musik dan lampu pada pohon-pohon raksasa Supertree. Cari posisi dengan pandangan terbuka sebelum pertunjukan dimulai. Jadwal target harus diperiksa kembali.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Supertree%20Grove%20Gardens%20by%20the%20Bay",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -2876,24 +2331,8 @@
           "photoMatch": "metadata"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/chat-5f9ccaa9165d1f080875e150.jpg.webp",
-          "full": "foto/chat-5f9ccaa9165d1f080875e150.jpg",
-          "alt": "Supertree Grove, Singapore, augusti 2023 04.jpg",
-          "credit": "Johan Jönsson ( Julle ) — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Singapore,_augusti_2023_04.jpg"
-        }
-      ],
-      "description": "Foto bersama di bawah Supertree yang bercahaya. Nikmati suasana taman malam tanpa membeli tiket Cloud Forest, Flower Dome atau OCBC Skyway.",
       "cost": "Total: Gratis (Rp0)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Supertree%20Grove%20Gardens%20by%20the%20Bay",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -3012,54 +2451,8 @@
           "stepCost": "Biaya: S$20–32 (Rp284.000–454.400) bila makan"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/131.jpg.webp",
-          "full": "foto/131.jpg",
-          "alt": "[Downtown] Lau Pa Sat & Satay Street",
-          "credit": "Unsplash — Lau Pa Sat",
-          "source": "https://unsplash.com/photos/crowded-outdoor-market-with-people-eating-at-tables-fdYER6det_E",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/chat-f34e8acf996522e6af2d5a49.jpg.webp",
-          "full": "foto/chat-f34e8acf996522e6af2d5a49.jpg",
-          "alt": "Tunnel with infinity mirrors linking the Bayfront MRT station to Gardens By The Bay Singapore.jpg",
-          "credit": "Basile Morin — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Tunnel_with_infinity_mirrors_linking_the_Bayfront_MRT_station_to_Gardens_By_The_Bay_Singapore.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-a9637b36c746155bbf0cac51.jpg.webp",
-          "full": "foto/chat-a9637b36c746155bbf0cac51.jpg",
-          "alt": "CE1 DT16 Bayfront MRT platforms 20201201 153135.jpg",
-          "credit": "ZKang123 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:CE1_DT16_Bayfront_MRT_platforms_20201201_153135.jpg"
-        },
-        {
-          "src": "foto/thumb/chat-a60f204f4c7c35a9e19ee9d0.jpg.webp",
-          "full": "foto/chat-a60f204f4c7c35a9e19ee9d0.jpg",
-          "alt": "CE1 DT16 Bayfront MRT Concourse 20201201 151855.jpg",
-          "credit": "ZKang123 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:CE1_DT16_Bayfront_MRT_Concourse_20201201_151855.jpg"
-        },
-        {
-          "src": "foto/thumb/130.jpg.webp",
-          "full": "foto/130.jpg",
-          "alt": "[Gardens → Downtown] MRT",
-          "credit": "Wikimedia Commons: Bayfront MRT Station - Platform Level.jpg — HagenPapa2014 — CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Bayfront_MRT_Station_-_Platform_Level.jpg",
-          "sourceArchive": "KREDIT_FOTO.csv"
-        }
-      ],
-      "description": "Lihat bangunan hawker centre bersejarah dan suasana kuliner malam. Jika belum dinner, chicken rice atau mi sekitar S$5–8 (Rp71.000–113.600) per porsi.",
       "cost": "Total: S$20–32 (Rp284.000–454.400) bila makan + IC S$1.20–1.80 (Rp17.040–25.560) / dewasa",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Downtown%20%20Lau%20Pa%20Sat%20Singapore",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -3230,24 +2623,8 @@
           "stepCost": "Biaya: Opsional S$15–30 (Rp213.000–426.000)"
         }
       ],
-      "photos": [
-        {
-          "src": "foto/thumb/external-0055fc5921c6d06d3c4ac421.jpg.webp",
-          "full": "foto/external-0055fc5921c6d06d3c4ac421.jpg",
-          "alt": "Satay Street — Wikimedia Commons",
-          "credit": "Satay Street — Wikimedia Commons",
-          "source": "https://commons.wikimedia.org/wiki/File:Satay_Street_Lau_Pa_Sat_Singapore.jpg"
-        }
-      ],
-      "description": "Pesan sate ayam atau sapi dengan saus kacang untuk dicicipi bersama jika masih lapar. Tidak perlu makan malam dua kali.",
       "cost": "Total: Opsional S$15–30 (Rp213.000–426.000)",
       "optional": false,
-      "links": [
-        {
-          "url": "https://www.google.com/maps/search/?api=1&query=Satay%20Street%20Lau%20Pa%20Sat%20Singapore",
-          "label": "Buka lokasi di Google Maps"
-        }
-      ],
       "timelineGroups": [
         {
           "ids": [
@@ -3308,7 +2685,6 @@
       }
     }
   ],
-  "intro": "DAY 07 — Senin · 19 Juli 2027 Petualangan malam bersama Vina🌷 dan anak-anak di bawah gemerlap Marina Bay dan Supertree.",
   "narrative": {
     "records": [
       {
