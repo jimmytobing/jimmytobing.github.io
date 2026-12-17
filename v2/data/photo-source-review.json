@@ -1,0 +1,215 @@
+{
+  "method": "Exact original filename, only one distinct URL in legacy archives; conflicting URLs intentionally unresolved. Source URL is not license verification.",
+  "recovered": 105,
+  "missing_source": 26,
+  "conflicts": [
+    {
+      "thumbnail": "foto/thumb/114.jpg.webp",
+      "candidates": [
+        "https://www.flickr.com/photos/129575161@N05/21285813723",
+        "https://commons.wikimedia.org/wiki/File:Scoot,_Boeing_787-9_9V-OJE_%22Happy_50th_Birthday_Singapore!!%22_NRT_(21285813723).jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/013.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyu_plaza_omote-sando_%22Harakado%22.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Tokyu_plaza_omote-sando_%22Harakado%22.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/019.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance_of_Takeshita_Street_at_Harajuku.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Entrance_of_Takeshita_Street_at_Harajuku.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/018.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Meiji_Jingu_Shrine.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_Shrine.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/098.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Yanaka_Ginza_entrance.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Yanaka_Ginza_entrance.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/020.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shibuya_crossing_at_night.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Shibuya_crossing_at_night.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/023.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Shibuya_Parco.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Shibuya_Parco.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/026.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Product_display_in_Don_Quijote_Shibuya_branch.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Product_display_in_Don_Quijote_Shibuya_branch.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/047.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hie_Shrine_Tokyo.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Hie_Shrine_Tokyo.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/144.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Gyuu-don_001.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Gyuu-don_001.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/051.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/GINZA_SIX_Level_6_2018.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:GINZA_SIX_Level_6_2018.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/057.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Zojoji.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Zojoji.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/069.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Taishakuten_Sando_-02.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Taishakuten_Sando_-02.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/071.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Yamamototei_-02.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Yamamototei_-02.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/076.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_Skytree_%26_Tokyo_Solamachi_20120608.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_%26_Tokyo_Solamachi_20120608.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/080.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Kaminarimon.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Kaminarimon.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/082.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Yukata_at_an_incense_counter_in_Asakusa_%2855583505747%29.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Yukata_at_an_incense_counter_in_Asakusa_(55583505747).jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/088.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Akihabara_Night.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Akihabara_Night.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/089.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo-Station-Night.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Tokyo-Station-Night.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/095.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Lotus_Flower_%2819989976003%29.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Lotus_Flower_(19989976003).jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/092.jpg.webp",
+      "candidates": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Keikyu-railway-KK12-Kojiya-station-sign-20150630.jpg/1280px-Keikyu-railway-KK12-Kojiya-station-sign-20150630.jpg",
+        "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-sign-20150630.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/097.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Nezu-jinja_Torii_02.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Nezu-jinja_Torii_02.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/105.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Naritasan_Omotesando_-_Apr_12%2C_2015.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Naritasan_Omotesando_-_Apr_12%2C_2015.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/117.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rain_Vortex_Jewel_Changi_Airport.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Rain_Vortex_Jewel_Changi_Airport.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/120.jpg.webp",
+      "candidates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Merlion_and_Marina_Bay_Sands.jpg?width=640",
+        "https://commons.wikimedia.org/wiki/File:Merlion_and_Marina_Bay_Sands.jpg"
+      ],
+      "review_status": "unresolved"
+    },
+    {
+      "thumbnail": "foto/thumb/142.jpg.webp",
+      "candidates": [
+        "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hidakaya_Chuka-soba.jpg",
+        "https://commons.wikimedia.org/wiki/File:Hidakaya_Chuka-soba.jpg"
+      ],
+      "review_status": "unresolved"
+    }
+  ]
+}

@@ -236,7 +236,8 @@
           "full": "foto/094.jpg",
           "alt": "[Kōjiya → Ueno] Kereta & loker",
           "credit": "Okiraku Goraku — gerbang Keikyu Kōjiya",
-          "source": ""
+          "source": "https://okiraku-goraku.com/img/141225_01.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/chat-ec9bab5f2382b7c6a85aaca7.jpg.webp",
@@ -390,7 +391,8 @@
           "full": "foto/096.jpg",
           "alt": "[Ueno] Hanazono Inari Shrine",
           "credit": "Umami bites — Hanazono Inari",
-          "source": ""
+          "source": "https://umamibites.com/zh-TW/sightseeing/ueno-park-temple-shrine-guide",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/097.jpg.webp",
@@ -692,7 +694,8 @@
           "full": "foto/100.jpg",
           "alt": "[Ueno] Lunch hemat",
           "credit": "jp.marugame.com — gambar utama halaman (perlu tinjau)",
-          "source": ""
+          "source": "https://jp.marugame.com/menu/",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/chat-829c0aba855a47c5d45731aa.jpg.webp",
@@ -720,7 +723,8 @@
           "full": "foto/099.jpg",
           "alt": "[Yanaka → Ueno] Kereta",
           "credit": "Wikimedia Commons: JREast-Yamanote-line-JY07-Nippori-station-sign-20170926-171356.jpg — LERK — CC BY-SA 4.0",
-          "source": ""
+          "source": "https://commons.wikimedia.org/wiki/File:JREast-Yamanote-line-JY07-Nippori-station-sign-20170926-171356.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Yoshinoya Gyudon Namimori ¥498 (Rp56.772), Matsuya Gyumeshi ¥480 (Rp54.720), Hidakaya Chuka Soba ¥430 (Rp49.020) atau Marugame ¥390 (Rp44.460). Pilih cabang terdekat.",
@@ -769,7 +773,8 @@
           "full": "foto/101.jpg",
           "alt": "[Ueno] Ameyoko",
           "credit": "Good Luck Trip — Ameyoko",
-          "source": ""
+          "source": "https://www.gltjp.com/en/article/item/20183/",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Kesempatan Vina🌷 membeli kosmetik yang belum sempat dibeli di Donki Kamata atau menemukan harga yang lebih murah di drugstore Ameyoko.",
@@ -889,14 +894,16 @@
           "full": "foto/103.jpg",
           "alt": "[Narita] Loker & istirahat",
           "credit": "Wikimedia Commons: Keisei-railway-KS40-Keisei-narita-station-building-20200809-071340.jpg — LERK — CC BY-SA 4.0",
-          "source": ""
+          "source": "https://commons.wikimedia.org/wiki/File:Keisei-railway-KS40-Keisei-narita-station-building-20200809-071340.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/102.jpg.webp",
           "full": "foto/102.jpg",
           "alt": "[Ueno → Narita] Ambil koper & kereta",
           "credit": "Wikimedia Commons: 京成3000形 通勤特急佐倉 LED案内表示.jpg — JNR 201 — CC BY-SA 4.0",
-          "source": ""
+          "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E6%88%903000%E5%BD%A2_%E9%80%9A%E5%8B%A4%E7%89%B9%E6%80%A5%E4%BD%90%E5%80%89_LED%E6%A1%88%E5%86%85%E8%A1%A8%E7%A4%BA.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/chat-a08eb72cfa528b9d2e15cc67.jpg.webp",
@@ -1057,7 +1064,8 @@
           "full": "foto/104.jpg",
           "alt": "[Narita] Naritasan Shinshoji",
           "credit": "Referensi foto sebelumnya — maruchiba.jp",
-          "source": ""
+          "source": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1988/1988_1_m.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Foto arsitektur Jepang, pagoda tiga tingkat, gerbang dan pelataran kuil. Perhatikan jam tutup bangunan utama.",
@@ -1326,7 +1334,8 @@
           "full": "foto/107.jpg",
           "alt": "[Narita] Ke hotel airport",
           "credit": "Openverse: Narita Airport 03t.JPG — midorisyu — by — 2.0",
-          "source": ""
+          "source": "https://www.flickr.com/photos/9802162@N03/2833380326",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/chat-6f7063842b0d392aade7b131.jpg.webp",
@@ -1340,7 +1349,8 @@
           "full": "foto/108.jpg",
           "alt": "[Narita] Hotel dekat bandara",
           "credit": "Tripadvisor — Toyoko Inn Narita Shinkan",
-          "source": ""
+          "source": "https://www.tripadvisor.com/Hotel_Review-g298161-d16676915-Reviews-Toyoko_Inn_Narita_Airport_Shinkan-Narita_Chiba_Prefecture_Kanto.html",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/109.jpg.webp",

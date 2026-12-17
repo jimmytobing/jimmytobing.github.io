@@ -427,35 +427,40 @@
           "full": "foto/001.jpg",
           "alt": "[Jakarta] Terminal 3 Soekarno-Hatta",
           "credit": "Kompas — Terminal 3",
-          "source": ""
+          "source": "https://asset.kompas.com/crops/39UhFnD1YKwLurjRzi1s78-yt6w%3D/103x144%3A983x730/1200x800/data/photo/2021/04/23/6082cffaa85f1.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/002.jpg.webp",
           "full": "foto/002.jpg",
           "alt": "[Jakarta] Departure Hall",
           "credit": "Openverse: ..prepped for the red-eye.. — Ferry Octavian — by-nc-nd — 2.0",
-          "source": ""
+          "source": "https://www.flickr.com/photos/15739586@N08/16657692640",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/139.jpg.webp",
           "full": "foto/139.jpg",
           "alt": "[Jakarta] Terminal 3 Arrival",
           "credit": "IDN Times Banten — baggage claim Soekarno-Hatta Terminal 3",
-          "source": ""
+          "source": "https://banten.idntimes.com/news/banten/pengelola-targetkan-penanganan-bagasi-di-soetta-maksimal-15-menit-c1c2-01-h9ml6-d5pd6l",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/003.jpg.webp",
           "full": "foto/003.jpg",
           "alt": "[Penerbangan] Jakarta–Singapura",
           "credit": "Roaming Alpaca — kabin Scoot",
-          "source": ""
+          "source": "https://i0.wp.com/www.roamingalpaca.net/wp-content/uploads/2023/06/img_3611-1.jpg?resize=1165%2C874&ssl=1",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/005.jpg.webp",
           "full": "foto/005.jpg",
           "alt": "[Penerbangan] Singapura–Haneda",
           "credit": "Wikimedia Commons: Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20281172302).jpg — Simon_sees from Australia — CC BY 2.0",
-          "source": ""
+          "source": "https://commons.wikimedia.org/wiki/File:Scoot,_Boeing_787-9_Dreamliner,_9V-OJC_(20281172302).jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/114.jpg.webp",
@@ -490,7 +495,8 @@
           "full": "foto/004.jpg",
           "alt": "[Changi] Terminal 1 transit",
           "credit": "The Straits Times — transit T1",
-          "source": ""
+          "source": "https://cassette.sphdigital.com.sg/image/straitstimes/1508246b3a551503653fc5cc889e26dccc452d21cabe53e92a9b979d9e86ac41",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
@@ -525,21 +531,24 @@
           "full": "foto/006.jpg",
           "alt": "[Haneda] Terminal 3 Arrival",
           "credit": "note.com — lobi kedatangan Haneda",
-          "source": ""
+          "source": "https://assets.st-note.com/img/1766747043-uAEDOHoL23WlJTypRFrhQnYs.png?width=1200",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/112.jpg.webp",
           "full": "foto/112.jpg",
           "alt": "[Narita] Scoot check-in",
           "credit": "LCCjp — foto counter Scoot Narita T1, 2022",
-          "source": ""
+          "source": "https://zh-cn.dsk.ne.jp/boarding/scoot_tr809_202208.html",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/136.jpg.webp",
           "full": "foto/136.jpg",
           "alt": "[Changi] Scoot check-in",
           "credit": "Singapore Airlines — foto kiosk Scoot",
-          "source": ""
+          "source": "https://www.singaporeair.com/en_UK/sg/plan-travel/partner-airlines/scoot/sia-scoot-codeshare-flights/",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "",

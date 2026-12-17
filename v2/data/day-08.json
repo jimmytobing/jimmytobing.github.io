@@ -163,14 +163,16 @@
           "full": "foto/132.jpg",
           "alt": "[Downtown → Changi] MRT pulang",
           "credit": "Openverse: NS26 Raffles Place MRT Station Platform 202412 — Fanz226 — by-sa — 4.0",
-          "source": ""
+          "source": "https://commons.wikimedia.org/w/index.php?curid=156463148",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/133.jpg.webp",
           "full": "foto/133.jpg",
           "alt": "[Singapore] Area hotel bandara (hotel belum dipilih)",
           "credit": "Tripadvisor — Crowne Plaza Changi, contoh hotel kawasan bandara; hotel keluarga BELUM dipilih",
-          "source": ""
+          "source": "https://www.tripadvisor.com/Hotel_Feature-g294265-d1086295-zft9166-Crowne_Plaza_Changi_Airport_By_IHG.html",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/external-09c874da4307fd83d71c82dc.jpg.webp",

@@ -140,14 +140,16 @@
           "full": "foto/009.jpg",
           "alt": "[Meguro] Perjalanan taman bambu",
           "credit": "Wikimedia Commons: Tokyu Bus Meguro San-ma Bus Naka-meguro Square Bus Stop.jpg — Comyu — CC0",
-          "source": ""
+          "source": "https://commons.wikimedia.org/wiki/File:Tokyu_Bus_Meguro_San-ma_Bus_Naka-meguro_Square_Bus_Stop.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/029.jpg.webp",
           "full": "foto/029.jpg",
           "alt": "[Kōjiya → Shinjuku] Komuter",
           "credit": "Openverse: Keikyu 1000 Series (2nd Generation) : 京急1000形電車 (2代) — Dakiny — by-nc-nd — 2.0",
-          "source": ""
+          "source": "https://www.flickr.com/photos/55658968@N00/16157625598",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Foto Vina🌷 , Gracia🦋 dan Angel⭐ di antara batang bambu hijau. Cari sudut jalan yang tidak ramai. Taman ini memberikan nuansa Arashiyama Kyoto dalam skala yang jauh lebih kecil.",
@@ -304,28 +306,32 @@
           "full": "foto/012.jpg",
           "alt": "[Harajuku] Lunch hemat",
           "credit": "Matsuya — gyumeshi lunch set",
-          "source": ""
+          "source": "https://matsuyafoods.life/matsuya/menu/lunch/lunch_gyu_hp_260407.html",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/043.jpg.webp",
           "full": "foto/043.jpg",
           "alt": "[Shinjuku] Dinner Matsuya",
           "credit": "Referensi foto sebelumnya — prtimes.jp",
-          "source": ""
+          "source": "https://prcdn.freetls.fastly.net/release_image/47538/920/47538-920-7a287915e4678b101e08f6919fedbb79-2268x2268.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/050.jpg.webp",
           "full": "foto/050.jpg",
           "alt": "[Tsukiji] Lunch hemat",
           "credit": "www.yoshinoya.com — gambar utama halaman (perlu tinjau)",
-          "source": ""
+          "source": "https://www.yoshinoya.com/menu/gyudon/gyu-don/",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/140.jpg.webp",
           "full": "foto/140.jpg",
           "alt": "Saizeriya — Milano-style Doria",
           "credit": "Wikimedia Commons — Milano-style Doria",
-          "source": ""
+          "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Saizeriya_Milano_style_Doria_-_1.jpg?width=960",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
@@ -503,7 +509,8 @@
           "full": "foto/014.jpg",
           "alt": "[Omotesando] Omotesando Hills",
           "credit": "Businessclass — Omotesando Hills",
-          "source": ""
+          "source": "https://www.businessclass.com/bc_assets/img/1c11ce9e6d7d2c91c694967d6c12bd6f.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Mall dengan arsitektur bertingkat dan atrium spiral karya Tadao Ando. Vina🌷 bisa melihat fashion dan produk Jepang tanpa harus membeli barang premium.",
@@ -580,7 +587,8 @@
           "full": "foto/015.jpg",
           "alt": "[Harajuku] Kiddy Land",
           "credit": "Referensi foto sebelumnya — livejapan.com",
-          "source": ""
+          "source": "https://rimage.gnst.jp/livejapan.com/public/article/detail/a/00/02/a0002416/img/en/a0002416_parts_5b3f25760c722.jpg?20181207141415=&q=80&rh=490&rw=686",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Gracia🦋 dan Angel⭐ mencari Hello Kitty, Sanrio, Snoopy, Rilakkuma, figurine dan karakter favorit lainnya. Tentukan batas belanja sebelum masuk.",
@@ -629,14 +637,16 @@
           "full": "foto/016.jpg",
           "alt": "[Harajuku] HOKA / ABC-Mart",
           "credit": "Fashion Press — HOKA Harajuku",
-          "source": ""
+          "source": "https://www.fashion-press.net/img/news/114961/THA.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/052.jpg.webp",
           "full": "foto/052.jpg",
           "alt": "[Ginza] UNIQLO Flagship",
           "credit": "Japantrips — UNIQLO Ginza",
-          "source": ""
+          "source": "https://cdn.shopify.com/s/files/1/0680/4094/9989/files/inside_uniqlo_ginza.jpg?v=1772869766",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/019.jpg.webp",
@@ -692,28 +702,32 @@
           "full": "foto/017.jpg",
           "alt": "[Harajuku] Istirahat AC / sakura buatan",
           "credit": "Rakuten / ITO EN — contoh minuman matcha botolan, bukan foto kafe Harajuku",
-          "source": ""
+          "source": "https://product.rakuten.co.jp/product/-/25de971d6fd2988425c7f5b6eb09c83a/",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/055.jpg.webp",
           "full": "foto/055.jpg",
           "alt": "[Ginza] Istirahat murah",
           "credit": "Openverse: green tea — tamaki — by-nc-nd — 2.0",
-          "source": ""
+          "source": "https://www.flickr.com/photos/44124420092@N01/5807214",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/151.jpg.webp",
           "full": "foto/151.jpg",
           "alt": "Matcha hemat",
           "credit": "Ameblo — es krim matcha",
-          "source": ""
+          "source": "https://stat.ameba.jp/user_images/20200816/13/junskynet/5e/d8/j/o0640064014804977909.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/145.jpg.webp",
           "full": "foto/145.jpg",
           "alt": "Sukiya — Gyudon",
           "credit": "KADOKAWA / PR Times — variasi Sukiya",
-          "source": ""
+          "source": "https://prcdn.freetls.fastly.net/release_image/7006/12181/7006-12181-b33290a8d07e1072c42d39a13170e548-600x424.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85&width=1950",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Foto bersama dekorasi sakura buatan di Ohina Café hanya jika dekorasinya masih tersedia pada 2027. Sakura asli tidak mekar pada Juli. Alternatif hemat: minuman konbini atau istirahat di kafe murah.",
@@ -965,7 +979,8 @@
           "full": "foto/101.jpg",
           "alt": "[Ueno] Ameyoko",
           "credit": "Good Luck Trip — Ameyoko",
-          "source": ""
+          "source": "https://www.gltjp.com/en/article/item/20183/",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/098.jpg.webp",
@@ -1077,7 +1092,8 @@
           "full": "foto/011.jpg",
           "alt": "[Meguro → Harajuku] Kereta dan bus",
           "credit": "Wikimedia Commons: JR Yamanote-Line Meguro Station Platform.jpg — Mister0124 — CC BY-SA 4.0",
-          "source": ""
+          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Platform.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Foto keluarga bersama patung anjing legendaris yang terkenal karena kesetiaannya kepada sang pemilik.",
@@ -1227,21 +1243,24 @@
           "full": "foto/021.jpg",
           "alt": "[Shibuya] Ichiran Spain-zaka — antrean",
           "credit": "Retty — antrean Ichiran Spain-zaka",
-          "source": ""
+          "source": "https://ximg.retty.me/crop/s400x400/q80/das/-/retty/img_repo/2l/01/17509562.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/022.jpg.webp",
           "full": "foto/022.jpg",
           "alt": "[Shibuya] Ichiran — dinner",
           "credit": "Referensi foto sebelumnya — tabelog.com",
-          "source": ""
+          "source": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/231679/cd178692489f6e5cafb8188c95410fd7.jpg?api=v2&token=83f761e",
+          "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
           "src": "foto/thumb/150.jpg.webp",
           "full": "foto/150.jpg",
           "alt": "Ichiran — Tonkotsu Ramen",
           "credit": "ICHIRAN — foto resmi Classic Tonkotsu Ramen, mi diangkat dengan sumpit",
-          "source": ""
+          "source": "https://en.ichiran.com/ramen/",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Makan ramen tonkotsu berkaldu babi di bilik pribadi. Pilih tingkat kekentalan kuah, tekstur mi dan kepedasan. Alternatif hemat jika antre terlalu lama: Hidakaya Chuka Soba ¥430 (Rp49.020).",
@@ -1433,7 +1452,8 @@
           "full": "foto/025.jpg",
           "alt": "[Shibuya] Matsumoto Kiyoshi",
           "credit": "Referensi foto sebelumnya — prtimes.jp",
-          "source": ""
+          "source": "https://prcdn.freetls.fastly.net/release_image/31551/78/31551-78-e6f7027962a7f8063c4f875540d96c42-2134x1600.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Waktu belanja kosmetik Vina🌷 : Anessa, Biore, Skin Aqua, Hada Labo, Melano CC, Senka, Canmake, Cezanne dan KATE. Foto ukuran serta harga, bandingkan dengan Donki dan Indonesia. Loft untuk kosmetik tren jika masih buka.",

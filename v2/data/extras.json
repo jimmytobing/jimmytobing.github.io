@@ -130,7 +130,8 @@
           "full": "foto/140.jpg",
           "alt": "Saizeriya — Milano-style Doria",
           "credit": "Wikimedia Commons — Milano-style Doria",
-          "source": ""
+          "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Saizeriya_Milano_style_Doria_-_1.jpg?width=960",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ]
     },
@@ -153,7 +154,8 @@
           "full": "foto/141.jpg",
           "alt": "Marugame Seimen — Kake Udon",
           "credit": "Ameblo — contoh menu udon (foto lama)",
-          "source": ""
+          "source": "https://stat.ameba.jp/user_images/20250312/21/salonde-loeufor/e9/97/j/o1080129015553845312.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ]
     },
@@ -185,7 +187,8 @@
           "full": "foto/143.jpg",
           "alt": "Matsuya — Gyumeshi",
           "credit": "www.matsuyafoods.co.jp — 牛めし (perlu tinjau)",
-          "source": ""
+          "source": "https://www.matsuyafoods.co.jp/matsuya/menu/gyumeshi/",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ]
     },
@@ -240,7 +243,8 @@
           "full": "foto/146.jpg",
           "alt": "Bento supermarket",
           "credit": "FC2 — bento karaage",
-          "source": ""
+          "source": "https://blog-imgs-184-origin.fc2.com/s/e/t/setuyakuseikatu766/IMG_0962.jpeg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ]
     },
@@ -256,7 +260,8 @@
           "full": "foto/147.jpg",
           "alt": "Tenya — Tendon",
           "credit": "Gigazine — contoh menu Tenya (foto lama)",
-          "source": ""
+          "source": "https://i.gzn.jp/img/2013/10/22/tenya-ebi-before-after/P1560580.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ]
     },
@@ -272,7 +277,8 @@
           "full": "foto/148.jpg",
           "alt": "CoCo Ichibanya — Curry",
           "credit": "Livedoor — contoh menu CoCo Curry (foto lama)",
-          "source": ""
+          "source": "https://livedoor.blogimg.jp/nsg3/imgs/b/c/bc27d71e.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ]
     },
@@ -288,7 +294,8 @@
           "full": "foto/149.jpg",
           "alt": "Sushiro Shinjuku Nishiguchi",
           "credit": "ASCII.jp — Sushiro nigiri, foto menu historis",
-          "source": ""
+          "source": "https://ascii.jp/elem/000/004/002/4002111/",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ]
     },
@@ -322,7 +329,8 @@
           "full": "foto/151.jpg",
           "alt": "Matcha hemat",
           "credit": "Ameblo — es krim matcha",
-          "source": ""
+          "source": "https://stat.ameba.jp/user_images/20200816/13/junskynet/5e/d8/j/o0640064014804977909.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ]
     }
