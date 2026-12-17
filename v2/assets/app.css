@@ -60,3 +60,5 @@ body{font-family:Quicksand,system-ui,sans-serif}
 
 /* Continuous connector between nested timeline icons. */
 .nested-step:not(:last-child)::before{left:13px;top:14px;bottom:-14px;width:2px;background:currentColor;opacity:.30;pointer-events:none;z-index:0}.nested-marker{z-index:1;background:var(--color-base-100)}
+
+.inline-lucide{display:inline-flex;vertical-align:-.16em;margin-inline:1px;line-height:1}.inline-lucide svg{width:1em;height:1em}.timeline-dot svg{width:17px;height:17px}
