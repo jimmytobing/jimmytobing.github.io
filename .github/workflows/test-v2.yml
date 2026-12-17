@@ -82,5 +82,4 @@ jobs:
           TEST_BROWSER: ${{ matrix.browser }}
           TEST_WIDTH: ${{ matrix.width }}
         run: |
-          python3 -m http.server 8765 > /tmp/v2-http.log 2>&1 &
           /tmp/v2-test-env/bin/python v2/tests/browser.py

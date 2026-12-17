@@ -1,7 +1,9 @@
 from playwright.sync_api import sync_playwright, expect
-import time, urllib.request, json, os, struct, re
+import time, urllib.request, json, os, struct, re, subprocess, sys, atexit
 from pathlib import Path
 url='http://localhost:8765/v2/'
+server=subprocess.Popen([sys.executable,'-m','http.server','8765','--bind','127.0.0.1'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+atexit.register(lambda: server.terminate() if server.poll() is None else None)
 for i in range(30):
     try:
         urllib.request.urlopen(url,timeout=1).close()
@@ -133,9 +135,25 @@ with sync_playwright() as p:
         expect(page.get_by_role('status')).to_have_text(re.compile(r'Foto thumbnail tersimpan: \d+/\d+; gagal 0'),timeout=180000)
         assert page.evaluate("caches.open('family-trip-v2-thumbnails-1').then(c=>c.keys()).then(k=>k.length)")>0
         page.get_by_role('link',name='Itinerary',exact=True).click()
-    context.set_offline(True)
-    page.reload()
+    # Verify the actual origin is unavailable on every engine, independently
+    # of the browser's network-emulation implementation.
+    server.terminate()
+    server.wait(timeout=10)
+    try:
+        urllib.request.urlopen(url,timeout=2).close()
+    except OSError:
+        pass
+    else:
+        raise AssertionError('Origin still reachable after server shutdown')
+    if engine=='chromium':
+        context.set_offline(True)
+    page.reload(wait_until='domcontentloaded')
     expect(page.get_by_role('button',name='Day 01')).to_be_visible()
+    if engine=='chromium' and os.environ.get('TEST_WIDTH','390')=='390':
+        photo=page.get_by_role('button',name=re.compile('^Perbesar foto')).first
+        photo.click()
+        page.wait_for_function("document.querySelector('dialog[open] img')?.naturalWidth > 0")
+        page.locator('dialog[open]').get_by_role('button',name='Tutup foto').click()
     page.get_by_role('button',name='Day 08').click()
     expect(page.get_by_text('Home sweet home',exact=True)).to_be_visible()
     assert not asset_failures, asset_failures
