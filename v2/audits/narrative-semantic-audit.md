@@ -297,3 +297,8 @@ Original image URLs absent from active narrative are listed below. A missing URL
 ```
 
 All five redundant top-level narrative fields removed. Compatibility views are derived in app.js. Source table inventory: [source-table-inventory.md](source-table-inventory.md). Semantic equivalence of all source rows and visual equivalence of replacement photos remain unverified. Browser testing excluded.
+
+
+## Additional narrative semantic review
+
+Reviewed all 11 source-table-tip records against destination narrative and tasks. Removed eight redundant records, retained three, merged the premium parfait cost characterization into the Ginza narrative, and consolidated overlapping Wakuike descriptions. Photo replacement and browser testing excluded. Table row classifications are not proof of cell-level equivalence; that remains open.
