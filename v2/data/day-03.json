@@ -1641,47 +1641,6 @@
         "type": "information",
         "blocks": [
           {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/sFOaSTL0C7Ec8wZR899TvSn1-7CYHgyq2ZHVkX-6TIEDhHK8L6uxpBBnBsKNHjztABEQuT1JIdUeJIU1GFGMlx4JqUjjdDlT3RBMqbFlWlkXfVZSJY9s6znbCarQP33p1K6OuUee4YzdmHZiwny23j_LzSP0MEzaj5mHj3ul2Mk?purpose=inline",
-                "alt": "From Tokyo: Mount Fuji Full-Day Private Tour (Customizable) | GetYourGuide"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/8vSgh4x3MOoA31p-yOaX9cSy_cO4iEC91qVxhnAJsIwgtaofx502w1A674rnecSIadI3ZRc17FdEyXTqZO6hyzhxoSbvW5PBBMiuXcLMM40wvg_a7-JSZCA6CySdl-5zk-YDB-OBdt1rHKC3AZhfou7rKSOFNp8g34hdenGSRWk?purpose=inline",
-                "alt": "그림 같은 풍경이 가득! 차량 여행에 알맞은 야마나시 현의 여름에 꼭 방문해야 할 꽃 명소 맛있는 일본을 찾자 - SAVOR JAPAN 일본의 맛 -일본 맛집 예약 가이드-"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/9kIVErxdobSSzUl15230hqWLNWHa79MRhz9Ats8U_5VgByEcP2PQBRiNmTo7hzTGfcE9b365OOX5OjpEq96ZDzEXRogJAdxwSzHlkKi7lltHpH0Yx5HUfQuz9fmOKQEo9_sBA8RyXTugHTkyqXhH8_dpuzG5kd4x0Rd1TT_KfD83yzKOy2LIHKHp-io8tLe6?purpose=inline",
-                "alt": "Mount Fuji with Lavender Garden in Summer Morning at Oishi Park, Kawaguchiko Lake, Japan"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/A73yyaFplqsNBH6cJs6WbtZxbnVpVGGeNNaTSTy9rKIwT1tlwLmspmuQn2xbu91P5HiwPIkhiGPRTSB5B9G4XxnIxsSvVxjzcHW1oyB66_YHQCHPDUtAo89wrj1Iq3IkjMT6RkmbBDFGODZoAabW5mVxJCn42By37GIEXp7mVHo?purpose=inline",
-                "alt": "One-day tour of Mount Fuji, Oshino Hakkai, and Lake Kawaguchi in Tokyo - Klook"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/OtQbcDMqCU_LNoFfFbVdQwBLDc7RkQW8ywkafx-4saJmkJXlO2_p-czS0A4RJnIMrJVpmFsTk-84jmSPDEkgQXa0MOXMWs-tyPat0Ht5O9bqM3IJcYxuKX5SRGdX8lES-skomKVoDu2YRmmdhxLFm1bJ_3v9CylUEXDKHCfnmPk?purpose=inline",
-                "alt": "Fuji Bike Tour: Kawaguchiko Pine Ridge Bike and Hike Tour"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/53OzfeMYZqh2ClyokAg-lIWYT-D_iF1sEk0hXjBzdAEAburlpuakpMx3eiAQbEFm4CztY0iuM8OKG6TsirLx10qAHct4fBtcCkO1qZgSn_gqfpdYKuHjco5MKDwVnf2XuDE7ETmqOKfTPZUZMObom-OANqI83u5CWA_sUDT-jz2H4liOTBcmrCMVSpjokt0R?purpose=inline",
-                "alt": "Fuji Mountain and Lavender Field at Oishi Park, Kawaguchiko Lake"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/YvEKEWs9PzaAX1dxrauaZdFuufG70cq4pqvsW5pTnVlD5Dd-vJJRxxax5jTie15xvIl6GHj1bH_HEmYpDYfrQHrroNqBt9tOVBGxB3rQ2-Zru8s_2a6UdmMTPtKH5oW7xgmSydB_bH5chzYJNeOrm8EULG98MYnkzv7QmeMGAGY?purpose=inline",
-                "alt": "Fuji Bike Tour: Mt Fuji Five Lakes Bike Tour"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/-838_nG5tu1RJclvt74Yi4mD0H3K1rj2idAIp_n54hG3A6rk-_xK9uERlqYQzS9tpsWo7foMPKDnYrJVo-XIxpnJNkrpngnr1PM5pgg2ctnSxrbxX5E1G8ik_viwACw15M2u99-yFvDIwUCbv29m-kTRJ7SwD083zZNzBwGAHXE12K6rIkO4x-jYQA82CluY?purpose=inline",
-                "alt": "Bird's-eye view of Lake Kawaguchi and the town of Fujikawaguchiko (Japan)"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Hari ini kita keluar dari Tokyo dan menikmati sisi Jepang yang lebih tenang. Vina, Gracia dan Angel bisa melihat rumah tradisional beratap jerami, kolam dengan air jernih, jalan desa, danau dan bunga musim panas."
-          },
-          {
             "type": "paragraph",
             "text": "Semoga Gunung Fuji terlihat dengan jelas saat kunjungan kita. Pada musim panas, awan sering menutupi puncaknya, sehingga pemandangan Fuji tidak dapat dijamin."
           }
