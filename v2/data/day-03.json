@@ -604,6 +604,17 @@
                 "text": "Area umum Oshino Hakkai gratis. Tidak perlu masuk museum berbayar atau membayar atraksi tambahan. Pesan bus antarkota untuk empat penumpang terlebih dahulu dan konfirmasi jadwal 2027; jangan mengambil risiko tertinggal bus kembali ke Tokyo."
               }
             ]
+          },
+          {
+            "id": "source-table-tip",
+            "type": "tips",
+            "title": "Catatan praktis",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Siapkan power bank, sunscreen dan payung lipat untuk perjalanan desa."
+              }
+            ]
           }
         ]
       }
