@@ -316,9 +316,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Foto Vina🌷 dan anak-anak di tangga dengan deretan gerbang torii merah Sanno Inari. Alternatif Fushimi Inari di Kyoto."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -553,9 +550,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Lihat bangunan kuil utama dan patung monyet yang menjadi simbol khas kuil ini. Hormati pengunjung yang beribadah."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -737,61 +731,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Lihat toko seafood, tuna, telur gulung tamagoyaki dan jajanan Jepang. Cicipi satu-dua snack dan periksa harga sebelum membeli; utamakan restoran indoor saat tengah hari.",
-        "editorial": [
-          {
-            "title": "2. Siang: Tsukiji dan Ginza",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/aghwm5kjkb71_Y5ddKtTIaXzPt_Aaz_oUYxkRIabZmq8qKe9m84n0XpcDYbbF83KpKYFZ_G4FBvA3RD3NU9pgVEawO3WD7b44Hu1xPbud_jbq9n_9-XxfAs-aAtNuxnVSC-8MO4xEKoTTTMjyOsZwXXgIOZVcniqXYRdn5fSbDc?purpose=inline",
-                    "alt": "Tokyo Street Food Guide: 15 Must Eat Dishes + Where to Find Them!"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/keeoBzwKAK4bkiNop4ZkyhWK2pERr-r0lTJGoEXUlW9FvL4fkzF1r7oB3f6gBn3I3A4iSdyWVA5rNARfvy9hpVRGg2C5a3jlfBGmuq2vETdL6GqBgza4DaoZk9y-GyAZS2-qvl1vjvOfBQU5HPXlOBWfA27Dgv8vUN25PVXut80?purpose=inline",
-                    "alt": "Ginza Six Could Be the World’s Coolest Mall | Architectural Digest"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/KaniSp3ZIPS6Rla_S4s1zbw8pwki9jgvgblylzzLWEfHhhZlIf9eUetpz6ahcbg4FZ1U1zt3F8PS4iJJCqZo5a_OrIKKUtwSb-LnYdbKgufde4sWObXXLT8jisZnNTlF7A3b6dn1p-36UJ46V8mCVf9aLCBKsP2kYcPufSB3DkM?purpose=inline",
-                    "alt": "Must-visit in Tokyo Ginza! The Ultimate Guide to the World's Largest UNIQLO Flagship Store | Trip.com Tokyo"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/pbeEqj_myp6gTDOBSlV1Dzm-B7SobaYnkGvnLsPSNlWnT0Fl3NyrTZT8c0DwX15r-7x2FBN6C28YjorUZKGjWFSRqOz-uLhO8SXpj_vnCAdHIMQIHI1083Uxq95Xn0UcvO6U801fSatJjTkI09BxQZOG4RRlnpqFm4jRWqXP6cU?purpose=inline",
-                    "alt": "Tokio: Tsukiji-Fischmarkt Street Food Tour - Klook Deutschland"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/CRh_auhmn_Gj7PggAhREhzgY1flo7qLR0b-Wxzmr5ryhqvhpsESzhO7JwYow3uEwr8uOAhfV53NqWfeTQzWM2J2bsdBGSk5U2pmEZ8JdXrcOhXsXIsfvV9CcQGBJUX88v0Dv9A3kspAKMZgqytuOLoOLslZ2Vmd4dWNs5NCbgZU?purpose=inline",
-                    "alt": "塩田千春《6つの船》 | ぴあエンタメ情報"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/zIp3Jabac7-WHcX0njgG6sJqJmzlJ8bBgG8uQNXOYUYhFBq-V6uz0moFK2rA8iV5KZ2_DiM-TfM43LyyRkFwr_OlelnopYMGmVnecBzXDAW-1mQfaV2zR0U5DGA1K8d92JYNP3UnlEnieGX1---3cx19pYEbrj60NJ0gpknOJLs?purpose=inline",
-                    "alt": "UNIQLO Japan | FAST RETAILING CO., LTD."
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/INFyI9LfcVnSEanQiKN9y9ojB4rwcA4w7smL5ZU08k6IVfruQ0vlFA_fJwn55FnIoVHFnpy7otJA--rMV6DhwLv3DLBXchZmLFqMPxUMMKI1EQLsBaClby6Ex60c1DGW2m87zCxcXUeK-tQ2RzXvxlU7VTDEwfmEYpkQJPb9p_0?purpose=inline",
-                    "alt": "築地場外市場"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/9XWGkgzKizX6hZ_uLys6cKEgGV9kRlP68I3XzYS6i3VblJZcO2dY8xGec3-TKJSngLWJNCC4tBv_cnkuDGmD-wLwed7-wAN-6-MxcBJIhJqLOWDk70K6bee10hlxcxslIFroEpXJgNQrnlaVgURz4IMkJjj6DqUt3CRxxQHJdAg?purpose=inline",
-                    "alt": "「GINZA SIX」1年で2,000万人来館 | 最新不動産ニュースサイト「R.E.port」"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "Ginza merupakan kawasan belanja kelas atas Tokyo, tetapi kita tidak harus berbelanja barang mahal. UNIQLO, MUJI, restoran cepat saji dan supermarket department store tetap cocok untuk perjalanan dengan anggaran hemat."
-              },
-              {
-                "type": "line",
-                "text": "**Strategi untuk Vina:** kosmetik premium dapat dilihat di department store Ginza, tetapi untuk kosmetik sehari-hari, kita tetap mengutamakan Matsumoto Kiyoshi, Donki dan drugstore lain yang lebih ekonomis."
-              }
-            ]
-          }
-        ]
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1009,9 +948,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Jika ingin seafood, pilih kaisendon sederhana ¥1.200–1.800 (Rp136.800–205.200) per porsi; satu mangkuk bisa dicicipi bersama. Alternatif hemat: Yoshinoya Gyudon ¥498 (Rp56.772) atau Matsuya ¥480 (Rp54.720)."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1173,9 +1109,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Ginza merupakan kawasan belanja kelas atas Tokyo, tetapi kita tidak harus berbelanja barang mahal. Vina bisa melihat kosmetik premium dan menikmati suasana mall."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1309,9 +1242,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Vina🌷 dan Gracia🦋 mencari AIRism, pakaian musim panas dan koleksi Jepang di flagship 12 lantai. Bandingkan harga dengan Indonesia sebelum membeli."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1445,9 +1375,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Stationery, perlengkapan rumah, pakaian sederhana dan snack Jepang. Angel⭐ bisa melihat alat tulis yang unik."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1580,9 +1507,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Lihat depachika, makanan siap saji dan kosmetik premium. Untuk kosmetik sehari-hari, Vina🌷 membandingkan harga dengan Matsumoto Kiyoshi dan Donki yang lebih ekonomis."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1704,9 +1628,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Istirahat dan beli minuman di 7-Eleven Ginza Chikagai; alternatif tetap di mall. Matcha opsional."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1896,9 +1817,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Kuil Buddha bersejarah dengan gerbang kayu besar. Lihat bangunan tradisional dan pelataran kuil; perhatikan jam tutup bangunan."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2028,9 +1946,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Salah satu lokasi foto keluarga terbaik, memperlihatkan Jepang tradisional dan modern dalam satu frame. Foto Vina🌷 , Gracia🦋 dan Angel⭐ dengan kuil dan Tokyo Tower di belakang."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2177,9 +2092,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Foto dari bawah menara merah-putih dan lihat toko souvenir FootTown. Tidak perlu membayar observatorium karena malam nanti ada observatorium gratis."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2345,9 +2257,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Foto patung laba-laba raksasa Maman, Mori Tower dan plaza modern. Lewati jika perpindahan terlalu lama agar tidak terlambat ke observatorium."
-      },
       "selection": {
         "mode": "optional",
         "defaultEnabled": true,
@@ -2482,49 +2391,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Pengalaman sushi conveyor belt di Sushiro Nishiguchi, Palette 6F. Pilih salmon, tuna, tamago, ebi dan inari; 20–24 piring dasar ¥150 (Rp17.100) per piring; batasi pilihan premium. Jika antre panjang, Hidakaya ¥430 (Rp49.020) atau Matsuya ¥480 (Rp54.720).",
-        "editorial": [
-          {
-            "title": "4. Malam: Shinjuku, sushi dan Tokyo Night & Light",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/XEkD1uH23HqtBOuHX2ITYlSfaUR4HccxLM_7wbljJJXu5iGtbAi6NDSIYgUJx4UeM2XGB25A1-WoApNozqiPz0A2eWq3YBR9H50zQOkM3DQp0JzN-JBPIP7LOwgXIz5fbzV9aQPBBo230rj8h3EOzC8k1weoPvUL1DxLib4pA0s?purpose=inline",
-                    "alt": "Tokyo Metropolitan Government Building | Travel Japan - Japan National Tourism Organization (Official Site)"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/CNA5ufjCFBXPGGiH-_E9T5LK9azcHyqU7Lek9URNoO7rq18ei_OG0EsKNIkKBUD3k6SPUB_DcUJ9_AT2tWG-xhKTsv6Aurg2CAxrtVWEkiTsx7MRutYckbl0Lkk2LR8lbM8vQwcS3pKQd07OBqb_045HhPeM3yh-_MfkBzFhr9U?purpose=inline",
-                    "alt": "File:Kabukicho red gate and colorful neon street signs at night, Shinjuku, Tokyo, Japan.jpg - Wikimedia Commons"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/jZI1Z4h2JhZAHiesHaaDAp8dPLu77_rnD2B6IZ-yViUVdwFw9ukP9hzP3ztLUmv00WaybxMunAwjDnoAiXRcgAoYrohDB3BN1FXw_O4ZgRIbCWXzNs4RJKRvJkHpBjxJsjKCXWUHHIPNu5dPFLF27xOHtPjkQu3wNKNljg-TSRA?purpose=inline",
-                    "alt": "Une tête de godzilla domine les bâtiments japonais. photo – Image gratuite de Japon sur Unsplash"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/6KIdisDYJxP8ZWiXYyk8xmwHr1NeAZzmVFCu9tTnlS2PDJAWYjEqNO_54hgNeQJL_0woymx7Pktirrd6n-cLEARIxUFtStAK4ojnCQTvBZbC0UbqAlKsb9vpy2nUCsweAYttLFL_a2q1YYrPkfk_QF2dwDtBVq7X8CPnumXTsAQ?purpose=inline",
-                    "alt": "新宿・代々木上原を散歩｜休日ぶらりデート旅｜みんなの旅プラン【旅色】｜旅行プランは旅色で。"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/B1nNjntucqEo78dTx6AzcfxcpTq75wYtsu6DAMA7yOSU3AgH5ThBZ57YcSFgXvjwnwk7wr7tiZWcgLlk2UDGnD9bI4Sbce221qQ7kZbsxaFPFqDpEU4A-1jj1SdO-W7gJg4_8Nnn2udqm-1wGVc18bCuqLxDeYw_LFovleDgm_w?purpose=inline",
-                    "alt": "신주쿠 5월 여행 날씨와 옷차림, 코스와 경비 총정리 | 트립스토어 블로그"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/8AMzbn0Q4VSsTwvVVWfimti9nizCev0gczT8UDKDy5R0jKCBJ2mTRodCroOdXVeElnZy63gP9i1UYLdBO1jMmdV2qVi5SSvEZdgV0IswhAqPNFxSaNOyB_RsqWjC-ol6UROy-q3OrhnQyEPWMD_NxFwudedEx3Df24EKSCIt6Lc?purpose=inline",
-                    "alt": "Hotel Gracery Shinjuku Updates Godzilla Diorama For 2025 With GMK Display | Godzilla - Toho | News"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/BsDIPE-BuyRRc47AaXb6pOqv4q2PqPSv8umYOK4TvafJUoW9D8pFVDpL096dTu2oxWHrNtTOqok14f7hVPQIwE1RuNzY_6Pz5Ex2wZL4brpGvFyoZQ5b5Pv4i4JLfXk3zIC-OEoQTR1f7_imWH7Ag3KgQ7dk2uZscWQOv6YKMr8?purpose=inline",
-                    "alt": "東京都庁舎"
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2760,9 +2626,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Naik ke observatorium gratis lantai 45 untuk melihat Tokyo dari ketinggian sekitar 202 m. Gracia🦋 dan Angel⭐ mencari landmark dari balik kaca. Referensi tutup 22.00, masuk terakhir 21.30; cek jadwal aktual."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2919,9 +2782,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Saksikan pertunjukan proyeksi cahaya dan animasi pada gedung pemerintahan dari Citizens’ Plaza jika ada jadwal yang sesuai."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -3021,9 +2881,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Foto kepala Godzilla di atas gedung Toho Cinemas/Hotel Gracery dari jalan utama. Gracia🦋 dan Angel⭐ dapat mengambil foto tanpa perlu masuk hotel; akses teras tidak dijamin."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -3141,9 +2998,6 @@
           "calendarDate": "2027-07-16"
         }
       ],
-      "experience": {
-        "narrative": "Foto lampu kota dan gerbang merah Kabukicho dari jalan utama. Tidak masuk gang hiburan dewasa atau mengikuti orang yang menawarkan bar."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -3187,52 +3041,6 @@
     }
   ],
   "intro": "DAY 04 — Jumat · 16 Juli 2027 Belanja Vina🌷 di Ginza, menikmati Tokyo Tower dan melihat gemerlap Tokyo dari ketinggian bersama anak-anak.",
-  "experience": {
-    "intro": [
-      "Dari suasana tenang hingga gemerlap malam, nikmati perjalanan tanpa terburu-buru."
-    ],
-    "photos": [],
-    "editorial": [
-      {
-        "title": "Kyoto atmosphere, Ginza shopping & Tokyo by night",
-        "blocks": [
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/16uLB7hdVvCbkZMtSAWxkM2iGv6rDOSWDsSr-cr2WbvlKkzOHvW0vFol6bNG3qZbulgxTpQXu9K91IFlYX9B0QWT3LdX1tjLQ6lf6ulVxn43wu0p_J3mJO8qtOclE-F_STZDciPE_tgXrn6pY6P8E5y_rvzeXqpq6ykNgLQSfNI?purpose=inline",
-                "alt": "5 Shrines for Luck in Love Across Tokyo | GOOD LUCK TRIP"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/W9E0hIxt643xtUwq4WUbAIpN-Gdb3uXL-mxIiDLjd2bthdwS2k-kW9J9eZMT8PijZsAH47SRE-ZBNWG5ucgCqsFbbEaeoFh82Dvsz4zmsifOv9IXHjWecbgePSMVd0YyzBhUtHtCqR3Ic9NsC25_fZ4jHKWuTnWgNwgjhT_QgV8?purpose=inline",
-                "alt": "銀座のお土産18選！ HANEDA Shoppingでも買えるおすすめ商品 | HANEDA Shopping 羽田空港公式ネットショップ"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/AL-1jB7Jkm9L-1XG5z4seFaTtfnD3SmePrJMXhvGSVIbNFKmhLZTvX25rIsn8G7Ust1UUHRsRI8EsIp9naUzA__A9eLJMjEzjoe8KmWQGblmIifCZXxqLK3fsncZXl23p8g73aQpc7EHNZpMCZGhl-Rfv3pvpbdx-tPyzF1nWfo?purpose=inline",
-                "alt": "Time in Tokyo: All You Must Know Before You Go (2024) - TokyoTreat Blog"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/XAcraAJluJxTCwgDegRUXWBv8008YgxcbxwKlA59KaPDMynUJ2vPc2LPKIswYf5ZX8_MGo1rpBeN2vDRyhNgU2U1-yeFVf511a3IFoHoN6sok0GH-KFvKYYbmOd5XXkIBJkfBr88fgb3tZ7jlo5ZUV95X0p49devrgLATbxklqY?purpose=inline",
-                "alt": "Hie Shrine, Tokyo - Book Tickets & Tours | GetYourGuide"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/2Ob63M2FsjVOP-58rr5HYgPs0QWG1dZvSyB6gcZh1zZoUUKKidtaNmqW0-lhAqLVNe7LYVxG0iZH0RcUT28WncdVFXtsWhqD2T6No-oDoG6AtWFXnWFo8-DI1ozRcYFWpyWE2n-HFdQv--zRRB93jSZqC7Hv-xwNZljjQcGkO8g?purpose=inline",
-                "alt": "Private Tour of Tokyo Shopping Districts - Tokyo - VELTRA"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/bzMHO_NS-osLcxPoiVQOI4PeYp6qiI63qkR-Iij8y6XfRN72CQvlcV0y8Ys1nNg9647RDNqM2ETXf0X54wq3Ci37TGvscRszO1N_xU8-2oFYZodbeOOlACAfEKCBA1S895hmCoRwcUa3kUicaoSQMMN2xBg1QKp9MJHqHqiETWs?purpose=inline",
-                "alt": "Zojo-ji & Tokyo Tower — Night Temple Skyline (HD Wallpaper) | 2048x1342 | Wallpaper Abyss"
-              }
-            ]
-          },
-          {
-            "type": "line",
-            "text": "Hari ini kita akan melihat dua sisi Tokyo yang sangat berbeda. Pagi hari menikmati suasana kuil tradisional seperti di Kyoto, siang hari menjelajahi Ginza yang modern dan elegan, lalu malam hari melihat Tokyo Tower, gedung pencakar langit dan gemerlap Shinjuku."
-          }
-        ]
-      }
-    ]
-  },
   "narrative": {
     "records": [
       {
