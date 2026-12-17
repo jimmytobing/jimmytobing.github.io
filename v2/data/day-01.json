@@ -856,5 +856,17 @@
         ]
       }
     ]
-  }
+  },
+  "groups": [
+    {
+      "id": "day-1-group-1",
+      "title": "Jakarta → Singapore → Tokyo",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "day1-journey"
+      ]
+    }
+  ]
 }
