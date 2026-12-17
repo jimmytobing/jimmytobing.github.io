@@ -36,7 +36,7 @@
           "critical": true,
           "optional": false,
           "fixed": false,
-          "photoSrc": "foto/thumb/002.jpg.webp"
+          "photoSrc": "foto/thumb/001.jpg.webp"
         },
         {
           "id": "s13-0-2",
@@ -47,7 +47,7 @@
           "critical": true,
           "optional": false,
           "fixed": false,
-          "photoSrc": "foto/thumb/002.jpg.webp"
+          "photoSrc": "foto/thumb/001.jpg.webp"
         },
         {
           "id": "s13-0-3",
@@ -439,12 +439,11 @@
           "sourceArchive": "KREDIT_FOTO.csv"
         },
         {
-          "src": "foto/thumb/002.jpg.webp",
-          "full": "foto/002.jpg",
-          "alt": "[Jakarta] Departure Hall",
-          "credit": "Openverse: ..prepped for the red-eye.. — Ferry Octavian — by-nc-nd — 2.0",
-          "source": "https://www.flickr.com/photos/15739586@N08/16657692640",
-          "sourceArchive": "KREDIT_FOTO.csv"
+          "src": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "full": "foto/chat-9f991b6993e9fc21d71cb463.jpg",
+          "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg",
+          "credit": "Simon_sees from Australia — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Scoot,_Boeing_787-9_Dreamliner,_9V-OJC_(20263290186).jpg"
         },
         {
           "src": "foto/thumb/139.jpg.webp",
@@ -505,13 +504,6 @@
           "credit": "The Straits Times — transit T1",
           "source": "https://cassette.sphdigital.com.sg/image/straitstimes/1508246b3a551503653fc5cc889e26dccc452d21cabe53e92a9b979d9e86ac41",
           "sourceArchive": "KREDIT_FOTO.csv"
-        },
-        {
-          "src": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
-          "full": "foto/chat-9f991b6993e9fc21d71cb463.jpg",
-          "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg",
-          "credit": "Simon_sees from Australia — CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Scoot,_Boeing_787-9_Dreamliner,_9V-OJC_(20263290186).jpg"
         },
         {
           "src": "foto/thumb/chat-9601cc2a7c1ce7ce00b161c2.jpg.webp",
