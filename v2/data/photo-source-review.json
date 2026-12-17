@@ -1,0 +1,16 @@
+{
+  "method": "Exact original filename, only one distinct URL in legacy archives; conflicting URLs intentionally unresolved. Source URL is not license verification. Canonical Commons File pages recovered when all candidates identify the identical decoded filename on Wikimedia domains.",
+  "recovered": 105,
+  "missing_source": 4,
+  "conflicts": [
+    {
+      "thumbnail": "foto/thumb/114.jpg.webp",
+      "candidates": [
+        "https://www.flickr.com/photos/129575161@N05/21285813723",
+        "https://commons.wikimedia.org/wiki/File:Scoot,_Boeing_787-9_9V-OJE_%22Happy_50th_Birthday_Singapore!!%22_NRT_(21285813723).jpg"
+      ],
+      "review_status": "unresolved"
+    }
+  ],
+  "canonical_recovered": 25
+}

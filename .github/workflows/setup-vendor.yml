@@ -1,0 +1,51 @@
+name: Setup local PWA vendor libraries
+on:
+  push:
+    branches: [v2-pwa]
+    paths:
+      - '.github/workflows/setup-vendor.yml'
+      - 'v2/vendor/download.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: v2-vendor-provision
+  cancel-in-progress: false
+jobs:
+  provision:
+    if: github.ref == 'refs/heads/v2-pwa'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: v2-pwa
+      - name: Download pinned libraries
+        run: python3 v2/vendor/download.py
+      - name: Verify downloaded files
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          root = Path('v2/vendor')
+          manifest = json.loads((root / 'manifest.json').read_text())
+          expected = ['react.production.min.js', 'react-dom.production.min.js', 'htm.umd.js', 'LICENSE-react', 'LICENSE-react-dom', 'LICENSE-htm']
+          assert set(manifest) == set(expected)
+          for name in expected:
+              data = (root / name).read_bytes()
+              assert len(data) > 100, name
+              assert hashlib.sha256(data).hexdigest() == manifest[name]['sha256'], name
+              assert not data.lstrip().startswith(b'<'), name
+              print(name, len(data), manifest[name]['sha256'])
+          PY
+      - name: Commit vendor files to development branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add v2/vendor/
+          if git diff --cached --quiet; then
+            echo 'Vendor files already current'
+            exit 0
+          fi
+          git commit -m "Vendor pinned React and HTM browser distributions"
+          git push origin HEAD:refs/heads/v2-pwa

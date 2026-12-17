@@ -1,0 +1,72 @@
+name: Provision standard UI assets
+on:
+  push:
+    branches: [v2-pwa]
+    paths:
+      - '.github/workflows/setup-ui.yml'
+      - '.github/workflows/test-v2.yml'
+      - 'v2/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: v2-ui-provision
+  cancel-in-progress: false
+jobs:
+  provision:
+    if: github.ref == 'refs/heads/v2-pwa'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      tested_sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: v2-pwa
+      - name: Download pinned UI distributions
+        run: |
+          set -eu
+          curl --fail --location --retry 3 https://github.com/tailwindlabs/tailwindcss/releases/download/v4.1.11/tailwindcss-linux-x64 -o /tmp/tailwindcss
+          chmod +x /tmp/tailwindcss
+          curl --fail --location --retry 3 https://cdn.jsdelivr.net/npm/daisyui@5.0.43/daisyui.css -o v2/vendor/daisyui.css
+          curl --fail --location --retry 3 https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js -o v2/vendor/lucide.min.js
+          curl --fail --location --retry 3 https://cdn.jsdelivr.net/npm/daisyui@5.0.43/LICENSE -o v2/vendor/LICENSE-daisyui
+          curl --fail --location --retry 3 https://cdn.jsdelivr.net/npm/lucide@0.468.0/LICENSE -o v2/vendor/LICENSE-lucide
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/tailwindlabs/tailwindcss/v4.1.11/LICENSE -o v2/vendor/LICENSE-tailwind
+          /tmp/tailwindcss -i v2/assets/tailwind.input.css -o v2/assets/tailwind.min.css --minify
+          cp fonts/Quicksand.woff2 v2/assets/Quicksand.woff2
+          cp fonts/OFL-Quicksand.txt v2/assets/OFL-Quicksand.txt
+      - name: Generate PWA PNG icons
+        run: python3 v2/tools/icons.py
+      - name: Record asset integrity
+        run: |
+          python3 - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          root=Path('v2')
+          paths=['vendor/daisyui.css','vendor/lucide.min.js','vendor/LICENSE-daisyui','vendor/LICENSE-lucide','vendor/LICENSE-tailwind','assets/tailwind.min.css','assets/Quicksand.woff2','assets/OFL-Quicksand.txt','assets/icon-192.png','assets/icon-512.png','assets/icon-maskable-512.png','assets/apple-touch-icon.png']
+          manifest={}
+          for name in paths:
+              data=(root/name).read_bytes()
+              assert len(data)>100 and not data.lstrip().startswith(b'<'), name
+              manifest[name]={'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)}
+          (root/'assets/ui-manifest.json').write_text(json.dumps({'versions':{'tailwind':'4.1.11','daisyui':'5.0.43','lucide':'0.468.0'},'files':manifest},indent=2)+'\n')
+          PY
+      - name: Commit generated assets
+        id: commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add v2/vendor/daisyui.css v2/vendor/lucide.min.js v2/vendor/LICENSE-* v2/assets/
+          if ! git diff --cached --quiet; then
+            git commit -m "Provision pinned Tailwind, daisyUI, Lucide and local font"
+            git push origin HEAD:refs/heads/v2-pwa
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  smoke:
+    needs: provision
+    permissions:
+      contents: read
+    uses: ./.github/workflows/test-v2.yml
+    with:
+      target_sha: ${{ needs.provision.outputs.tested_sha }}

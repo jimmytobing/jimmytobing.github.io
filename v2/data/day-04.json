@@ -1,0 +1,1426 @@
+{
+  "day": 4,
+  "date": "2027-07-16",
+  "title": "Ginza, Tokyo Tower & Shinjuku by night",
+  "activities": [
+    {
+      "id": "s16-2",
+      "title": "[Akasaka] Hie Shrine — Sanno Inari",
+      "tasks": [
+        {
+          "id": "s15-16-0",
+          "text": "🚆 Naik JR Yamanote ke Shinagawa, transit Keikyu dan turun di Kōjiya.",
+          "clock": "15 Jul · 20.15–21.21 JST · 1 jam 6 menit",
+          "detail": "🚆 Naik JR Yamanote ke Shinagawa, transit Keikyu dan turun di Kōjiya. IC dewasa/orang: JR ¥253 (Rp28.842) IC dewasa/orang: Keikyu ¥200–300 (Rp22.800–34.200)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=35.554844%2C139.734501",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Matsuya%20Shinjuku&destination=35.554844%2C139.734501&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s15-16-3",
+          "text": "🚶 Jalan 7 menit → Apartemen Sho (titik perkiraan) — konfirmasi alamat Sho",
+          "clock": "15 Jul · 21.21–21.30 JST · 9 menit",
+          "detail": "🚶 Jalan 7 menit → Apartemen Sho (titik perkiraan) — konfirmasi alamat Sho Istirahat lebih awal setelah jalan pedesaan.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-0-0",
+          "text": "🍽️ Sarapan dan persiapan berangkat.",
+          "clock": "16 Jul · 07.00–07.40 JST · 40 menit",
+          "detail": "🍽️ Sarapan dan persiapan berangkat. Sarapan nasi, telur atau roti. Siapkan topi, sunscreen, air minum dan kipas portabel. Biaya: ¥1.200–2.000 (Rp136.800–228.000)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=35.554844%2C139.734501",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-1-0",
+          "text": "🚆 Kereta menuju Hie Shrine. — Apartemen Sho (titik perkiraan) — Jalan 7 menit",
+          "clock": "16 Jul · 07.40–07.47 JST · 7 menit",
+          "detail": "🚆 Kereta menuju Hie Shrine. — Apartemen Sho (titik perkiraan) — Jalan 7 menit",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Hie%20Shrine%20Tokyo",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=35.554844%2C139.734501&destination=Hie%20Shrine%20Tokyo&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-1-1",
+          "text": "📍 Kōjiya — Keikyu/Toei Asakusa",
+          "clock": "16 Jul · 07.47–08.02 JST · 15 menit",
+          "detail": "📍 Kōjiya — Keikyu/Toei Asakusa Keikyu/Toei Asakusa Line menuju Shimbashi, pindah Ginza Line menuju Tameike-Sanno. Pastikan kereta tidak berakhir di Shinagawa. IC dewasa/orang: Keikyu + Toei ¥400–550 (Rp45.600–62.700)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-1-2",
+          "text": "📍 Transit di Shimbashi ke Ginza Line dan turun di Tameike-Sanno.",
+          "clock": "16 Jul · 08.02–08.32 JST · 30 menit",
+          "detail": "📍 Transit di Shimbashi ke Ginza Line dan turun di Tameike-Sanno. IC dewasa/orang: Tokyo Metro ¥178 (Rp20.292)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-1-4",
+          "text": "🚶 Jalan 5–10 menit → Hie Shrine Tokyo",
+          "clock": "16 Jul · 08.32–08.40 JST · 8 menit",
+          "detail": "🚶 Jalan 5–10 menit → Hie Shrine Tokyo",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-2-0",
+          "text": "🚶 Jalan 5–10 menit dalam kawasan. (Hie Shrine Tokyo → Hie Shrine Sanno Inari Tokyo).",
+          "clock": "16 Jul · 08.40–08.50 JST · 10 menit",
+          "detail": "🚶 Jalan 5–10 menit dalam kawasan. (Hie Shrine Tokyo → Hie Shrine Sanno Inari Tokyo). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Hie%20Shrine%20Tokyo&destination=Hie%20Shrine%20Sanno%20Inari%20Tokyo&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-2-1",
+          "text": "📷 Foto torii merah Sanno Inari.",
+          "clock": "16 Jul · 08.50–09.10 JST · 20 menit",
+          "detail": "📷 Foto torii merah Sanno Inari.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-944cf42fb2cabd679490858b.jpg.webp",
+          "full": "foto/chat-944cf42fb2cabd679490858b.jpg",
+          "alt": "Torii, Hie Shrine, Nagatachō, Tokyo - Jun 24, 2013 (1).jpg",
+          "credit": "Dick Thomas Johnson — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Torii,_Hie_Shrine,_Nagatach%C5%8D,_Tokyo_-_Jun_24,_2013_(1).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-26335401da997839b9f2a8eb.jpg.webp",
+          "full": "foto/chat-26335401da997839b9f2a8eb.jpg",
+          "alt": "Hie Shrine Torii entrance from the side.jpg",
+          "credit": "Immanuelle — CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Hie_Shrine_Torii_entrance_from_the_side.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-a2308f8b7999df7665c39e8f.jpg.webp",
+          "full": "foto/chat-a2308f8b7999df7665c39e8f.jpg",
+          "alt": "Torii of Hie-jinja Shrine, Komae.jpg",
+          "credit": "イカしたイカ — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Torii_of_Hie-jinja_Shrine,_Komae.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-46bb4d858dda5814fdd2e7c8.jpg.webp",
+          "full": "foto/chat-46bb4d858dda5814fdd2e7c8.jpg",
+          "alt": "Torii in snow, Hie Shrine, Nagatacho, Tokyo - Jan 6, 2022.jpg",
+          "credit": "Hetarllen Mumriken — CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Torii_in_snow,_Hie_Shrine,_Nagatacho,_Tokyo_-_Jan_6,_2022.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-2f642843b0a700b5847fd5c7.jpg.webp",
+          "full": "foto/chat-2f642843b0a700b5847fd5c7.jpg",
+          "alt": "Platfome at Tameike-sannō(Ginza Line).JPG",
+          "credit": "GOXZ7 — CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Platfome_at_Tameike-sann%C5%8D(Ginza_Line).JPG"
+        },
+        {
+          "src": "foto/thumb/chat-bb83054235109d2c7e31b853.jpg.webp",
+          "full": "foto/chat-bb83054235109d2c7e31b853.jpg",
+          "alt": "Tokyo-Metro Tameike-sanno-STA Platform1-2.jpg",
+          "credit": "MaedaAkihiko — CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Tameike-sanno-STA_Platform1-2.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-a475a9d127a241b4a755a083.jpg.webp",
+          "full": "foto/chat-a475a9d127a241b4a755a083.jpg",
+          "alt": "TokyoMetro-G06-Tameike-Sanno-station-platform.jpg",
+          "credit": "LERK — CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:TokyoMetro-G06-Tameike-Sanno-station-platform.jpg"
+        },
+        {
+          "src": "foto/thumb/046.jpg.webp",
+          "full": "foto/046.jpg",
+          "alt": "[Kōjiya → Akasaka] Komuter",
+          "credit": "Wikimedia Commons: Tameike-sanno station-platforms-feb20-2015.jpg — Nesnad — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tameike-sanno_station-platforms-feb20-2015.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/chat-04e4ff732b1020cea23f977b.jpg.webp",
+          "full": "foto/chat-04e4ff732b1020cea23f977b.jpg",
+          "alt": "朝食 2014 (15003666635).jpg",
+          "credit": "zenjiro — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%9D%E9%A3%9F_2014_(15003666635).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-606b8aa519e95170f39aba48.jpg.webp",
+          "full": "foto/chat-606b8aa519e95170f39aba48.jpg",
+          "alt": "今日も元気だ目玉焼きがうまい (52730775531).jpg",
+          "credit": "__U___ — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%8A%E6%97%A5%E3%82%82%E5%85%83%E6%B0%97%E3%81%A0%E7%9B%AE%E7%8E%89%E7%84%BC%E3%81%8D%E3%81%8C%E3%81%86%E3%81%BE%E3%81%84_(52730775531).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+          "full": "foto/chat-ca6319cb73f10068e996169b.jpg",
+          "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg",
+          "credit": "othree — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2013-04-04_Platforms_of_Shinagawa_Station_(Keikyu).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-9c85bc9f6ad1bff78fc51d8f.jpg.webp",
+          "full": "foto/chat-9c85bc9f6ad1bff78fc51d8f.jpg",
+          "alt": "Keikyu-Shinagawa-Sta-Platform.JPG",
+          "credit": "Nyao148 — CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Keikyu-Shinagawa-Sta-Platform.JPG"
+        },
+        {
+          "src": "foto/thumb/chat-57e50aeef5ff1d8211bed32d.jpg.webp",
+          "full": "foto/chat-57e50aeef5ff1d8211bed32d.jpg",
+          "alt": "Keikyu-Shinagawa-STA Home3.jpg",
+          "credit": "MaedaAkihiko — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Keikyu-Shinagawa-STA_Home3.jpg"
+        },
+        {
+          "src": "foto/thumb/044.jpg.webp",
+          "full": "foto/044.jpg",
+          "alt": "[Shinjuku → Kōjiya] Pulang",
+          "credit": "Wikimedia Commons: Keikyu shinagawa station for sengakuji.JPG — Toshinori baba — CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Keikyu_shinagawa_station_for_sengakuji.JPG",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        }
+      ],
+      "description": "Foto Vina🌷 dan anak-anak di tangga dengan deretan gerbang torii merah Sanno Inari. Alternatif Fushimi Inari di Kyoto.",
+      "cost": "Total: ¥1.200–2.000 (Rp136.800–228.000) + IC ¥1.031–1.281 (Rp117.534–146.034) / dewasa",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Hie%20Shrine%20Sanno%20Inari%20Tokyo",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-101",
+      "title": "[Akasaka] Hie Shrine Main Hall",
+      "tasks": [
+        {
+          "id": "s16-101-0",
+          "text": "🚶 Jalan 3–5 menit dari jalur torii. (Hie Shrine Sanno Inari Tokyo → Hie Shrine Main Hall Tokyo).",
+          "clock": "16 Jul · 09.10–09.15 JST · 5 menit",
+          "detail": "🚶 Jalan 3–5 menit dari jalur torii. (Hie Shrine Sanno Inari Tokyo → Hie Shrine Main Hall Tokyo). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Hie%20Shrine%20Sanno%20Inari%20Tokyo&destination=Hie%20Shrine%20Main%20Hall%20Tokyo&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-101-1",
+          "text": "📍 Lihat kuil utama dan patung monyet.",
+          "clock": "16 Jul · 09.15–09.35 JST · 20 menit",
+          "detail": "📍 Lihat kuil utama dan patung monyet.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/047.jpg.webp",
+          "full": "foto/047.jpg",
+          "alt": "[Akasaka] Hie Shrine",
+          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+          "source": "https://commons.wikimedia.org/wiki/File:Hie_Shrine_Tokyo.jpg",
+          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+        },
+        {
+          "src": "foto/thumb/external-e93a722a21eef06697678983.jpg.webp",
+          "full": "foto/external-e93a722a21eef06697678983.jpg",
+          "alt": "Hie Shrine Main Hall — ANA InterContinental",
+          "credit": "Hie Shrine Main Hall — ANA InterContinental",
+          "source": "https://anaintercontinental-tokyo.jp/en/location/hie-shrine/"
+        }
+      ],
+      "description": "Lihat bangunan kuil utama dan patung monyet yang menjadi simbol khas kuil ini. Hormati pengunjung yang beribadah.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Hie%20Shrine%20Main%20Hall%20Tokyo",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-4",
+      "title": "[Tsukiji] Outer Market",
+      "tasks": [
+        {
+          "id": "s16-3-0",
+          "text": "🚆 Naik Tokyo Metro dari Tameike-Sanno, transit di Ginza ke Hibiya Line dan turun di Tsukiji.",
+          "clock": "16 Jul · 09.35–10.08 JST · 33 menit",
+          "detail": "🚆 Naik Tokyo Metro dari Tameike-Sanno, transit di Ginza ke Hibiya Line dan turun di Tsukiji. Jumat Imperial Palace East Gardens tutup, jadi langsung ke pasar. IC dewasa/orang: Tokyo Metro ¥178–209 (Rp20.292–23.826) (satu perjalanan, transit Ginza tanpa tarif tambahan)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Tsukiji%20Outer%20Market",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Hie%20Shrine%20Main%20Hall%20Tokyo&destination=Tsukiji%20Outer%20Market&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-3-3",
+          "text": "🚶 Berjalan dari stasiun Tsukiji menuju Outer Market dan menyusuri kios.",
+          "clock": "16 Jul · 10.08–10.25 JST · 17 menit",
+          "detail": "🚶 Berjalan dari stasiun Tsukiji menuju Outer Market dan menyusuri kios.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-4-1",
+          "text": "📍 Jelajahi pasar dan cicipi jajanan.",
+          "clock": "16 Jul · 10.25–11.00 JST · 35 menit",
+          "detail": "📍 Jelajahi pasar dan cicipi jajanan. Biaya: Snack ¥150–400 (Rp17.100–45.600) per item",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/049.jpg.webp",
+          "full": "foto/049.jpg",
+          "alt": "[Tsukiji] Outer Market",
+          "credit": "www.gotokyo.org — gambar utama halaman (perlu tinjau)",
+          "source": "https://www.gotokyo.org/en/spot/65/",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/144.jpg.webp",
+          "full": "foto/144.jpg",
+          "alt": "Yoshinoya — Gyudon Namimori",
+          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+          "source": "https://commons.wikimedia.org/wiki/File:Gyuu-don_001.jpg",
+          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+        },
+        {
+          "src": "foto/thumb/chat-d5dde8b13fa99bc09a3cbe60.jpg.webp",
+          "full": "foto/chat-d5dde8b13fa99bc09a3cbe60.jpg",
+          "alt": "Tokyo-Metro-Hibiya-Line-03-101F-20190603.jpg",
+          "credit": "TRR2000 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro-Hibiya-Line-03-101F-20190603.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-866400069b214b8f637ee5fd.jpg.webp",
+          "full": "foto/chat-866400069b214b8f637ee5fd.jpg",
+          "alt": "Hibiya Station (Tokyo Metro) (2082541961).jpg",
+          "credit": "Hideyuki KAMON — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Hibiya_Station_(Tokyo_Metro)_(2082541961).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-c08cf7190ec42238dbc91f5c.jpg.webp",
+          "full": "foto/chat-c08cf7190ec42238dbc91f5c.jpg",
+          "alt": "Tokyo-Metro-Hibiya-Line-13000-Series-Railway-Transport-20190422.jpg",
+          "credit": "TRR2000 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro-Hibiya-Line-13000-Series-Railway-Transport-20190422.jpg"
+        },
+        {
+          "src": "foto/thumb/048.jpg.webp",
+          "full": "foto/048.jpg",
+          "alt": "[Akasaka → Tsukiji] Metro",
+          "credit": "Wikimedia Commons: 東京メトロ13000系13122編成.jpg — えぬはち — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD13000%E7%B3%BB13122%E7%B7%A8%E6%88%90.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        }
+      ],
+      "description": "Lihat toko seafood, tuna, telur gulung tamagoyaki dan jajanan Jepang. Cicipi satu-dua snack dan periksa harga sebelum membeli; utamakan restoran indoor saat tengah hari.",
+      "cost": "Total: ¥150–400 (Rp17.100–45.600) per snack + IC ¥178–209 (Rp20.292–23.826) / dewasa",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Tsukiji%20Outer%20Market",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-5",
+      "title": "[Tsukiji] Lunch hemat",
+      "tasks": [
+        {
+          "id": "s16-5-0",
+          "text": "🚶 Jalan 3–10m. (Tsukiji Outer Market → Yoshinoya Tsukiji Tokyo).",
+          "clock": "16 Jul · 11.00–11.10 JST · 10 menit",
+          "detail": "🚶 Jalan 3–10m. (Tsukiji Outer Market → Yoshinoya Tsukiji Tokyo).",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Tsukiji%20Outer%20Market&destination=Yoshinoya%20Tsukiji%20Tokyo&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-5-1",
+          "text": "🍽️ Lunch seafood atau gyudon.",
+          "clock": "16 Jul · 11.10–11.45 JST · 35 menit",
+          "detail": "🍽️ Lunch seafood atau gyudon. Biaya: hemat ¥1.920–1.992 (Rp218.880–227.088) / seafood ¥4.800–7.200 (Rp547.200–820.800) (4 porsi)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-aec078a706051b0e170b11c7.jpg.webp",
+          "full": "foto/chat-aec078a706051b0e170b11c7.jpg",
+          "alt": "Cheese Gyudon of Yoshinoya 01.jpg",
+          "credit": "ノボホショコロトソ — CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cheese_Gyudon_of_Yoshinoya_01.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-be4643cb7679f347eaa439b1.jpg.webp",
+          "full": "foto/chat-be4643cb7679f347eaa439b1.jpg",
+          "alt": "Gyudon @ Yoshinoya @ Shimbashi (9493194182).jpg",
+          "credit": "Guilhem Vellut from Annecy, France — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gyudon_@_Yoshinoya_@_Shimbashi_(9493194182).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-ed4c8c2689645b421486605b.jpg.webp",
+          "full": "foto/chat-ed4c8c2689645b421486605b.jpg",
+          "alt": "Yoshinoya gyudon Jakarta.jpg",
+          "credit": "Cun Cun — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Yoshinoya_gyudon_Jakarta.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-2fb935f6fd25658be9f36d17.jpg.webp",
+          "full": "foto/chat-2fb935f6fd25658be9f36d17.jpg",
+          "alt": "023 Yoshinoya fast food restaurant chain in Japan - gyudon bowl restaurant.jpg",
+          "credit": "Marek Ślusarczyk ( Tupungato ) Photo portfolio — CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:023_Yoshinoya_fast_food_restaurant_chain_in_Japan_-_gyudon_bowl_restaurant.jpg"
+        }
+      ],
+      "description": "Jika ingin seafood, pilih kaisendon sederhana ¥1.200–1.800 (Rp136.800–205.200) per porsi; satu mangkuk bisa dicicipi bersama. Alternatif hemat: Yoshinoya Gyudon ¥498 (Rp56.772) atau Matsuya ¥480 (Rp54.720).",
+      "cost": "Total: hemat ¥1.920–1.992 (Rp218.880–227.088) / seafood ¥4.800–7.200 (Rp547.200–820.800) (4 porsi)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Yoshinoya%20Tsukiji%20Tokyo",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-6",
+      "title": "[Ginza] GINZA SIX",
+      "tasks": [
+        {
+          "id": "s16-6-0",
+          "text": "🚶 Jalan 12–18m atau Metro singkat. (Yoshinoya Tsukiji Tokyo → GINZA SIX).",
+          "clock": "16 Jul · 11.45–12.03 JST · 18 menit",
+          "detail": "🚶 Jalan 12–18m atau Metro singkat. (Yoshinoya Tsukiji Tokyo → GINZA SIX). Biaya: Gratis (Rp0) masuk",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Yoshinoya%20Tsukiji%20Tokyo&destination=GINZA%20SIX&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-6-1",
+          "text": "🛍️ Atrium, depachika dan belanja",
+          "clock": "16 Jul · 12.03–12.24 JST · 21 menit",
+          "detail": "🛍️ Atrium, depachika dan belanja",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-6-1-sub1",
+          "text": "📍 matcha opsional.",
+          "clock": "16 Jul · 12.24–12.45 JST · 21 menit",
+          "detail": "📍 matcha opsional.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/051.jpg.webp",
+          "full": "foto/051.jpg",
+          "alt": "[Ginza] GINZA SIX",
+          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+          "source": "https://commons.wikimedia.org/wiki/File:GINZA_SIX_Level_6_2018.jpg",
+          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+        },
+        {
+          "src": "foto/thumb/054.jpg.webp",
+          "full": "foto/054.jpg",
+          "alt": "[Ginza] Mitsukoshi",
+          "credit": "Wikimedia Commons: モス越 三越 (53198612191).jpg — nakashi from Chofu, Tokyo, JAPAN — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E3%83%A2%E3%82%B9%E8%B6%8A_%E4%B8%89%E8%B6%8A_(53198612191).jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/053.jpg.webp",
+          "full": "foto/053.jpg",
+          "alt": "[Ginza] MUJI Ginza",
+          "credit": "Mindtrip — MUJI Ginza",
+          "source": "https://mindtrip.ai/attraction/tokyo/muji-ginza/at-Syjxjo9N",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        }
+      ],
+      "description": "Jelajahi atrium, instalasi seni, toko lifestyle dan depachika di basement. Lihat kemasan makanan dan oleh-oleh premium Jepang. Nakamura Tokichi untuk matcha khas Uji tetap opsional.",
+      "cost": "Total: Gratis (Rp0) masuk",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=GINZA%20SIX",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-7",
+      "title": "[Ginza] UNIQLO Flagship",
+      "tasks": [
+        {
+          "id": "s16-7-0",
+          "text": "🚶 Jalan 3–5m. (GINZA SIX → UNIQLO Ginza).",
+          "clock": "16 Jul · 12.45–12.50 JST · 5 menit",
+          "detail": "🚶 Jalan 3–5m. (GINZA SIX → UNIQLO Ginza).",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=GINZA%20SIX&destination=UNIQLO%20Ginza&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-7-1",
+          "text": "🛍️ Belanja AIRism dan fashion.",
+          "clock": "16 Jul · 12.50–13.45 JST · 55 menit",
+          "detail": "🛍️ Belanja AIRism dan fashion. Biaya: Belanja pribadi",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/052.jpg.webp",
+          "full": "foto/052.jpg",
+          "alt": "[Ginza] UNIQLO Flagship",
+          "credit": "Japantrips — UNIQLO Ginza",
+          "source": "https://cdn.shopify.com/s/files/1/0680/4094/9989/files/inside_uniqlo_ginza.jpg?v=1772869766",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        }
+      ],
+      "description": "Vina🌷 dan Gracia🦋 mencari AIRism, pakaian musim panas dan koleksi Jepang di flagship 12 lantai. Bandingkan harga dengan Indonesia sebelum membeli.",
+      "cost": "Total: Belanja pribadi",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=UNIQLO%20Ginza",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-8",
+      "title": "[Ginza] MUJI Ginza",
+      "tasks": [
+        {
+          "id": "s16-8-0",
+          "text": "🚶 Jalan 5–10m. (UNIQLO Ginza → MUJI Ginza).",
+          "clock": "16 Jul · 13.45–13.55 JST · 10 menit",
+          "detail": "🚶 Jalan 5–10m. (UNIQLO Ginza → MUJI Ginza).",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=UNIQLO%20Ginza&destination=MUJI%20Ginza&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-8-1",
+          "text": "🍽️ Lihat alat tulis, snack dan perlengkapan rumah.",
+          "clock": "16 Jul · 13.55–14.45 JST · 50 menit",
+          "detail": "🍽️ Lihat alat tulis, snack dan perlengkapan rumah. Biaya: Belanja pribadi",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-60a73a3b8e0a432b051a3f75.jpg.webp",
+          "full": "foto/chat-60a73a3b8e0a432b051a3f75.jpg",
+          "alt": "Muji Ginza Lithuania.jpg",
+          "credit": "Zykasaa — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Muji_Ginza_Lithuania.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-24ce94e6d5573444a3ab7f50.jpg.webp",
+          "full": "foto/chat-24ce94e6d5573444a3ab7f50.jpg",
+          "alt": "Suitcases in the Muji Ginza store November 2023.jpg",
+          "credit": "Nick-D — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Suitcases_in_the_Muji_Ginza_store_November_2023.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-44fff6acdfc4867c09806768.jpg.webp",
+          "full": "foto/chat-44fff6acdfc4867c09806768.jpg",
+          "alt": "Mens clothes at the Muji Ginza store November 2023.jpg",
+          "credit": "Nick-D — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mens_clothes_at_the_Muji_Ginza_store_November_2023.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-d794c204065918cbbd0131b8.jpg.webp",
+          "full": "foto/chat-d794c204065918cbbd0131b8.jpg",
+          "alt": "Tokyo (53442437812).jpg",
+          "credit": "Cambodia4kids.org Beth Kanter from California, USA — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tokyo_(53442437812).jpg"
+        }
+      ],
+      "description": "Stationery, perlengkapan rumah, pakaian sederhana dan snack Jepang. Angel⭐ bisa melihat alat tulis yang unik.",
+      "cost": "Total: Belanja pribadi",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=MUJI%20Ginza",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-9",
+      "title": "[Ginza] Mitsukoshi",
+      "tasks": [
+        {
+          "id": "s16-9-0",
+          "text": "🚶 Jalan 5–8m. (MUJI Ginza → Ginza Mitsukoshi).",
+          "clock": "16 Jul · 14.45–14.53 JST · 8 menit",
+          "detail": "🚶 Jalan 5–8m. (MUJI Ginza → Ginza Mitsukoshi). Biaya: Gratis (Rp0) masuk",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=MUJI%20Ginza&destination=Ginza%20Mitsukoshi&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-9-1",
+          "text": "📍 Kosmetik dan depachika.",
+          "clock": "16 Jul · 14.53–15.30 JST · 37 menit",
+          "detail": "📍 Kosmetik dan depachika.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/054.jpg.webp",
+          "full": "foto/054.jpg",
+          "alt": "[Ginza] Mitsukoshi",
+          "credit": "Wikimedia Commons: モス越 三越 (53198612191).jpg — nakashi from Chofu, Tokyo, JAPAN — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E3%83%A2%E3%82%B9%E8%B6%8A_%E4%B8%89%E8%B6%8A_(53198612191).jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        }
+      ],
+      "description": "Lihat depachika, makanan siap saji dan kosmetik premium. Untuk kosmetik sehari-hari, Vina🌷 membandingkan harga dengan Matsumoto Kiyoshi dan Donki yang lebih ekonomis.",
+      "cost": "Total: Gratis (Rp0) masuk",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Ginza%20Mitsukoshi",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-10",
+      "title": "[Ginza] Istirahat murah",
+      "tasks": [
+        {
+          "id": "s16-10-0",
+          "text": "🚶 Jalan menuju 7-Eleven Ginza Chikagai; atau tetap di mall jika tidak perlu membeli. (Ginza Mitsukoshi → 7-Eleven Ginza Chikagai).",
+          "clock": "16 Jul · 15.30–15.35 JST · 5 menit",
+          "detail": "🚶 Jalan menuju 7-Eleven Ginza Chikagai; atau tetap di mall jika tidak perlu membeli. (Ginza Mitsukoshi → 7-Eleven Ginza Chikagai). Biaya: ¥600–1.400 (Rp68.400–159.600) keluarga",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Ginza%20Mitsukoshi&destination=7-Eleven%20Ginza%20Chikagai%20Tokyo&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-10-1",
+          "text": "☕ Beli minuman di 7-Eleven dan istirahat.",
+          "clock": "16 Jul · 15.35–16.00 JST · 25 menit",
+          "detail": "☕ Beli minuman di 7-Eleven dan istirahat.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-5eecf87249a42bd1b9d26ff9.jpg.webp",
+          "full": "foto/chat-5eecf87249a42bd1b9d26ff9.jpg",
+          "alt": "Green tea glass bottles.jpg",
+          "credit": "おいでやす千年の都 — CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Green_tea_glass_bottles.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-7ccdbed5e0987e62cae10b4a.jpg.webp",
+          "full": "foto/chat-7ccdbed5e0987e62cae10b4a.jpg",
+          "alt": "Green tea servise01.jpg",
+          "credit": "Miya.m — CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Green_tea_servise01.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-a4dec58ee8edb0402a0eefb2.jpg.webp",
+          "full": "foto/chat-a4dec58ee8edb0402a0eefb2.jpg",
+          "alt": "Japanese green tea.jpg",
+          "credit": "Codobai — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Japanese_green_tea.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-15f73925009b0c3b678aa90f.jpg.webp",
+          "full": "foto/chat-15f73925009b0c3b678aa90f.jpg",
+          "alt": "AYATAKA, Green tea.jpg",
+          "credit": "Mj-bird — CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:AYATAKA,_Green_tea.jpg"
+        }
+      ],
+      "description": "Istirahat dan beli minuman di 7-Eleven Ginza Chikagai; alternatif tetap di mall. Matcha opsional.",
+      "cost": "Total: ¥600–1.400 (Rp68.400–159.600) keluarga",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=7-Eleven%20Ginza%20Chikagai%20Tokyo",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-12",
+      "title": "[Minato] Zojoji Temple",
+      "tasks": [
+        {
+          "id": "s16-11-0",
+          "text": "🚆 Metro menuju Zojoji. — 7-Eleven Ginza Chikagai — Higashi-Ginza",
+          "clock": "16 Jul · 16.00–16.08 JST · 8 menit",
+          "detail": "🚆 Metro menuju Zojoji. — 7-Eleven Ginza Chikagai — Higashi-Ginza Menuju Zojoji setelah panas mereda.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Zojoji%20Temple",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=7-Eleven%20Ginza%20Chikagai%20Tokyo&destination=Zojoji%20Temple&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-11-1",
+          "text": "🚆 Naik Toei Asakusa Line dan turun di Daimon.",
+          "clock": "16 Jul · 16.08–16.24 JST · 16 menit",
+          "detail": "🚆 Naik Toei Asakusa Line dan turun di Daimon. IC dewasa/orang: Toei ¥178 (Rp20.292)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-11-3",
+          "text": "🚶 Berjalan dari Daimon menuju Zojoji Temple.",
+          "clock": "16 Jul · 16.24–16.40 JST · 16 menit",
+          "detail": "🚶 Berjalan dari Daimon menuju Zojoji Temple. Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Zojoji%20Temple&destination=Zojoji%20Temple%20Tokyo&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-12-1",
+          "text": "📍 Lihat gerbang dan pelataran kuil.",
+          "clock": "16 Jul · 16.40–16.45 JST · 5 menit",
+          "detail": "📍 Lihat gerbang dan pelataran kuil.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-e1c49e62ecda0635ffc90f55.jpg.webp",
+          "full": "foto/chat-e1c49e62ecda0635ffc90f55.jpg",
+          "alt": "Zojoji Temple from Tokyo Tower.jpg",
+          "credit": "Ph0kin — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Zojoji_Temple_from_Tokyo_Tower.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-368780003545d79eab207d0e.jpg.webp",
+          "full": "foto/chat-368780003545d79eab207d0e.jpg",
+          "alt": "Zojoji Temple (11697220753).jpg",
+          "credit": "Guilhem Vellut from Annecy, France — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Zojoji_Temple_(11697220753).jpg"
+        },
+        {
+          "src": "foto/thumb/057.jpg.webp",
+          "full": "foto/057.jpg",
+          "alt": "[Minato] Zojoji Temple",
+          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+          "source": "https://commons.wikimedia.org/wiki/File:Zojoji.jpg",
+          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+        },
+        {
+          "src": "foto/thumb/056.jpg.webp",
+          "full": "foto/056.jpg",
+          "alt": "[Ginza → Daimon] Metro",
+          "credit": "Wikimedia Commons: Daimon-station-ExitB4.jpg — Tokyo-Good This photo was taken with iPhone 7 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Daimon-station-ExitB4.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        }
+      ],
+      "description": "Kuil Buddha bersejarah dengan gerbang kayu besar. Lihat bangunan tradisional dan pelataran kuil; perhatikan jam tutup bangunan.",
+      "cost": "Total: IC ¥178 (Rp20.292) / dewasa",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Zojoji%20Temple%20Tokyo",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-102",
+      "title": "[Minato] Zojoji–Tokyo Tower Photo Spot",
+      "tasks": [
+        {
+          "id": "s16-102-0",
+          "text": "🚶 Jalan 3–8 menit di pelataran.",
+          "clock": "16 Jul · 16.45–16.53 JST · 8 menit",
+          "detail": "🚶 Jalan 3–8 menit di pelataran. Biaya: Gratis (Rp0)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-102-1",
+          "text": "📷 Foto keluarga berlatar Tokyo Tower.",
+          "clock": "16 Jul · 16.53–17.00 JST · 7 menit",
+          "detail": "📷 Foto keluarga berlatar Tokyo Tower.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-66669e431479eda1e63ebf4b.jpg.webp",
+          "full": "foto/chat-66669e431479eda1e63ebf4b.jpg",
+          "alt": "Tokyo Tower and Zojoji temple (7475558188).jpg",
+          "credit": "KimonBerlin — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_and_Zojoji_temple_(7475558188).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-55f962fe467edb7ef2e4c58b.jpg.webp",
+          "full": "foto/chat-55f962fe467edb7ef2e4c58b.jpg",
+          "alt": "Tokyo Marathon 2010 Tokyo Tower and Zojoji.jpg",
+          "credit": "Ajtnk — Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Marathon_2010_Tokyo_Tower_and_Zojoji.jpg"
+        }
+      ],
+      "description": "Salah satu lokasi foto keluarga terbaik, memperlihatkan Jepang tradisional dan modern dalam satu frame. Foto Vina🌷 , Gracia🦋 dan Angel⭐ dengan kuil dan Tokyo Tower di belakang.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Zojoji%20Temple%20Tokyo",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-13",
+      "title": "[Minato] Tokyo Tower & FootTown",
+      "tasks": [
+        {
+          "id": "s16-13-0",
+          "text": "🚶 Zojoji → Tokyo Tower FootTown; jalan 10–15 menit.",
+          "clock": "16 Jul · 17.00–17.15 JST · 15 menit",
+          "detail": "🚶 Zojoji → Tokyo Tower FootTown; jalan 10–15 menit. Biaya: Gratis (Rp0) area umum",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Zojoji%20Temple&destination=Tokyo%20Tower%20FootTown&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-13-1",
+          "text": "📷 Foto menara dan lihat FootTown.",
+          "clock": "16 Jul · 17.15–17.40 JST · 25 menit",
+          "detail": "📷 Foto menara dan lihat FootTown.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-13415490d323f1c9fa0caa2e.jpg.webp",
+          "full": "foto/chat-13415490d323f1c9fa0caa2e.jpg",
+          "alt": "Tokyo Tower, Toilets.jpg",
+          "credit": "Otto Domes — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Toilets.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-52b96a2f3c2ecc124895f105.jpg.webp",
+          "full": "foto/chat-52b96a2f3c2ecc124895f105.jpg",
+          "alt": "MOS Burger Tokyo Tower.jpg",
+          "credit": "Abhiramakella — CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:MOS_Burger_Tokyo_Tower.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-c965a92865074f462c6daf32.jpg.webp",
+          "full": "foto/chat-c965a92865074f462c6daf32.jpg",
+          "alt": "Tokyo Tower (9157877788).jpg",
+          "credit": "Guilhem Vellut from Annecy, France — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_(9157877788).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-ee9dc3ed9d034164170a084d.jpg.webp",
+          "full": "foto/chat-ee9dc3ed9d034164170a084d.jpg",
+          "alt": "Base of Tokyo Tower in 2006 (245873545).jpg",
+          "credit": "Ian Muttoo — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Base_of_Tokyo_Tower_in_2006_(245873545).jpg"
+        },
+        {
+          "src": "foto/thumb/058.jpg.webp",
+          "full": "foto/058.jpg",
+          "alt": "[Minato] Tokyo Tower & FootTown",
+          "credit": "Towers in Tokyo — FootTown",
+          "source": "https://www.towersintokyo.com/images/tokyo-tower-entrance-foot-town.webp",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        }
+      ],
+      "description": "Foto dari bawah menara merah-putih dan lihat toko souvenir FootTown. Tidak perlu membayar observatorium karena malam nanti ada observatorium gratis.",
+      "cost": "Total: Gratis (Rp0) area umum",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Tower%20FootTown",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-14",
+      "title": "[Roppongi] Roppongi Hills",
+      "tasks": [
+        {
+          "id": "s16-14-0",
+          "text": "📍 Tokyo Tower FootTown — Akabanebashi 8–12 menit",
+          "clock": "16 Jul · 17.40–17.49 JST · 9 menit",
+          "detail": "📍 Tokyo Tower FootTown — Akabanebashi 8–12 menit Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Tokyo%20Tower%20FootTown&destination=Roppongi%20Hills%20Maman&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-14-1",
+          "text": "📍 Naik Oedo Line menuju Roppongi.",
+          "clock": "16 Jul · 17.49–18.11 JST · 22 menit",
+          "detail": "📍 Naik Oedo Line menuju Roppongi.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-14-3",
+          "text": "🚶 Jalan 5–8 menit → Roppongi Hills Maman",
+          "clock": "16 Jul · 18.11–18.17 JST · 6 menit",
+          "detail": "🚶 Jalan 5–8 menit → Roppongi Hills Maman",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-14-4",
+          "text": "📷 Foto Maman dan plaza Roppongi Hills.",
+          "clock": "16 Jul · 18.17–18.20 JST · 3 menit",
+          "detail": "📷 Foto Maman dan plaza Roppongi Hills.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/059.jpg.webp",
+          "full": "foto/059.jpg",
+          "alt": "[Roppongi] Roppongi Hills",
+          "credit": "All About Japan — Maman",
+          "source": "https://imgcp.aacdn.jp/img-a/1200/auto/global-aaj-front/article/2018/11/5beda4b7ba4af_5beda46664d2a_1270677343.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        }
+      ],
+      "description": "Foto patung laba-laba raksasa Maman, Mori Tower dan plaza modern. Lewati jika perpindahan terlalu lama agar tidak terlambat ke observatorium.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": true,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Roppongi%20Hills%20Maman",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-15",
+      "title": "[Shinjuku] Dinner hemat / Sushiro",
+      "tasks": [
+        {
+          "id": "s16-15-0",
+          "text": "📍 Naik Oedo Line dari Roppongi menuju Shinjuku-Nishiguchi.",
+          "clock": "16 Jul · 18.20–18.50 JST · 30 menit",
+          "detail": "📍 Naik Oedo Line dari Roppongi menuju Shinjuku-Nishiguchi. Biaya transport Oedo Line: tarif IC aktual (belum ditentukan)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Roppongi%20Hills%20Maman&destination=Sushiro%20Shinjuku%20Nishiguchi&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-15-2",
+          "text": "🚶 Berjalan menuju Sushiro atau restoran hemat alternatif.",
+          "clock": "16 Jul · 18.50–19.05 JST · 15 menit",
+          "detail": "🚶 Berjalan menuju Sushiro atau restoran hemat alternatif.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-15-4",
+          "text": "🍽️ Makan malam sushi di Sushiro atau alternatif hemat.",
+          "clock": "16 Jul · 19.05–19.25 JST · 20 menit",
+          "detail": "🍽️ Makan malam sushi di Sushiro atau alternatif hemat. Biaya: hemat ¥1.720–1.920 (Rp196.080–218.880) / sushi ¥3.000–3.600 (Rp342.000–410.400) (20–24 piring dasar)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-acdf2bc66258ca5e967696a0.jpg.webp",
+          "full": "foto/chat-acdf2bc66258ca5e967696a0.jpg",
+          "alt": "Sushiro Tsurumi store.jpg",
+          "credit": "Tokumeigakarinoaoshima — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sushiro_Tsurumi_store.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-28e2bd52feaa2e8c64ddcf60.jpg.webp",
+          "full": "foto/chat-28e2bd52feaa2e8c64ddcf60.jpg",
+          "alt": "Sushiro-Asunal-Kanayama.jpg",
+          "credit": "HQA02330 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sushiro-Asunal-Kanayama.jpg"
+        }
+      ],
+      "description": "Pengalaman sushi conveyor belt di Sushiro Nishiguchi, Palette 6F. Pilih salmon, tuna, tamago, ebi dan inari; 20–24 piring dasar ¥150 (Rp17.100) per piring; batasi pilihan premium. Jika antre panjang, Hidakaya ¥430 (Rp49.020) atau Matsuya ¥480 (Rp54.720).",
+      "cost": "Total: hemat ¥1.720–1.920 (Rp196.080–218.880) / sushi ¥3.000–3.600 (Rp342.000–410.400) (keluarga) + tarif IC Oedo Line",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Sushiro%20Shinjuku%20Nishiguchi",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-17",
+      "title": "[Shinjuku] South Observatory 45F",
+      "tasks": [
+        {
+          "id": "s16-16-0",
+          "text": "🚶 Menuju gedung Tokyo Metropolitan Government Building melalui jalan kaki atau Oedo Line ke Tochomae.",
+          "clock": "16 Jul · 19.25–19.55 JST · 30 menit",
+          "detail": "🚶 Menuju gedung Tokyo Metropolitan Government Building melalui jalan kaki atau Oedo Line ke Tochomae. Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Metropolitan%20Government%20Building%20South%20Observatory",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Sushiro%20Shinjuku%20Nishiguchi&destination=Tokyo%20Metropolitan%20Government%20Building%20South%20Observatory&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-16-1-sub1",
+          "text": "⏳ Antre pemeriksaan keamanan dan lift menuju South Observatory lantai 45.",
+          "clock": "16 Jul · 19.55–20.10 JST · 15 menit",
+          "detail": "⏳ Antre pemeriksaan keamanan dan lift menuju South Observatory lantai 45. Main Building No.1, 1F; antre lift dan security. Tidak registrasi untuk kunjungan biasa. Prioritaskan datang lebih awal jika ramai. Biaya: Gratis (Rp0)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-17-1",
+          "text": "📍 Nikmati panorama dari observatorium",
+          "clock": "16 Jul · 20.10–20.23 JST · 13 menit",
+          "detail": "📍 Nikmati panorama dari observatorium",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-17-1-sub1",
+          "text": "📍 turun ke plaza.",
+          "clock": "16 Jul · 20.23–20.35 JST · 12 menit",
+          "detail": "📍 turun ke plaza.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-ba532a87822aa61c53231551.jpg.webp",
+          "full": "foto/chat-ba532a87822aa61c53231551.jpg",
+          "alt": "Tokyo Metropolitan Government Building at night.jpg",
+          "credit": "Referensi internet — hak penggunaan perlu diperiksa: https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_at_night.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_at_night.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-90e143bcaee3b703a485c33e.jpg.webp",
+          "full": "foto/chat-90e143bcaee3b703a485c33e.jpg",
+          "alt": "Westward view from Tokyo Metropolitan Government Building 2024-09-05.jpg",
+          "credit": "Asanagi — CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Westward_view_from_Tokyo_Metropolitan_Government_Building_2024-09-05.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-bd39326e5a93f19a7d88ff12.jpg.webp",
+          "full": "foto/chat-bd39326e5a93f19a7d88ff12.jpg",
+          "alt": "North Observatory @ Tokyo Metropolitan Government Building (11450157315).jpg",
+          "credit": "Guilhem Vellut from Annecy, France — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:North_Observatory_@_Tokyo_Metropolitan_Government_Building_(11450157315).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-5dcc3db21e357a5f7a834cb9.jpg.webp",
+          "full": "foto/chat-5dcc3db21e357a5f7a834cb9.jpg",
+          "alt": "North Observatory @ Tokyo Metropolitan Government Building (11450196904).jpg",
+          "credit": "Guilhem Vellut from Annecy, France — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:North_Observatory_@_Tokyo_Metropolitan_Government_Building_(11450196904).jpg"
+        },
+        {
+          "src": "foto/thumb/061.jpg.webp",
+          "full": "foto/061.jpg",
+          "alt": "[Shinjuku] Government Building — antrean",
+          "credit": "Wikimedia Commons: Tokyo Metropolitan Government Building 2016 (28939195472).jpg — Raita Futo — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_2016_(28939195472).jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/063.jpg.webp",
+          "full": "foto/063.jpg",
+          "alt": "[Shinjuku] TOKYO Night & Light",
+          "credit": "Panasonic — proyeksi Tokyo Night & Light",
+          "source": "https://news.panasonic.com/uploads/tmg_block_page/cover_image/15332/l-jn240226-2-1.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/062.jpg.webp",
+          "full": "foto/062.jpg",
+          "alt": "[Shinjuku] South Observatory 45F",
+          "credit": "Time Out — pemandangan South Observatory",
+          "source": "https://media.timeout.com/images/106267980/750/562/image.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        }
+      ],
+      "description": "Naik ke observatorium gratis lantai 45 untuk melihat Tokyo dari ketinggian sekitar 202 m. Gracia🦋 dan Angel⭐ mencari landmark dari balik kaca. Referensi tutup 22.00, masuk terakhir 21.30; cek jadwal aktual.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Metropolitan%20Government%20Building%20South%20Observatory",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-18",
+      "title": "[Shinjuku] TOKYO Night & Light",
+      "tasks": [
+        {
+          "id": "s16-18-0",
+          "text": "🚶 Jalan 3–5m dari lift. (Tokyo Metropolitan Government Building South Observatory → Tokyo Night and Light).",
+          "clock": "16 Jul · 20.35–20.40 JST · 5 menit",
+          "detail": "🚶 Jalan 3–5m dari lift. (Tokyo Metropolitan Government Building South Observatory → Tokyo Night and Light). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Tokyo%20Metropolitan%20Government%20Building%20South%20Observatory&destination=Tokyo%20Night%20and%20Light&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-18-1",
+          "text": "🎆 Tonton proyeksi jika tersedia.",
+          "clock": "16 Jul · 20.40–21.00 JST · 20 menit",
+          "detail": "🎆 Tonton proyeksi jika tersedia.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/063.jpg.webp",
+          "full": "foto/063.jpg",
+          "alt": "[Shinjuku] TOKYO Night & Light",
+          "credit": "Panasonic — proyeksi Tokyo Night & Light",
+          "source": "https://news.panasonic.com/uploads/tmg_block_page/cover_image/15332/l-jn240226-2-1.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        }
+      ],
+      "description": "Saksikan pertunjukan proyeksi cahaya dan animasi pada gedung pemerintahan dari Citizens’ Plaza jika ada jadwal yang sesuai.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Night%20and%20Light",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-19",
+      "title": "[Shinjuku] Godzilla Head",
+      "tasks": [
+        {
+          "id": "s16-19-0",
+          "text": "🚶 Berjalan dari Citizens’ Plaza menuju Godzilla Road.",
+          "clock": "16 Jul · 21.00–21.28 JST · 28 menit",
+          "detail": "🚶 Berjalan dari Citizens’ Plaza menuju Godzilla Road. Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Tokyo%20Night%20and%20Light&destination=Godzilla%20Head%20Shinjuku&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-19-1-sub1",
+          "text": "📷 foto.",
+          "clock": "16 Jul · 21.28–21.30 JST · 2 menit",
+          "detail": "📷 foto.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/chat-01bf956111b1fad833c58c07.jpg.webp",
+          "full": "foto/chat-01bf956111b1fad833c58c07.jpg",
+          "alt": "The iconic Godzilla in Shinjuku area, Tokyo, Japan.jpg",
+          "credit": "Referensi internet — hak penggunaan perlu diperiksa: https://commons.wikimedia.org/wiki/File:The_iconic_Godzilla_in_Shinjuku_area%2C_Tokyo%2C_Japan.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:The_iconic_Godzilla_in_Shinjuku_area%2C_Tokyo%2C_Japan.jpg"
+        },
+        {
+          "src": "foto/thumb/online-5bfa4151ad56e04e87431976.jpg.webp",
+          "full": "foto/online-5bfa4151ad56e04e87431976.jpg",
+          "alt": "Godzilla Head — BlueStyle, foto arsip",
+          "credit": "Godzilla Head — BlueStyle, foto arsip",
+          "source": "https://livedoor.blogimg.jp/bluestylecom/imgs/8/d/8d4d629e.jpg"
+        }
+      ],
+      "description": "Foto kepala Godzilla di atas gedung Toho Cinemas/Hotel Gracery dari jalan utama. Gracia🦋 dan Angel⭐ dapat mengambil foto tanpa perlu masuk hotel; akses teras tidak dijamin.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Godzilla%20Head%20Shinjuku",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    },
+    {
+      "id": "s16-103",
+      "title": "[Shinjuku] Kabukicho Gate",
+      "tasks": [
+        {
+          "id": "s16-103-0",
+          "text": "🚶 Jalan 3–5 menit dari Godzilla Road. (Godzilla Head Shinjuku → Kabukicho Ichibangai Gate Shinjuku).",
+          "clock": "16 Jul · 21.30–21.35 JST · 5 menit",
+          "detail": "🚶 Jalan 3–5 menit dari Godzilla Road. (Godzilla Head Shinjuku → Kabukicho Ichibangai Gate Shinjuku). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Godzilla%20Head%20Shinjuku&destination=Kabukicho%20Ichibangai%20Gate%20Shinjuku&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        },
+        {
+          "id": "s16-103-1",
+          "text": "📷 Foto gerbang Kabukicho.",
+          "clock": "16 Jul · 21.35–21.40 JST · 5 menit",
+          "detail": "📷 Foto gerbang Kabukicho.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "foto/thumb/external-b48fbc329355767a012535a7.jpg.webp",
+          "full": "foto/external-b48fbc329355767a012535a7.jpg",
+          "alt": "Kabukicho Gate — GOOD LUCK TRIP",
+          "credit": "Kabukicho Gate — GOOD LUCK TRIP",
+          "source": "https://www.gltjp.com/en/article/item/21005/"
+        }
+      ],
+      "description": "Foto lampu kota dan gerbang merah Kabukicho dari jalan utama. Tidak masuk gang hiburan dewasa atau mengikuti orang yang menawarkan bar.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Kabukicho%20Ichibangai%20Gate%20Shinjuku",
+          "label": "Buka lokasi di Google Maps"
+        }
+      ]
+    }
+  ],
+  "intro": "DAY 04 — Jumat · 16 Juli 2027 Belanja Vina🌷 di Ginza, menikmati Tokyo Tower dan melihat gemerlap Tokyo dari ketinggian bersama anak-anak."
+}

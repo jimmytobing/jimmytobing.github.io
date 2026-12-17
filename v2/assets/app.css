@@ -1,0 +1,12 @@
+@font-face{font-family:Quicksand;src:url('./Quicksand.woff2') format('woff2');font-weight:300 700;font-display:swap}
+body{font-family:Quicksand,system-ui,sans-serif}
+#root{padding-bottom:calc(5.5rem + env(safe-area-inset-bottom))}
+.app-dock{padding-bottom:env(safe-area-inset-bottom);z-index:20}
+.app-dock svg{flex:none}
+.day-nav{scrollbar-width:thin}
+.day-nav{top:0;z-index:10}
+.activity-photo{aspect-ratio:4/3;object-fit:cover;width:100%}
+@media print{.day-nav,.theme-toggle,.legacy-link,.app-dock{display:none!important}article{break-inside:avoid;box-shadow:none!important}}
+
+.print-activity{padding:.6rem 0;border-bottom:1px solid currentColor}.print-task{margin:.4rem 0;line-height:1.45}.print-day h3,.print-activity h4{margin:.5rem 0}
+@media print{@page{size:A4;margin:15mm}html,body{background:#fff!important;color:#000!important}#root{max-width:none!important;padding:0!important}#root>header,#root>footer,.print-controls{display:none!important}.print-day+.print-day{break-before:page}.print-activity{break-inside:auto!important}.print-task{break-inside:avoid}h3,h4{break-after:avoid}}
