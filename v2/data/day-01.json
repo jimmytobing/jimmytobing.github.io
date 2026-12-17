@@ -24,7 +24,8 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/001.jpg.webp"
         },
         {
           "id": "s13-0-1",
@@ -34,7 +35,8 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/002.jpg.webp"
         },
         {
           "id": "s13-0-2",
@@ -44,7 +46,8 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/002.jpg.webp"
         },
         {
           "id": "s13-0-3",
@@ -83,7 +86,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-dd1ab32b7041901197e11854.jpg.webp"
         },
         {
           "id": "s13-1-2",
@@ -108,7 +112,8 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": true
+          "fixed": true,
+          "photoSrc": "foto/thumb/003.jpg.webp"
         },
         {
           "id": "s13-2-1",
@@ -128,7 +133,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/004.jpg.webp"
         },
         {
           "id": "s13-3-0",
@@ -147,7 +153,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/004.jpg.webp"
         },
         {
           "id": "s13-3-1",
@@ -340,7 +347,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-bd96ba168471f8f851f711f0.jpg.webp"
         },
         {
           "id": "s14-1-1",

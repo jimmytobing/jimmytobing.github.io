@@ -74,7 +74,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/031.jpg.webp"
         },
         {
           "id": "s15-0-0",
@@ -157,7 +158,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/030.jpg.webp"
         },
         {
           "id": "s15-2-1",
@@ -186,7 +188,8 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": true
+          "fixed": true,
+          "photoSrc": "foto/thumb/031.jpg.webp"
         },
         {
           "id": "s15-3-2",
@@ -201,7 +204,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-67601298285daaeb3d1ae525.jpg.webp"
         },
         {
           "id": "s15-4-1",
@@ -358,7 +362,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-5253cfcde95a80fe86feb75b.jpg.webp"
         },
         {
           "id": "s15-101-1",
@@ -368,7 +373,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-5253cfcde95a80fe86feb75b.jpg.webp"
         }
       ],
       "photos": [
@@ -407,7 +413,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/033.jpg.webp"
         },
         {
           "id": "s15-5-1",
@@ -417,7 +424,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/033.jpg.webp"
         }
       ],
       "photos": [
@@ -471,7 +479,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-029b8c756f3cbfcc13cca412.jpg.webp"
         },
         {
           "id": "s15-6-1",
@@ -542,7 +551,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/035.jpg.webp"
         },
         {
           "id": "s15-7-1",
@@ -713,7 +723,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/039.jpg.webp"
         },
         {
           "id": "s15-11-1",
@@ -796,7 +807,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/042.jpg.webp"
         },
         {
           "id": "s15-13-0",
@@ -830,7 +842,8 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": true
+          "fixed": true,
+          "photoSrc": "foto/thumb/042.jpg.webp"
         },
         {
           "id": "s15-15-0",

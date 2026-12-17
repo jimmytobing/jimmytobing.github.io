@@ -20,7 +20,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/111.jpg.webp"
         },
         {
           "id": "s19-101-0",
@@ -35,7 +36,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/109.jpg.webp"
         },
         {
           "id": "s19-1-0",
@@ -54,7 +56,8 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/110.jpg.webp"
         },
         {
           "id": "s19-1-2",
@@ -79,7 +82,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/111.jpg.webp"
         },
         {
           "id": "s19-2-1",
@@ -94,7 +98,8 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/111.jpg.webp"
         },
         {
           "id": "s19-102-1",
@@ -128,7 +133,8 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/112.jpg.webp"
         },
         {
           "id": "s19-4-0",
@@ -147,7 +153,8 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-c30ce5f62d02ede8c1a2789a.jpg.webp"
         },
         {
           "id": "s19-4-1",
@@ -157,7 +164,8 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/113.jpg.webp"
         },
         {
           "id": "s19-4-boarding",
@@ -241,7 +249,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/115.jpg.webp"
         },
         {
           "id": "s19-6-1",
@@ -270,7 +279,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/115.jpg.webp"
         },
         {
           "id": "s19-7-1",
@@ -295,7 +305,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/117.jpg.webp"
         },
         {
           "id": "s19-8-1",
@@ -305,7 +316,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/117.jpg.webp"
         }
       ],
       "photos": [
@@ -465,7 +477,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-8c9ccd8c8b72d07bfe6e03fc.jpg.webp"
         },
         {
           "id": "s19-104-1",
@@ -514,7 +527,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-cc456130e8a7500dbc8cb9c7.jpg.webp"
         },
         {
           "id": "s19-9-1",
@@ -588,7 +602,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/119.jpg.webp"
         },
         {
           "id": "s19-10-2",
@@ -608,7 +623,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-2bce746d83f58947e51c1b39.jpg.webp"
         },
         {
           "id": "s19-10-5",
@@ -618,7 +634,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-2bce746d83f58947e51c1b39.jpg.webp"
         },
         {
           "id": "s19-105-0",
@@ -675,7 +692,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-422491b49246bfbe7fbfd9e0.jpg.webp"
         },
         {
           "id": "s19-11-1",
@@ -685,7 +703,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-88c3acc22da39138ee0bb58e.jpg.webp"
         }
       ],
       "photos": [
@@ -761,7 +780,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-53f01fcc10bc69e2bf11ee4b.jpg.webp"
         },
         {
           "id": "s19-12-1",
@@ -839,7 +859,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-3c82ac51f1475fdc36fe7bee.jpg.webp"
         },
         {
           "id": "s19-13-1",
@@ -849,7 +870,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-3c82ac51f1475fdc36fe7bee.jpg.webp"
         }
       ],
       "photos": [
@@ -917,7 +939,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/123.jpg.webp"
         },
         {
           "id": "s19-14-1",
@@ -927,7 +950,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/123.jpg.webp"
         }
       ],
       "photos": [
@@ -1017,7 +1041,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/125.jpg.webp"
         },
         {
           "id": "s19-16-1",
@@ -1095,7 +1120,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/126.jpg.webp"
         },
         {
           "id": "s19-17-1",
@@ -1105,7 +1131,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/131.jpg.webp"
         }
       ],
       "photos": [
@@ -1179,7 +1206,8 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": true
+          "fixed": true,
+          "photoSrc": "foto/thumb/chat-47573fb25234dafd42e9aee8.jpg.webp"
         }
       ],
       "photos": [
@@ -1363,7 +1391,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/131.jpg.webp"
         },
         {
           "id": "s19-22-1",
@@ -1442,7 +1471,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-0055fc5921c6d06d3c4ac421.jpg.webp"
         },
         {
           "id": "s19-107-1",

@@ -15,3 +15,6 @@ Shared Gallery uses responsive editorial mosaics for one, two, three, four and f
 
 ## 2.2 Visual Timeline Edition
 Native checkbox dots with 44px touch targets, connected task rail, tri-state activity toggle and 18px tabular clock with 12px date/duration/time-zone metadata. Existing progress keys and photo collage retained. No Tailwind regeneration required.
+
+## 2.3 Curated Photo Timeline Edition
+Collage displays at most three photos (hero above two supporting photos); remaining originals remain available via lightbox navigation. Timeline photos use existing local activity metadata matches, 152/376 tasks mapped; unmatched tasks deliberately have no photo pending review. Photo buttons are separate from checklist labels and support zoom. No new dependencies.

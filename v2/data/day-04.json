@@ -24,7 +24,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp"
         },
         {
           "id": "s15-16-3",
@@ -68,7 +69,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-944cf42fb2cabd679490858b.jpg.webp"
         },
         {
           "id": "s16-1-1",
@@ -88,7 +90,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-2f642843b0a700b5847fd5c7.jpg.webp"
         },
         {
           "id": "s16-1-4",
@@ -98,7 +101,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-944cf42fb2cabd679490858b.jpg.webp"
         },
         {
           "id": "s16-2-0",
@@ -113,7 +117,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-944cf42fb2cabd679490858b.jpg.webp"
         },
         {
           "id": "s16-2-1",
@@ -255,7 +260,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-e93a722a21eef06697678983.jpg.webp"
         },
         {
           "id": "s16-101-1",
@@ -316,7 +322,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-d5dde8b13fa99bc09a3cbe60.jpg.webp"
         },
         {
           "id": "s16-3-3",
@@ -326,7 +333,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/049.jpg.webp"
         },
         {
           "id": "s16-4-1",
@@ -483,7 +491,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/051.jpg.webp"
         },
         {
           "id": "s16-6-1",
@@ -559,7 +568,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/052.jpg.webp"
         },
         {
           "id": "s16-7-1",
@@ -609,7 +619,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-60a73a3b8e0a432b051a3f75.jpg.webp"
         },
         {
           "id": "s16-8-1",
@@ -679,7 +690,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/054.jpg.webp"
         },
         {
           "id": "s16-9-1",
@@ -803,7 +815,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/056.jpg.webp"
         },
         {
           "id": "s16-11-1",
@@ -828,7 +841,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-e1c49e62ecda0635ffc90f55.jpg.webp"
         },
         {
           "id": "s16-12-1",
@@ -951,7 +965,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/058.jpg.webp"
         },
         {
           "id": "s16-13-1",
@@ -1049,7 +1064,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/059.jpg.webp"
         },
         {
           "id": "s16-14-4",
@@ -1059,7 +1075,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/059.jpg.webp"
         }
       ],
       "photos": [
@@ -1169,7 +1186,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-ba532a87822aa61c53231551.jpg.webp"
         },
         {
           "id": "s16-16-1-sub1",
@@ -1179,7 +1197,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/062.jpg.webp"
         },
         {
           "id": "s16-17-1",
@@ -1283,7 +1302,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/063.jpg.webp"
         },
         {
           "id": "s16-18-1",
@@ -1389,7 +1409,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-b48fbc329355767a012535a7.jpg.webp"
         },
         {
           "id": "s16-103-1",

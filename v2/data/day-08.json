@@ -24,7 +24,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-b364d33a5d4cc57b0767a62e.jpg.webp"
         },
         {
           "id": "s19-24-0",
@@ -43,7 +44,8 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/132.jpg.webp"
         },
         {
           "id": "s19-24-1",
@@ -88,7 +90,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/133.jpg.webp"
         },
         {
           "id": "s20-0-1",
@@ -98,7 +101,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-15380d55006c3957ac2559ad.jpg.webp"
         }
       ],
       "photos": [
@@ -271,7 +275,8 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-909c15595af2b0555df187c7.jpg.webp"
         },
         {
           "id": "s20-3-1",
