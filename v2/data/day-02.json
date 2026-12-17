@@ -2602,6 +2602,37 @@
       "narrative": {
         "records": [
           {
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Foto keluarga bersama patung anjing legendaris yang terkenal karena kesetiaannya kepada sang pemilik."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/external-11d197dae5f4583ac124bb53.jpg.webp",
+                    "full": "foto/external-11d197dae5f4583ac124bb53.jpg",
+                    "alt": "Patung Hachiko — foto arsip",
+                    "credit": "Patung Hachiko — foto arsip",
+                    "source": "https://www.zhizhuxueyuan.com/article/571"
+                  }
+                ]
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Hachiko%20Statue%20Shibuya",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "id": "topic-1",
             "type": "information",
             "title": "5. Malam: Shibuya, special for Vina, Gracia & Angel",
@@ -2638,82 +2669,6 @@
               {
                 "type": "paragraph",
                 "text": "Inilah salah satu bagian paling menarik dari perjalanan kita. Vina dapat menikmati kopi sambil melihat Shibuya Scramble Crossing dari atas, kemudian mencari produk kecantikan Jepang. Gracia dan Angel punya waktu khusus untuk menjelajahi Nintendo, Pokémon dan berbagai toko karakter."
-              }
-            ]
-          },
-          {
-            "id": "topic-2",
-            "type": "recommendation",
-            "title": "Shopping guide khusus Vina",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/zq3fGmzdqZxOthi1UyX0C0l2LXLIDuGDD6Y10jd9FfcadlXVK2U_4LgwfL7QgYAuMiX2uKM0WlnAcWFWCoidFWZ-oo2YECOAsv4yN13itpQklHeK4SSclLHxo9vrDR6D_rc2rVWGUcDtxa3PJjOD0_Y6ogRoGIMWogv_utaa2q8?purpose=inline",
-                    "alt": "Matsumoto Kiyoshi Ginza 5th in Tokyo | Ask Anything"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-3",
-            "type": "recommendation",
-            "title": "Sunscreen Jepang",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Anessa Perfect UV, Biore UV Aqua Rich dan Skin Aqua. Bandingkan ukuran dan harga per mililiter, bukan sekadar harga satu botol."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/fB0bUINtxCGM9gPaS0BvVus1j_fdC0-WQ94eB0g5z_jLaf_DsBnf77INbtEf8MUdSxkQSA6zpm3FCo6SLxhkTkoe1DQV7-MWa5oQvpdCACTTFp-4RF5WzbKPdriP-zpazIROFlQPRTMTDcaDbDrBCb7l6Yt0gdtBJ3cYw9xy-6E?purpose=inline",
-                    "alt": "Shopee Brasil | Ofertas incríveis. Melhores preços do mercado"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-4",
-            "type": "recommendation",
-            "title": "Skincare",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Hada Labo, Melano CC, Senka dan produk yang sulit ditemukan di Indonesia."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/G0NuMLR34jieWLWt1XssZmicsx7fhr-cZiK6A0-NjLwWtxAfNwd2ZxCLhbOyKvP6lLSZldqrQAF-l4rx2en6FBmhAMYb-iDZoDKXYjX55-ElB5No-zgjZM5Hoj-6MiTfwIrwXdrqoR4kwdq5jHxDSRodZG1fPbSypNuCEOb0D5Y?purpose=inline",
-                    "alt": "【キャンメイク・セザンヌ】この夏発売の新作を一挙見せ！スウォッチ付き【新作コスメニュース】｜美容メディアVOCE（ヴォーチェ）"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-5",
-            "type": "recommendation",
-            "title": "Makeup",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Canmake, Cezanne dan KATE. Cari warna yang cocok, periksa tester jika tersedia, dan foto harga untuk perbandingan."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/crvnZCoR4tkznlSN98NUjx_SEIHaZYer9SGx91P5Itcfnq4l56dtumokQTYVZVG9qOybptIS5ObViMHhVAJ-_tJtjnGZjcKtzcQ799FbTbT8AT1DO_DpXRL8l-w_qr1ZCzvXuyS8Mj7hg2hmhW0Ucz2qhjlWCvDw2CuxRebXOvk?purpose=inline",
-                    "alt": "MEGA Don Quijote Shibuya Honten: Tokyo's Largest One-Stop Shop for All Your Needs | BringYou"
-                  }
-                ]
               }
             ]
           },
@@ -2780,31 +2735,6 @@
               {
                 "type": "paragraph",
                 "text": "**Pesan hari pertama:** kita sudah berada di Jepang! Tidak perlu buru-buru mengejar setiap mall jika Gracia atau Angel mulai lelah. Yang terpenting Vina mendapatkan waktu belanja yang cukup dan kita menikmati Shibuya bersama."
-              },
-              {
-                "type": "paragraph",
-                "text": "Foto keluarga bersama patung anjing legendaris yang terkenal karena kesetiaannya kepada sang pemilik."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "src": "foto/thumb/external-11d197dae5f4583ac124bb53.jpg.webp",
-                    "full": "foto/external-11d197dae5f4583ac124bb53.jpg",
-                    "alt": "Patung Hachiko — foto arsip",
-                    "credit": "Patung Hachiko — foto arsip",
-                    "source": "https://www.zhizhuxueyuan.com/article/571"
-                  }
-                ]
-              },
-              {
-                "type": "links",
-                "items": [
-                  {
-                    "url": "https://www.google.com/maps/search/?api=1&query=Hachiko%20Statue%20Shibuya",
-                    "label": "Buka lokasi di Google Maps"
-                  }
-                ]
               }
             ]
           }
@@ -3595,7 +3525,7 @@
               },
               {
                 "type": "paragraph",
-                "text": "Waktu belanja kosmetik Vina🌷 : Anessa, Biore, Skin Aqua, Hada Labo, Melano CC, Senka, Canmake, Cezanne dan KATE. Foto ukuran serta harga, bandingkan dengan Donki dan Indonesia. Loft untuk kosmetik tren jika masih buka."
+                "text": "Foto ukuran serta harga, bandingkan dengan Donki dan Indonesia. Loft untuk kosmetik tren jika masih buka."
               },
               {
                 "type": "photos",
@@ -3623,6 +3553,82 @@
                   {
                     "url": "https://www.google.com/maps/search/?api=1&query=Matsumoto%20Kiyoshi%20Shibuya%20Scramble%20Flag",
                     "label": "Buka lokasi di Google Maps"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "topic-2",
+            "type": "recommendation",
+            "title": "Shopping guide khusus Vina",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/zq3fGmzdqZxOthi1UyX0C0l2LXLIDuGDD6Y10jd9FfcadlXVK2U_4LgwfL7QgYAuMiX2uKM0WlnAcWFWCoidFWZ-oo2YECOAsv4yN13itpQklHeK4SSclLHxo9vrDR6D_rc2rVWGUcDtxa3PJjOD0_Y6ogRoGIMWogv_utaa2q8?purpose=inline",
+                    "alt": "Matsumoto Kiyoshi Ginza 5th in Tokyo | Ask Anything"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "topic-3",
+            "type": "recommendation",
+            "title": "Sunscreen Jepang",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Anessa Perfect UV, Biore UV Aqua Rich dan Skin Aqua. Bandingkan ukuran dan harga per mililiter, bukan sekadar harga satu botol."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/fB0bUINtxCGM9gPaS0BvVus1j_fdC0-WQ94eB0g5z_jLaf_DsBnf77INbtEf8MUdSxkQSA6zpm3FCo6SLxhkTkoe1DQV7-MWa5oQvpdCACTTFp-4RF5WzbKPdriP-zpazIROFlQPRTMTDcaDbDrBCb7l6Yt0gdtBJ3cYw9xy-6E?purpose=inline",
+                    "alt": "Shopee Brasil | Ofertas incríveis. Melhores preços do mercado"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "topic-4",
+            "type": "recommendation",
+            "title": "Skincare",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Hada Labo, Melano CC, Senka dan produk yang sulit ditemukan di Indonesia."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/G0NuMLR34jieWLWt1XssZmicsx7fhr-cZiK6A0-NjLwWtxAfNwd2ZxCLhbOyKvP6lLSZldqrQAF-l4rx2en6FBmhAMYb-iDZoDKXYjX55-ElB5No-zgjZM5Hoj-6MiTfwIrwXdrqoR4kwdq5jHxDSRodZG1fPbSypNuCEOb0D5Y?purpose=inline",
+                    "alt": "【キャンメイク・セザンヌ】この夏発売の新作を一挙見せ！スウォッチ付き【新作コスメニュース】｜美容メディアVOCE（ヴォーチェ）"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "topic-5",
+            "type": "recommendation",
+            "title": "Makeup",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Canmake, Cezanne dan KATE. Cari warna yang cocok, periksa tester jika tersedia, dan foto harga untuk perbandingan."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/crvnZCoR4tkznlSN98NUjx_SEIHaZYer9SGx91P5Itcfnq4l56dtumokQTYVZVG9qOybptIS5ObViMHhVAJ-_tJtjnGZjcKtzcQ799FbTbT8AT1DO_DpXRL8l-w_qr1ZCzvXuyS8Mj7hg2hmhW0Ucz2qhjlWCvDw2CuxRebXOvk?purpose=inline",
+                    "alt": "MEGA Don Quijote Shibuya Honten: Tokyo's Largest One-Stop Shop for All Your Needs | BringYou"
                   }
                 ]
               }
