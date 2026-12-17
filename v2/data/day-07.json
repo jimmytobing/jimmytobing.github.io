@@ -545,10 +545,6 @@
                     "alt": "Jewel Changi Airport | CapitaLand"
                   },
                   {
-                    "url": "https://images.openai.com/static-rsc-4/06meHGYm0LvQQjQDD8bMlLy5QZox-0woRekCbf2ue0Xp-58iBKrO0ysgMkfjw_f44wwzfXmYhIE8hQiby_rcRaBJB6drYkArNWp3k8XJ9gusD-HgXUIBeeHK2pfFikrNYcUopwLbIv2g1LHnMTPBouw3yyon1NAiWWcqpc-mjtw?purpose=inline",
-                    "alt": "2026 Recommended Attraction in Shiseido Forest Valley @ Jewel Changi Airport (Updated March)| Trip Moments"
-                  },
-                  {
                     "url": "https://images.openai.com/static-rsc-4/nA95g90J2CkNoC_xeBmyQPRPeNAB9d_bU3IrBCGUx_-LU989kfwZ26niK2G0kn5v8a0tgnpEUCSby1gu36dqQ_PXbROtUXfOrLO1vnsCETUqTDSYgkm8BY0s2eHfTlDJVP4rxqTzC6gBe_-hdoymE-zpiqw1PlCvFoifEgtr6po?purpose=inline",
                     "alt": "Moshe Safdie’s Jewel Changi Airport in Singapore Opens to the Public | 2019-04-17  | Architectural Record"
                   }
@@ -716,42 +712,6 @@
                 ]
               }
             ]
-          },
-          {
-            "id": "topic-2",
-            "type": "recommendation",
-            "title": "Tax-free kosmetik Jepang — sebelum keberangkatan dari Narita",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/r_nlVYPVnB7i71P5JVF0zTM_Ijs4kEWeu86hXxWyUT9pVOv63KfjqncsNB5IPi-1WIyoTh2MvcOYb0g_M94H3lhvZ9R2OU0nyoLdjAhGPAAiKLIyhssm4-suPAsXMSfVTaH81w-IpWNkfWcXLOoH3CyOklb9l-5pUnszK0gV87o?purpose=inline",
-                    "alt": "Japan Travel 2026 — Every Policy Change You Need to Know (Taxes, Tax-Free, JR Pass) | Awesomble"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/9iVJKYBRQh7a_pVLNowMUtM97RLRl-3z1Rqjkh-OL9lW_KKg9cymEvcBMY-YR6hODZJXbjFa4SdbJzmWyjrIw1pC8Dcm3PRPWa0dsFEraV7Z8ZrewmQEgewUIhdoIfEXkLCtKzwcncQuFcQoNBNjTvHYhLKURYJJPh2lirgoLEI?purpose=inline",
-                    "alt": "【一時帰国中】免税で買い物で節約上手！ドン・キホーテならクーポンでさらにお得 | うさみライフ"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/2P_3FfLSlt1XHqMgu8OsKUiWIeDsWYuBNMxtLDCg-wwmQH99SU2KmVU_463hZTPJYBADnNiftwVZU42iY7hnONIWK68WlWaYSoDVbRJXWxKAiPk7bsTDo7M13eW-04w0vneu8mktDMUicxmbRUNkHORpDaKDju7YE7gi8qvzTd4?purpose=inline",
-                    "alt": "Departure procedure: International flights | NARITA INTERNATIONAL AIRPORT"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/1NKPIpJG2U6mHYXRxdGRaP6ExNRNJ6NtxCgOgbq5FjeRt5G4TXOfQ7g2WEPejw-elq42kn1oKtk7dJ5t2l2gGXqKc4pXTDqVPnFh97H8V7dUr4DiASFkKzJU1A32ZRK_JBXyLWbXDMNJOMYgDmYbAoxxbSuJUj53lFx0bGxycNs?purpose=inline",
-                    "alt": "2026 日本退稅新制懶人包！11 月起全面改機場退稅，3 大流程、隱藏變動一次看 | 美食旅遊 | udn 女子漾"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/fjgFK0OO-zNPgv923p_X-3WbUry6QbVNE2bnhjVHHIbo39LaOz0FFOlM1t5PIQrFiaTPLx43ARokP1e9BBCMFhJZba9E2daNmDvm6G_t_dFbmIi5jCOGiY5RXZt9vvDcqGv171mjc1u5vlI8chjLQCLnnyfX6RooGC4Cv7qKcFs?purpose=inline",
-                    "alt": "海外在住者必見！一時帰国時に免税で買い物をするときの流れ | 旅と私とドイツ"
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": "Sejak 1 November 2026, Jepang menerapkan metode pengembalian pajak yang baru. Ketika membeli kosmetik di toko tax-free yang berpartisipasi, Vina membayar harga termasuk pajak terlebih dahulu. Pengembalian diproses setelah Customs memastikan barang yang dibeli benar-benar dibawa keluar Jepang."
-              }
-            ]
           }
         ]
       }
@@ -833,6 +793,10 @@
                     "alt": "Forest Valley — Moodie Davitt Report",
                     "credit": "Forest Valley — Moodie Davitt Report",
                     "source": "https://moodiedavittreport.com/shiseido-travel-retail-celebrates-renewed-jewel-changi-airport-partnership-with-free-trinity-forum-tickets-to-jewel-canopy-park/"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/06meHGYm0LvQQjQDD8bMlLy5QZox-0woRekCbf2ue0Xp-58iBKrO0ysgMkfjw_f44wwzfXmYhIE8hQiby_rcRaBJB6drYkArNWp3k8XJ9gusD-HgXUIBeeHK2pfFikrNYcUopwLbIv2g1LHnMTPBouw3yyon1NAiWWcqpc-mjtw?purpose=inline",
+                    "alt": "2026 Recommended Attraction in Shiseido Forest Valley @ Jewel Changi Airport (Updated March)| Trip Moments"
                   }
                 ]
               },
@@ -948,6 +912,14 @@
                     "alt": "At Jewel Changi, Singapore 2023 69.jpg",
                     "credit": "Photograph by Mike Peel ( www.mikepeel.net ). — CC BY-SA 4.0",
                     "source": "https://commons.wikimedia.org/wiki/File:At_Jewel_Changi,_Singapore_2023_69.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/118.jpg.webp",
+                    "full": "foto/118.jpg",
+                    "alt": "[Jewel] Pokémon Center Singapore",
+                    "credit": "CNA — Pokémon Center Singapore",
+                    "source": "https://dam.mediacorp.sg/image/upload/s--kfa3dy0e--/c_crop%2Ch_1200%2Cw_1600%2Cx_0%2Cy_4/c_fill%2Cg_auto%2Ch_523%2Cw_693/fl_relative%2Cg_south_east%2Cl_mediacorp%3Acna%3Awatermark%3A2021-08%3Acna%2Cw_0.1/f_auto%2Cq_auto/v1/mediacorp/cna/image/2026/06/29/plush_pokemons_front_space_pokemon_center_lindsay_jialin.jpg?itok=EYx3Y1iR",
+                    "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
               },
@@ -1178,18 +1150,6 @@
                     "alt": "Anthony Bourdain's 13 Favourite Hotels Around The World — Boss Hunting"
                   },
                   {
-                    "url": "https://images.openai.com/static-rsc-4/WPLUbkml1ecGfvP9mBUKc8H_JD-m_Y25E1mFukpRq8KsQ2gvSYaNHQfs4TLW9O5dN0slbgRVJC-ZR_zLWZ1aGXl-27WOaI0s0FvHMbInbpLoTkCOOPY8p5ZilvTl_Fvc2DKLsJlBp4Uk4qNCDsBKxo_iUAjtOhoIG5V778-49xo?purpose=inline",
-                    "alt": "ヘリックス・ブリッジ | シンガポール の建築【世界建築巡り】"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/NaeEdRkx0dzWh5C_szWVgCmhNGT30LSSNC4o455zcAR0fLWG8xCOAUNb61PK0LxIEq5UKRyXXlzMPWbRAZqKQ3pvWH1F_cTy5Iie2X4N2tXXx9KM9L3Tem7j3ae_EofMtGrBRKIqP8XMuDcl9lR8Fx88Wq36I42JY-WhNghpBiw?purpose=inline",
-                    "alt": "Singapore's Helix Bridge: A Symbol of Innovation and Beauty"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/DPlFiwUzlxPWeaIoCVF35hHR4WrjIVUEmvxCfZUluI5S-MuewIB4r3RZxL-fjhffhN4XzyAV10P-AjE5E4gY_K9KJsWMjnxU19fB4Lop7iDmVl8NRogVZ-ZywUnQHRS-O2b5KU-81t5NO2YJUCoUYyzbprpoy1MkvpckKXpm9v8?purpose=inline",
-                    "alt": "The Fullerton Hotel Singapore – Travel De Luxe"
-                  },
-                  {
                     "url": "https://images.openai.com/static-rsc-4/cS9hZgPk1Gj8Lnm9wB7JyFl26JUpTC0Euc15oJ048h2HjY4p0uX8s2jhkegnbx5weNuAIeefvOHRS0WyU7pud-mHEw8fU56d-MMkn7JoWEugJG3Z84zBFPe-QrhAZZDV91eTsY9inwEZLDg1R2lLJWLKiOV7H3QcaYrxvnGfBSo?purpose=inline",
                     "alt": "流浪城市觀察日記 ╳ 玖柒浣熊：令人目不暇給的彩色熔爐—新加坡｜TRAVELER Luxe旅人誌"
                   },
@@ -1249,14 +1209,6 @@
                     "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
                     "source": "https://commons.wikimedia.org/wiki/File:Merlion_and_Marina_Bay_Sands.jpg",
                     "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-                  },
-                  {
-                    "src": "foto/thumb/121.jpg.webp",
-                    "full": "foto/121.jpg",
-                    "alt": "[Marina Bay] Fullerton Hotel",
-                    "credit": "Dominik Gehl Photography — Fullerton",
-                    "source": "https://cdn.myportfolio.com/645ef5b2f82fdeaf819364ecd9d55d6c/5408c6b6-3ed8-4f15-838f-f4eaecdb0571_rw_1920.jpg?h=9f7b1472194d6de3cb32a82cf95fd993",
-                    "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
               },
@@ -1374,11 +1326,15 @@
                     "source": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Downtown_Core,_Hotel_Fullerton_(01).jpg"
                   },
                   {
-                    "src": "foto/thumb/122.jpg.webp",
-                    "full": "foto/122.jpg",
-                    "alt": "[Marina Bay] Jubilee Bridge & Esplanade",
-                    "credit": "Roots Singapore — Jubilee Bridge",
-                    "source": "https://www.roots.gov.sg/-/media/Roots/Images/landmarks/jubilee-walk/020-jubilee-bridge/020-jubilee-bridge.png",
+                    "url": "https://images.openai.com/static-rsc-4/DPlFiwUzlxPWeaIoCVF35hHR4WrjIVUEmvxCfZUluI5S-MuewIB4r3RZxL-fjhffhN4XzyAV10P-AjE5E4gY_K9KJsWMjnxU19fB4Lop7iDmVl8NRogVZ-ZywUnQHRS-O2b5KU-81t5NO2YJUCoUYyzbprpoy1MkvpckKXpm9v8?purpose=inline",
+                    "alt": "The Fullerton Hotel Singapore – Travel De Luxe"
+                  },
+                  {
+                    "src": "foto/thumb/121.jpg.webp",
+                    "full": "foto/121.jpg",
+                    "alt": "[Marina Bay] Fullerton Hotel",
+                    "credit": "Dominik Gehl Photography — Fullerton",
+                    "source": "https://cdn.myportfolio.com/645ef5b2f82fdeaf819364ecd9d55d6c/5408c6b6-3ed8-4f15-838f-f4eaecdb0571_rw_1920.jpg?h=9f7b1472194d6de3cb32a82cf95fd993",
                     "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
@@ -1493,11 +1449,11 @@
                     "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Bridge,_Singapore_12-05-2024(1).jpg"
                   },
                   {
-                    "src": "foto/thumb/123.jpg.webp",
-                    "full": "foto/123.jpg",
-                    "alt": "[Marina Bay] Helix Bridge",
-                    "credit": "Triple Guide — Helix Bridge",
-                    "source": "https://media.triple.guide/triple-cms/q_70%2Cf_auto/138c4a7a-a285-4543-b14d-9a018dcd360b",
+                    "src": "foto/thumb/122.jpg.webp",
+                    "full": "foto/122.jpg",
+                    "alt": "[Marina Bay] Jubilee Bridge & Esplanade",
+                    "credit": "Roots Singapore — Jubilee Bridge",
+                    "source": "https://www.roots.gov.sg/-/media/Roots/Images/landmarks/jubilee-walk/020-jubilee-bridge/020-jubilee-bridge.png",
                     "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
@@ -1582,6 +1538,27 @@
                   {
                     "url": "https://www.google.com/maps/search/?api=1&query=Helix%20Bridge%20Singapore",
                     "label": "Buka lokasi di Google Maps"
+                  }
+                ]
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/WPLUbkml1ecGfvP9mBUKc8H_JD-m_Y25E1mFukpRq8KsQ2gvSYaNHQfs4TLW9O5dN0slbgRVJC-ZR_zLWZ1aGXl-27WOaI0s0FvHMbInbpLoTkCOOPY8p5ZilvTl_Fvc2DKLsJlBp4Uk4qNCDsBKxo_iUAjtOhoIG5V778-49xo?purpose=inline",
+                    "alt": "ヘリックス・ブリッジ | シンガポール の建築【世界建築巡り】"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/NaeEdRkx0dzWh5C_szWVgCmhNGT30LSSNC4o455zcAR0fLWG8xCOAUNb61PK0LxIEq5UKRyXXlzMPWbRAZqKQ3pvWH1F_cTy5Iie2X4N2tXXx9KM9L3Tem7j3ae_EofMtGrBRKIqP8XMuDcl9lR8Fx88Wq36I42JY-WhNghpBiw?purpose=inline",
+                    "alt": "Singapore's Helix Bridge: A Symbol of Innovation and Beauty"
+                  },
+                  {
+                    "src": "foto/thumb/123.jpg.webp",
+                    "full": "foto/123.jpg",
+                    "alt": "[Marina Bay] Helix Bridge",
+                    "credit": "Triple Guide — Helix Bridge",
+                    "source": "https://media.triple.guide/triple-cms/q_70%2Cf_auto/138c4a7a-a285-4543-b14d-9a018dcd360b",
+                    "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
               }
@@ -1757,117 +1734,7 @@
                   {
                     "url": "https://images.openai.com/static-rsc-4/fgq7qQCgfcCPeVsggM-aV0U9fsEM0mmEoFaTuemCmG1Io06hxYZZ9B6rIVa1CkoP4N75D18jmKjWtId_1SUasWAYfP0_zp3irsojRYq3OdfXqLSPyWq3-E9QCEBDhSnatGaavaxseWPgAJxiYoZMhbr6BKPDYN9NNkZA-pwvr5s?purpose=inline",
                     "alt": "Places to go in Singapore: luxury and the Lion City"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-2",
-            "type": "information",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Mall dengan interior mewah, kanal indoor, jembatan kecil dan toko fashion. Kita tidak perlu berbelanja barang mahal. Cukup menikmati suasananya dan mencari makan malam."
-              },
-              {
-                "type": "paragraph",
-                "text": "SkyPark Observation Deck tidak dimasukkan karena berbayar. Panorama dari area Marina Bay sudah sangat menarik."
-              }
-            ]
-          },
-          {
-            "id": "topic-3",
-            "type": "information",
-            "title": "Pilihan makanan Singapura",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/mmbIHES0xLwBB2kTf_977T4bNVPi47MzM6rDRyQh7qc_1fdyHMCG-K3L_qykJZ21-8-hFrmNnEJgj-6qwRJcwftbIXmFYyogAEGnCg4gqCM-5Tqcv_WrQmb_b2XiNozB5QDGfwlt3VojmkEiWqKD1WToPvdz5fjKOfiGroHVZTk?purpose=inline",
-                    "alt": "シンガポールチキンライス完全ガイド！歴史、作り方、人気店まで徹底解説 - シンガポール駐在マニュアル"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-4",
-            "type": "information",
-            "title": "Hainanese Chicken Rice",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "S$7–12 / Rp99–170 ribu per porsi."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/o4EmLNIJOxkPBRi-72aBwrZBkBGgzV2Ezz_5H-mR4IzDFKRnYhX1RdiEYracSzgToKAbiCuzDdyV7ZHYgDMC9mAr4yINShG4G1mQzU8nLvUy016NWe0XHz4v5mnJmS4LJxdeQuRo_NZZdoRk8atOmjAoCEYXZE9Xp-xJwM_mGvQ?purpose=inline",
-                    "alt": "14 Iconic Dishes From Singapore That Should Be On Your Radar"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-5",
-            "type": "information",
-            "title": "Laksa",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "S$8–12 / Rp114–170 ribu per porsi."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/YxUVtjH4M_y51cj707yzca9mvD2q8t9xwUnnR4fIPdWhzvvOEx2WVVUJFozPDbpUCtr_hRLNIwJVeOKuUbHC426K42CQdpI0FOsKKVcT7BSmYJ323uCzKrRA08ir0kiz8o6BMHEiJBZAllEdnvRDP5nejpceP5D2K0rHe-BAgmg?purpose=inline",
-                    "alt": "Menu | The Coconut Club"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-6",
-            "type": "information",
-            "title": "Nasi Lemak",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "S$6–10 / Rp85–142 ribu per porsi."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/okwMFgV1nCQ_Z6hEYsfJv7K0C38kt6jwKa7pK7QipUrCwdFcQwxD6jA8fA6gpmQ5OT1njLq3LRntjrSHe5MwM0Eh_IKS9aRKqVLqVz0-K2MdfnRRjY7D-xi1qEtmXfU3gyeHmba9WVcPNZPW1KS5J31mvwTBAYm1mA4Cfx1aSOg?purpose=inline",
-                    "alt": "Hill Street Fried Kway Teow – Singapore - a MICHELIN Guide Restaurant"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-7",
-            "type": "information",
-            "title": "Char Kway Teow",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Harga di atas merupakan target anggaran food court, bukan harga resmi setiap tenant Rasapura Masters. Harga di hawker centre biasa umumnya lebih ekonomis dibanding food court di Marina Bay Sands."
-              },
-              {
-                "type": "paragraph",
-                "text": "Mall dengan interior mewah, kanal indoor, jembatan kecil dan toko fashion. Cukup menikmati suasana tanpa membeli barang premium atau tiket SkyPark."
-              },
-              {
-                "type": "photos",
-                "items": [
+                  },
                   {
                     "src": "foto/thumb/chat-1d3a820f12cd8f78ff959a1c.jpg.webp",
                     "full": "foto/chat-1d3a820f12cd8f78ff959a1c.jpg",
@@ -1905,15 +1772,20 @@
                     "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "id": "topic-2",
+            "type": "information",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Mall dengan interior mewah, kanal indoor, jembatan kecil dan toko fashion. Kita tidak perlu berbelanja barang mahal. Cukup menikmati suasananya dan mencari makan malam."
               },
               {
-                "type": "links",
-                "items": [
-                  {
-                    "url": "https://www.google.com/maps/search/?api=1&query=The%20Shoppes%20Marina%20Bay%20Sands",
-                    "label": "Buka lokasi di Google Maps"
-                  }
-                ]
+                "type": "paragraph",
+                "text": "SkyPark Observation Deck tidak dimasukkan karena berbayar. Panorama dari area Marina Bay sudah sangat menarik."
               }
             ]
           }
@@ -1949,8 +1821,9 @@
           "critical": false,
           "optional": false,
           "fixed": false,
-          "photoSrc": "foto/thumb/131.jpg.webp",
-          "stepCost": "Biaya: S$28–48 (Rp397.600–681.600) bila makan di MBS"
+          "photoSrc": "foto/thumb/126.jpg.webp",
+          "stepCost": "Biaya: S$28–48 (Rp397.600–681.600) bila makan di MBS",
+          "photoMatch": "context"
         }
       ],
       "cost": "Total: S$28–48 (Rp397.600–681.600) bila makan di MBS",
@@ -2000,27 +1873,11 @@
                     "sourceArchive": "KREDIT_FOTO.csv"
                   },
                   {
-                    "src": "foto/thumb/131.jpg.webp",
-                    "full": "foto/131.jpg",
-                    "alt": "[Downtown] Lau Pa Sat & Satay Street",
-                    "credit": "Unsplash — Lau Pa Sat",
-                    "source": "https://unsplash.com/photos/crowded-outdoor-market-with-people-eating-at-tables-fdYER6det_E",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
                     "src": "foto/thumb/148.jpg.webp",
                     "full": "foto/148.jpg",
                     "alt": "CoCo Ichibanya — Curry",
                     "credit": "Livedoor — contoh menu CoCo Curry (foto lama)",
                     "source": "https://livedoor.blogimg.jp/nsg3/imgs/b/c/bc27d71e.jpg",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/134.jpg.webp",
-                    "full": "foto/134.jpg",
-                    "alt": "[Singapore] Sarapan kaya toast",
-                    "credit": "Referensi foto sebelumnya — danielfooddiary.com",
-                    "source": "https://danielfooddiary.com/wp-content/uploads/2020/06/kayatoast12.jpg",
                     "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
@@ -2030,6 +1887,102 @@
                 "items": [
                   {
                     "url": "https://www.google.com/maps/search/?api=1&query=Rasapura%20Masters%20Marina%20Bay%20Sands",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "relocated-s19-16-topic-3",
+            "type": "information",
+            "title": "Pilihan makanan Singapura",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/mmbIHES0xLwBB2kTf_977T4bNVPi47MzM6rDRyQh7qc_1fdyHMCG-K3L_qykJZ21-8-hFrmNnEJgj-6qwRJcwftbIXmFYyogAEGnCg4gqCM-5Tqcv_WrQmb_b2XiNozB5QDGfwlt3VojmkEiWqKD1WToPvdz5fjKOfiGroHVZTk?purpose=inline",
+                    "alt": "シンガポールチキンライス完全ガイド！歴史、作り方、人気店まで徹底解説 - シンガポール駐在マニュアル"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "relocated-s19-16-topic-4",
+            "type": "information",
+            "title": "Hainanese Chicken Rice",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "S$7–12 / Rp99–170 ribu per porsi."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/o4EmLNIJOxkPBRi-72aBwrZBkBGgzV2Ezz_5H-mR4IzDFKRnYhX1RdiEYracSzgToKAbiCuzDdyV7ZHYgDMC9mAr4yINShG4G1mQzU8nLvUy016NWe0XHz4v5mnJmS4LJxdeQuRo_NZZdoRk8atOmjAoCEYXZE9Xp-xJwM_mGvQ?purpose=inline",
+                    "alt": "14 Iconic Dishes From Singapore That Should Be On Your Radar"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "relocated-s19-16-topic-5",
+            "type": "information",
+            "title": "Laksa",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "S$8–12 / Rp114–170 ribu per porsi."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/YxUVtjH4M_y51cj707yzca9mvD2q8t9xwUnnR4fIPdWhzvvOEx2WVVUJFozPDbpUCtr_hRLNIwJVeOKuUbHC426K42CQdpI0FOsKKVcT7BSmYJ323uCzKrRA08ir0kiz8o6BMHEiJBZAllEdnvRDP5nejpceP5D2K0rHe-BAgmg?purpose=inline",
+                    "alt": "Menu | The Coconut Club"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "relocated-s19-16-topic-6",
+            "type": "information",
+            "title": "Nasi Lemak",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "S$6–10 / Rp85–142 ribu per porsi."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/okwMFgV1nCQ_Z6hEYsfJv7K0C38kt6jwKa7pK7QipUrCwdFcQwxD6jA8fA6gpmQ5OT1njLq3LRntjrSHe5MwM0Eh_IKS9aRKqVLqVz0-K2MdfnRRjY7D-xi1qEtmXfU3gyeHmba9WVcPNZPW1KS5J31mvwTBAYm1mA4Cfx1aSOg?purpose=inline",
+                    "alt": "Hill Street Fried Kway Teow – Singapore - a MICHELIN Guide Restaurant"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "relocated-s19-16-topic-7",
+            "type": "information",
+            "title": "Char Kway Teow",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Harga di atas merupakan target anggaran food court, bukan harga resmi setiap tenant Rasapura Masters. Harga di hawker centre biasa umumnya lebih ekonomis dibanding food court di Marina Bay Sands."
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=The%20Shoppes%20Marina%20Bay%20Sands",
                     "label": "Buka lokasi di Google Maps"
                   }
                 ]
@@ -2122,10 +2075,6 @@
               },
               {
                 "type": "paragraph",
-                "text": "Pertunjukan air, laser, cahaya dan musik di Event Plaza depan Marina Bay Sands."
-              },
-              {
-                "type": "paragraph",
                 "text": "Harga: gratis."
               },
               {
@@ -2141,27 +2090,10 @@
                 "type": "photos",
                 "items": [
                   {
-                    "url": "https://images.openai.com/static-rsc-4/l1MDQux46tK0Dd5ccjinwQmQ40VDUf3wlcQOT4fuPfQnUpnU93ktU3lIZD4umXhDdU5y_umh0P98LaYHlPQf654I2ldQtBi7ndh90xltmnQ0JkLY3UtvMJKO-J-aIxILQG2bU39sMV9fnTKqApVXlK-82O6kImNrPP3N6z2LDNw?purpose=inline",
-                    "alt": "This algorithm has found the greenest city in the world | WIRED"
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": "Pertunjukan musik dan lampu pada pohon-pohon raksasa Supertree."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
                     "url": "https://images.openai.com/static-rsc-4/4EzVOO5YFypR1KW5_00o0aJChmPHowfeNS8uZwvVPwtMLN4GqeCrZM4lkvCRv40Q7p_ST7iopI9xyBk_NLRiCumSpmos_DvpUs9JWBgnR1eN26WKfz25-zy014bdjSY6CP2uYxo2VN9x2FcioZoMJqYz1RwvYfE_LPRf5Mcw4Rw?purpose=inline",
                     "alt": "The Perfect Evening at Marina Bay: Timing is Everything! 🕒 | Trip.com Singapore"
                   }
                 ]
-              },
-              {
-                "type": "paragraph",
-                "text": "Foto bersama di bawah Supertree yang bercahaya. Nikmati suasana taman pada malam hari tanpa perlu membeli tiket Cloud Forest, Flower Dome atau OCBC Skyway."
               },
               {
                 "type": "paragraph",
@@ -2310,6 +2242,10 @@
                     "credit": "Openverse: The Big Picture.. — Ferry Octavian — by-nc-nd — 2.0",
                     "source": "https://www.flickr.com/photos/15739586@N08/16334528548",
                     "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/l1MDQux46tK0Dd5ccjinwQmQ40VDUf3wlcQOT4fuPfQnUpnU93ktU3lIZD4umXhDdU5y_umh0P98LaYHlPQf654I2ldQtBi7ndh90xltmnQ0JkLY3UtvMJKO-J-aIxILQG2bU39sMV9fnTKqApVXlK-82O6kImNrPP3N6z2LDNw?purpose=inline",
+                    "alt": "This algorithm has found the greenest city in the world | WIRED"
                   }
                 ]
               },
@@ -2544,10 +2480,6 @@
                     "alt": "Guía Completa para Visitar Lau Pa Sat, Singapur"
                   },
                   {
-                    "url": "https://images.openai.com/static-rsc-4/NNE30OSrb_pvsHVkphJxPLQaQ2xsJM_LzKG7ViJqTOJWA2GpWV62u0651Ra76uRyq41bhAtkFQV0ULF624npHfpZjwVRnIrEOAIO8ldJlxS3A32RdxvBaHjBCgv4WPCfJut4ud2H4Bwy23Ig1dCTDcGeTfEi4AKCCDBgDlpK4oIwK9ONZ9XhufVZEL2TOXUE?purpose=inline",
-                    "alt": "Chicken and Lamb Satay Skewers with Ketupat Rice"
-                  },
-                  {
                     "url": "https://images.openai.com/static-rsc-4/2dA8imODR8KYsEGfEjjmIXIxQE7DWHjpijwz5o6tc9Ly9ouel_BSvkrm35xbZmBxrF1BJu9RgSo_A6TOsWyfU0VEoGi4x2L8ycJDoShbYrC01YMFS0dmyZzqjah5RlcuPraRMknPOq_-HSSq8fXGovOfCKgkttTuEgVlEqaEGRE?purpose=inline",
                     "alt": "新加坡｜景點｜老巴剎美食廣場 Lau Pa Sat & 沙嗲一條街 Satay Street"
                   },
@@ -2556,8 +2488,12 @@
                     "alt": "mindtrip"
                   },
                   {
-                    "url": "https://images.openai.com/static-rsc-4/qW0fyv8_hixg09ydcepe3BsLz2LW6ygB-FTjiatu1vP9t08nVh2yYiQC130ed6-zqTaOwFxQXqZDg2lmXgBGtu28h64gIxRFVD5G6E-w7F4jtsgLNx2TkRH6Bfsy6G2bu3pcWAQkjM9ETwj0aBoHSsGE9F-GJrlcEh8h3L-y4oA?purpose=inline",
-                    "alt": "ラオパサのサテー通りで送別会 | ゆうりんご☆シンガポールふたり暮らし☆"
+                    "src": "foto/thumb/131.jpg.webp",
+                    "full": "foto/131.jpg",
+                    "alt": "[Downtown] Lau Pa Sat & Satay Street",
+                    "credit": "Unsplash — Lau Pa Sat",
+                    "source": "https://unsplash.com/photos/crowded-outdoor-market-with-people-eating-at-tables-fdYER6det_E",
+                    "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
               },
@@ -2703,6 +2639,14 @@
                     "alt": "Satay Street — Wikimedia Commons",
                     "credit": "Satay Street — Wikimedia Commons",
                     "source": "https://commons.wikimedia.org/wiki/File:Satay_Street_Lau_Pa_Sat_Singapore.jpg"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/NNE30OSrb_pvsHVkphJxPLQaQ2xsJM_LzKG7ViJqTOJWA2GpWV62u0651Ra76uRyq41bhAtkFQV0ULF624npHfpZjwVRnIrEOAIO8ldJlxS3A32RdxvBaHjBCgv4WPCfJut4ud2H4Bwy23Ig1dCTDcGeTfEi4AKCCDBgDlpK4oIwK9ONZ9XhufVZEL2TOXUE?purpose=inline",
+                    "alt": "Chicken and Lamb Satay Skewers with Ketupat Rice"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/qW0fyv8_hixg09ydcepe3BsLz2LW6ygB-FTjiatu1vP9t08nVh2yYiQC130ed6-zqTaOwFxQXqZDg2lmXgBGtu28h64gIxRFVD5G6E-w7F4jtsgLNx2TkRH6Bfsy6G2bu3pcWAQkjM9ETwj0aBoHSsGE9F-GJrlcEh8h3L-y4oA?purpose=inline",
+                    "alt": "ラオパサのサテー通りで送別会 | ゆうりんご☆シンガポールふたり暮らし☆"
                   }
                 ]
               },
