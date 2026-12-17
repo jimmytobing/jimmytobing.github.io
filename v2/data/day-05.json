@@ -986,6 +986,17 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "source-table-tip",
+            "type": "tips",
+            "title": "Catatan praktis",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Pilihan food court: Miyatake Sanuki Udon (kake atau bukkake udon) atau Gindaco takoyaki."
+              }
+            ]
           }
         ]
       }
@@ -1174,6 +1185,17 @@
                     "label": "Buka lokasi di Google Maps"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "id": "source-table-tip",
+            "type": "tips",
+            "title": "Catatan praktis",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Pesan satu atau dua matcha soft serve untuk dicicipi bersama."
               }
             ]
           }
@@ -2459,6 +2481,17 @@
                     "label": "Buka lokasi di Google Maps"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "id": "source-table-tip",
+            "type": "tips",
+            "title": "Catatan praktis",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Pilihan Hidakaya: chuka soba dan gyoza; alternatif Tenya Tendon atau Saizeriya."
               }
             ]
           }
