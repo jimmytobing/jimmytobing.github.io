@@ -9,3 +9,6 @@ Cover dashboard, accommodation, itinerary with expand/collapse, all-days text pr
 setup-ui.yml generates and commits assets, then invokes test-v2.yml on the resulting commit. Serve repository root over HTTP and visit /v2/. Do not release until quality gate and data parity review pass.
 
 For a private desktop preview, download the entire branch (including foto/), extract it, run `python3 -m http.server 8765 --bind 127.0.0.1` at the repository root and open `http://localhost:8765/v2/`. No external runtime libraries are needed. Close all v2 tabs and reopen after a version upgrade so the waiting service worker can activate. Physical phone installation requires a trusted HTTPS origin and access control; do not expose the itinerary publicly.
+
+## 2.1 Photo Collage Edition
+Shared Gallery uses responsive editorial mosaics for one, two, three, four and five-plus photos across cover, itinerary, accommodation and food. Original photo order, lazy loading, dialog, credits and offline thumbnail cache remain intact. No new runtime dependencies.
