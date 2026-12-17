@@ -1025,7 +1025,6 @@
       {
         "id": "topic-1",
         "type": "information",
-        "title": "Our adventure begins!",
         "blocks": [
           {
             "type": "paragraph",
@@ -1047,14 +1046,17 @@
                 "alt": "Changi Journeys"
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "id": "source-timezones",
+        "type": "information",
+        "title": "Zona waktu",
+        "blocks": [
           {
             "type": "paragraph",
-            "text": "Petualangan keluarga kita akhirnya dimulai."
-          },
-          {
-            "type": "paragraph",
-            "text": "DAY 01 — Selasa · 13 Juli 2027 – Rabu · 14 Juli, 08.45 JST Petualangan Papa📷 , Vina🌷 , Gracia🦋 dan Angel⭐ menuju Negeri Sakura dimulai!"
+            "text": "Jam mengikuti waktu lokal masing-masing negara. Jepang dua jam lebih cepat daripada Jakarta dan satu jam lebih cepat daripada Singapura."
           }
         ]
       }
