@@ -548,35 +548,6 @@
             "title": "3. Siang: Harajuku & Omotesando",
             "blocks": [
               {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/CzOZzxmE4eBqduvIQwrMmvzwDf3vZsh22b0DSLlPYyHatLA0st6-2yuYKwIP5vxHEYXDuWRiYvBH5Gf6TCENN8keC43hCex1WzGinlMFgxzwq0bbDU0p20nK4KVHVAXjgW5wLw6JTTYK_icnqWWS9o9BIi1GxB9rPlfy3uyAjvY?purpose=inline",
-                    "alt": "東急プラザ原宿 ハラカド"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/DUQanbn5_ET7m_HCy1Xl1TxMqFhYp7VQA4GWkrNzUy-bNLwU4j9vE8QLXCvYQtkuKKDtUEHEagp0VirIZBewXJvjuBKgbQQUGqod2vQZf9CzW7mAWf7fiJg5ongJGWBiaTnCtK6GSdrU18zHwASYWW0LIWTG7hXWE1XaeToXBFI?purpose=inline",
-                    "alt": "Character Goods Galore: KIDDY LAND  Harajuku Location | DiGJAPAN!"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/mbo6W5rWgn-WbXw8MvfJS1eJ6UwDvCo-zvarfxtyl2NI0R_3UVABVWXROqougDPe-inM-4CdutR6emKdl2omMsvCnCHpudPYUgwtD-JrJO__NHTLjefuz4gLdgKMIpMYznAfbyuRxD4h0V61bdERaF8j_xOctCK6D6a6xtOKBjc?purpose=inline",
-                    "alt": "表参道ヒルズ - 買物情報、アクセス、口コミ & 周辺情報 | GOOD LUCK TRIP"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/vufaAhezf3Q6nht-0TjY7B1RpaJ-98SlIiT4HMGVQoabBKKX3cGZ5X98ExsfQlUbBK13vO-CQrEcSVuXlFvPlaEnWM2kRqzyF9sjVzGPteP49G4HzNcWnsxsfvYnEV9tWZdW6QMnfSiY3kh_uQrWsR9okM25Og3r1FO0qVnc-Lc?purpose=inline",
-                    "alt": "Discovering Tokyo Plaza Harajuku (Harakado) | June 2025 Tokyo Guide — Hello! Tokyo Tours"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/xLM1GBCLQKbIe5EXHh2YJsheq_03XbZaiU9NcN6hplOr35z_n0IdO3TEDHujd-HFvNcIZBbJ_7gFfP1020zBX7jr4lpEXeE6VEQH5eD1uCgHn4v2WJy5FULwPl9U7Xw9ibMNa3NXwgxNj3omIlMal2tCWXFddOtSYGVjDLSwtCc?purpose=inline",
-                    "alt": "Kiddy Land Harajuku (2026) – Best of TikTok, Instagram & Reddit Travel Guide"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/G4NzCNKXMxtFOPtpMCp_JczIZlzzoUSGRbD8s-kXX-9Ppm6Mos9n3O1LzSEwkfzzIhI0y8ixTeKeTbMkB-Whz8tX0ttYes2ftZnbJNtezXGCgf-zrPbLq6B95-r_XRuLdKojQGeUb2O_mxNJMpb0mQcMT8kPC-E6kR1krhQXI-s?purpose=inline",
-                    "alt": "Omotesando Hills Shopping & Residences, Aoyama 2018. Tadao Ando 2006. The spiral arrangement of floors in th… | Tokyo architecture, Japan architecture, Architecture"
-                  }
-                ]
-              },
-              {
                 "type": "paragraph",
                 "text": "Cari udon, nasi set atau makanan Jepang di Harakado. Pilihan hemat: Matsuya Gyumeshi ¥480 (Rp54.720) atau Marugame Kake Udon ¥390 (Rp44.460) jika cabang sesuai rute. Anggaran food hall ¥700–1.000 (Rp79.800–114.000) per porsi."
               },
@@ -757,6 +728,14 @@
                     "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
                     "source": "https://commons.wikimedia.org/wiki/File:Tokyu_plaza_omote-sando_%22Harakado%22.jpg",
                     "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/CzOZzxmE4eBqduvIQwrMmvzwDf3vZsh22b0DSLlPYyHatLA0st6-2yuYKwIP5vxHEYXDuWRiYvBH5Gf6TCENN8keC43hCex1WzGinlMFgxzwq0bbDU0p20nK4KVHVAXjgW5wLw6JTTYK_icnqWWS9o9BIi1GxB9rPlfy3uyAjvY?purpose=inline",
+                    "alt": "東急プラザ原宿 ハラカド"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/vufaAhezf3Q6nht-0TjY7B1RpaJ-98SlIiT4HMGVQoabBKKX3cGZ5X98ExsfQlUbBK13vO-CQrEcSVuXlFvPlaEnWM2kRqzyF9sjVzGPteP49G4HzNcWnsxsfvYnEV9tWZdW6QMnfSiY3kh_uQrWsR9okM25Og3r1FO0qVnc-Lc?purpose=inline",
+                    "alt": "Discovering Tokyo Plaza Harajuku (Harakado) | June 2025 Tokyo Guide — Hello! Tokyo Tours"
                   }
                 ]
               },
@@ -880,6 +859,14 @@
                     "credit": "Businessclass — Omotesando Hills",
                     "source": "https://www.businessclass.com/bc_assets/img/1c11ce9e6d7d2c91c694967d6c12bd6f.jpg",
                     "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/mbo6W5rWgn-WbXw8MvfJS1eJ6UwDvCo-zvarfxtyl2NI0R_3UVABVWXROqougDPe-inM-4CdutR6emKdl2omMsvCnCHpudPYUgwtD-JrJO__NHTLjefuz4gLdgKMIpMYznAfbyuRxD4h0V61bdERaF8j_xOctCK6D6a6xtOKBjc?purpose=inline",
+                    "alt": "表参道ヒルズ - 買物情報、アクセス、口コミ & 周辺情報 | GOOD LUCK TRIP"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/G4NzCNKXMxtFOPtpMCp_JczIZlzzoUSGRbD8s-kXX-9Ppm6Mos9n3O1LzSEwkfzzIhI0y8ixTeKeTbMkB-Whz8tX0ttYes2ftZnbJNtezXGCgf-zrPbLq6B95-r_XRuLdKojQGeUb2O_mxNJMpb0mQcMT8kPC-E6kR1krhQXI-s?purpose=inline",
+                    "alt": "Omotesando Hills Shopping & Residences, Aoyama 2018. Tadao Ando 2006. The spiral arrangement of floors in th… | Tokyo architecture, Japan architecture, Architecture"
                   }
                 ]
               },
@@ -1004,6 +991,14 @@
                     "credit": "Referensi foto sebelumnya — livejapan.com",
                     "source": "https://rimage.gnst.jp/livejapan.com/public/article/detail/a/00/02/a0002416/img/en/a0002416_parts_5b3f25760c722.jpg?20181207141415=&q=80&rh=490&rw=686",
                     "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/DUQanbn5_ET7m_HCy1Xl1TxMqFhYp7VQA4GWkrNzUy-bNLwU4j9vE8QLXCvYQtkuKKDtUEHEagp0VirIZBewXJvjuBKgbQQUGqod2vQZf9CzW7mAWf7fiJg5ongJGWBiaTnCtK6GSdrU18zHwASYWW0LIWTG7hXWE1XaeToXBFI?purpose=inline",
+                    "alt": "Character Goods Galore: KIDDY LAND  Harajuku Location | DiGJAPAN!"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/xLM1GBCLQKbIe5EXHh2YJsheq_03XbZaiU9NcN6hplOr35z_n0IdO3TEDHujd-HFvNcIZBbJ_7gFfP1020zBX7jr4lpEXeE6VEQH5eD1uCgHn4v2WJy5FULwPl9U7Xw9ibMNa3NXwgxNj3omIlMal2tCWXFddOtSYGVjDLSwtCc?purpose=inline",
+                    "alt": "Kiddy Land Harajuku (2026) – Best of TikTok, Instagram & Reddit Travel Guide"
                   }
                 ]
               },
@@ -1104,22 +1099,6 @@
                     "credit": "Fashion Press — HOKA Harajuku",
                     "source": "https://www.fashion-press.net/img/news/114961/THA.jpg",
                     "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/052.jpg.webp",
-                    "full": "foto/052.jpg",
-                    "alt": "[Ginza] UNIQLO Flagship",
-                    "credit": "Japantrips — UNIQLO Ginza",
-                    "source": "https://cdn.shopify.com/s/files/1/0680/4094/9989/files/inside_uniqlo_ginza.jpg?v=1772869766",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/019.jpg.webp",
-                    "full": "foto/019.jpg",
-                    "alt": "[Harajuku] Takeshita Street",
-                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                    "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Takeshita_Street_at_Harajuku.jpg",
-                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
                   }
                 ]
               },
@@ -1678,19 +1657,11 @@
                     "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%AApes_-_Takeshita_street_-_Tokyo_-_DSC07885.JPG"
                   },
                   {
-                    "src": "foto/thumb/101.jpg.webp",
-                    "full": "foto/101.jpg",
-                    "alt": "[Ueno] Ameyoko",
-                    "credit": "Good Luck Trip — Ameyoko",
-                    "source": "https://www.gltjp.com/en/article/item/20183/",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/098.jpg.webp",
-                    "full": "foto/098.jpg",
-                    "alt": "[Yanaka] Gang tradisional & Yanaka Ginza",
+                    "src": "foto/thumb/019.jpg.webp",
+                    "full": "foto/019.jpg",
+                    "alt": "[Harajuku] Takeshita Street",
                     "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                    "source": "https://commons.wikimedia.org/wiki/File:Yanaka_Ginza_entrance.jpg",
+                    "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Takeshita_Street_at_Harajuku.jpg",
                     "sourceArchive": "Canonical Commons file page matched to legacy image URL"
                   }
                 ]
@@ -2167,8 +2138,8 @@
           "critical": false,
           "optional": false,
           "fixed": false,
-          "photoSrc": "foto/thumb/118.jpg.webp",
-          "photoMatch": "category"
+          "photoSrc": "foto/thumb/023.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s14-17-2",
@@ -2240,22 +2211,6 @@
                     "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
                     "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Parco.jpg",
                     "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-                  },
-                  {
-                    "src": "foto/thumb/026.jpg.webp",
-                    "full": "foto/026.jpg",
-                    "alt": "[Shibuya] MEGA Don Quijote",
-                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                    "source": "https://commons.wikimedia.org/wiki/File:Product_display_in_Don_Quijote_Shibuya_branch.jpg",
-                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-                  },
-                  {
-                    "src": "foto/thumb/118.jpg.webp",
-                    "full": "foto/118.jpg",
-                    "alt": "[Jewel] Pokémon Center Singapore",
-                    "credit": "CNA — Pokémon Center Singapore",
-                    "source": "https://dam.mediacorp.sg/image/upload/s--kfa3dy0e--/c_crop%2Ch_1200%2Cw_1600%2Cx_0%2Cy_4/c_fill%2Cg_auto%2Ch_523%2Cw_693/fl_relative%2Cg_south_east%2Cl_mediacorp%3Acna%3Awatermark%3A2021-08%3Acna%2Cw_0.1/f_auto%2Cq_auto/v1/mediacorp/cna/image/2026/06/29/plush_pokemons_front_space_pokemon_center_lindsay_jialin.jpg?itok=EYx3Y1iR",
-                    "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
               },
@@ -2742,6 +2697,14 @@
                     "alt": "渋谷センター街 2026年1月13日の渋谷 202601131448 IMG 2813.jpg",
                     "credit": "ウィ貴公子 — CC BY-SA 4.0",
                     "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%8B%E8%B0%B7%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E8%A1%97_2026%E5%B9%B41%E6%9C%8813%E6%97%A5%E3%81%AE%E6%B8%8B%E8%B0%B7_202601131448_IMG_2813.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/026.jpg.webp",
+                    "full": "foto/026.jpg",
+                    "alt": "[Shibuya] MEGA Don Quijote",
+                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                    "source": "https://commons.wikimedia.org/wiki/File:Product_display_in_Don_Quijote_Shibuya_branch.jpg",
+                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
                   }
                 ]
               },
