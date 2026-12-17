@@ -2385,6 +2385,17 @@
   "groups": [
     {
       "id": "day-6-group-1",
+      "title": "Check-out dan penitipan koper",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [],
+      "relatedActivityIds": [
+        "s18-2"
+      ]
+    },
+    {
+      "id": "day-6-group-2",
       "title": "Ueno, Nezu dan Yanaka",
       "narrative": {
         "records": []
@@ -2400,7 +2411,7 @@
       ]
     },
     {
-      "id": "day-6-group-2",
+      "id": "day-6-group-3",
       "title": "Ameyoko — belanja terakhir Vina",
       "narrative": {
         "records": []
@@ -2410,7 +2421,7 @@
       ]
     },
     {
-      "id": "day-6-group-3",
+      "id": "day-6-group-4",
       "title": "Narita — kota tua sebelum pulang",
       "narrative": {
         "records": []
@@ -2424,7 +2435,7 @@
       ]
     },
     {
-      "id": "day-6-group-4",
+      "id": "day-6-group-5",
       "title": "Hotel Narita malam terakhir",
       "narrative": {
         "records": []
