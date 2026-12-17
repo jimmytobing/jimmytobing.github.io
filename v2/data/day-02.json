@@ -307,12 +307,6 @@
       "narrative": {
         "records": [
           {
-            "id": "topic-1",
-            "type": "information",
-            "title": "2. Pagi: hutan bambu dan rumah tradisional Jepang",
-            "blocks": []
-          },
-          {
             "id": "topic-2",
             "type": "information",
             "title": "[Meguro] Suzume-no-Oyado Ryokuchi Park",
@@ -1793,6 +1787,17 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "source-hours",
+            "type": "information",
+            "title": "Jam kunjungan",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Referensi Markdown awal: Meiji Jingu pada Juli buka pukul 05.00–18.20; konfirmasi kembali menjelang perjalanan 2027."
+              }
+            ]
           }
         ]
       }
@@ -2631,112 +2636,6 @@
                 ]
               }
             ]
-          },
-          {
-            "id": "topic-1",
-            "type": "information",
-            "title": "5. Malam: Shibuya, special for Vina, Gracia & Angel",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/coKz8WYJhotExoOJaC6bymEDZ0e-ZHIlSy2iVvAF51IBPDUTA-VGlNucGwffFsdq0JwiosaV3Nj4b0EoUx6IndYX1IWYoz02N0FYBbMl9U0UsUll4i4gEiGr6ik8PzJaQvG20EVAzxm8xF63bpaNySkut9lgSIdMwPW_AhYU-0A?purpose=inline",
-                    "alt": "渋谷スカイ チケット 2026 — 営業時間と料金 - Visit Shibuya"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/99DHFtfFwmEXFPd257wOb_nRQtQwG5WcZRlK5BIrIkuBUYPaQbUySdqny8ffkXaDMuQnZ4xJdPpdB_u5ChE8bfGm4DDPigdpwt-zMDt7HbLouYH20M01JA3E4zqw4V5agG6CoNZTo8l0XfQDgW56S2Pu6tvdGlaJvdWYjD1V8Wo?purpose=inline",
-                    "alt": "Tokyo Private Guide Service - Gaido Japan"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/x3q_QPs1xo_awOtxZxQZH-6x6mlSwR_CEV82FTi_MfHKyGAHy-EOHxHPLg6NMI0GQEQ5DPNZbi8kxBD-0Sids_t4QAfFURYAz6GGc6Ss9CkKJc1R9c-Xb5v6TbK98KmfD_Qb2psWKoAIK4oGPqCp4P2OI5CVaRnUjyLO8ja5TM6Gv16VhhQhINjDnIYVLQw9?purpose=inline",
-                    "alt": "Shibuya Scramble Crossing from above by night, Tokyo"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/1S7zNAqfM4YlWnUk13RNCiOoIAi9ny5slJNx0-FP9p1Wm5BhbU8Zc5fMPgLZ3ROIqrOwtfxkCF_NOzrd217qkY5Mb2a9Nnj8f9FYAgJlf8iDNUMadRG46hZjw_YKBdOdEMOHFncCaZgtsD5-N3ErHOt_KL7fWf3rBGnTRd637Ws?purpose=inline",
-                    "alt": "Crowds Move Around Hachiko Statue Near Stock Footage SBV-353187856 - Storyblocks"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/RyVkZPtxcC32bfVybi_1SONRRDCeF2uetH-J6IYKcfnq2bqay_hHYjSKWlKE-AXrOwMRpBBMbaZm4aplBncK3fVIa4pAGHtGhGcENkUa810sgFmyyoRKC00EYxIh4DRnU4nUQyszEVqWL2T9tCucMRiyyTSDnEw9Iyd8tdlkYC8?purpose=inline",
-                    "alt": "Shibuya 109 - All You SHOULD Know Before Going (2026 Reviews)"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/Smz1YL2Vek51pxxQlH6ZT2kBY_jUm9iZgLOd-pgeCgOOCVpPQMuquFpwBG-ruUQGFXAWSbguFumaPc921MhVv1oSVjhcvyRyR3kkj-pKoJU4FxrpD1-0R-QY2nhx6vJzceJQIZf8um3-UXqgVfEopMDV2gVai9SLv8UUjc8m_uA?purpose=inline",
-                    "alt": "MAGNET BY SHIBUYA 109 - All You SHOULD Know Before Going 2026 (w/ Reviews)"
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": "Inilah salah satu bagian paling menarik dari perjalanan kita. Vina dapat menikmati kopi sambil melihat Shibuya Scramble Crossing dari atas, kemudian mencari produk kecantikan Jepang. Gracia dan Angel punya waktu khusus untuk menjelajahi Nintendo, Pokémon dan berbagai toko karakter."
-              }
-            ]
-          },
-          {
-            "id": "topic-6",
-            "type": "recommendation",
-            "title": "Oleh-oleh",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "KitKat berbagai rasa, Pocky, snack khas Jepang serta hadiah kecil untuk keluarga di Indonesia."
-              }
-            ]
-          },
-          {
-            "id": "topic-7",
-            "type": "information",
-            "title": "Mall alternatif Shibuya",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/OSHp4_YJ-JYUugFNQLHmkn4tfW1tapdVioWSNqOjGL1h6Fa-s7jbi-d-MEbTETpEgnyHhhFv8mh3YrzNieXAO3bSDqXLP4FfyHLk8MgGTBRzmi_MLWOJjq9Lels88OdQ8QRivxGqtmW9NCSApIrhMMegCwwKTZvZWscbAzyiLkg?purpose=inline",
-                    "alt": "ギャルの聖地から“推し活”の聖地へ　K-POPやアイドルのポップアップで活路を見出したSHIBUYA109と渋谷の今  | オリコンニュース（ORICON NEWS）"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-8",
-            "type": "information",
-            "title": "[Shibuya] SHIBUYA109",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "30–45 menit. Fashion, aksesori dan tren remaja perempuan. Cocok untuk Gracia."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/Cl-yzDYAx1Zy9AuPHXMQRvqwT8aNQSJL7Al-QeyU-wCZdXKzpS59udhlZx8cmHLBxaq4Q7nd2yrzVezbhuCUZ2Op1-qv0B1ys30jzEVNka7C9WGsqq4YlgnS1OzVFq87_xqbKewG8BvWuG3iukbEvl-AefQQPAUPjO8v-OO20ZY?purpose=inline",
-                    "alt": "宮下公園が生まれ変わった！ 進化する渋谷の新たな魅力を探ってみた ｜ ガジェット通信 GetNews"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-9",
-            "type": "information",
-            "title": "[Shibuya] MIYASHITA PARK",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "45–60 menit. Mall modern, fashion, restoran dan rooftop park."
-              },
-              {
-                "type": "paragraph",
-                "text": "Keduanya merupakan alternatif pengganti Omotesando Hills, HOKA, atau kafe sakura, bukan kunjungan wajib tambahan."
-              },
-              {
-                "type": "paragraph",
-                "text": "**Pesan hari pertama:** kita sudah berada di Jepang! Tidak perlu buru-buru mengejar setiap mall jika Gracia atau Angel mulai lelah. Yang terpenting Vina mendapatkan waktu belanja yang cukup dan kita menikmati Shibuya bersama."
-              }
-            ]
           }
         ]
       }
@@ -3265,6 +3164,17 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "source-hours",
+            "type": "information",
+            "title": "Jam kunjungan",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Referensi awal: PARCO lantai 6 buka sampai pukul 21.00; periksa kembali jadwal 2027."
+              }
+            ]
           }
         ]
       }
@@ -3633,6 +3543,17 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "shibuya-topic-6",
+            "type": "recommendation",
+            "title": "Oleh-oleh",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "KitKat berbagai rasa, Pocky, snack khas Jepang serta hadiah kecil untuk keluarga di Indonesia."
+              }
+            ]
           }
         ]
       }
@@ -3837,7 +3758,6 @@
       {
         "id": "topic-1",
         "type": "information",
-        "title": "Bamboo forest, Harajuku & Shibuya",
         "blocks": [
           {
             "type": "photos",
@@ -3863,10 +3783,101 @@
           {
             "type": "paragraph",
             "text": "Hari ini kita menikmati Tokyo dengan santai. Utamakan kenyamanan keluarga dan sesuaikan pilihan kegiatan dengan energi masing-masing."
+          }
+        ]
+      },
+      {
+        "id": "shibuya-topic-1",
+        "type": "information",
+        "title": "5. Malam: Shibuya, special for Vina, Gracia & Angel",
+        "blocks": [
+          {
+            "type": "photos",
+            "items": [
+              {
+                "url": "https://images.openai.com/static-rsc-4/coKz8WYJhotExoOJaC6bymEDZ0e-ZHIlSy2iVvAF51IBPDUTA-VGlNucGwffFsdq0JwiosaV3Nj4b0EoUx6IndYX1IWYoz02N0FYBbMl9U0UsUll4i4gEiGr6ik8PzJaQvG20EVAzxm8xF63bpaNySkut9lgSIdMwPW_AhYU-0A?purpose=inline",
+                "alt": "渋谷スカイ チケット 2026 — 営業時間と料金 - Visit Shibuya"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/99DHFtfFwmEXFPd257wOb_nRQtQwG5WcZRlK5BIrIkuBUYPaQbUySdqny8ffkXaDMuQnZ4xJdPpdB_u5ChE8bfGm4DDPigdpwt-zMDt7HbLouYH20M01JA3E4zqw4V5agG6CoNZTo8l0XfQDgW56S2Pu6tvdGlaJvdWYjD1V8Wo?purpose=inline",
+                "alt": "Tokyo Private Guide Service - Gaido Japan"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/x3q_QPs1xo_awOtxZxQZH-6x6mlSwR_CEV82FTi_MfHKyGAHy-EOHxHPLg6NMI0GQEQ5DPNZbi8kxBD-0Sids_t4QAfFURYAz6GGc6Ss9CkKJc1R9c-Xb5v6TbK98KmfD_Qb2psWKoAIK4oGPqCp4P2OI5CVaRnUjyLO8ja5TM6Gv16VhhQhINjDnIYVLQw9?purpose=inline",
+                "alt": "Shibuya Scramble Crossing from above by night, Tokyo"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/1S7zNAqfM4YlWnUk13RNCiOoIAi9ny5slJNx0-FP9p1Wm5BhbU8Zc5fMPgLZ3ROIqrOwtfxkCF_NOzrd217qkY5Mb2a9Nnj8f9FYAgJlf8iDNUMadRG46hZjw_YKBdOdEMOHFncCaZgtsD5-N3ErHOt_KL7fWf3rBGnTRd637Ws?purpose=inline",
+                "alt": "Crowds Move Around Hachiko Statue Near Stock Footage SBV-353187856 - Storyblocks"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/RyVkZPtxcC32bfVybi_1SONRRDCeF2uetH-J6IYKcfnq2bqay_hHYjSKWlKE-AXrOwMRpBBMbaZm4aplBncK3fVIa4pAGHtGhGcENkUa810sgFmyyoRKC00EYxIh4DRnU4nUQyszEVqWL2T9tCucMRiyyTSDnEw9Iyd8tdlkYC8?purpose=inline",
+                "alt": "Shibuya 109 - All You SHOULD Know Before Going (2026 Reviews)"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/Smz1YL2Vek51pxxQlH6ZT2kBY_jUm9iZgLOd-pgeCgOOCVpPQMuquFpwBG-ruUQGFXAWSbguFumaPc921MhVv1oSVjhcvyRyR3kkj-pKoJU4FxrpD1-0R-QY2nhx6vJzceJQIZf8um3-UXqgVfEopMDV2gVai9SLv8UUjc8m_uA?purpose=inline",
+                "alt": "MAGNET BY SHIBUYA 109 - All You SHOULD Know Before Going 2026 (w/ Reviews)"
+              }
+            ]
           },
           {
             "type": "paragraph",
-            "text": "DAY 02 — Rabu · 14 Juli 2027 Hari khusus kosmetik Vina🌷 , fashion Gracia🦋 dan dunia karakter Angel⭐ ."
+            "text": "Inilah salah satu bagian paling menarik dari perjalanan kita. Vina dapat menikmati kopi sambil melihat Shibuya Scramble Crossing dari atas, kemudian mencari produk kecantikan Jepang. Gracia dan Angel punya waktu khusus untuk menjelajahi Nintendo, Pokémon dan berbagai toko karakter."
+          }
+        ]
+      },
+      {
+        "id": "shibuya-topic-7",
+        "type": "information",
+        "title": "Mall alternatif Shibuya",
+        "blocks": [
+          {
+            "type": "photos",
+            "items": [
+              {
+                "url": "https://images.openai.com/static-rsc-4/OSHp4_YJ-JYUugFNQLHmkn4tfW1tapdVioWSNqOjGL1h6Fa-s7jbi-d-MEbTETpEgnyHhhFv8mh3YrzNieXAO3bSDqXLP4FfyHLk8MgGTBRzmi_MLWOJjq9Lels88OdQ8QRivxGqtmW9NCSApIrhMMegCwwKTZvZWscbAzyiLkg?purpose=inline",
+                "alt": "ギャルの聖地から“推し活”の聖地へ　K-POPやアイドルのポップアップで活路を見出したSHIBUYA109と渋谷の今  | オリコンニュース（ORICON NEWS）"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shibuya-topic-8",
+        "type": "information",
+        "title": "[Shibuya] SHIBUYA109",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "30–45 menit. Fashion, aksesori dan tren remaja perempuan. Cocok untuk Gracia."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "url": "https://images.openai.com/static-rsc-4/Cl-yzDYAx1Zy9AuPHXMQRvqwT8aNQSJL7Al-QeyU-wCZdXKzpS59udhlZx8cmHLBxaq4Q7nd2yrzVezbhuCUZ2Op1-qv0B1ys30jzEVNka7C9WGsqq4YlgnS1OzVFq87_xqbKewG8BvWuG3iukbEvl-AefQQPAUPjO8v-OO20ZY?purpose=inline",
+                "alt": "宮下公園が生まれ変わった！ 進化する渋谷の新たな魅力を探ってみた ｜ ガジェット通信 GetNews"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shibuya-topic-9",
+        "type": "information",
+        "title": "[Shibuya] MIYASHITA PARK",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "45–60 menit. Mall modern, fashion, restoran dan rooftop park."
+          },
+          {
+            "type": "paragraph",
+            "text": "Keduanya merupakan alternatif pengganti Omotesando Hills, HOKA, atau kafe sakura, bukan kunjungan wajib tambahan."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Pesan hari pertama:** kita sudah berada di Jepang! Tidak perlu buru-buru mengejar setiap mall jika Gracia atau Angel mulai lelah. Yang terpenting Vina mendapatkan waktu belanja yang cukup dan kita menikmati Shibuya bersama."
           }
         ]
       }
