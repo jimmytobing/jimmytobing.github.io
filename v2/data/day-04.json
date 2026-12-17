@@ -2389,47 +2389,6 @@
     }
   ],
   "narrative": {
-    "records": [
-      {
-        "id": "topic-1",
-        "type": "recommendation",
-        "title": "Kyoto atmosphere, Ginza shopping & Tokyo by night",
-        "blocks": [
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/16uLB7hdVvCbkZMtSAWxkM2iGv6rDOSWDsSr-cr2WbvlKkzOHvW0vFol6bNG3qZbulgxTpQXu9K91IFlYX9B0QWT3LdX1tjLQ6lf6ulVxn43wu0p_J3mJO8qtOclE-F_STZDciPE_tgXrn6pY6P8E5y_rvzeXqpq6ykNgLQSfNI?purpose=inline",
-                "alt": "5 Shrines for Luck in Love Across Tokyo | GOOD LUCK TRIP"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/W9E0hIxt643xtUwq4WUbAIpN-Gdb3uXL-mxIiDLjd2bthdwS2k-kW9J9eZMT8PijZsAH47SRE-ZBNWG5ucgCqsFbbEaeoFh82Dvsz4zmsifOv9IXHjWecbgePSMVd0YyzBhUtHtCqR3Ic9NsC25_fZ4jHKWuTnWgNwgjhT_QgV8?purpose=inline",
-                "alt": "銀座のお土産18選！ HANEDA Shoppingでも買えるおすすめ商品 | HANEDA Shopping 羽田空港公式ネットショップ"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/AL-1jB7Jkm9L-1XG5z4seFaTtfnD3SmePrJMXhvGSVIbNFKmhLZTvX25rIsn8G7Ust1UUHRsRI8EsIp9naUzA__A9eLJMjEzjoe8KmWQGblmIifCZXxqLK3fsncZXl23p8g73aQpc7EHNZpMCZGhl-Rfv3pvpbdx-tPyzF1nWfo?purpose=inline",
-                "alt": "Time in Tokyo: All You Must Know Before You Go (2024) - TokyoTreat Blog"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/XAcraAJluJxTCwgDegRUXWBv8008YgxcbxwKlA59KaPDMynUJ2vPc2LPKIswYf5ZX8_MGo1rpBeN2vDRyhNgU2U1-yeFVf511a3IFoHoN6sok0GH-KFvKYYbmOd5XXkIBJkfBr88fgb3tZ7jlo5ZUV95X0p49devrgLATbxklqY?purpose=inline",
-                "alt": "Hie Shrine, Tokyo - Book Tickets & Tours | GetYourGuide"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/2Ob63M2FsjVOP-58rr5HYgPs0QWG1dZvSyB6gcZh1zZoUUKKidtaNmqW0-lhAqLVNe7LYVxG0iZH0RcUT28WncdVFXtsWhqD2T6No-oDoG6AtWFXnWFo8-DI1ozRcYFWpyWE2n-HFdQv--zRRB93jSZqC7Hv-xwNZljjQcGkO8g?purpose=inline",
-                "alt": "Private Tour of Tokyo Shopping Districts - Tokyo - VELTRA"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/bzMHO_NS-osLcxPoiVQOI4PeYp6qiI63qkR-Iij8y6XfRN72CQvlcV0y8Ys1nNg9647RDNqM2ETXf0X54wq3Ci37TGvscRszO1N_xU8-2oFYZodbeOOlACAfEKCBA1S895hmCoRwcUa3kUicaoSQMMN2xBg1QKp9MJHqHqiETWs?purpose=inline",
-                "alt": "Zojo-ji & Tokyo Tower — Night Temple Skyline (HD Wallpaper) | 2048x1342 | Wallpaper Abyss"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Hari ini kita akan melihat dua sisi Tokyo yang sangat berbeda. Pagi hari menikmati suasana kuil tradisional seperti di Kyoto, siang hari menjelajahi Ginza yang modern dan elegan, lalu malam hari melihat Tokyo Tower, gedung pencakar langit dan gemerlap Shinjuku."
-          }
-        ]
-      }
-    ]
+    "records": []
   }
 }
