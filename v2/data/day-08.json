@@ -677,5 +677,18 @@
   ],
   "narrative": {
     "records": []
-  }
+  },
+  "groups": [
+    {
+      "id": "day-8-group-1",
+      "title": "Singapore → Jakarta",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s20-0",
+        "s20-5"
+      ]
+    }
+  ]
 }
