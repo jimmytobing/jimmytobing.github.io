@@ -31,6 +31,8 @@ jobs:
           for name, item in ui.items():
               data=(root/name).read_bytes()
               assert len(data)==item['bytes'] and hashlib.sha256(data).hexdigest()==item['sha256'], name
+          extras=json.loads((root/'data/extras.json').read_text())
+          assert len(extras['prep'])==10 and len(extras['budget']['items'])==10 and len(extras['food'])==12 and len(extras['queue'])==16 and len(extras['sources'])==24
           days=json.loads((root/'data/days.json').read_text())
           assert len(days)==8
           activities=[]; tasks=[]
@@ -40,6 +42,8 @@ jobs:
               activities.extend(d['activities'])
               tasks.extend(t['id'] for a in d['activities'] for t in a['tasks'])
           assert len(activities)==102 and len(tasks)==376
+          assert sum(len(a['photos']) for a in activities)==400
+          assert all(t.get('clock') and t.get('detail') for a in activities for t in a['tasks'])
           assert len(set(tasks))==len(tasks), 'duplicate task IDs'
           print('Verified', len(activities), 'activities and', len(tasks), 'tasks')
           PY
@@ -75,7 +79,7 @@ jobs:
               expect(page.get_by_test_id('day-count')).to_have_text('8')
               expect(page.get_by_test_id('activity-count')).to_have_text('102')
               expect(page.get_by_test_id('task-count')).to_have_text('1/376')
-              expect(page.locator('.app-dock svg')).to_have_count(4)
+              expect(page.locator('.app-dock svg')).to_have_count(5)
               assert page.locator('.app-dock').evaluate("(el)=>getComputedStyle(el).position") == 'fixed'
               assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
               page.get_by_role('button',name='Ganti tema').click()
@@ -98,12 +102,24 @@ jobs:
               page.get_by_role('button',name='Day 01').click()
               page.get_by_role('button',name='Selesai',exact=True).click()
               expect(page.get_by_text('Tidak ada task dalam filter ini.')).to_be_visible()
+              page.get_by_role('link',name='Budget',exact=True).click()
+              expect(page.get_by_role('heading',name='Budget planner')).to_be_visible()
+              page.get_by_label('Taksi Haneda').fill('600000')
+              page.reload()
+              expect(page.get_by_label('Taksi Haneda')).to_have_value('600000')
+              page.get_by_role('link',name='Lainnya',exact=True).click()
+              page.get_by_role('link',name='Checklist persiapan',exact=True).click()
+              expect(page.get_by_role('heading',name='Checklist persiapan')).to_be_visible()
+              expect(page.get_by_role('checkbox')).to_have_count(10)
+              page.get_by_role('checkbox').first.check()
+              page.reload()
+              expect(page.get_by_role('checkbox').first).to_be_checked()
               page.get_by_role('link',name='Lainnya',exact=True).click()
               expect(page.get_by_role('heading',name='Tampilan')).to_be_visible()
               page.get_by_role('link',name='Beranda',exact=True).click()
               expect(page.get_by_test_id('task-count')).to_have_text('0/376')
               page.get_by_role('link',name='Itinerary',exact=True).click()
-              page.evaluate("Promise.race([navigator.serviceWorker.ready,new Promise((_,reject)=>setTimeout(()=>reject(Error('service worker not ready')),15000))])"
+              page.evaluate("Promise.race([navigator.serviceWorker.ready,new Promise((_,reject)=>setTimeout(()=>reject(Error('service worker not ready')),15000))])")
               page.reload()
               page.wait_for_function("navigator.serviceWorker.controller !== null")
               context.set_offline(True)
