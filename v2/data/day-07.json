@@ -2688,33 +2688,6 @@
   "narrative": {
     "records": [
       {
-        "id": "topic-1",
-        "type": "information",
-        "blocks": [
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/EHEmS39Mr41hAnmlKFNcINa1bttoMPfAAmRWR7h3a28Xy34Q3nBga6viMGWZFWwobdKcs63xxpk2TSMC9aG4Itt4558aF7D5xPGbjdkfFVraPiyW8Dmq4n7V1uePNZLW56uT3LwCOa6Yc1BivcX4nJDjvWSIdZpHWqu7FdLYM-o?purpose=inline",
-                "alt": "Article Expired - The Japan Times"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/-dVxYeXcjuKQbKZlN725cEi5ThSYseGT05M-lsOemt6EIMAL9bRa5EH1gjeINetfXWNRr42a_Ga_FLtwEZ01R6jGg0IVIbrprpIdjjhHe_rfjCXn144hxE528u2sfwMnR3gHRKgNJrYBR94R20oQkwu-02Kn_G_VxLHWPksBH6k?purpose=inline",
-                "alt": "Biophilic Design — The Jewel at Changi | by mril | Medium"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/kpJfg2EkzXvAWy9nh6DKLpI9AtG7U1EghbVO6d-lWjhFsPnJaPqCD0F9GWTGDrKvZBJCjE3Y-P_uakLrCbtp4l5F3IzGNutRhHREU2Ak2V-2rxME-Hia3NC-k-I9PCFnxA0BvUr4KovATtemvlSu86l8Hzd3s0SZoYfJ4fYrIrI?purpose=inline",
-                "alt": "Singapore's iconic merlion fountain at night photo – Free Architecture Image on Unsplash"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Petualangan kita belum selesai. Setelah lima hari menjelajahi Jepang, Vina, Gracia dan Angel masih akan menikmati satu malam di Singapura."
-          }
-        ]
-      },
-      {
         "id": "topic-2",
         "type": "recommendation",
         "title": "2. Khusus Vina: claim tax-free kosmetik Jepang",
