@@ -4,8 +4,8 @@
   "title": "Goodbye Japan, hello Singapore!",
   "activities": [
     {
-      "id": "s19-8",
-      "title": "[Jewel] Rain Vortex",
+      "id": "s19-hotel-transfer",
+      "title": "[Narita] Hotel menuju bandara",
       "tasks": [
         {
           "id": "s19-0-0",
@@ -78,7 +78,49 @@
           "fixed": false,
           "photoSrc": "foto/thumb/chat-c30ce5f62d02ede8c1a2789a.jpg.webp",
           "photoMatch": "category"
+        }
+      ],
+      "cost": "Termasuk sewa",
+      "optional": false,
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-0-0"
+          ],
+          "clock": "19 Jul · 03.35–04.05 JST · 30 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-19"
         },
+        {
+          "ids": [
+            "s19-101-0"
+          ],
+          "clock": "19 Jul · 04.05–04.20 JST · 15 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-19"
+        },
+        {
+          "ids": [
+            "s19-1-0",
+            "s19-1-2"
+          ],
+          "clock": "19 Jul · 04.20–05.00 JST · 40 menit",
+          "timeStatus": "scheduled-target",
+          "calendarDate": "2027-07-19"
+        }
+      ],
+      "selection": {
+        "mode": "required",
+        "defaultEnabled": true
+      },
+      "narrative": {
+        "records": []
+      }
+    },
+    {
+      "id": "s19-tax-refund",
+      "title": "[Narita] Claim tax-free kosmetik Jepang",
+      "tasks": [
         {
           "id": "s19-2-0",
           "text": "🚶 Menuju area Customs Tax Refund, Central Building lantai 4, sebelum security.",
@@ -134,7 +176,41 @@
             "Lakukan Customs Confirmation sebelum menyerahkan bagasi",
             "Jika tidak ada pembelian tax-free, waktu satu jam ini menjadi tambahan buffer sebelum check-in. Jika antrean pemeriksaan panjang, prioritaskan ketepatan waktu penerbangan dan segera hubungi petugas."
           ]
+        }
+      ],
+      "cost": "Gratis (Rp0)",
+      "optional": false,
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-2-0",
+            "s19-2-1"
+          ],
+          "clock": "19 Jul · 05.00–05.30 JST · 30 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-19"
         },
+        {
+          "ids": [
+            "s19-102-1"
+          ],
+          "clock": "19 Jul · 05.30–06.00 JST · 30 menit",
+          "timeStatus": "scheduled-target",
+          "calendarDate": "2027-07-19"
+        }
+      ],
+      "selection": {
+        "mode": "required",
+        "defaultEnabled": true
+      },
+      "narrative": {
+        "records": []
+      }
+    },
+    {
+      "id": "s19-flight",
+      "title": "[Narita → Singapore] Penerbangan Scoot TR895",
+      "tasks": [
         {
           "id": "s19-3-0",
           "text": "📍 Check-in Scoot TR895, serahkan bagasi dan verifikasi boarding pass/gate satu kali. Target selesai 06.30; batas pada tiket 06.50.",
@@ -266,7 +342,68 @@
           "fixed": false,
           "photoSrc": "foto/thumb/115.jpg.webp",
           "photoMatch": "category"
+        }
+      ],
+      "cost": "Tiket penerbangan sudah dianggarkan",
+      "optional": false,
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-3-0"
+          ],
+          "clock": "19 Jul · 06.00–06.30 JST · 30 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-19"
         },
+        {
+          "ids": [
+            "s19-4-0"
+          ],
+          "clock": "19 Jul · 06.30–06.55 JST · 25 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-19"
+        },
+        {
+          "ids": [
+            "s19-4-1"
+          ],
+          "clock": "19 Jul · 06.55–07.35 JST · 40 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-19"
+        },
+        {
+          "ids": [
+            "s19-4-boarding"
+          ],
+          "clock": "19 Jul · 07.35–08.20 JST · 45 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-19"
+        },
+        {
+          "ids": [
+            "s19-5-0",
+            "s19-5-1",
+            "s19-5-2",
+            "s19-5-3",
+            "s19-5-4"
+          ],
+          "clock": "19 Jul · 08.20 JST–14.35 SGT · 7 jam 15 menit",
+          "timeStatus": "fixed",
+          "calendarDate": "2027-07-19"
+        }
+      ],
+      "selection": {
+        "mode": "required",
+        "defaultEnabled": true
+      },
+      "narrative": {
+        "records": []
+      }
+    },
+    {
+      "id": "s19-8",
+      "title": "[Jewel] Rain Vortex",
+      "tasks": [
         {
           "id": "s19-6-0",
           "text": "🚶 Jalan 10–20m. (Changi Airport Terminal 1 → Changi Airport Terminal 1 arrival).",
@@ -368,92 +505,6 @@
       "timelineGroups": [
         {
           "ids": [
-            "s19-0-0"
-          ],
-          "clock": "19 Jul · 03.35–04.05 JST · 30 menit",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-101-0"
-          ],
-          "clock": "19 Jul · 04.05–04.20 JST · 15 menit",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-1-0",
-            "s19-1-2"
-          ],
-          "clock": "19 Jul · 04.20–05.00 JST · 40 menit",
-          "timeStatus": "scheduled-target",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-2-0",
-            "s19-2-1"
-          ],
-          "clock": "19 Jul · 05.00–05.30 JST · 30 menit",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-102-1"
-          ],
-          "clock": "19 Jul · 05.30–06.00 JST · 30 menit",
-          "timeStatus": "scheduled-target",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-3-0"
-          ],
-          "clock": "19 Jul · 06.00–06.30 JST · 30 menit",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-4-0"
-          ],
-          "clock": "19 Jul · 06.30–06.55 JST · 25 menit",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-4-1"
-          ],
-          "clock": "19 Jul · 06.55–07.35 JST · 40 menit",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-4-boarding"
-          ],
-          "clock": "19 Jul · 07.35–08.20 JST · 45 menit",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-5-0",
-            "s19-5-1",
-            "s19-5-2",
-            "s19-5-3",
-            "s19-5-4"
-          ],
-          "clock": "19 Jul · 08.20 JST–14.35 SGT · 7 jam 15 menit",
-          "timeStatus": "fixed",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
             "s19-6-0"
           ],
           "clock": "19 Jul · 14.35–14.55 SGT · 20 menit",
@@ -505,7 +556,6 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: S$30–70 (Rp426.000–994.000) cadangan penitipan + kebutuhan lain",
       "narrative": {
         "records": [
           {
@@ -2670,9 +2720,8 @@
       "narrative": {
         "records": []
       },
-      "activityIds": [],
-      "relatedActivityIds": [
-        "s19-8"
+      "activityIds": [
+        "s19-hotel-transfer"
       ]
     },
     {
@@ -2681,9 +2730,8 @@
       "narrative": {
         "records": []
       },
-      "activityIds": [],
-      "relatedActivityIds": [
-        "s19-8"
+      "activityIds": [
+        "s19-tax-refund"
       ]
     },
     {
@@ -2692,9 +2740,8 @@
       "narrative": {
         "records": []
       },
-      "activityIds": [],
-      "relatedActivityIds": [
-        "s19-8"
+      "activityIds": [
+        "s19-flight"
       ]
     },
     {
