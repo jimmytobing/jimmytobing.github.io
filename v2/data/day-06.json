@@ -459,6 +459,17 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "source-table-tip",
+            "type": "tips",
+            "title": "Catatan praktis",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Cari loker besar di luar gerbang tiket dekat Keisei-Ueno agar pengambilan koper lebih praktis."
+              }
+            ]
           }
         ]
       }
