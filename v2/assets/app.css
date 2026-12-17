@@ -75,3 +75,5 @@ body{font-family:Quicksand,system-ui,sans-serif}
 .xp-itinerary-meta .xp-time-fixed,.xp-time-fixed{color:#b91c1c;font-weight:700;opacity:1}.xp-itinerary-meta .xp-time-target,.xp-time-target{color:#a16207;font-weight:600;opacity:1}[data-theme=dark] .xp-time-fixed{color:#fca5a5}[data-theme=dark] .xp-time-target{color:#fcd34d}.xp-time-legend{font-size:12px;line-height:1.5}
 
 .xp-choice{display:flex;align-items:center;gap:10px;padding:10px 0;min-height:44px}.xp-choice input{width:20px;height:20px;flex:none}
+
+.xp-timeline-steps{display:grid;gap:8px;margin-top:8px}.xp-timeline-step{border-inline-start:2px solid var(--color-base-300);padding-inline-start:10px;min-width:0}.xp-timeline-step p{font-size:13px;line-height:1.5;margin:4px 0;overflow-wrap:anywhere}.xp-timeline-step small{font-size:11px;display:block}
