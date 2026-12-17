@@ -23,3 +23,24 @@ body{font-family:Quicksand,system-ui,sans-serif}
 
 .print-activity{padding:.6rem 0;border-bottom:1px solid currentColor}.print-task{margin:.4rem 0;line-height:1.45}.print-day h3,.print-activity h4{margin:.5rem 0}
 @media print{@page{size:A4;margin:15mm}html,body{background:#fff!important;color:#000!important}#root{max-width:none!important;padding:0!important}#root>header,#root>footer,.print-controls{display:none!important}.print-day+.print-day{break-before:page}.print-activity{break-inside:auto!important}.print-task{break-inside:avoid}h3,h4{break-after:avoid}}
+
+/* Visual Timeline Edition: native accessible checkboxes, no generated CSS required. */
+.timeline-task{position:relative;min-width:0;padding-bottom:12px}
+.timeline-task:not(:last-child)::before{content:"";position:absolute;left:21px;top:22px;bottom:-22px;width:2px;background:var(--color-base-300);pointer-events:none}
+.timeline-task:has(.timeline-input:checked):not(:last-child)::before{background:#16a34a}
+.timeline-label{display:flex;align-items:flex-start;gap:4px;cursor:pointer}
+.timeline-touch,.timeline-group-toggle{position:relative;display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;cursor:pointer}
+.timeline-input{position:absolute;inset:0;width:44px;height:44px;opacity:0;cursor:pointer;margin:0}
+.timeline-dot{display:grid;place-items:center;width:26px;height:26px;border:2px solid #9ca3af;border-radius:50%;background:var(--color-base-100);font-size:17px;font-weight:700;pointer-events:none}
+.timeline-input:checked+.timeline-dot,.timeline-group-toggle[aria-checked=true] .timeline-dot{background:#15803d;border-color:#15803d;color:white}
+.timeline-group-toggle[aria-checked=mixed] .timeline-dot{border-color:#d97706;color:#d97706}
+.timeline-input:focus-visible+.timeline-dot,.timeline-group-toggle:focus-visible .timeline-dot{outline:3px solid var(--color-primary);outline-offset:3px}
+.timeline-content{min-width:0;flex:1;padding-top:8px;overflow-wrap:anywhere}
+.timeline-clock{display:block;line-height:1.4;margin-bottom:4px;font-variant-numeric:tabular-nums}
+.timeline-hour{font-size:18px;font-weight:700}
+.timeline-meta{font-size:12px;font-weight:500;opacity:.78}
+.timeline-detail{display:block;font-size:14px;line-height:1.55}
+.timeline-links{margin-left:48px}
+.timeline-activity-heading{display:flex;align-items:center;gap:4px}
+.timeline-group-toggle{border:0;background:transparent;padding:0}
+.timeline-activity-heading h3{min-width:0}

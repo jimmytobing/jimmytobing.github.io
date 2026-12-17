@@ -12,3 +12,6 @@ For a private desktop preview, download the entire branch (including foto/), ext
 
 ## 2.1 Photo Collage Edition
 Shared Gallery uses responsive editorial mosaics for one, two, three, four and five-plus photos across cover, itinerary, accommodation and food. Original photo order, lazy loading, dialog, credits and offline thumbnail cache remain intact. No new runtime dependencies.
+
+## 2.2 Visual Timeline Edition
+Native checkbox dots with 44px touch targets, connected task rail, tri-state activity toggle and 18px tabular clock with 12px date/duration/time-zone metadata. Existing progress keys and photo collage retained. No Tailwind regeneration required.
