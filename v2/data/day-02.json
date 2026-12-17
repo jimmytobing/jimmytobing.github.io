@@ -1253,17 +1253,6 @@
                 ]
               }
             ]
-          },
-          {
-            "id": "source-table-tip",
-            "type": "tips",
-            "title": "Catatan praktis",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Sakura asli tidak mekar pada Juli; dekorasi sakura buatan bergantung pada kondisi kafe saat kunjungan."
-              }
-            ]
           }
         ]
       }
@@ -2143,17 +2132,6 @@
                     "label": "Buka lokasi di Google Maps"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "source-table-tip",
-            "type": "tips",
-            "title": "Catatan praktis",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Ichiran menyajikan ramen tonkotsu dalam bilik pribadi; pilih kekentalan kuah, tekstur mi dan kepedasan sesuai selera."
               }
             ]
           }
