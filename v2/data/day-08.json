@@ -937,7 +937,6 @@
       {
         "id": "topic-1",
         "type": "information",
-        "title": "Home sweet home ❤️",
         "blocks": [
           {
             "type": "photos",
@@ -979,14 +978,6 @@
           {
             "type": "paragraph",
             "text": "Setelah menikmati Jepang dan malam yang indah di Singapura, waktunya kembali ke Indonesia dengan koper berisi oleh-oleh, kosmetik Vina, hadiah untuk anak-anak dan kenangan perjalanan bersama."
-          },
-          {
-            "type": "paragraph",
-            "text": "Saatnya menutup petualangan keluarga dan kembali ke rumah."
-          },
-          {
-            "type": "paragraph",
-            "text": "DAY 08 — Selasa · 20 Juli 2027 Pulang bersama membawa oleh-oleh, pengalaman baru dan kenangan liburan keluarga."
           }
         ]
       }
