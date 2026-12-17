@@ -5,7 +5,20 @@ body{font-family:Quicksand,system-ui,sans-serif}
 .app-dock svg{flex:none}
 .day-nav{scrollbar-width:thin}
 .day-nav{top:0;z-index:10}
-.activity-photo{aspect-ratio:4/3;object-fit:cover;width:100%}
+.photo-collage{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row;grid-auto-rows:clamp(86px,24vw,190px)}
+.collage-tile{position:relative;display:block;padding:0;border:0;background:var(--color-base-200);width:100%;height:100%}
+.collage-tile:focus-visible{outline:3px solid var(--color-primary);outline-offset:2px;z-index:1}
+.activity-photo{display:block;width:100%;height:100%;object-fit:cover;transition:transform .2s ease}
+.collage-1{grid-template-columns:minmax(0,1fr);grid-auto-rows:clamp(170px,50vw,390px)}
+.collage-2{grid-auto-rows:clamp(120px,34vw,260px)}
+.collage-3,.collage-4,.collage-5{grid-template-columns:repeat(3,minmax(0,1fr))}
+.collage-3 .collage-tile:first-child,.collage-4 .collage-tile:first-child,.collage-5 .collage-tile:nth-child(6n+1){grid-column:span 2;grid-row:span 2}
+.collage-4 .collage-tile:last-child{grid-column:1/-1}
+.collage-5 .collage-tile:nth-child(6n+6){grid-column:span 2}
+@media(hover:hover){.collage-tile:hover .activity-photo{transform:scale(1.035)}}
+@media(prefers-reduced-motion:reduce){.activity-photo{transition:none}}
+@media(max-width:360px){.photo-collage{gap:5px}}
+
 @media print{.day-nav,.theme-toggle,.legacy-link,.app-dock{display:none!important}article{break-inside:avoid;box-shadow:none!important}}
 
 .print-activity{padding:.6rem 0;border-bottom:1px solid currentColor}.print-task{margin:.4rem 0;line-height:1.45}.print-day h3,.print-activity h4{margin:.5rem 0}
