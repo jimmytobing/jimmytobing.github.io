@@ -716,6 +716,42 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "topic-2",
+            "type": "recommendation",
+            "title": "Tax-free kosmetik Jepang — sebelum keberangkatan dari Narita",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/r_nlVYPVnB7i71P5JVF0zTM_Ijs4kEWeu86hXxWyUT9pVOv63KfjqncsNB5IPi-1WIyoTh2MvcOYb0g_M94H3lhvZ9R2OU0nyoLdjAhGPAAiKLIyhssm4-suPAsXMSfVTaH81w-IpWNkfWcXLOoH3CyOklb9l-5pUnszK0gV87o?purpose=inline",
+                    "alt": "Japan Travel 2026 — Every Policy Change You Need to Know (Taxes, Tax-Free, JR Pass) | Awesomble"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/9iVJKYBRQh7a_pVLNowMUtM97RLRl-3z1Rqjkh-OL9lW_KKg9cymEvcBMY-YR6hODZJXbjFa4SdbJzmWyjrIw1pC8Dcm3PRPWa0dsFEraV7Z8ZrewmQEgewUIhdoIfEXkLCtKzwcncQuFcQoNBNjTvHYhLKURYJJPh2lirgoLEI?purpose=inline",
+                    "alt": "【一時帰国中】免税で買い物で節約上手！ドン・キホーテならクーポンでさらにお得 | うさみライフ"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/2P_3FfLSlt1XHqMgu8OsKUiWIeDsWYuBNMxtLDCg-wwmQH99SU2KmVU_463hZTPJYBADnNiftwVZU42iY7hnONIWK68WlWaYSoDVbRJXWxKAiPk7bsTDo7M13eW-04w0vneu8mktDMUicxmbRUNkHORpDaKDju7YE7gi8qvzTd4?purpose=inline",
+                    "alt": "Departure procedure: International flights | NARITA INTERNATIONAL AIRPORT"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/1NKPIpJG2U6mHYXRxdGRaP6ExNRNJ6NtxCgOgbq5FjeRt5G4TXOfQ7g2WEPejw-elq42kn1oKtk7dJ5t2l2gGXqKc4pXTDqVPnFh97H8V7dUr4DiASFkKzJU1A32ZRK_JBXyLWbXDMNJOMYgDmYbAoxxbSuJUj53lFx0bGxycNs?purpose=inline",
+                    "alt": "2026 日本退稅新制懶人包！11 月起全面改機場退稅，3 大流程、隱藏變動一次看 | 美食旅遊 | udn 女子漾"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/fjgFK0OO-zNPgv923p_X-3WbUry6QbVNE2bnhjVHHIbo39LaOz0FFOlM1t5PIQrFiaTPLx43ARokP1e9BBCMFhJZba9E2daNmDvm6G_t_dFbmIi5jCOGiY5RXZt9vvDcqGv171mjc1u5vlI8chjLQCLnnyfX6RooGC4Cv7qKcFs?purpose=inline",
+                    "alt": "海外在住者必見！一時帰国時に免税で買い物をするときの流れ | 旅と私とドイツ"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "text": "Sejak 1 November 2026, Jepang menerapkan metode pengembalian pajak yang baru. Ketika membeli kosmetik di toko tax-free yang berpartisipasi, Vina membayar harga termasuk pajak terlebih dahulu. Pengembalian diproses setelah Customs memastikan barang yang dibeli benar-benar dibawa keluar Jepang."
+              }
+            ]
           }
         ]
       }
@@ -2686,43 +2722,6 @@
     }
   ],
   "narrative": {
-    "records": [
-      {
-        "id": "topic-2",
-        "type": "recommendation",
-        "title": "2. Khusus Vina: claim tax-free kosmetik Jepang",
-        "blocks": [
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/r_nlVYPVnB7i71P5JVF0zTM_Ijs4kEWeu86hXxWyUT9pVOv63KfjqncsNB5IPi-1WIyoTh2MvcOYb0g_M94H3lhvZ9R2OU0nyoLdjAhGPAAiKLIyhssm4-suPAsXMSfVTaH81w-IpWNkfWcXLOoH3CyOklb9l-5pUnszK0gV87o?purpose=inline",
-                "alt": "Japan Travel 2026 — Every Policy Change You Need to Know (Taxes, Tax-Free, JR Pass) | Awesomble"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/9iVJKYBRQh7a_pVLNowMUtM97RLRl-3z1Rqjkh-OL9lW_KKg9cymEvcBMY-YR6hODZJXbjFa4SdbJzmWyjrIw1pC8Dcm3PRPWa0dsFEraV7Z8ZrewmQEgewUIhdoIfEXkLCtKzwcncQuFcQoNBNjTvHYhLKURYJJPh2lirgoLEI?purpose=inline",
-                "alt": "【一時帰国中】免税で買い物で節約上手！ドン・キホーテならクーポンでさらにお得 | うさみライフ"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/2P_3FfLSlt1XHqMgu8OsKUiWIeDsWYuBNMxtLDCg-wwmQH99SU2KmVU_463hZTPJYBADnNiftwVZU42iY7hnONIWK68WlWaYSoDVbRJXWxKAiPk7bsTDo7M13eW-04w0vneu8mktDMUicxmbRUNkHORpDaKDju7YE7gi8qvzTd4?purpose=inline",
-                "alt": "Departure procedure: International flights | NARITA INTERNATIONAL AIRPORT"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/1NKPIpJG2U6mHYXRxdGRaP6ExNRNJ6NtxCgOgbq5FjeRt5G4TXOfQ7g2WEPejw-elq42kn1oKtk7dJ5t2l2gGXqKc4pXTDqVPnFh97H8V7dUr4DiASFkKzJU1A32ZRK_JBXyLWbXDMNJOMYgDmYbAoxxbSuJUj53lFx0bGxycNs?purpose=inline",
-                "alt": "2026 日本退稅新制懶人包！11 月起全面改機場退稅，3 大流程、隱藏變動一次看 | 美食旅遊 | udn 女子漾"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/fjgFK0OO-zNPgv923p_X-3WbUry6QbVNE2bnhjVHHIbo39LaOz0FFOlM1t5PIQrFiaTPLx43ARokP1e9BBCMFhJZba9E2daNmDvm6G_t_dFbmIi5jCOGiY5RXZt9vvDcqGv171mjc1u5vlI8chjLQCLnnyfX6RooGC4Cv7qKcFs?purpose=inline",
-                "alt": "海外在住者必見！一時帰国時に免税で買い物をするときの流れ | 旅と私とドイツ"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Sejak 1 November 2026, Jepang menerapkan metode pengembalian pajak yang baru. Ketika membeli kosmetik di toko tax-free yang berpartisipasi, Vina membayar harga termasuk pajak terlebih dahulu. Pengembalian diproses setelah Customs memastikan barang yang dibeli benar-benar dibawa keluar Jepang."
-          }
-        ]
-      }
-    ]
+    "records": []
   }
 }
