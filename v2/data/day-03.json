@@ -205,7 +205,7 @@
           "id": "s15-3-0",
           "text": "🚌 Naik highway bus langsung menuju Oshino dan turun di halte sesuai tiket.",
           "clock": "15 Jul · 08.15–10.26 JST · 2 jam 11 menit",
-          "detail": "🚌 Naik highway bus langsung menuju Oshino dan turun di halte sesuai tiket. Target jadwal langsung. Pesan PP mulai 15 Juni 2027 jika jendela 1 bulan tetap berlaku. Hindari pindah bus di Kawaguchiko. Fuji mungkin tertutup awan.",
+          "detail": "🚌 Naik highway bus langsung menuju Oshino dan turun di halte sesuai tiket. Target jadwal langsung. Pesan PP mulai 15 Juni 2027 jika jendela 1 bulan tetap berlaku. Hindari pindah bus di Kawaguchiko. Fuji mungkin tertutup awan. Estimasi perjalanan 2–2,5 jam, tergantung lalu lintas.",
           "links": [
             {
               "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20bus%20stop%20Yamanashi",
@@ -598,17 +598,6 @@
               {
                 "type": "paragraph",
                 "text": "Area umum Oshino Hakkai gratis. Tidak perlu masuk museum berbayar atau membayar atraksi tambahan. Pesan bus antarkota untuk empat penumpang terlebih dahulu dan konfirmasi jadwal 2027; jangan mengambil risiko tertinggal bus kembali ke Tokyo."
-              }
-            ]
-          },
-          {
-            "id": "source-table-tip",
-            "type": "tips",
-            "title": "Catatan praktis",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Siapkan power bank, sunscreen dan payung lipat untuk perjalanan desa."
               }
             ]
           }
