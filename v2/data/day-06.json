@@ -4,8 +4,8 @@
   "title": "The last day in Tokyo",
   "activities": [
     {
-      "id": "s18-2",
-      "title": "[Ueno] Shinobazu Pond",
+      "id": "s18-checkout",
+      "title": "[Apartment Sho → Ueno] Check-out dan penitipan koper",
       "tasks": [
         {
           "id": "s17-26-0",
@@ -200,33 +200,6 @@
             "Jika loker besar penuh, gunakan penitipan bagasi berlayanan yang tersedia di kawasan Ueno. Jangan membawa koper berkeliling kuil dan permukiman."
           ],
           "stepCost": "Biaya: ¥1.500–3.500 (Rp171.000–399.000)"
-        },
-        {
-          "id": "s18-2-0",
-          "text": "🚶 Jalan 3–7 menit dari Keisei-Ueno. (Keisei Ueno Station coin lockers → Shinobazu Pond Ueno).",
-          "clock": "18 Jul · 08.30–08.37 JST · 7 menit",
-          "detail": "🚶 Jalan 3–7 menit dari Keisei-Ueno. (Keisei Ueno Station coin lockers → Shinobazu Pond Ueno). Biaya: Gratis (Rp0)",
-          "links": [
-            {
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Keisei%20Ueno%20Station%20coin%20lockers&destination=Shinobazu%20Pond%20Ueno&travelmode=walking",
-              "label": "Buka navigasi Google Maps"
-            }
-          ],
-          "critical": false,
-          "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/095.jpg.webp"
-        },
-        {
-          "id": "s18-2-1",
-          "text": "📷 Foto lotus di Shinobazu Pond.",
-          "clock": "18 Jul · 08.37–08.55 JST · 18 menit",
-          "detail": "📷 Foto lotus di Shinobazu Pond.",
-          "links": [],
-          "critical": false,
-          "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/chat-a4938c1b0d46e2d1e21379d1.jpg.webp"
         }
       ],
       "cost": "Total: ¥2.700–5.500 (Rp307.800–627.000) + IC ¥603–733 (Rp68.742–83.562) / dewasa",
@@ -279,7 +252,51 @@
           "clock": "18 Jul · 08.20–08.30 JST · 10 menit",
           "timeStatus": "flexible",
           "calendarDate": "2027-07-18"
+        }
+      ],
+      "selection": {
+        "mode": "required",
+        "defaultEnabled": true
+      },
+      "narrative": {
+        "records": []
+      }
+    },
+    {
+      "id": "s18-2",
+      "title": "[Ueno] Shinobazu Pond",
+      "tasks": [
+        {
+          "id": "s18-2-0",
+          "text": "🚶 Jalan 3–7 menit dari Keisei-Ueno. (Keisei Ueno Station coin lockers → Shinobazu Pond Ueno).",
+          "clock": "18 Jul · 08.30–08.37 JST · 7 menit",
+          "detail": "🚶 Jalan 3–7 menit dari Keisei-Ueno. (Keisei Ueno Station coin lockers → Shinobazu Pond Ueno). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Keisei%20Ueno%20Station%20coin%20lockers&destination=Shinobazu%20Pond%20Ueno&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/095.jpg.webp"
         },
+        {
+          "id": "s18-2-1",
+          "text": "📷 Foto lotus di Shinobazu Pond.",
+          "clock": "18 Jul · 08.37–08.55 JST · 18 menit",
+          "detail": "📷 Foto lotus di Shinobazu Pond.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-a4938c1b0d46e2d1e21379d1.jpg.webp"
+        }
+      ],
+      "cost": "Gratis (Rp0)",
+      "optional": false,
+      "timelineGroups": [
         {
           "ids": [
             "s18-2-0"
@@ -301,7 +318,6 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: ¥2.700–5.500 (Rp307.800–627.000) + IC ¥603–733 (Rp68.742–83.562) / dewasa",
       "narrative": {
         "records": [
           {
@@ -2389,9 +2405,8 @@
       "narrative": {
         "records": []
       },
-      "activityIds": [],
-      "relatedActivityIds": [
-        "s18-2"
+      "activityIds": [
+        "s18-checkout"
       ]
     },
     {
