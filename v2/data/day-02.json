@@ -4,6 +4,218 @@
   "title": "Bamboo forest, Harajuku & Shibuya",
   "activities": [
     {
+      "id": "s14-arrival",
+      "title": "[Haneda → Apartment Sho] Kedatangan dan istirahat",
+      "tasks": [
+        {
+          "id": "s14-0-0",
+          "text": "✈️ Turun pesawat dan berjalan menuju imigrasi Haneda.",
+          "clock": "14 Jul · 01.00–01.15 JST · 15 menit",
+          "detail": "✈️ Turun pesawat dan berjalan menuju imigrasi Haneda. Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Haneda%20Airport%20Terminal%203%20arrival",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Haneda%20Airport%20Terminal%203&destination=Haneda%20Airport%20Terminal%203%20arrival&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-bd96ba168471f8f851f711f0.jpg.webp",
+          "photoMatch": "category"
+        },
+        {
+          "id": "s14-0-1",
+          "text": "🛂 Imigrasi.",
+          "clock": "14 Jul · 01.15–01.45 JST · 30 menit",
+          "detail": "🛂 Imigrasi.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
+        },
+        {
+          "id": "s14-0-2",
+          "text": "🧳 Ambil koper.",
+          "clock": "14 Jul · 01.45–02.00 JST · 15 menit",
+          "detail": "🧳 Ambil koper.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
+        },
+        {
+          "id": "s14-0-3",
+          "text": "🚕 Customs dan menuju antrean taksi.",
+          "clock": "14 Jul · 02.00–02.15 JST · 15 menit",
+          "detail": "🚕 Customs dan menuju antrean taksi. Imigrasi Jepang, pengambilan bagasi dan customs. Waktu keluar terminal bergantung pada antrean. 🕒 Jepang: JST (UTC+9), WIB +2 jam / SGT +1 jam.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-bd96ba168471f8f851f711f0.jpg.webp",
+          "photoMatch": "category"
+        },
+        {
+          "id": "s14-1-0",
+          "text": "⏳ Antre dan naik taksi resmi Haneda T3",
+          "clock": "14 Jul · 02.15–02.20 JST · 5 menit",
+          "detail": "⏳ Antre dan naik taksi resmi Haneda T3 Langsung menuju apartemen dengan taksi resmi, sesuai rekomendasi Sho. Pastikan kendaraan dapat membawa empat penumpang beserta seluruh koper.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=35.554844%2C139.734501",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Haneda%20Airport%20Terminal%203&destination=35.554844%2C139.734501&travelmode=driving",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-bd96ba168471f8f851f711f0.jpg.webp"
+        },
+        {
+          "id": "s14-1-1",
+          "text": "🚕 Taksi menuju apartemen Sho",
+          "clock": "14 Jul · 02.20–02.40 JST · 20 menit",
+          "detail": "🚕 Taksi menuju apartemen Sho Biaya taksi: ¥3.500–5.000 (Rp399.000–570.000) (keluarga, satu kendaraan)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category",
+          "stepCost": "Biaya taksi: ¥3.500–5.000 (Rp399.000–570.000) (keluarga, satu kendaraan)"
+        },
+        {
+          "id": "s14-1-2",
+          "text": "🧳 Turun dan ambil koper",
+          "clock": "14 Jul · 02.40–02.45 JST · 5 menit",
+          "detail": "🧳 Turun dan ambil koper",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
+        },
+        {
+          "id": "s14-101-0",
+          "text": "🚶 Tiba di Apartment Sho, bawa koper naik tangga, ambil kunci dan lakukan self-check-in.",
+          "clock": "14 Jul · 02.45–03.00 JST · 15 menit",
+          "detail": "🚶 Tiba di Apartment Sho, bawa koper naik tangga, ambil kunci dan lakukan self-check-in. Sho mengizinkan kedatangan dini hari jika reservasi dimulai tanggal 13 Juli; unit berada di lantai 2 tanpa lift. Sudah termasuk/dibayar: Termasuk sewa",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=35.554844%2C139.734501",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category",
+          "stepCost": "Sudah termasuk/dibayar: Termasuk sewa"
+        },
+        {
+          "id": "s14-2-0",
+          "text": "🛏️ Tidur di apartemen Sho.",
+          "clock": "14 Jul · 03.00–08.45 JST · 5 jam 45 menit",
+          "detail": "🛏️ Tidur di apartemen Sho. Utamakan istirahat yang cukup setelah penerbangan malam.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=35.554844%2C139.734501",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category"
+        }
+      ],
+      "cost": "Total: ¥3.500–5.000 (Rp399.000–570.000)",
+      "optional": false,
+      "timelineGroups": [
+        {
+          "ids": [
+            "s14-0-0"
+          ],
+          "clock": "14 Jul · 01.00–01.15 JST · 15 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-14"
+        },
+        {
+          "ids": [
+            "s14-0-1"
+          ],
+          "clock": "14 Jul · 01.15–01.45 JST · 30 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-14"
+        },
+        {
+          "ids": [
+            "s14-0-2"
+          ],
+          "clock": "14 Jul · 01.45–02.00 JST · 15 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-14"
+        },
+        {
+          "ids": [
+            "s14-0-3"
+          ],
+          "clock": "14 Jul · 02.00–02.15 JST · 15 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-14"
+        },
+        {
+          "ids": [
+            "s14-1-0",
+            "s14-1-1",
+            "s14-1-2"
+          ],
+          "clock": "14 Jul · 02.15–02.45 JST · 30 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-14"
+        },
+        {
+          "ids": [
+            "s14-101-0"
+          ],
+          "clock": "14 Jul · 02.45–03.00 JST · 15 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-14"
+        },
+        {
+          "ids": [
+            "s14-2-0"
+          ],
+          "clock": "14 Jul · 03.00–08.45 JST · 5 jam 45 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-14"
+        }
+      ],
+      "selection": {
+        "mode": "required",
+        "defaultEnabled": true
+      },
+      "narrative": {
+        "records": []
+      }
+    },
+    {
       "id": "s14-4",
       "title": "[Meguro] Suzume-no-Oyado — Bamboo Grove",
       "tasks": [
@@ -2743,9 +2955,8 @@
       "narrative": {
         "records": []
       },
-      "activityIds": [],
-      "relatedActivityIds": [
-        "day1-journey"
+      "activityIds": [
+        "s14-arrival"
       ]
     },
     {
