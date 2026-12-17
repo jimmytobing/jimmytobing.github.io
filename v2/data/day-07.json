@@ -2666,6 +2666,39 @@
   "groups": [
     {
       "id": "day-7-group-1",
+      "title": "Dini hari: hotel menuju Narita",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [],
+      "relatedActivityIds": [
+        "s19-8"
+      ]
+    },
+    {
+      "id": "day-7-group-2",
+      "title": "Khusus Vina: claim tax-free kosmetik Jepang",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [],
+      "relatedActivityIds": [
+        "s19-8"
+      ]
+    },
+    {
+      "id": "day-7-group-3",
+      "title": "Narita → Singapore",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [],
+      "relatedActivityIds": [
+        "s19-8"
+      ]
+    },
+    {
+      "id": "day-7-group-4",
       "title": "Welcome to Singapore — Changi & Jewel",
       "narrative": {
         "records": []
@@ -2677,7 +2710,7 @@
       ]
     },
     {
-      "id": "day-7-group-2",
+      "id": "day-7-group-5",
       "title": "Sore: Merlion Park & Marina Bay Waterfront",
       "narrative": {
         "records": []
@@ -2692,7 +2725,7 @@
       ]
     },
     {
-      "id": "day-7-group-3",
+      "id": "day-7-group-6",
       "title": "Marina Bay Sands: mall dan makan malam",
       "narrative": {
         "records": []
@@ -2703,7 +2736,7 @@
       ]
     },
     {
-      "id": "day-7-group-4",
+      "id": "day-7-group-7",
       "title": "Singapore Night Adventure",
       "narrative": {
         "records": []
@@ -2715,7 +2748,7 @@
       ]
     },
     {
-      "id": "day-7-group-5",
+      "id": "day-7-group-8",
       "title": "Lau Pa Sat — Singapore night food experience",
       "narrative": {
         "records": []
