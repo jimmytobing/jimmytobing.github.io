@@ -511,7 +511,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "4. Welcome to Singapore — Changi & Jewel",
             "blocks": [
               {
                 "type": "photos",
@@ -1136,7 +1135,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "5. Sore: Merlion Park & Marina Bay Waterfront",
             "blocks": [
               {
                 "type": "photos",
@@ -1726,7 +1724,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "6. Marina Bay Sands: mall dan makan malam",
             "blocks": [
               {
                 "type": "photos",
@@ -2058,7 +2055,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "7. Singapore Night Adventure",
             "blocks": [
               {
                 "type": "paragraph",
@@ -2454,7 +2450,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "8. Lau Pa Sat — Singapore night food experience",
             "blocks": [
               {
                 "type": "photos",
@@ -2667,5 +2662,68 @@
   ],
   "narrative": {
     "records": []
-  }
+  },
+  "groups": [
+    {
+      "id": "day-7-group-1",
+      "title": "Welcome to Singapore — Changi & Jewel",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s19-8",
+        "s19-104",
+        "s19-9"
+      ]
+    },
+    {
+      "id": "day-7-group-2",
+      "title": "Sore: Merlion Park & Marina Bay Waterfront",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s19-105",
+        "s19-11",
+        "s19-12",
+        "s19-13",
+        "s19-14",
+        "s19-15"
+      ]
+    },
+    {
+      "id": "day-7-group-3",
+      "title": "Marina Bay Sands: mall dan makan malam",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s19-16",
+        "s19-17"
+      ]
+    },
+    {
+      "id": "day-7-group-4",
+      "title": "Singapore Night Adventure",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s19-18",
+        "s19-20",
+        "s19-106"
+      ]
+    },
+    {
+      "id": "day-7-group-5",
+      "title": "Lau Pa Sat — Singapore night food experience",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s19-22",
+        "s19-107"
+      ]
+    }
+  ]
 }
