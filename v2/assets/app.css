@@ -73,3 +73,5 @@ body{font-family:Quicksand,system-ui,sans-serif}
 .xp-menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}.xp-menu-button{display:flex;align-items:center;gap:10px;padding:14px;border:1px solid var(--color-base-300);border-radius:12px;background:var(--color-base-100);font-weight:600;min-height:48px}.xp-menu-button svg{width:20px;height:20px;flex:none}.xp-guide-card{display:grid;gap:10px}.xp-guide-card>div{min-width:0}.xp-guide-card small{display:block;font-size:11px;opacity:.7}.xp-guide-card figure{margin:0}.xp-guide-card img{max-width:100%;height:auto;border-radius:8px}@media(min-width:640px){.xp-menu-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
 .xp-itinerary-meta .xp-time-fixed,.xp-time-fixed{color:#b91c1c;font-weight:700;opacity:1}.xp-itinerary-meta .xp-time-target,.xp-time-target{color:#a16207;font-weight:600;opacity:1}[data-theme=dark] .xp-time-fixed{color:#fca5a5}[data-theme=dark] .xp-time-target{color:#fcd34d}.xp-time-legend{font-size:12px;line-height:1.5}
+
+.xp-choice{display:flex;align-items:center;gap:10px;padding:10px 0;min-height:44px}.xp-choice input{width:20px;height:20px;flex:none}
