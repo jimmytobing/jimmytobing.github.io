@@ -243,6 +243,41 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Shibamata%20Station%20Tora%20san",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-20-0",
+            "s16-20-3"
+          ],
+          "clock": "16 Jul · 21.40–22.50 JST · 1 jam 10 menit"
+        },
+        {
+          "ids": [
+            "s16-20-booking"
+          ],
+          "clock": "H-1 · sebelum tidur"
+        },
+        {
+          "ids": [
+            "s17-0-0"
+          ],
+          "clock": "17 Jul · 06.45–07.15 JST · 30 menit"
+        },
+        {
+          "ids": [
+            "s17-1-0",
+            "s17-1-1",
+            "s17-2-0"
+          ],
+          "clock": "17 Jul · 07.15–08.38 JST · 1 jam 23 menit"
+        },
+        {
+          "ids": [
+            "s17-2-1"
+          ],
+          "clock": "17 Jul · 08.38–08.45 JST · 7 menit"
+        }
       ]
     },
     {
@@ -315,6 +350,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Shibamata%20Taishakuten%20Sando",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-3-0"
+          ],
+          "clock": "17 Jul · 08.45–08.51 JST · 6 menit"
+        },
+        {
+          "ids": [
+            "s17-3-1"
+          ],
+          "clock": "17 Jul · 08.51–09.15 JST · 24 menit"
+        }
       ]
     },
     {
@@ -368,6 +417,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Shibamata%20Taishakuten",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-4-0"
+          ],
+          "clock": "17 Jul · 09.15–09.18 JST · 3 menit"
+        },
+        {
+          "ids": [
+            "s17-4-1"
+          ],
+          "clock": "17 Jul · 09.18–09.40 JST · 22 menit"
         }
       ]
     },
@@ -442,6 +505,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Yamamoto%20Tei%20Shibamata",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-5-0"
+          ],
+          "clock": "17 Jul · 09.40–09.46 JST · 6 menit"
+        },
+        {
+          "ids": [
+            "s17-5-1"
+          ],
+          "clock": "17 Jul · 09.46–10.15 JST · 29 menit"
+        }
       ]
     },
     {
@@ -493,6 +570,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Shibamata%20kusa%20dango",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-6-0"
+          ],
+          "clock": "17 Jul · 10.15–10.20 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s17-6-1"
+          ],
+          "clock": "17 Jul · 10.20–10.35 JST · 15 menit"
         }
       ]
     },
@@ -587,6 +678,22 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Solamachi%20Tabe%20Terrace",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-7-0",
+            "s17-7-1",
+            "s17-8-0"
+          ],
+          "clock": "17 Jul · 10.35–11.35 JST · 1 jam"
+        },
+        {
+          "ids": [
+            "s17-8-1"
+          ],
+          "clock": "17 Jul · 11.35–12.20 JST · 45 menit"
+        }
       ]
     },
     {
@@ -640,6 +747,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Pokemon%20Center%20Skytree%20Town",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-9-0"
+          ],
+          "clock": "17 Jul · 12.20–12.25 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s17-9-1"
+          ],
+          "clock": "17 Jul · 12.25–13.00 JST · 35 menit"
+        }
       ]
     },
     {
@@ -691,6 +812,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Gion%20Tsujiri%20Tokyo%20Solamachi",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-10-0"
+          ],
+          "clock": "17 Jul · 13.00–13.05 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s17-10-1"
+          ],
+          "clock": "17 Jul · 13.05–13.30 JST · 25 menit"
         }
       ]
     },
@@ -757,6 +892,21 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Solamachi",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-101-0"
+          ],
+          "clock": "17 Jul · 13.30–13.40 JST · 10 menit"
+        },
+        {
+          "ids": [
+            "s17-101-1",
+            "s17-101-1-sub1"
+          ],
+          "clock": "17 Jul · 13.40–14.10 JST · 30 menit"
+        }
       ]
     },
     {
@@ -809,6 +959,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Skytree%20plaza",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-11-0"
+          ],
+          "clock": "17 Jul · 14.10–14.15 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s17-11-1"
+          ],
+          "clock": "17 Jul · 14.15–14.30 JST · 15 menit"
         }
       ]
     },
@@ -922,6 +1086,22 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Asakusa%20Kimono%20Rental%20wargo",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-12-0",
+            "s17-12-3"
+          ],
+          "clock": "17 Jul · 14.30–15.00 JST · 30 menit"
+        },
+        {
+          "ids": [
+            "s17-13-0",
+            "s17-13-1"
+          ],
+          "clock": "17 Jul · 15.00–16.00 JST · 1 jam"
+        }
       ]
     },
     {
@@ -974,6 +1154,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Kaminarimon%20Asakusa",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-14-0"
+          ],
+          "clock": "17 Jul · 16.00–16.10 JST · 10 menit"
+        },
+        {
+          "ids": [
+            "s17-14-1"
+          ],
+          "clock": "17 Jul · 16.10–16.15 JST · 5 menit"
         }
       ]
     },
@@ -1048,6 +1242,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Nakamise%20Shopping%20Street",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-15-0"
+          ],
+          "clock": "17 Jul · 16.15–16.25 JST · 10 menit"
+        },
+        {
+          "ids": [
+            "s17-15-1"
+          ],
+          "clock": "17 Jul · 16.25–16.35 JST · 10 menit"
+        }
       ]
     },
     {
@@ -1099,6 +1307,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Hozomon%20Gate%20Sensoji%20Asakusa",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-16-0"
+          ],
+          "clock": "17 Jul · 16.35–16.38 JST · 3 menit"
+        },
+        {
+          "ids": [
+            "s17-16-1"
+          ],
+          "clock": "17 Jul · 16.38–16.45 JST · 7 menit"
         }
       ]
     },
@@ -1165,6 +1387,21 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Sensoji%20Main%20Hall%20Asakusa",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-102-0"
+          ],
+          "clock": "17 Jul · 16.45–16.48 JST · 3 menit"
+        },
+        {
+          "ids": [
+            "s17-102-1",
+            "s17-102-1-sub1"
+          ],
+          "clock": "17 Jul · 16.48–17.05 JST · 17 menit"
+        }
       ]
     },
     {
@@ -1217,6 +1454,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Denboin%20Street%20Asakusa",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-17-0"
+          ],
+          "clock": "17 Jul · 17.05–17.10 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s17-17-1"
+          ],
+          "clock": "17 Jul · 17.10–17.15 JST · 5 menit"
         }
       ]
     },
@@ -1364,6 +1615,33 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Akihabara%20Radio%20Kaikan",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-18-0"
+          ],
+          "clock": "17 Jul · 17.15–17.25 JST · 10 menit"
+        },
+        {
+          "ids": [
+            "s17-18-1"
+          ],
+          "clock": "17 Jul · 17.25–17.45 JST · 20 menit"
+        },
+        {
+          "ids": [
+            "s17-19-0",
+            "s17-19-2"
+          ],
+          "clock": "17 Jul · 17.45–18.30 JST · 45 menit"
+        },
+        {
+          "ids": [
+            "s17-20-1"
+          ],
+          "clock": "17 Jul · 18.30–18.50 JST · 20 menit"
+        }
       ]
     },
     {
@@ -1424,6 +1702,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Hidakaya%20Akihabara",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-21-0"
+          ],
+          "clock": "17 Jul · 18.50–19.00 JST · 10 menit"
+        },
+        {
+          "ids": [
+            "s17-21-1"
+          ],
+          "clock": "17 Jul · 19.00–19.25 JST · 25 menit"
         }
       ]
     },
@@ -1498,6 +1790,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Yodobashi%20Akiba",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-22-0"
+          ],
+          "clock": "17 Jul · 19.25–19.35 JST · 10 menit"
+        },
+        {
+          "ids": [
+            "s17-22-1"
+          ],
+          "clock": "17 Jul · 19.35–19.45 JST · 10 menit"
+        }
       ]
     },
     {
@@ -1549,6 +1855,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Akihabara%20Electric%20Town%20Chuo%20Dori",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-103-0"
+          ],
+          "clock": "17 Jul · 19.45–19.55 JST · 10 menit"
+        },
+        {
+          "ids": [
+            "s17-103-1"
+          ],
+          "clock": "17 Jul · 19.55–20.00 JST · 5 menit"
         }
       ]
     },
@@ -1616,6 +1936,21 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Station%20Marunouchi%20Plaza",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-23-0",
+            "s17-23-1"
+          ],
+          "clock": "17 Jul · 20.00–20.15 JST · 15 menit"
+        },
+        {
+          "ids": [
+            "s17-23-1-sub1"
+          ],
+          "clock": "17 Jul · 20.15–20.35 JST · 20 menit"
+        }
       ]
     },
     {
@@ -1667,6 +2002,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=KITTE%20Marunouchi",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-104-0"
+          ],
+          "clock": "17 Jul · 20.35–20.40 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s17-104-1"
+          ],
+          "clock": "17 Jul · 20.40–20.50 JST · 10 menit"
         }
       ]
     },
@@ -1792,6 +2141,23 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Don%20Quijote%20Keikyu%20Kamata",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s17-24-0",
+            "s17-24-3",
+            "s17-25-0"
+          ],
+          "clock": "17 Jul · 20.50–21.40 JST · 50 menit"
+        },
+        {
+          "ids": [
+            "s17-25-1",
+            "s17-25-1-sub1"
+          ],
+          "clock": "17 Jul · 21.40–22.35 JST · 55 menit"
         }
       ]
     }

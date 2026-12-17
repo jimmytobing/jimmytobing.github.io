@@ -493,6 +493,110 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Jewel%20Changi%20Rain%20Vortex",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-0-0"
+          ],
+          "clock": "19 Jul · 03.35–04.05 JST · 30 menit"
+        },
+        {
+          "ids": [
+            "s19-101-0"
+          ],
+          "clock": "19 Jul · 04.05–04.20 JST · 15 menit"
+        },
+        {
+          "ids": [
+            "s19-1-0",
+            "s19-1-2"
+          ],
+          "clock": "19 Jul · 04.20–05.00 JST · 40 menit"
+        },
+        {
+          "ids": [
+            "s19-2-0",
+            "s19-2-1"
+          ],
+          "clock": "19 Jul · 05.00–05.30 JST · 30 menit"
+        },
+        {
+          "ids": [
+            "s19-102-1"
+          ],
+          "clock": "19 Jul · 05.30–06.00 JST · 30 menit"
+        },
+        {
+          "ids": [
+            "s19-3-0"
+          ],
+          "clock": "19 Jul · 06.00–06.30 JST · 30 menit"
+        },
+        {
+          "ids": [
+            "s19-4-0"
+          ],
+          "clock": "19 Jul · 06.30–06.55 JST · 25 menit"
+        },
+        {
+          "ids": [
+            "s19-4-1"
+          ],
+          "clock": "19 Jul · 06.55–07.35 JST · 40 menit"
+        },
+        {
+          "ids": [
+            "s19-4-boarding"
+          ],
+          "clock": "19 Jul · 07.35–08.20 JST · 45 menit"
+        },
+        {
+          "ids": [
+            "s19-5-0",
+            "s19-5-1",
+            "s19-5-2",
+            "s19-5-3",
+            "s19-5-4"
+          ],
+          "clock": "19 Jul · 08.20 JST–14.35 SGT · 7 jam 15 menit"
+        },
+        {
+          "ids": [
+            "s19-6-0"
+          ],
+          "clock": "19 Jul · 14.35–14.55 SGT · 20 menit"
+        },
+        {
+          "ids": [
+            "s19-6-1"
+          ],
+          "clock": "19 Jul · 14.55–15.35 SGT · 40 menit"
+        },
+        {
+          "ids": [
+            "s19-7-0"
+          ],
+          "clock": "19 Jul · 15.35–15.45 SGT · 10 menit"
+        },
+        {
+          "ids": [
+            "s19-7-1"
+          ],
+          "clock": "19 Jul · 15.45–15.55 SGT · 10 menit"
+        },
+        {
+          "ids": [
+            "s19-8-0"
+          ],
+          "clock": "19 Jul · 15.55–16.05 SGT · 10 menit"
+        },
+        {
+          "ids": [
+            "s19-8-1"
+          ],
+          "clock": "19 Jul · 16.05–16.15 SGT · 10 menit"
+        }
       ]
     },
     {
@@ -544,6 +648,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Jewel%20Changi%20Shiseido%20Forest%20Valley",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-104-0"
+          ],
+          "clock": "19 Jul · 16.15–16.25 SGT · 10 menit"
+        },
+        {
+          "ids": [
+            "s19-104-1"
+          ],
+          "clock": "19 Jul · 16.25–16.30 SGT · 5 menit"
         }
       ]
     },
@@ -617,6 +735,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Pokemon%20Center%20Singapore%20Jewel",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-9-0"
+          ],
+          "clock": "19 Jul · 16.30–16.38 SGT · 8 menit"
+        },
+        {
+          "ids": [
+            "s19-9-1"
+          ],
+          "clock": "19 Jul · 16.38–16.50 SGT · 12 menit"
         }
       ]
     },
@@ -716,6 +848,18 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Place%20MRT%20Station%20Singapore",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-10-0",
+            "s19-10-2",
+            "s19-10-3",
+            "s19-10-5",
+            "s19-105-0"
+          ],
+          "clock": "19 Jul · 16.50–18.00 SGT · 1 jam 10 menit"
+        }
       ]
     },
     {
@@ -804,6 +948,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Merlion%20Park%20Singapore",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-11-0"
+          ],
+          "clock": "19 Jul · 18.00–18.05 SGT · 5 menit"
+        },
+        {
+          "ids": [
+            "s19-11-1"
+          ],
+          "clock": "19 Jul · 18.05–18.20 SGT · 15 menit"
+        }
       ]
     },
     {
@@ -885,6 +1043,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Fullerton%20Hotel%20Singapore",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-12-0"
+          ],
+          "clock": "19 Jul · 18.20–18.25 SGT · 5 menit"
+        },
+        {
+          "ids": [
+            "s19-12-1"
+          ],
+          "clock": "19 Jul · 18.25–18.30 SGT · 5 menit"
+        }
       ]
     },
     {
@@ -965,6 +1137,15 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Esplanade%20Jubilee%20Bridge%20Singapore",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-13-0",
+            "s19-13-1"
+          ],
+          "clock": "19 Jul · 18.30–18.50 SGT · 20 menit"
+        }
       ]
     },
     {
@@ -1016,6 +1197,15 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Helix%20Bridge%20Singapore",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-14-0",
+            "s19-14-1"
+          ],
+          "clock": "19 Jul · 18.50–19.10 SGT · 20 menit"
         }
       ]
     },
@@ -1070,6 +1260,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=ArtScience%20Museum%20Singapore",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-15-0"
+          ],
+          "clock": "19 Jul · 19.10–19.15 SGT · 5 menit"
+        },
+        {
+          "ids": [
+            "s19-15-1"
+          ],
+          "clock": "19 Jul · 19.15–19.20 SGT · 5 menit"
         }
       ]
     },
@@ -1152,6 +1356,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=The%20Shoppes%20Marina%20Bay%20Sands",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-16-0"
+          ],
+          "clock": "19 Jul · 19.20–19.25 SGT · 5 menit"
+        },
+        {
+          "ids": [
+            "s19-16-1"
+          ],
+          "clock": "19 Jul · 19.25–19.35 SGT · 10 menit"
+        }
       ]
     },
     {
@@ -1228,6 +1446,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Rasapura%20Masters%20Marina%20Bay%20Sands",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-17-0"
+          ],
+          "clock": "19 Jul · 19.35–19.45 SGT · 10 menit"
+        },
+        {
+          "ids": [
+            "s19-17-1"
+          ],
+          "clock": "19 Jul · 19.45–19.55 SGT · 10 menit"
+        }
       ]
     },
     {
@@ -1301,6 +1533,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Spectra%20Marina%20Bay%20Sands",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-18-0"
+          ],
+          "clock": "19 Jul · 19.55–20.00 SGT · 5 menit"
+        },
+        {
+          "ids": [
+            "s19-18-1"
+          ],
+          "clock": "19 Jul · 20.00–20.15 SGT · 15 menit"
+        }
       ]
     },
     {
@@ -1366,6 +1612,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Supertree%20Grove%20Gardens%20by%20the%20Bay",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-19-0"
+          ],
+          "clock": "19 Jul · 20.15–20.45 SGT · 30 menit"
+        },
+        {
+          "ids": [
+            "s19-20-0"
+          ],
+          "clock": "19 Jul · 20.45–21.00 SGT · 15 menit"
+        }
       ]
     },
     {
@@ -1413,6 +1673,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Supertree%20Grove%20Gardens%20by%20the%20Bay",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-106-0"
+          ],
+          "clock": "19 Jul · 21.00–21.10 SGT · 10 menit"
+        },
+        {
+          "ids": [
+            "s19-106-1"
+          ],
+          "clock": "19 Jul · 21.10–21.15 SGT · 5 menit"
         }
       ]
     },
@@ -1517,6 +1791,21 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Downtown%20%20Lau%20Pa%20Sat%20Singapore",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-21-0",
+            "s19-21-3"
+          ],
+          "clock": "19 Jul · 21.15–21.45 SGT · 30 menit"
+        },
+        {
+          "ids": [
+            "s19-22-1"
+          ],
+          "clock": "19 Jul · 21.45–21.55 SGT · 10 menit"
+        }
       ]
     },
     {
@@ -1568,6 +1857,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Satay%20Street%20Lau%20Pa%20Sat%20Singapore",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-107-0"
+          ],
+          "clock": "19 Jul · 21.55–21.58 SGT · 3 menit"
+        },
+        {
+          "ids": [
+            "s19-107-1"
+          ],
+          "clock": "19 Jul · 21.58–22.15 SGT · 17 menit"
         }
       ]
     }

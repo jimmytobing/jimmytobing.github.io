@@ -403,6 +403,64 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Wakuike%20Pond%20Oshino",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s14-21-0",
+            "s14-21-1",
+            "s14-21-2",
+            "s14-21-2-sub1",
+            "s14-21-3"
+          ],
+          "clock": "14 Jul · 21.55–23.00 JST · 1 jam 5 menit"
+        },
+        {
+          "ids": [
+            "s14-21-booking"
+          ],
+          "clock": "H-1 · sebelum tidur"
+        },
+        {
+          "ids": [
+            "s15-0-0"
+          ],
+          "clock": "15 Jul · 06.10–06.40 JST · 30 menit"
+        },
+        {
+          "ids": [
+            "s15-1-0",
+            "s15-1-1",
+            "s15-1-2",
+            "s15-1-3",
+            "s15-1-4"
+          ],
+          "clock": "15 Jul · 06.40–07.55 JST · 1 jam 15 menit"
+        },
+        {
+          "ids": [
+            "s15-2-1"
+          ],
+          "clock": "15 Jul · 07.55–08.15 JST · 20 menit"
+        },
+        {
+          "ids": [
+            "s15-3-0"
+          ],
+          "clock": "15 Jul · 08.15–10.26 JST · 2 jam 11 menit"
+        },
+        {
+          "ids": [
+            "s15-3-2"
+          ],
+          "clock": "15 Jul · 10.26–10.35 JST · 9 menit"
+        },
+        {
+          "ids": [
+            "s15-4-1"
+          ],
+          "clock": "15 Jul · 10.35–10.40 JST · 5 menit"
+        }
       ]
     },
     {
@@ -453,6 +511,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20Waterwheel",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s15-101-0"
+          ],
+          "clock": "15 Jul · 10.40–10.45 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s15-101-1"
+          ],
+          "clock": "15 Jul · 10.45–10.50 JST · 5 menit"
         }
       ]
     },
@@ -519,6 +591,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20village",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s15-5-0"
+          ],
+          "clock": "15 Jul · 10.50–11.00 JST · 10 menit"
+        },
+        {
+          "ids": [
+            "s15-5-1"
+          ],
+          "clock": "15 Jul · 11.00–11.10 JST · 10 menit"
         }
       ]
     },
@@ -594,6 +680,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Ikemoto%20Chaya%20Oshino",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s15-6-0"
+          ],
+          "clock": "15 Jul · 11.10–11.15 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s15-6-1"
+          ],
+          "clock": "15 Jul · 11.15–12.00 JST · 45 menit"
+        }
       ]
     },
     {
@@ -646,6 +746,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20souvenir%20shops",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s15-7-0"
+          ],
+          "clock": "15 Jul · 12.00–12.05 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s15-7-1"
+          ],
+          "clock": "15 Jul · 12.05–13.00 JST · 55 menit"
         }
       ]
     },
@@ -715,6 +829,16 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20local%20produce",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s15-8-0",
+            "s15-8-1",
+            "s15-8-2"
+          ],
+          "clock": "15 Jul · 13.00–13.45 JST · 45 menit"
+        }
       ]
     },
     {
@@ -775,6 +899,16 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20cafe",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s15-9-0",
+            "s15-9-1",
+            "s15-9-2"
+          ],
+          "clock": "15 Jul · 13.45–15.35 JST · 1 jam 50 menit"
         }
       ]
     },
@@ -861,6 +995,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Deguchiike%20Pond%20Oshino",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s15-10-0"
+          ],
+          "clock": "15 Jul · 15.35–16.00 JST · 25 menit"
+        },
+        {
+          "ids": [
+            "s15-11-1"
+          ],
+          "clock": "15 Jul · 16.00–16.10 JST · 10 menit"
         }
       ]
     },
@@ -1045,6 +1193,38 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Matsuya%20Shinjuku",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s15-12-0"
+          ],
+          "clock": "15 Jul · 16.10–16.35 JST · 25 menit"
+        },
+        {
+          "ids": [
+            "s15-13-0"
+          ],
+          "clock": "15 Jul · 16.35–17.00 JST · 25 menit"
+        },
+        {
+          "ids": [
+            "s15-14-0"
+          ],
+          "clock": "15 Jul · 17.00–19.30 JST · 2 jam 30 menit"
+        },
+        {
+          "ids": [
+            "s15-15-0"
+          ],
+          "clock": "15 Jul · 19.30–19.40 JST · 10 menit"
+        },
+        {
+          "ids": [
+            "s15-15-1"
+          ],
+          "clock": "15 Jul · 19.40–20.15 JST · 35 menit"
         }
       ]
     }

@@ -617,7 +617,141 @@
       "description": "",
       "cost": "Total: ¥3.500–5.000 (Rp399.000–570.000) (taksi keluarga) + makan/transit sesuai kebutuhan",
       "optional": false,
-      "links": []
+      "links": [],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s13-0-0"
+          ],
+          "clock": "13 Jul · Sebelum 08.00 WIB · durasi belum ditentukan"
+        },
+        {
+          "ids": [
+            "s13-0-1",
+            "s13-0-2"
+          ],
+          "clock": "13 Jul · 08.00–09.10 WIB · 1 jam 10 menit"
+        },
+        {
+          "ids": [
+            "s13-0-3",
+            "s13-1-0"
+          ],
+          "clock": "13 Jul · 09.10–10.15 WIB · 1 jam 5 menit"
+        },
+        {
+          "ids": [
+            "s13-1-1"
+          ],
+          "clock": "13 Jul · 10.15–10.50 WIB · 35 menit"
+        },
+        {
+          "ids": [
+            "s13-1-2"
+          ],
+          "clock": "13 Jul · 10.50–11.15 WIB · 25 menit"
+        },
+        {
+          "ids": [
+            "s13-2-0",
+            "s13-2-1",
+            "s13-2-2"
+          ],
+          "clock": "13 Jul · 11.55 WIB–14.45 SGT · 1 jam 50 menit"
+        },
+        {
+          "ids": [
+            "s13-3-0"
+          ],
+          "clock": "13 Jul · 14.45–15.00 SGT · 15 menit"
+        },
+        {
+          "ids": [
+            "s13-3-1"
+          ],
+          "clock": "13 Jul · 15.00–15.10 SGT · 10 menit"
+        },
+        {
+          "ids": [
+            "s13-3-2"
+          ],
+          "clock": "13 Jul · 15.10–15.35 SGT · 25 menit"
+        },
+        {
+          "ids": [
+            "s13-3-3",
+            "s13-3-4"
+          ],
+          "clock": "13 Jul · 15.35–16.05 SGT · 30 menit"
+        },
+        {
+          "ids": [
+            "s13-3-5"
+          ],
+          "clock": "13 Jul · 16.05–16.15 SGT · 10 menit"
+        },
+        {
+          "ids": [
+            "s13-3-6"
+          ],
+          "clock": "13 Jul · 16.15–16.55 SGT · 40 menit"
+        },
+        {
+          "ids": [
+            "s13-4-0",
+            "s13-4-1",
+            "s13-4-2",
+            "s13-4-3",
+            "s13-4-4",
+            "s13-4-5"
+          ],
+          "clock": "13 Jul · 16.55 SGT–14 Jul · 01.00 JST · 7 jam 5 menit"
+        },
+        {
+          "ids": [
+            "s14-0-0"
+          ],
+          "clock": "14 Jul · 01.00–01.15 JST · 15 menit"
+        },
+        {
+          "ids": [
+            "s14-0-1"
+          ],
+          "clock": "14 Jul · 01.15–01.45 JST · 30 menit"
+        },
+        {
+          "ids": [
+            "s14-0-2"
+          ],
+          "clock": "14 Jul · 01.45–02.00 JST · 15 menit"
+        },
+        {
+          "ids": [
+            "s14-0-3"
+          ],
+          "clock": "14 Jul · 02.00–02.15 JST · 15 menit"
+        },
+        {
+          "ids": [
+            "s14-1-0",
+            "s14-1-1",
+            "s14-1-2"
+          ],
+          "clock": "14 Jul · 02.15–02.45 JST · 30 menit"
+        },
+        {
+          "ids": [
+            "s14-101-0"
+          ],
+          "clock": "14 Jul · 02.45–03.00 JST · 15 menit"
+        },
+        {
+          "ids": [
+            "s14-2-0"
+          ],
+          "clock": "14 Jul · 03.00–08.45 JST · 5 jam 45 menit"
+        }
+      ]
     }
   ],
   "intro": "DAY 01 — Selasa · 13 Juli 2027 – Rabu · 14 Juli, 08.45 JST Petualangan Papa📷 , Vina🌷 , Gracia🦋 dan Angel⭐ menuju Negeri Sakura dimulai!"

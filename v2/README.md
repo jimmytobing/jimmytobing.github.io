@@ -21,3 +21,6 @@ Collage displays at most three photos (hero above two supporting photos); remain
 
 ## 2.4 Complete Visual Timeline
 All 376 tasks reference local photos. 152 retained mappings, 94 new metadata/category matches, 130 contextual activity references (labelled in UI). These are not individually visually verified. No new images downloaded.
+
+## 2.5 Consolidated Timeline
+Explicit contiguous activity groups preserve all original task IDs, times, details, links and storage. Group checkbox updates original member IDs; counts and print use grouped view. [{"day":1,"before":32,"after":20},{"day":2,"before":59,"after":41},{"day":3,"before":37,"after":25},{"day":4,"before":52,"after":38},{"day":5,"before":65,"after":51},{"day":6,"before":57,"after":40},{"day":7,"before":56,"after":43},{"day":8,"before":18,"after":14}]

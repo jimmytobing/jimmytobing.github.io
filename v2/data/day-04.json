@@ -272,6 +272,37 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Hie%20Shrine%20Sanno%20Inari%20Tokyo",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s15-16-0",
+            "s15-16-3"
+          ],
+          "clock": "15 Jul · 20.15–21.30 JST · 1 jam 15 menit"
+        },
+        {
+          "ids": [
+            "s16-0-0"
+          ],
+          "clock": "16 Jul · 07.00–07.40 JST · 40 menit"
+        },
+        {
+          "ids": [
+            "s16-1-0",
+            "s16-1-1",
+            "s16-1-2",
+            "s16-1-4",
+            "s16-2-0"
+          ],
+          "clock": "16 Jul · 07.40–08.50 JST · 1 jam 10 menit"
+        },
+        {
+          "ids": [
+            "s16-2-1"
+          ],
+          "clock": "16 Jul · 08.50–09.10 JST · 20 menit"
+        }
       ]
     },
     {
@@ -331,6 +362,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Hie%20Shrine%20Main%20Hall%20Tokyo",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-101-0"
+          ],
+          "clock": "16 Jul · 09.10–09.15 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s16-101-1"
+          ],
+          "clock": "16 Jul · 09.15–09.35 JST · 20 menit"
         }
       ]
     },
@@ -437,6 +482,26 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Tsukiji%20Outer%20Market",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-3-0"
+          ],
+          "clock": "16 Jul · 09.35–10.08 JST · 33 menit"
+        },
+        {
+          "ids": [
+            "s16-3-3"
+          ],
+          "clock": "16 Jul · 10.08–10.25 JST · 17 menit"
+        },
+        {
+          "ids": [
+            "s16-4-1"
+          ],
+          "clock": "16 Jul · 10.25–11.00 JST · 35 menit"
+        }
       ]
     },
     {
@@ -510,6 +575,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Yoshinoya%20Tsukiji%20Tokyo",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-5-0"
+          ],
+          "clock": "16 Jul · 11.00–11.10 JST · 10 menit"
+        },
+        {
+          "ids": [
+            "s16-5-1"
+          ],
+          "clock": "16 Jul · 11.10–11.45 JST · 35 menit"
         }
       ]
     },
@@ -592,6 +671,21 @@
           "url": "https://www.google.com/maps/search/?api=1&query=GINZA%20SIX",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-6-0"
+          ],
+          "clock": "16 Jul · 11.45–12.03 JST · 18 menit"
+        },
+        {
+          "ids": [
+            "s16-6-1",
+            "s16-6-1-sub1"
+          ],
+          "clock": "16 Jul · 12.03–12.45 JST · 42 menit"
+        }
       ]
     },
     {
@@ -644,6 +738,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=UNIQLO%20Ginza",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-7-0"
+          ],
+          "clock": "16 Jul · 12.45–12.50 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s16-7-1"
+          ],
+          "clock": "16 Jul · 12.50–13.45 JST · 55 menit"
         }
       ]
     },
@@ -718,6 +826,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=MUJI%20Ginza",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-8-0"
+          ],
+          "clock": "16 Jul · 13.45–13.55 JST · 10 menit"
+        },
+        {
+          "ids": [
+            "s16-8-1"
+          ],
+          "clock": "16 Jul · 13.55–14.45 JST · 50 menit"
+        }
       ]
     },
     {
@@ -770,6 +892,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Ginza%20Mitsukoshi",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-9-0"
+          ],
+          "clock": "16 Jul · 14.45–14.53 JST · 8 menit"
+        },
+        {
+          "ids": [
+            "s16-9-1"
+          ],
+          "clock": "16 Jul · 14.53–15.30 JST · 37 menit"
         }
       ]
     },
@@ -844,6 +980,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=7-Eleven%20Ginza%20Chikagai%20Tokyo",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-10-0"
+          ],
+          "clock": "16 Jul · 15.30–15.35 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s16-10-1"
+          ],
+          "clock": "16 Jul · 15.35–16.00 JST · 25 menit"
         }
       ]
     },
@@ -952,6 +1102,22 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Zojoji%20Temple%20Tokyo",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-11-0",
+            "s16-11-1",
+            "s16-11-3"
+          ],
+          "clock": "16 Jul · 16.00–16.40 JST · 40 menit"
+        },
+        {
+          "ids": [
+            "s16-12-1"
+          ],
+          "clock": "16 Jul · 16.40–16.45 JST · 5 menit"
+        }
       ]
     },
     {
@@ -1006,6 +1172,15 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Zojoji%20Temple%20Tokyo",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-102-0",
+            "s16-102-1"
+          ],
+          "clock": "16 Jul · 16.45–17.00 JST · 15 menit"
         }
       ]
     },
@@ -1088,6 +1263,20 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Tower%20FootTown",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-13-0"
+          ],
+          "clock": "16 Jul · 17.00–17.15 JST · 15 menit"
+        },
+        {
+          "ids": [
+            "s16-13-1"
+          ],
+          "clock": "16 Jul · 17.15–17.40 JST · 25 menit"
+        }
       ]
     },
     {
@@ -1164,6 +1353,22 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Roppongi%20Hills%20Maman",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-14-0",
+            "s16-14-1",
+            "s16-14-3"
+          ],
+          "clock": "16 Jul · 17.40–18.17 JST · 37 menit"
+        },
+        {
+          "ids": [
+            "s16-14-4"
+          ],
+          "clock": "16 Jul · 18.17–18.20 JST · 3 menit"
+        }
       ]
     },
     {
@@ -1235,6 +1440,21 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Sushiro%20Shinjuku%20Nishiguchi",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-15-0",
+            "s16-15-2"
+          ],
+          "clock": "16 Jul · 18.20–19.05 JST · 45 menit"
+        },
+        {
+          "ids": [
+            "s16-15-4"
+          ],
+          "clock": "16 Jul · 19.05–19.25 JST · 20 menit"
         }
       ]
     },
@@ -1360,6 +1580,27 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Metropolitan%20Government%20Building%20South%20Observatory",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-16-0"
+          ],
+          "clock": "16 Jul · 19.25–19.55 JST · 30 menit"
+        },
+        {
+          "ids": [
+            "s16-16-1-sub1"
+          ],
+          "clock": "16 Jul · 19.55–20.10 JST · 15 menit"
+        },
+        {
+          "ids": [
+            "s16-17-1",
+            "s16-17-1-sub1"
+          ],
+          "clock": "16 Jul · 20.10–20.35 JST · 25 menit"
+        }
       ]
     },
     {
@@ -1412,6 +1653,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Night%20and%20Light",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-18-0"
+          ],
+          "clock": "16 Jul · 20.35–20.40 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s16-18-1"
+          ],
+          "clock": "16 Jul · 20.40–21.00 JST · 20 menit"
         }
       ]
     },
@@ -1473,6 +1728,15 @@
           "url": "https://www.google.com/maps/search/?api=1&query=Godzilla%20Head%20Shinjuku",
           "label": "Buka lokasi di Google Maps"
         }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-19-0",
+            "s16-19-1-sub1"
+          ],
+          "clock": "16 Jul · 21.00–21.30 JST · 30 menit"
+        }
       ]
     },
     {
@@ -1524,6 +1788,20 @@
         {
           "url": "https://www.google.com/maps/search/?api=1&query=Kabukicho%20Ichibangai%20Gate%20Shinjuku",
           "label": "Buka lokasi di Google Maps"
+        }
+      ],
+      "timelineGroups": [
+        {
+          "ids": [
+            "s16-103-0"
+          ],
+          "clock": "16 Jul · 21.30–21.35 JST · 5 menit"
+        },
+        {
+          "ids": [
+            "s16-103-1"
+          ],
+          "clock": "16 Jul · 21.35–21.40 JST · 5 menit"
         }
       ]
     }
