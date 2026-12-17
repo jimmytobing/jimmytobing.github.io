@@ -1649,6 +1649,17 @@
   "groups": [
     {
       "id": "day-3-group-1",
+      "title": "Perjalanan menuju pedesaan Fuji",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [],
+      "relatedActivityIds": [
+        "s15-4"
+      ]
+    },
+    {
+      "id": "day-3-group-2",
       "title": "Oshino Hakkai — suasana desa Jepang",
       "narrative": {
         "records": []
@@ -1660,7 +1671,7 @@
       ]
     },
     {
-      "id": "day-3-group-2",
+      "id": "day-3-group-3",
       "title": "Kuliner khas Yamanashi",
       "narrative": {
         "records": []
@@ -1669,21 +1680,21 @@
         "s15-6",
         "s15-7",
         "s15-8",
-        "s15-9"
-      ]
-    },
-    {
-      "id": "day-3-group-3",
-      "title": "Oshino Hakkai — Deguchi Pond",
-      "narrative": {
-        "records": []
-      },
-      "activityIds": [
+        "s15-9",
         "s15-11"
       ]
     },
     {
       "id": "day-3-group-4",
+      "title": "Kawaguchiko dan Oishi Park",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [],
+      "status": "not-in-active-itinerary"
+    },
+    {
+      "id": "day-3-group-5",
       "title": "Kembali ke Tokyo",
       "narrative": {
         "records": []
