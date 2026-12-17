@@ -4,8 +4,8 @@
   "title": "A beautiful day in the Japanese countryside",
   "activities": [
     {
-      "id": "s15-4",
-      "title": "[Oshino] Wakuike Pond",
+      "id": "s15-fuji-transfer",
+      "title": "[Tokyo → Oshino] Perjalanan menuju pedesaan Fuji",
       "tasks": [
         {
           "id": "s14-21-0",
@@ -237,18 +237,6 @@
           "fixed": false,
           "photoSrc": "foto/thumb/external-67601298285daaeb3d1ae525.jpg.webp",
           "stepCost": "Biaya reservasi: ¥8.750 (Rp997.500) keluarga estimasi"
-        },
-        {
-          "id": "s15-4-1",
-          "text": "📍 Lihat kolam Wakuike dan foto keluarga.",
-          "clock": "15 Jul · 10.35–10.40 JST · 5 menit",
-          "detail": "📍 Lihat kolam Wakuike dan foto keluarga.",
-          "links": [],
-          "critical": false,
-          "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/external-22eb03ef039f7999e434f843.jpg.webp",
-          "photoMatch": "context"
         }
       ],
       "cost": "Total: ¥9.950–10.750 (Rp1.134.300–1.225.500) + IC ¥852–1.062 (Rp97.128–121.068) / dewasa",
@@ -317,7 +305,36 @@
           "clock": "15 Jul · 10.26–10.35 JST · 9 menit",
           "timeStatus": "flexible",
           "calendarDate": "2027-07-15"
-        },
+        }
+      ],
+      "selection": {
+        "mode": "required",
+        "defaultEnabled": true
+      },
+      "narrative": {
+        "records": []
+      }
+    },
+    {
+      "id": "s15-4",
+      "title": "[Oshino] Wakuike Pond",
+      "tasks": [
+        {
+          "id": "s15-4-1",
+          "text": "📍 Lihat kolam Wakuike dan foto keluarga.",
+          "clock": "15 Jul · 10.35–10.40 JST · 5 menit",
+          "detail": "📍 Lihat kolam Wakuike dan foto keluarga.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-22eb03ef039f7999e434f843.jpg.webp",
+          "photoMatch": "context"
+        }
+      ],
+      "cost": "Gratis (Rp0)",
+      "optional": false,
+      "timelineGroups": [
         {
           "ids": [
             "s15-4-1"
@@ -331,7 +348,6 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: ¥9.950–10.750 (Rp1.134.300–1.225.500) + IC ¥852–1.062 (Rp97.128–121.068) / dewasa",
       "narrative": {
         "records": [
           {
@@ -1653,9 +1669,8 @@
       "narrative": {
         "records": []
       },
-      "activityIds": [],
-      "relatedActivityIds": [
-        "s15-4"
+      "activityIds": [
+        "s15-fuji-transfer"
       ]
     },
     {
@@ -1688,10 +1703,20 @@
       "id": "day-3-group-4",
       "title": "Kawaguchiko dan Oishi Park",
       "narrative": {
-        "records": []
+        "records": [
+          {
+            "id": "historical-status",
+            "type": "information",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Kawaguchiko dan Oishi Park tercantum dalam rencana Markdown awal, tetapi tidak dijadwalkan dalam itinerary aktif. Tidak ada tambahan perjalanan, tiket, atau biaya."
+              }
+            ]
+          }
+        ]
       },
-      "activityIds": [],
-      "status": "not-in-active-itinerary"
+      "activityIds": []
     },
     {
       "id": "day-3-group-5",
