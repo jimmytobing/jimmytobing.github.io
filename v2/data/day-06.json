@@ -2338,59 +2338,6 @@
     }
   ],
   "narrative": {
-    "records": [
-      {
-        "id": "topic-2",
-        "type": "information",
-        "title": "Ueno → Nezu Shrine → Yanaka → Naritasan",
-        "blocks": [
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/OYXa3GU8r7sk3-xfA2LUtqSsbVMR99KM_GYk2UQAFf_lBAc-152vyKPXyLWtS2Dg9PuG_tRane4NiWkeP9npbuuPrBNSmkaZOYxkJH-VVFEU8Ru2O1y-yjXS2wIhRu15PjLbAw7QV2OZLER-PDjMh8aaJfvC34SPAUl7dAXrbms?purpose=inline",
-                "alt": "不忍池弁天堂 | YEBISU BEER TOWN - ヱビス公式ファンコミュニティ"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/OsvoOe7ENpN5RkqFEhEfNTqI1yO49kNorVC-YppyvWtYomRi_1kdt1X9cy4Ik0H-zWjeztCEdfKuEGhQ6PZWfU6spsUhwkvJm6LFGNLehHj6Wy9ZuRCcUt35SDKvX_p92Q7QZbZ02KUxyUGJtL4W04tYKJBp21b6gSW6CGgabYM?purpose=inline",
-                "alt": "24 best things to do in Yanaka: restaurants, cafés, shops and attractions"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/qBlEZYerhV3N90YPf12vKM9bFc0TNBD4C-DWv3T_GEjcAN5Sfw_4to1ilkOahw-Knc0FywG5PfABP91Y2ZxShoxHc3xiqnId8Y4kYTQ10aa92g7nZUWGtS_LFgooG30mQuIkxsfziHeSOrVquI2BUEAiDdKxsNBjRAqv02wanWE?purpose=inline",
-                "alt": "Scenic, Fun, Historical: 4 Incredibly Satisfying Day Trips From Tokyo | LIVE JAPAN travel guide"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/28-oWklOunI6var-SE_dJrK31h5-SRBrCFSGb_5hdwp2MZNRpu9eLlX-5t8xEp0TSlxmqgFkDQBtDlPsP-s3aIIB-wyXfkCc8B35h5kGtIJzJLGBCumDagq5e3cIIQGUyDO3sEEFOayxR03X7F442uHos5CDGuW4t67CdAOqDIM?purpose=inline",
-                "alt": "【写真作例】上野・不忍池の蓮を撮ってみよう。｜横田 裕市/写真家×編集者"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/XVqaSiV0eY5xnqrit_hjHMqYpjxZjAwy3sW0KtuKscSQrWATH1zr2U85IBecmGM5drvRbfTi7hj2tjF78kUKixivlSbFzO4lT2hMgQOQEw-hNjCBaRXWfeNfLhZW2Z34yP-CJes7T-TGMB8x7FtDzTlh3jdf857kLcO_JnbHlpI?purpose=inline",
-                "alt": "Tokyo : Old Town\\~Yanaka,Nezu\\~\\~Paint Your Own \"Lucky Cat\" | Mike's Travel Guide"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/wRpxS-FS9qx6vtn-b0CMnf0VUNU70VVw7ZexEbMnNIOASqe2Z5NskRW8Gux5j4jb7JzWWkyvGpjqCXpAFn3cg6kAndO6jhFtIxJTyh-JLiF__IqUkp0tZnCPRBA_LY33tR6nAqkH3uhRODAN5cZOn3HMVunWJ-5cuIYcU_oGyAo?purpose=inline",
-                "alt": "成田うなぎ街道を歩く！名店巡りと参道散策の完全ガイド｜特集｜千葉県公式観光サイト ちば観光ナビ"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/b-F12RhKzSj2iIDX3beEF8anQNwLyU2Mhqy92BgPhCC5lLIKk1tV0GGY5euHdcUkf7VkSECaNXEdfCpsD0eOLBV9aqtBbuOzw6S-_pre4k_M1S4CU95PsTi1C1uPY484VaNIi_qLHaz1Ebg6ZvAbmRH_0WR77OQaWtFePpnjjME?purpose=inline",
-                "alt": "Eating Your Way Through Old Town Tokyo: Yanaka Ginza"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/NNgaz_m3u2e6VZnDivMdqvByQSZCUMW9yT1V8KlnZ_MIWmqEp6urk_-m8PVl_hsgLjMz_AVdwry4-3xoWRMzJmgu-aMnKZByMPJa7pcwfdKP4k3aS-l-F4nYMUya1KM4y02FD6k3XrPrC7LUU2zLjsF-PGJKzq3IQrn8z4Rg0No?purpose=inline",
-                "alt": "和空　成田山門前 写真・動画【楽天トラベル】"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Hari terakhir kita di Tokyo akan dimulai dengan melihat bunga lotus, gerbang torii merah, jalan kecil permukiman Jepang dan kesempatan belanja terakhir bagi Vina."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sore harinya kita akan menikmati kota tua Narita, yang memiliki suasana tradisional mirip beberapa jalan di Kyoto, sebelum pindah ke hotel dekat bandara."
-          }
-        ]
-      }
-    ]
+    "records": []
   }
 }
