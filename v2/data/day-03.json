@@ -371,46 +371,6 @@
             ]
           },
           {
-            "id": "topic-3",
-            "type": "information",
-            "title": "[Oshino Hakkai] Waterwheel",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Kincir air dengan latar rumah tradisional beratap jerami."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/A0n886Ye8Svi3AuzjwX-fNesuvvaC3-aX9CMfoHnITamf2rU_w-c2bIRgdqEz4wkkUeRd1jK6dbqO7WhdfCViX1_-y6kK9ZMSKAl5n0N7YUCIzm-VuzYW_3Y6B_Yn98fAPNRt6HUOfdgaplXjMZPW6ZssWyXDQMvx07cmsD9Wfg?purpose=inline",
-                    "alt": "Mt. Fuji dagstur: Shinkura, Oshino Hakkai, Oishi Park & Lawson - Klook"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-4",
-            "type": "information",
-            "title": "[Oshino Hakkai] Village Road",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Jalan kecil desa, aliran air dan rumah-rumah Jepang."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/-7OAwH-XW-LLaMt4oWv71GmCfK2OJ6sKBo2oEo_GgMmkk5RzJF1pJ35tCbOpIstgNPBxcIf-S8opNKoBQzN2yzMgnZlYO9jFyUsSiW6AKuRiKxn6lRxT5RVFY1BggvS02Oo0YEgytmVnXAU4rk2lLkt8j6omilPyynZHXUTb9iY?purpose=inline",
-                    "alt": "外国人観光客に人気の観光スポット「忍野八海」へのアクセス向上富士山の玄関口「河口湖駅」から「忍野八海」行き特急バス4月7日（月）より運行開始 | 富士急行株式会社のプレスリリース"
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "id": "topic-5",
             "type": "information",
             "title": "[Oshino Hakkai] Fuji View",
@@ -697,6 +657,26 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "relocated-s15-4-topic-3",
+            "type": "information",
+            "title": "[Oshino Hakkai] Waterwheel",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Kincir air dengan latar rumah tradisional beratap jerami."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/A0n886Ye8Svi3AuzjwX-fNesuvvaC3-aX9CMfoHnITamf2rU_w-c2bIRgdqEz4wkkUeRd1jK6dbqO7WhdfCViX1_-y6kK9ZMSKAl5n0N7YUCIzm-VuzYW_3Y6B_Yn98fAPNRt6HUOfdgaplXjMZPW6ZssWyXDQMvx07cmsD9Wfg?purpose=inline",
+                    "alt": "Mt. Fuji dagstur: Shinkura, Oshino Hakkai, Oishi Park & Lawson - Klook"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
@@ -801,6 +781,26 @@
                   {
                     "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20village",
                     "label": "Buka lokasi di Google Maps"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "relocated-s15-4-topic-4",
+            "type": "information",
+            "title": "[Oshino Hakkai] Village Road",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Jalan kecil desa, aliran air dan rumah-rumah Jepang."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/-7OAwH-XW-LLaMt4oWv71GmCfK2OJ6sKBo2oEo_GgMmkk5RzJF1pJ35tCbOpIstgNPBxcIf-S8opNKoBQzN2yzMgnZlYO9jFyUsSiW6AKuRiKxn6lRxT5RVFY1BggvS02Oo0YEgytmVnXAU4rk2lLkt8j6omilPyynZHXUTb9iY?purpose=inline",
+                    "alt": "外国人観光客に人気の観光スポット「忍野八海」へのアクセス向上富士山の玄関口「河口湖駅」から「忍野八海」行き特急バス4月7日（月）より運行開始 | 富士急行株式会社のプレスリリース"
                   }
                 ]
               }
