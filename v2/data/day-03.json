@@ -337,7 +337,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "2. Oshino Hakkai — suasana desa Jepang",
             "blocks": [
               {
                 "type": "photos",
@@ -873,7 +872,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "3. Kuliner khas Yamanashi",
             "blocks": [
               {
                 "type": "photos",
@@ -1647,5 +1645,52 @@
         ]
       }
     ]
-  }
+  },
+  "groups": [
+    {
+      "id": "day-3-group-1",
+      "title": "Oshino Hakkai — suasana desa Jepang",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s15-4",
+        "s15-101",
+        "s15-5"
+      ]
+    },
+    {
+      "id": "day-3-group-2",
+      "title": "Kuliner khas Yamanashi",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s15-6",
+        "s15-7",
+        "s15-8",
+        "s15-9"
+      ]
+    },
+    {
+      "id": "day-3-group-3",
+      "title": "Oshino Hakkai — Deguchi Pond",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s15-11"
+      ]
+    },
+    {
+      "id": "day-3-group-4",
+      "title": "Kembali ke Tokyo",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s15-15"
+      ]
+    }
+  ]
 }
