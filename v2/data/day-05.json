@@ -949,6 +949,17 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "source-architecture",
+            "type": "information",
+            "title": "Arsitektur dan tiket",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Yamamoto-Tei memadukan arsitektur Jepang dan Barat dari era 1920-an. Referensi awal: buka mulai pukul 09.00 dengan tarif umum ¥100; konfirmasi kembali untuk 2027."
+              }
+            ]
           }
         ]
       }
@@ -4121,12 +4132,6 @@
   "narrative": {
     "records": [
       {
-        "id": "topic-1",
-        "type": "information",
-        "title": "Traditional Japan & Yukata Day",
-        "blocks": []
-      },
-      {
         "id": "topic-2",
         "type": "information",
         "title": "Shibamata → Skytree → Asakusa → Akihabara → Tokyo Station",
@@ -4192,14 +4197,6 @@
           {
             "type": "paragraph",
             "text": "Ayah menjadi fotografer keluarga. Kita tidak perlu mengeluarkan biaya fotografer profesional atau menyewa yukata untuk empat orang."
-          },
-          {
-            "type": "paragraph",
-            "text": "Hari untuk membuat kenangan keluarga dengan suasana Jepang tradisional."
-          },
-          {
-            "type": "paragraph",
-            "text": "DAY 05 — Sabtu · 17 Juli 2027 Hari spesial Vina🌷 , Gracia🦋 dan Angel⭐ mengenakan yukata, dengan Papa📷 sebagai fotografer keluarga."
           }
         ]
       }
