@@ -438,9 +438,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Lihat bunga lotus merah muda jika sedang mekar. Ini alternatif bunga musim panas yang nyata karena sakura tidak mekar pada Juli."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -676,9 +673,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Foto kuil Bentendo yang terletak di tengah kawasan kolam Shinobazu, dengan latar bunga lotus jika mekar."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -801,9 +795,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Deretan torii merah dalam skala kecil di Ueno Park. Tambahan nuansa Fushimi Inari Kyoto; boleh dilewati jika panas atau terlambat."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -944,9 +935,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Foto Vina🌷 , Gracia🦋 dan Angel⭐ di jalur torii Otome Inari, taman dan jembatan kuil. Pendekkan rute jika cuaca terlalu panas."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1072,9 +1060,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Lihat rumah kayu, tanaman di depan rumah dan gang-gang kecil Jepang yang masih dihuni. Ambil foto dari jalan publik dan hormati privasi warga."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1205,9 +1190,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Foto tangga Yuyake Dandan dan jalan toko lokal. Coba snack dari toko yang sudah buka."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1434,9 +1416,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Yoshinoya Gyudon Namimori ¥498 (Rp56.772), Matsuya Gyumeshi ¥480 (Rp54.720), Hidakaya Chuka Soba ¥430 (Rp49.020) atau Marugame ¥390 (Rp44.460). Pilih cabang terdekat."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -1607,81 +1586,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Kesempatan Vina🌷 membeli kosmetik yang belum sempat dibeli di Donki Kamata atau menemukan harga yang lebih murah di drugstore Ameyoko.",
-        "editorial": [
-          {
-            "title": "3. Ameyoko — belanja terakhir Vina",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/2wPLWFl-Hr4te5ROMWV8ZMNInYFvz5YiNhrVr8w3SnFLyIwfztdDEUVK82UeWfIWQS8zzGYDsvP3JQQ94D2BRR_JQ5Btm_BQbdh336rSfkNnrmLJ-wT9uB0pW2FcZxzj8JCQv2C-emvt5mc0MlrleFS41TPE8P0j03QWsc5K5T4?purpose=inline",
-                    "alt": "What Is Tokyo's Ueno Area Like? Must-see Spots for Sightseeing, Shopping, and Fun! - Yahoo Life Singapore"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/8s6KHzAQkkFPJ8NgaNU3iaLQYSwpCaPKvjHLgQCtFkIk25OuBW8oA2bmFOp6PghLbibcGRis3dA4eANFEuK3Bfj8E0li6DY3a7U5KapyFfVHw9bYmTTtfI-1r-o_QcDjeawLfy7jXsy1gxrohHS1qeOnizn3hsSsrxk2idn8e-w?purpose=inline",
-                    "alt": "Coupon Included! Discount Shopping at Takeya in Tokyo: Sweets, Cosmetics, and More - Japan Travel Guide MATCHA"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/UeCVTXJ6kLP4JQ3txSRIv8rQagaic-P9MsNIkNsZuR3LhDLlujLx7PW_cVyDBgOpby55lwQHheGWKydAdG102c2Xv2B7IQV_Y4dU3E5qvQErXmHmV24TCiWPFvBZNenL2iMSbrGL-bNWGouDxxomWUl8yOeSTqzCskJjfzY96So?purpose=inline",
-                    "alt": "【在原みゆ紀が認定！　新東京スーベニア！】VOL.12 上野・アメ横編｜「新谷商店」の珍味 | UOMO"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/hz6I3upkwN7jeduyIMjW_pSAmSI1NjAiyQijF9IRBBWotmwpf30viDw7y7-d3MgE30KPvc4duvRedjo-Vx28hXz8Oh7JIkaqiaF-EzEH8Y2PcPugeKE1Lnd3-EDtTmtNrIykAfRPbEnG3mxJg8FRWH2mXwYxJMCHAs3jM7-__lI?purpose=inline",
-                    "alt": "「東京メトロ日比谷線」のオススメ駅5選！下町とオフィス街を結ぶ路線 | マンスリー48"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/0VVaM-8Pzu6JNYieGBUpkXdR1GDxPwOf0-Hi13kcMRNMafqin3qqSGftgi-pZHacNV3soOHZCSbpYXBM1Of_srWtBSe3WvyMFwOTL9_wBmCsPss_l1PgX-F0NMjrqa95CrtV_M1ez9zoYpv2z8qMr-wTxRnDRjD18HWLRX8o-J0?purpose=inline",
-                    "alt": "東京上野平價購物好去處 多慶屋消費滿5,000日圓以上享10%OFF!"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/vRhBCt0-kda5VW1Ie3oEsEwXbKjjvHsLYBIqjHmAd3uvGuirBWiQDOXLwBTOoDaPg60onvKSyO2qlFE8XLfhxsFwBigYX9kOFmnyQUu0qeS8RHln3kELPw-UkW5rvJR-3LTLqHz0eROGWZZEF052D6bzz3Woi4uC-OUq1rTCZnE?purpose=inline",
-                    "alt": "Ameyoko | The Official Tokyo Travel Guide, GO TOKYO"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/E0swLut-MndcZDtDl97OcKLeZlpPfhUcJqkH1eEmaiPBxRd-4fPriF-LRuCS_lgar_WfCdLzoczIv3un9UJeVHgrFU8OxWpgfEOJ7yqkipZRYD28srP96QulOiPAFzQcp91i08BM8ffx3-fSwsclCejDDkT8EA5QTJfBQESs2Gg?purpose=inline",
-                    "alt": "乾物と珍味の専門店 上野アメ横 丸安商店 (@ameyokomaruyasu) on X"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/-CV2rbh3yFeV3aR1PdCtGkj4sK0hrWG1Gr2GhYdr1HLBoBPgvJvwr8yO-nfHPawhw8nxKcOelLaiz5RP0HUmr2X4PsUTkSR09Vfc1EtFWD34bECJuXYP7E40yndBYBKNFsOywpzks-bLOs56VjTye1zrFr4nE_5NLmmy9y_KzII?purpose=inline",
-                    "alt": "上野阿美橫丁必買藥妝店：OS DRUG！（便宜度：OS > 松本清一店\\~國民 > 二店） | 林氏璧和美狐團三狐的小天地"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/vtKa54U10gvivwZRE3G0DLY9NyxID_ZhMq7BqLXmRHNCt-HeqlMuudyWwu_RrZlA6vWKnZ8jIICD_AH3nqxddsrUz8prY9NL-0arhj_FrG-6IbH9IAnNDXpie3seFwGa_IIvlheyX8tTXw4cLvIBfZB8ToHlW7SlCggNFlfB5wI?purpose=inline",
-                    "alt": "Iseoto: Traditional qualified bonito flakes encouraged by fans for 180 years | NOHGA HOTEL UENO TOKYO"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/wBNA9iHYaymFzaQeHVlC-kltEQPhWhstYevr5p6W9P_AluuoZLHOUYTELOUlw_iCtUG5-9FiJGyksA0sKS73zabRoWdUc5okcQXm4rZERWAwHEGoI0E9-0mWEC0no5SIbFasfld36muyEGUssTKZ2OawW-3reeC_AeUP0IyF11M?purpose=inline",
-                    "alt": "【2026優惠券】上野藥妝推薦「SUGI 藥局上野御徒町店」24小時營業，買伴手禮跟藥妝超方便！ | 樂吃購！日本 東京版"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/gHyx_kurTXmMAAWu4AtE1peyOx8KeRo4Lo3rCFW2tv0n0GN57OWyuFNvLTuEdATuU3JsB1hAE-0VYIbMboXTevP9uazHi93RrGy4LHNTIUGUnb_tSBVKE_oca4pCr4eRylP4uRtFP7JS9y9zNGGbhM6tlCazubKRkNN-rv5T2ew?purpose=inline",
-                    "alt": "【東京\\&#127846;景點】上野阿美橫町：二木菓子店與眾多伴手禮店"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/QAP8-2KvocjeHXVTtZ-27FWDQDQcADpyQsH3TD6EG5wZSwzKNJoV9aq-01560-M9iSKJDnOXloHO6zqDvouJyi4eVuonEdAaQUmLjb33fXSvjFRtu6q2BUe36gO2A_g7WDY_oB2Aeudera2CT4IKpI3AmakfWnoXWQYPWJBWkgY?purpose=inline",
-                    "alt": "比唐吉訶德好逛！東京賣場補貨零食、藥妝，「10萬種商品１次買」再享免稅|食尚玩家"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/WYZZf4N9MGjZd2cEFM5JFnvE9l7ibibr_TRVky2qA8v9RySCTwaBlKDLNRkTWRFeYJ14ahqpdxa1aCpyMbdzgJCEESHVR8aN0suUImrGwUzD3fl0yqWGJKc4FSuir4U6cz380nDuLeZFq0y_Z45J2P1wdKpCtgjHx9vH3y319NU?purpose=inline",
-                    "alt": "【上野】在阿美橫町邊走邊吃！必吃小吃店推薦 | Japan Travel by NAVITIME - 日本旅遊指南、轉乘搜尋和路線規劃工具"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/dieaR1D9WwAM4A7_UCZtGZmza9kYnKsBNsVhnxE9NZqoKRIdXbUaS3I33yJGu-3ZJw5vnjG-GbjiZZNPu7nFmrdWxvhvq9HsMWhAU8Js8nDTO1LZYL4jWvKYUW3gv1wKDd6BfU1rAhjYZlBFj0MZ4D736OfH1Kulyd5VSXAzZJw?purpose=inline",
-                    "alt": "10 Best Japan Souvenirs Found at Awesome Discount Store Takeya | LIVE JAPAN travel guide"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/DxoMHF-dvLiACM-uv3UbEjfS9VZWs8fLX77qOkeEQgYwjbmMMEhaaxnqNgDJbksNPA0B9bbgLKlB-v8lS2MET_2KjjK49Js-qPP19OS30gXx3l62WzHkPhTCGNhdv8XEn2rtrVlXavUo2VB3Zo8ZEKOUlxOT3cr_ol8CPszhw6k?purpose=inline",
-                    "alt": "Ueno Sakura Festival - Must-See, Access, Hours & Price | GOOD LUCK TRIP"
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2034,9 +1938,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Istirahat dalam ruangan sambil menunggu panas mulai berkurang. Pesan minuman sederhana dan siapkan tenaga menuju Naritasan."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2198,9 +2099,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Jalan tradisional dan kuil kota tua Narita menjadi penutup yang tenang untuk petualangan Jepang kita."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2337,9 +2235,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Foto arsitektur Jepang, pagoda tiga tingkat, gerbang dan pelataran kuil. Perhatikan jam tutup bangunan utama."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2447,9 +2342,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Berjalan menyusuri toko kayu, kedai teh, restoran unagi dan rumah tradisional. Nuansa Kyoto yang menarik untuk foto terakhir Vina🌷 dan anak-anak di Jepang."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2580,9 +2472,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "Unagi khas Narita jika ingin mencoba hidangan spesial. Alternatif hemat Matsuya, Yoshinoya, ramen atau udon sekitar ¥500–1.000 (Rp57.000–114.000) per porsi."
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -2949,29 +2838,6 @@
           "calendarDate": "2027-07-18"
         }
       ],
-      "experience": {
-        "narrative": "",
-        "editorial": [
-          {
-            "title": "5. Hotel Narita malam terakhir",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/r2zQLFJO_KkDSisA1NOqvLneZhuQzbHTV6gt87xoZhqFZhiYFkNM9WStqM2s1_IoUzdK7Uh9K1-gDRAFNutXAYcN3NqN4mRiHqNHgRYWeuHd3MOI-ob9_6lITy-HnTnbWJdG_Jn8U52JRnh06_AgO_3dZylZqQhIjlshtEo2Fs8?purpose=inline",
-                    "alt": "【东横INN官方】东横INN 成田机场新馆 | 千叶县Narita city的酒店一览｜酒店·商务酒店预订就选东横INN"
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "text": "**Toyoko Inn Narita Airport Shinkan**"
-              }
-            ]
-          }
-        ]
-      },
       "selection": {
         "mode": "required",
         "defaultEnabled": true
@@ -3076,68 +2942,6 @@
     }
   ],
   "intro": "DAY 06 — Minggu · 18 Juli 2027 Menikmati suasana Jepang tempo dulu dan mengabadikan foto keluarga terakhir sebelum meninggalkan Jepang.",
-  "experience": {
-    "intro": [
-      "Nikmati hari terakhir di Jepang sambil mempersiapkan perjalanan esok pagi."
-    ],
-    "photos": [],
-    "editorial": [
-      {
-        "title": "The last day in Tokyo",
-        "blocks": [
-          {
-            "type": "line",
-            "text": "**Ueno → Nezu Shrine → Yanaka → Naritasan**"
-          },
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/OYXa3GU8r7sk3-xfA2LUtqSsbVMR99KM_GYk2UQAFf_lBAc-152vyKPXyLWtS2Dg9PuG_tRane4NiWkeP9npbuuPrBNSmkaZOYxkJH-VVFEU8Ru2O1y-yjXS2wIhRu15PjLbAw7QV2OZLER-PDjMh8aaJfvC34SPAUl7dAXrbms?purpose=inline",
-                "alt": "不忍池弁天堂 | YEBISU BEER TOWN - ヱビス公式ファンコミュニティ"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/OsvoOe7ENpN5RkqFEhEfNTqI1yO49kNorVC-YppyvWtYomRi_1kdt1X9cy4Ik0H-zWjeztCEdfKuEGhQ6PZWfU6spsUhwkvJm6LFGNLehHj6Wy9ZuRCcUt35SDKvX_p92Q7QZbZ02KUxyUGJtL4W04tYKJBp21b6gSW6CGgabYM?purpose=inline",
-                "alt": "24 best things to do in Yanaka: restaurants, cafés, shops and attractions"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/qBlEZYerhV3N90YPf12vKM9bFc0TNBD4C-DWv3T_GEjcAN5Sfw_4to1ilkOahw-Knc0FywG5PfABP91Y2ZxShoxHc3xiqnId8Y4kYTQ10aa92g7nZUWGtS_LFgooG30mQuIkxsfziHeSOrVquI2BUEAiDdKxsNBjRAqv02wanWE?purpose=inline",
-                "alt": "Scenic, Fun, Historical: 4 Incredibly Satisfying Day Trips From Tokyo | LIVE JAPAN travel guide"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/28-oWklOunI6var-SE_dJrK31h5-SRBrCFSGb_5hdwp2MZNRpu9eLlX-5t8xEp0TSlxmqgFkDQBtDlPsP-s3aIIB-wyXfkCc8B35h5kGtIJzJLGBCumDagq5e3cIIQGUyDO3sEEFOayxR03X7F442uHos5CDGuW4t67CdAOqDIM?purpose=inline",
-                "alt": "【写真作例】上野・不忍池の蓮を撮ってみよう。｜横田 裕市/写真家×編集者"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/XVqaSiV0eY5xnqrit_hjHMqYpjxZjAwy3sW0KtuKscSQrWATH1zr2U85IBecmGM5drvRbfTi7hj2tjF78kUKixivlSbFzO4lT2hMgQOQEw-hNjCBaRXWfeNfLhZW2Z34yP-CJes7T-TGMB8x7FtDzTlh3jdf857kLcO_JnbHlpI?purpose=inline",
-                "alt": "Tokyo : Old Town\\~Yanaka,Nezu\\~\\~Paint Your Own \"Lucky Cat\" | Mike's Travel Guide"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/wRpxS-FS9qx6vtn-b0CMnf0VUNU70VVw7ZexEbMnNIOASqe2Z5NskRW8Gux5j4jb7JzWWkyvGpjqCXpAFn3cg6kAndO6jhFtIxJTyh-JLiF__IqUkp0tZnCPRBA_LY33tR6nAqkH3uhRODAN5cZOn3HMVunWJ-5cuIYcU_oGyAo?purpose=inline",
-                "alt": "成田うなぎ街道を歩く！名店巡りと参道散策の完全ガイド｜特集｜千葉県公式観光サイト ちば観光ナビ"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/b-F12RhKzSj2iIDX3beEF8anQNwLyU2Mhqy92BgPhCC5lLIKk1tV0GGY5euHdcUkf7VkSECaNXEdfCpsD0eOLBV9aqtBbuOzw6S-_pre4k_M1S4CU95PsTi1C1uPY484VaNIi_qLHaz1Ebg6ZvAbmRH_0WR77OQaWtFePpnjjME?purpose=inline",
-                "alt": "Eating Your Way Through Old Town Tokyo: Yanaka Ginza"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/NNgaz_m3u2e6VZnDivMdqvByQSZCUMW9yT1V8KlnZ_MIWmqEp6urk_-m8PVl_hsgLjMz_AVdwry4-3xoWRMzJmgu-aMnKZByMPJa7pcwfdKP4k3aS-l-F4nYMUya1KM4y02FD6k3XrPrC7LUU2zLjsF-PGJKzq3IQrn8z4Rg0No?purpose=inline",
-                "alt": "和空　成田山門前 写真・動画【楽天トラベル】"
-              }
-            ]
-          },
-          {
-            "type": "line",
-            "text": "Hari terakhir kita di Tokyo akan dimulai dengan melihat bunga lotus, gerbang torii merah, jalan kecil permukiman Jepang dan kesempatan belanja terakhir bagi Vina."
-          },
-          {
-            "type": "line",
-            "text": "Sore harinya kita akan menikmati kota tua Narita, yang memiliki suasana tradisional mirip beberapa jalan di Kyoto, sebelum pindah ke hotel dekat bandara."
-          }
-        ]
-      }
-    ]
-  },
   "narrative": {
     "records": [
       {
