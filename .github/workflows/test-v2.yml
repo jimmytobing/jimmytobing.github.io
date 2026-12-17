@@ -47,6 +47,8 @@ jobs:
           assert len(set(tasks))==len(tasks), 'duplicate task IDs'
           print('Verified', len(activities), 'activities and', len(tasks), 'tasks')
           PY
+      - name: Audit migrated data against legacy source
+        run: python3 v2/tests/audit.py
       - name: Install browser test tooling
         run: |
           python3 -m venv /tmp/v2-test-env

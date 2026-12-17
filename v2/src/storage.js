@@ -1,8 +1,10 @@
+import {projectLegacy} from './legacy.js';
 const legacyKey='family-trip-2027-timeline-v2',legacyPrepKey='japan-sg-trip-2027-final-v2',previewKey='family-trip-2027-v2-preview',prepKey='family-trip-v2-prep',budgetKey='family-trip-v2-budget',themeKey='family-trip-v2-theme';
 function read(key){try{const x=JSON.parse(localStorage.getItem(key)||'{}');return x&&typeof x==='object'&&!Array.isArray(x)?x:{}}catch{return {}}}
 function write(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true}catch{return false}}
-export function loadProgress(){return {...read(legacyKey),...read(previewKey)}}
-export function saveProgress(id,value){return write(previewKey,{...read(previewKey),[id]:value})}
+export function loadProgress(){return {...projectLegacy(read(legacyPrepKey),read(legacyKey)),...read(previewKey)}}
+export function saveProgress(id,value){return saveProgressBatch([id],value)}
+export function saveProgressBatch(ids,value){return write(previewKey,{...read(previewKey),...Object.fromEntries(ids.map(id=>[id,value]))})}
 export function loadPrep(){return {...read(legacyPrepKey),...read(prepKey)}}
 export function savePrep(id,value){return write(prepKey,{...read(prepKey),[id]:value})}
 export function loadBudget(){return read(budgetKey)}
