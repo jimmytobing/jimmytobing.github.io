@@ -301,127 +301,133 @@
       },
       "costOriginal": "Total: ¥1.200–2.000 (Rp136.800–228.000) + IC ¥1.103–1.403 (Rp125.742–159.942) / dewasa",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Foto patung Tora-san dan Sakura, karakter dari seri film Jepang yang sangat populer, di depan stasiun Shibamata."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/068.jpg.webp",
-                "full": "foto/068.jpg",
-                "alt": "[Shibamata] Tora-san Statue",
-                "credit": "Guidoor — patung Sakura di Shibamata",
-                "source": "https://s3.ap-northeast-1.amazonaws.com/production.guidoor.jp/images/9Ml4fT2W5rALJAopQ5PBh9N6pVrHOpLplTsnmH6D.jpeg",
-                "sourceArchive": "KREDIT_FOTO.csv"
+                "type": "paragraph",
+                "text": "Foto patung Tora-san dan Sakura, karakter dari seri film Jepang yang sangat populer, di depan stasiun Shibamata."
               },
               {
-                "src": "foto/thumb/070.jpg.webp",
-                "full": "foto/070.jpg",
-                "alt": "[Shibamata] Taishakuten Temple",
-                "credit": "Ameblo — gerbang Taishakuten",
-                "source": "https://stat.ameba.jp/user_images/20250120/13/mamano-tubuyaki/3f/42/j/o1080081015535184709.jpg",
-                "sourceArchive": "KREDIT_FOTO.csv"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/068.jpg.webp",
+                    "full": "foto/068.jpg",
+                    "alt": "[Shibamata] Tora-san Statue",
+                    "credit": "Guidoor — patung Sakura di Shibamata",
+                    "source": "https://s3.ap-northeast-1.amazonaws.com/production.guidoor.jp/images/9Ml4fT2W5rALJAopQ5PBh9N6pVrHOpLplTsnmH6D.jpeg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/070.jpg.webp",
+                    "full": "foto/070.jpg",
+                    "alt": "[Shibamata] Taishakuten Temple",
+                    "credit": "Ameblo — gerbang Taishakuten",
+                    "source": "https://stat.ameba.jp/user_images/20250120/13/mamano-tubuyaki/3f/42/j/o1080081015535184709.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/069.jpg.webp",
+                    "full": "foto/069.jpg",
+                    "alt": "[Shibamata] Taishakuten Sando",
+                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                    "source": "https://commons.wikimedia.org/wiki/File:Taishakuten_Sando_-02.jpg",
+                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+                  },
+                  {
+                    "src": "foto/thumb/chat-afcfaef558de494864f2c1b3.jpg.webp",
+                    "full": "foto/chat-afcfaef558de494864f2c1b3.jpg",
+                    "alt": "Keisei-Takasago-STA Kanamachi-line-Gate.jpg",
+                    "credit": "MaedaAkihiko — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Keisei-Takasago-STA_Kanamachi-line-Gate.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-ff88fb7187b70599594e9426.jpg.webp",
+                    "full": "foto/chat-ff88fb7187b70599594e9426.jpg",
+                    "alt": "Keisei kanamachi line001.jpg",
+                    "credit": "AD Train — CC BY-SA 1.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Keisei_kanamachi_line001.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-8b6b6f9502fe1575f13b5373.jpg.webp",
+                    "full": "foto/chat-8b6b6f9502fe1575f13b5373.jpg",
+                    "alt": "Keisei-kanamachi-entrance.jpg",
+                    "credit": "LERK — CC BY 2.5",
+                    "source": "https://commons.wikimedia.org/wiki/File:Keisei-kanamachi-entrance.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/067.jpg.webp",
+                    "full": "foto/067.jpg",
+                    "alt": "[Kōjiya → Shibamata] Kereta",
+                    "credit": "Openverse: Keisei-electric-railway-3516F-20200604-152726 — LERK — by-sa — 4.0",
+                    "source": "https://commons.wikimedia.org/w/index.php?curid=92169621",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/028.jpg.webp",
+                    "full": "foto/028.jpg",
+                    "alt": "Contoh onigiri konbini untuk sarapan",
+                    "credit": "Wikimedia Commons: Onigiri at a convenience store by typester in Kamakura.jpg — typester from Kamakura , Kanagawa — CC BY-SA 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Onigiri_at_a_convenience_store_by_typester_in_Kamakura.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/chat-1b7aaa968880b546cbbedcfd.jpg.webp",
+                    "full": "foto/chat-1b7aaa968880b546cbbedcfd.jpg",
+                    "alt": "Shinjuku Station Yamanote Line platform (39081838475).jpg",
+                    "credit": "W & J from Earth — CC BY-SA 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Station_Yamanote_Line_platform_(39081838475).jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-4235baad9ccfec6ece281cbb.jpg.webp",
+                    "full": "foto/chat-4235baad9ccfec6ece281cbb.jpg",
+                    "alt": "Shinjuku Station Yamanote line platform - Nov 1 2016.jpg",
+                    "credit": "nesnad — CC BY 3.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Station_Yamanote_line_platform_-_Nov_1_2016.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-057ae4527279c1075ebcd48e.jpg.webp",
+                    "full": "foto/chat-057ae4527279c1075ebcd48e.jpg",
+                    "alt": "Shinjuku JR East Yamanote Line (003) 2023-07-02.jpg",
+                    "credit": "LMP 2001 — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_JR_East_Yamanote_Line_(003)_2023-07-02.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/065.jpg.webp",
+                    "full": "foto/065.jpg",
+                    "alt": "[Shinjuku → Kōjiya] Pulang",
+                    "credit": "Wikimedia Commons: Shinjuku Station Sign (Yamanote Line).jpg — そらみみ (Soramimi) — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Station_Sign_(Yamanote_Line).jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+                    "full": "foto/chat-ca6319cb73f10068e996169b.jpg",
+                    "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg",
+                    "credit": "othree — CC BY 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:2013-04-04_Platforms_of_Shinagawa_Station_(Keikyu).jpg"
+                  },
+                  {
+                    "src": "foto/thumb/007.jpg.webp",
+                    "full": "foto/007.jpg",
+                    "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
+                    "credit": "Wikimedia Commons — Kōjiya south station building",
+                    "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
               },
               {
-                "src": "foto/thumb/069.jpg.webp",
-                "full": "foto/069.jpg",
-                "alt": "[Shibamata] Taishakuten Sando",
-                "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                "source": "https://commons.wikimedia.org/wiki/File:Taishakuten_Sando_-02.jpg",
-                "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-              },
-              {
-                "src": "foto/thumb/chat-afcfaef558de494864f2c1b3.jpg.webp",
-                "full": "foto/chat-afcfaef558de494864f2c1b3.jpg",
-                "alt": "Keisei-Takasago-STA Kanamachi-line-Gate.jpg",
-                "credit": "MaedaAkihiko — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Keisei-Takasago-STA_Kanamachi-line-Gate.jpg"
-              },
-              {
-                "src": "foto/thumb/chat-ff88fb7187b70599594e9426.jpg.webp",
-                "full": "foto/chat-ff88fb7187b70599594e9426.jpg",
-                "alt": "Keisei kanamachi line001.jpg",
-                "credit": "AD Train — CC BY-SA 1.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Keisei_kanamachi_line001.jpg"
-              },
-              {
-                "src": "foto/thumb/chat-8b6b6f9502fe1575f13b5373.jpg.webp",
-                "full": "foto/chat-8b6b6f9502fe1575f13b5373.jpg",
-                "alt": "Keisei-kanamachi-entrance.jpg",
-                "credit": "LERK — CC BY 2.5",
-                "source": "https://commons.wikimedia.org/wiki/File:Keisei-kanamachi-entrance.jpg"
-              },
-              {
-                "src": "foto/thumb/067.jpg.webp",
-                "full": "foto/067.jpg",
-                "alt": "[Kōjiya → Shibamata] Kereta",
-                "credit": "Openverse: Keisei-electric-railway-3516F-20200604-152726 — LERK — by-sa — 4.0",
-                "source": "https://commons.wikimedia.org/w/index.php?curid=92169621",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              },
-              {
-                "src": "foto/thumb/028.jpg.webp",
-                "full": "foto/028.jpg",
-                "alt": "Contoh onigiri konbini untuk sarapan",
-                "credit": "Wikimedia Commons: Onigiri at a convenience store by typester in Kamakura.jpg — typester from Kamakura , Kanagawa — CC BY-SA 2.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Onigiri_at_a_convenience_store_by_typester_in_Kamakura.jpg",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              },
-              {
-                "src": "foto/thumb/chat-1b7aaa968880b546cbbedcfd.jpg.webp",
-                "full": "foto/chat-1b7aaa968880b546cbbedcfd.jpg",
-                "alt": "Shinjuku Station Yamanote Line platform (39081838475).jpg",
-                "credit": "W & J from Earth — CC BY-SA 2.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Station_Yamanote_Line_platform_(39081838475).jpg"
-              },
-              {
-                "src": "foto/thumb/chat-4235baad9ccfec6ece281cbb.jpg.webp",
-                "full": "foto/chat-4235baad9ccfec6ece281cbb.jpg",
-                "alt": "Shinjuku Station Yamanote line platform - Nov 1 2016.jpg",
-                "credit": "nesnad — CC BY 3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Station_Yamanote_line_platform_-_Nov_1_2016.jpg"
-              },
-              {
-                "src": "foto/thumb/chat-057ae4527279c1075ebcd48e.jpg.webp",
-                "full": "foto/chat-057ae4527279c1075ebcd48e.jpg",
-                "alt": "Shinjuku JR East Yamanote Line (003) 2023-07-02.jpg",
-                "credit": "LMP 2001 — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_JR_East_Yamanote_Line_(003)_2023-07-02.jpg"
-              },
-              {
-                "src": "foto/thumb/065.jpg.webp",
-                "full": "foto/065.jpg",
-                "alt": "[Shinjuku → Kōjiya] Pulang",
-                "credit": "Wikimedia Commons: Shinjuku Station Sign (Yamanote Line).jpg — そらみみ (Soramimi) — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Station_Sign_(Yamanote_Line).jpg",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              },
-              {
-                "src": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
-                "full": "foto/chat-ca6319cb73f10068e996169b.jpg",
-                "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg",
-                "credit": "othree — CC BY 2.0",
-                "source": "https://commons.wikimedia.org/wiki/File:2013-04-04_Platforms_of_Shinagawa_Station_(Keikyu).jpg"
-              },
-              {
-                "src": "foto/thumb/007.jpg.webp",
-                "full": "foto/007.jpg",
-                "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
-                "credit": "Wikimedia Commons — Kōjiya south station building",
-                "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
-              {
-                "url": "https://www.google.com/maps/search/?api=1&query=Shibamata%20Station%20Tora%20san",
-                "label": "Buka lokasi di Google Maps"
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Shibamata%20Station%20Tora%20san",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -526,50 +532,56 @@
       },
       "costOriginal": "Total: Gratis (Rp0)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Jalan kecil dengan toko-toko kayu, papan nama Jepang, lentera dan bangunan tradisional. Cari sudut yang belum ramai untuk foto keluarga; sebagian toko mungkin belum buka."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/chat-f1b6c5f8a44c836ec6af00dc.jpg.webp",
-                "full": "foto/chat-f1b6c5f8a44c836ec6af00dc.jpg",
-                "alt": "Shibamata Taishakuten Sandō - Night View.jpg",
-                "credit": "沢庵禅師 — CC BY 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Shibamata_Taishakuten_Sand%C5%8D_-_Night_View.jpg"
+                "type": "paragraph",
+                "text": "Jalan kecil dengan toko-toko kayu, papan nama Jepang, lentera dan bangunan tradisional. Cari sudut yang belum ramai untuk foto keluarga; sebagian toko mungkin belum buka."
               },
               {
-                "src": "foto/thumb/chat-a1adc688dbd5da2603ddace5.jpg.webp",
-                "full": "foto/chat-a1adc688dbd5da2603ddace5.jpg",
-                "alt": "Shibamata Taishakuten 2022 1.jpg",
-                "credit": "Akonnchiroll — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Shibamata_Taishakuten_2022_1.jpg"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/chat-f1b6c5f8a44c836ec6af00dc.jpg.webp",
+                    "full": "foto/chat-f1b6c5f8a44c836ec6af00dc.jpg",
+                    "alt": "Shibamata Taishakuten Sandō - Night View.jpg",
+                    "credit": "沢庵禅師 — CC BY 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Shibamata_Taishakuten_Sand%C5%8D_-_Night_View.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-a1adc688dbd5da2603ddace5.jpg.webp",
+                    "full": "foto/chat-a1adc688dbd5da2603ddace5.jpg",
+                    "alt": "Shibamata Taishakuten 2022 1.jpg",
+                    "credit": "Akonnchiroll — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Shibamata_Taishakuten_2022_1.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-5b71cddfbf5ca70ae01e98e8.jpg.webp",
+                    "full": "foto/chat-5b71cddfbf5ca70ae01e98e8.jpg",
+                    "alt": "Shibamata Taishakuten March 11 2021 various 20 44 40 638000.jpeg",
+                    "credit": "Nesnad — CC BY 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Shibamata_Taishakuten_March_11_2021_various_20_44_40_638000.jpeg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-d952ebccb80137583216e443.jpg.webp",
+                    "full": "foto/chat-d952ebccb80137583216e443.jpg",
+                    "alt": "Taishakuten Sando -04.jpg",
+                    "credit": "Aimaimyi — CC BY-SA 3.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Taishakuten_Sando_-04.jpg"
+                  }
+                ]
               },
               {
-                "src": "foto/thumb/chat-5b71cddfbf5ca70ae01e98e8.jpg.webp",
-                "full": "foto/chat-5b71cddfbf5ca70ae01e98e8.jpg",
-                "alt": "Shibamata Taishakuten March 11 2021 various 20 44 40 638000.jpeg",
-                "credit": "Nesnad — CC BY 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Shibamata_Taishakuten_March_11_2021_various_20_44_40_638000.jpeg"
-              },
-              {
-                "src": "foto/thumb/chat-d952ebccb80137583216e443.jpg.webp",
-                "full": "foto/chat-d952ebccb80137583216e443.jpg",
-                "alt": "Taishakuten Sando -04.jpg",
-                "credit": "Aimaimyi — CC BY-SA 3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Taishakuten_Sando_-04.jpg"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
-              {
-                "url": "https://www.google.com/maps/search/?api=1&query=Shibamata%20Taishakuten%20Sando",
-                "label": "Buka lokasi di Google Maps"
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Shibamata%20Taishakuten%20Sando",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -656,30 +668,36 @@
       },
       "costOriginal": "Total: Gratis (Rp0) area umum",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Lihat gerbang Nitenmon, ukiran kayu dan kuil utama. Tidak perlu masuk galeri ukiran berbayar."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/071.jpg.webp",
-                "full": "foto/071.jpg",
-                "alt": "[Shibamata] Yamamoto-Tei",
-                "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                "source": "https://commons.wikimedia.org/wiki/File:Yamamototei_-02.jpg",
-                "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
+                "type": "paragraph",
+                "text": "Lihat gerbang Nitenmon, ukiran kayu dan kuil utama. Tidak perlu masuk galeri ukiran berbayar."
+              },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Shibamata%20Taishakuten",
-                "label": "Buka lokasi di Google Maps"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/071.jpg.webp",
+                    "full": "foto/071.jpg",
+                    "alt": "[Shibamata] Yamamoto-Tei",
+                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                    "source": "https://commons.wikimedia.org/wiki/File:Yamamototei_-02.jpg",
+                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+                  }
+                ]
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Shibamata%20Taishakuten",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -831,92 +849,104 @@
       },
       "costOriginal": "Total: Maks ¥400 (Rp45.600)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "heading",
-            "text": "1. Pagi: Shibamata, kota kecil bernuansa Kyoto"
-          },
-          {
-            "type": "paragraph",
-            "text": "Shibamata bukan museum atau kawasan replika. Di sini terdapat kuil, toko keluarga, jalan tradisional dan bangunan bersejarah yang masih dipertahankan."
-          },
-          {
-            "type": "paragraph",
-            "text": "**Detail menarik untuk foto keluarga**"
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "topic-1",
+            "type": "information",
+            "title": "1. Pagi: Shibamata, kota kecil bernuansa Kyoto",
+            "blocks": [
               {
-                "url": "https://images.openai.com/static-rsc-4/eIp4zGEzyaeipOjKZ7iQiHupbpn6wKshkoWkEkvuEjDhjF9uyDHXB-cUgBE_f7O_wFDMzvNINFRElPdlsCFzYAuzaPAnimmXY9iMNZteNkPPMtfA7s4J87qYr1-Jl-EioEBvq1lqOGR67MO3dWkh7ta44FrsyZ2cLziVQn5yJRw?purpose=inline",
-                "alt": "TOKYOふたりおでかけスポット"
+                "type": "paragraph",
+                "text": "Shibamata bukan museum atau kawasan replika. Di sini terdapat kuil, toko keluarga, jalan tradisional dan bangunan bersejarah yang masih dipertahankan."
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": "**Tatami & shoji**"
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "topic-2",
+            "type": "information",
+            "title": "Detail menarik untuk foto keluarga",
+            "blocks": [
               {
-                "url": "https://images.openai.com/static-rsc-4/GF_TslzBtrAPoLUOx3nY7aXZ4PiuR9NVNHj5cZc3_wtXASvo-5u18z-vWP9vJMXHbPejphtMCDErizxEJrb-M_G0jpinILcsNkdHcsXC8sI0Ys8MVVLBiKnWjkhFKZ5WBVh9EUsmDTqGuh9rFv8-9caQdwBlEIbIiL7wghxWCA0?purpose=inline",
-                "alt": "日本庭園の美学を学ぶ＿「山本邸」庭と家とが一体となる穏やかな景観とともに｜T's Web 2023 WINTER"
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/eIp4zGEzyaeipOjKZ7iQiHupbpn6wKshkoWkEkvuEjDhjF9uyDHXB-cUgBE_f7O_wFDMzvNINFRElPdlsCFzYAuzaPAnimmXY9iMNZteNkPPMtfA7s4J87qYr1-Jl-EioEBvq1lqOGR67MO3dWkh7ta44FrsyZ2cLziVQn5yJRw?purpose=inline",
+                    "alt": "TOKYOふたりおでかけスポット"
+                  }
+                ]
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": "**Japanese garden**"
-          },
-          {
-            "type": "paragraph",
-            "text": "Nikmati tatami, shoji dan pemandangan taman dari rumah bersejarah dengan perpaduan arsitektur Jepang dan Barat."
-          },
-          {
-            "type": "paragraph",
-            "text": "Masuk rumah tradisional Jepang era 1920-an, lihat tatami, pintu geser kayu dan taman. Vina🌷 dan anak-anak merasakan suasana hunian asli Jepang tempo dulu, bukan replika."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "topic-3",
+            "type": "information",
+            "title": "Tatami & shoji",
+            "blocks": [
               {
-                "src": "foto/thumb/chat-e3ac0a75168534dd8ff5a19e.jpg.webp",
-                "full": "foto/chat-e3ac0a75168534dd8ff5a19e.jpg",
-                "alt": "Yamamoto-tei tatami",
-                "credit": "Referensi internet — hak penggunaan perlu diperiksa: https://katsushika-kanko.jp/shiba/002yamamototei.html",
-                "source": "https://katsushika-kanko.jp/shiba/002yamamototei.html"
-              },
-              {
-                "src": "foto/thumb/chat-5912973cfaf51bd3aa47797c.jpg.webp",
-                "full": "foto/chat-5912973cfaf51bd3aa47797c.jpg",
-                "alt": "Yamamoto-Tei Shibamata.jpg",
-                "credit": "いーばくん — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Yamamoto-Tei_Shibamata.jpg"
-              },
-              {
-                "src": "foto/thumb/chat-2fff99b440bb91e52f169969.jpg.webp",
-                "full": "foto/chat-2fff99b440bb91e52f169969.jpg",
-                "alt": "Japanese old style house Yamamoto-tei 3.jpg",
-                "credit": "TANAKA Juuyoh — CC BY-SA 3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Japanese_old_style_house_Yamamoto-tei_3.jpg"
-              },
-              {
-                "src": "foto/thumb/chat-dbc963522701409482e6a785.jpg.webp",
-                "full": "foto/chat-dbc963522701409482e6a785.jpg",
-                "alt": "Japanese old style house Yamamoto-tei 5.jpg",
-                "credit": "TANAKA Juuyoh — CC BY-SA 3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Japanese_old_style_house_Yamamoto-tei_5.jpg"
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/GF_TslzBtrAPoLUOx3nY7aXZ4PiuR9NVNHj5cZc3_wtXASvo-5u18z-vWP9vJMXHbPejphtMCDErizxEJrb-M_G0jpinILcsNkdHcsXC8sI0Ys8MVVLBiKnWjkhFKZ5WBVh9EUsmDTqGuh9rFv8-9caQdwBlEIbIiL7wghxWCA0?purpose=inline",
+                    "alt": "日本庭園の美学を学ぶ＿「山本邸」庭と家とが一体となる穏やかな景観とともに｜T's Web 2023 WINTER"
+                  }
+                ]
               }
             ]
           },
           {
-            "type": "links",
-            "items": [
+            "id": "topic-4",
+            "type": "information",
+            "title": "Japanese garden",
+            "blocks": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Yamamoto%20Tei%20Shibamata",
-                "label": "Buka lokasi di Google Maps"
+                "type": "paragraph",
+                "text": "Nikmati tatami, shoji dan pemandangan taman dari rumah bersejarah dengan perpaduan arsitektur Jepang dan Barat."
+              },
+              {
+                "type": "paragraph",
+                "text": "Masuk rumah tradisional Jepang era 1920-an, lihat tatami, pintu geser kayu dan taman. Vina🌷 dan anak-anak merasakan suasana hunian asli Jepang tempo dulu, bukan replika."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/chat-e3ac0a75168534dd8ff5a19e.jpg.webp",
+                    "full": "foto/chat-e3ac0a75168534dd8ff5a19e.jpg",
+                    "alt": "Yamamoto-tei tatami",
+                    "credit": "Referensi internet — hak penggunaan perlu diperiksa: https://katsushika-kanko.jp/shiba/002yamamototei.html",
+                    "source": "https://katsushika-kanko.jp/shiba/002yamamototei.html"
+                  },
+                  {
+                    "src": "foto/thumb/chat-5912973cfaf51bd3aa47797c.jpg.webp",
+                    "full": "foto/chat-5912973cfaf51bd3aa47797c.jpg",
+                    "alt": "Yamamoto-Tei Shibamata.jpg",
+                    "credit": "いーばくん — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Yamamoto-Tei_Shibamata.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-2fff99b440bb91e52f169969.jpg.webp",
+                    "full": "foto/chat-2fff99b440bb91e52f169969.jpg",
+                    "alt": "Japanese old style house Yamamoto-tei 3.jpg",
+                    "credit": "TANAKA Juuyoh — CC BY-SA 3.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Japanese_old_style_house_Yamamoto-tei_3.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-dbc963522701409482e6a785.jpg.webp",
+                    "full": "foto/chat-dbc963522701409482e6a785.jpg",
+                    "alt": "Japanese old style house Yamamoto-tei 5.jpg",
+                    "credit": "TANAKA Juuyoh — CC BY-SA 3.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Japanese_old_style_house_Yamamoto-tei_5.jpg"
+                  }
+                ]
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Yamamoto%20Tei%20Shibamata",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -1002,30 +1032,36 @@
       },
       "costOriginal": "Total: ¥800–1.600 (Rp91.200–182.400)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Cicipi mochi mugwort tradisional Jepang dengan pasta kacang merah. Cek toko yang sudah buka."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/072.jpg.webp",
-                "full": "foto/072.jpg",
-                "alt": "[Shibamata] Kusa dango",
-                "credit": "Openverse: Dango Shop — USAFA87 — by-nc-sa — 2.0",
-                "source": "https://www.flickr.com/photos/81977592@N00/515633858",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
+                "type": "paragraph",
+                "text": "Cicipi mochi mugwort tradisional Jepang dengan pasta kacang merah. Cek toko yang sudah buka."
+              },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Shibamata%20kusa%20dango",
-                "label": "Buka lokasi di Google Maps"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/072.jpg.webp",
+                    "full": "foto/072.jpg",
+                    "alt": "[Shibamata] Kusa dango",
+                    "credit": "Openverse: Dango Shop — USAFA87 — by-nc-sa — 2.0",
+                    "source": "https://www.flickr.com/photos/81977592@N00/515633858",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Shibamata%20kusa%20dango",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -1211,91 +1247,94 @@
       },
       "costOriginal": "Total: ¥2.000–3.400 (Rp228.000–387.600) + IC ¥200–300 (Rp22.800–34.200) / dewasa",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "heading",
-            "text": "2. Siang: Tokyo Skytree & Solamachi Mall"
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "topic-1",
+            "type": "information",
+            "title": "2. Siang: Tokyo Skytree & Solamachi Mall",
+            "blocks": [
               {
-                "url": "https://images.openai.com/static-rsc-4/hdTOXN5icARNR7g6oNMhucztJjEy_tOOBntXXMH9_FC63TPA-nFqkFWR5oeTOn_KI32A_-kD9eEVu0-BMX6rxkCpLIOV3CKNPy26CJ3CqGBVIg1mCUNUliC1OHyc6iKo4D-caO_S-s38l_rK5XaWjI1GuqWPjfFcnVb5leAKx-U?purpose=inline",
-                "alt": "現在地近くの最新のおトクな買い物情報をチェック｜くふう ショッピング"
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/hdTOXN5icARNR7g6oNMhucztJjEy_tOOBntXXMH9_FC63TPA-nFqkFWR5oeTOn_KI32A_-kD9eEVu0-BMX6rxkCpLIOV3CKNPy26CJ3CqGBVIg1mCUNUliC1OHyc6iKo4D-caO_S-s38l_rK5XaWjI1GuqWPjfFcnVb5leAKx-U?purpose=inline",
+                    "alt": "現在地近くの最新のおトクな買い物情報をチェック｜くふう ショッピング"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/aD3UJlZG0w33aKMxOngpr81ByFPPJ0dDn5PjozCUBSUlfCtOpHiBKkrvMP88dQgDriloPMi7uDRKzajOpmDnx4ZrLSg2oaTnTCGDyxG2YYoZXkExS_GlM0eAUSs5gbneZlAJZotr1SN1i5JuQXUFIw7XFvd7EuZnvTk_5tRKptA?purpose=inline",
+                    "alt": "Tokyo Solamachi | Japanistry"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/LGPbKkICMTZ9NPUrL1dQaLxf9mEjCehuVuMjjP1twafyL0exBIHCA561O1JuGtGyUuc9Dbv0BxwHoVrF21movcoqXlmZXcx_zpXhPkyxPK6SMWCMr2kioBvmegLMLO5kseUTRZqZTg7rhy8qd2DTd4yDZFdNZ47y3LDeykk51tg?purpose=inline",
+                    "alt": "Pokemon Center SKYTREE TOWN | 잡화 & 패션 | 도쿄 소라마치"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/AgKOQLJqU4KO9t9ZPoxT8mph_Xc9FaBK8DEE4_FC_dxxipnVAWnGMOiQ0ZHGrF1-gGknvHE_T3CtMZopYqnomzQvmIkn0L3u5jaw9htNMKler4hFY_m9TnCVEZTZSAYLZsijhNhIpdXkBT76ln9QSpZ_imZVae6qIWyrADlJ68M?purpose=inline",
+                    "alt": "Enjoy TOKYO SKYTREE TOWN to the fullest! Travel from Asakusa to Nikko, Tochigi Prefecture using the NIKKO PASS!│Tobu Railway Global Website"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/ppQ0K_M0kNtdGFSwWB1eTrPHBl_gJV3b3E7GpY57gepul9kdRzNOujJWUe1DSDYSWnJR5SU_7uzEjxPAx1clCCdC0jLLURJSkcVlWz9idSK59CJXsOb1jrxLsRoYTmuknlbyNj-95M3zQ-0bs16q3se58cffB4SLa5BtzBnywgw?purpose=inline",
+                    "alt": "｢再開発？金太郎飴ビルを作るだけでしょ｣と思われがちだが…\"東東京\"を｢吸引力のある街｣に変えた施設の実態 | ライフ | 東洋経済オンライン"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/--blIuzzYkUya_cS9iAnRlI38eZv7bfgtBgdwdcMhIp5_JUTTyICcgmJeR7q0Wz1vzxRucIYdee0r0-IbyawcdMv3NgQK9iD2tkS_zLyFb73W7d4rL12JydKfFTOUmq1oLkx4f-dTSYipxzlqsI_v_6rqDuyjmrImq-mhfXgPn0?purpose=inline",
+                    "alt": "도쿄 스카이트리(R)라는 거대한 전파탑 밑에 위치한 소라마치(R)의 볼거리와 맛집 - LIVE JAPAN ( 일본여행·추천명소·지역정보 )"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/hPLtRuYo2eAYQRuW2Ll6byaTnsBSwgzyoSZWr_4obmfNdD2RE6dhDxiyQOr1k5Nim775eevqThO1Tu8WBX8UbTtMxabM3MNPwh7zJSQJHYC4tYmx4pHSJ3IG_HPj7YgTpOD6uRFV6J013lu7umTi7YIXO7NSK_eHt3kGg5kEfM0?purpose=inline",
+                    "alt": "Tokyo Solamachi (R) Travel Guides (Tokyo Sumida-ku Oshiage 1-1-2)| Japan Travel by NAVITIME - Guides, Transit Search and Itinerary Planner"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/vrVVckizg9sgpYnjK-ZPDGeBSYA6LP-qZSU7L3EpkKBxUxpKoxJ4Q_EtHIlLE4poHeKCyVfGgtbkBIoE-9rJJILkHVrYsb8v12RIvwXQQSnBwTeX9wwmtEvHiA8vQFXKfXwr7MnHflASQTpFTs4502upthry9Ad8W_vYFyEXkSE?purpose=inline",
+                    "alt": "『ソラマチに入っているポケモンセンター』by gardenia｜ポケモンセンタースカイツリータウンのクチコミ - フォートラベル"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/_nZrMlgRL2uHogQggAXOJFvsOrI792X34d-RQlaKaR12qsowycWmEmr-WFjd7VujiMxhh6rH6NhzDvsY8uL7ZLircfBXRgJm9Hd-aMVBIXt9ig0nGmAJGdIbIEEvKVAxpw3DDYyXmn3IL_x_5gA9tzlrY7zZpu5Xtov0uIBEiU0?purpose=inline",
+                    "alt": "JAPANKURU: # Shopping ♪ Let's take a closer look at TOKYO SKYTREE! Tokyo SKYTREE TOWN and TOKYO SOLAMACHI  - TOUR PLAN"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/_Wj5AqakRGaBje2aV3wuIzdTHyLhojn8E5JC-mgA_i8qfAxJBLILGuB0gtDzijTcVMtg-wOEKMjxWP44RhHAh_ifeeT22LBXt6bOBMB8TU4hmJAfEcR7zwMJHPhoictUbcaHmM1_iIWQIOQw-BNkU_heT65fxhxsP1N_buF5YdM?purpose=inline",
+                    "alt": "도쿄 소라마치"
+                  }
+                ]
               },
               {
-                "url": "https://images.openai.com/static-rsc-4/aD3UJlZG0w33aKMxOngpr81ByFPPJ0dDn5PjozCUBSUlfCtOpHiBKkrvMP88dQgDriloPMi7uDRKzajOpmDnx4ZrLSg2oaTnTCGDyxG2YYoZXkExS_GlM0eAUSs5gbneZlAJZotr1SN1i5JuQXUFIw7XFvd7EuZnvTk_5tRKptA?purpose=inline",
-                "alt": "Tokyo Solamachi | Japanistry"
+                "type": "paragraph",
+                "text": "Kita akan menikmati Tokyo Skytree tanpa membeli tiket observatorium. Sudah cukup melihat menaranya dari area dasar, terutama karena malam sebelumnya kita mengunjungi observatorium gratis Shinjuku."
               },
               {
-                "url": "https://images.openai.com/static-rsc-4/LGPbKkICMTZ9NPUrL1dQaLxf9mEjCehuVuMjjP1twafyL0exBIHCA561O1JuGtGyUuc9Dbv0BxwHoVrF21movcoqXlmZXcx_zpXhPkyxPK6SMWCMr2kioBvmegLMLO5kseUTRZqZTg7rhy8qd2DTd4yDZFdNZ47y3LDeykk51tg?purpose=inline",
-                "alt": "Pokemon Center SKYTREE TOWN | 잡화 & 패션 | 도쿄 소라마치"
+                "type": "paragraph",
+                "text": "Lunch di food court. Miyatake Sanuki Udon: kake/bukkake udon ¥500–850 (Rp57.000–96.900). Bisa menambahkan tempura atau memilih Gindaco takoyaki ¥650–900 (Rp74.100–102.600)."
               },
               {
-                "url": "https://images.openai.com/static-rsc-4/AgKOQLJqU4KO9t9ZPoxT8mph_Xc9FaBK8DEE4_FC_dxxipnVAWnGMOiQ0ZHGrF1-gGknvHE_T3CtMZopYqnomzQvmIkn0L3u5jaw9htNMKler4hFY_m9TnCVEZTZSAYLZsijhNhIpdXkBT76ln9QSpZ_imZVae6qIWyrADlJ68M?purpose=inline",
-                "alt": "Enjoy TOKYO SKYTREE TOWN to the fullest! Travel from Asakusa to Nikko, Tochigi Prefecture using the NIKKO PASS!│Tobu Railway Global Website"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/074.jpg.webp",
+                    "full": "foto/074.jpg",
+                    "alt": "[Oshiage] Solamachi Tabe-Terrace 3F",
+                    "credit": "Toyo Keizai — Tabe Terrace",
+                    "source": "https://toyokeizai.net/mwimgs/4/d/-/img_4dbb7f6a3303b83430148c3bb57a63f6270311.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/073.jpg.webp",
+                    "full": "foto/073.jpg",
+                    "alt": "[Shibamata → Oshiage] Kereta",
+                    "credit": "Openverse: Keisei-railway-KS10-Keisei-Takasago-station-sign-20150404-for-Koiwa-Shin-shibamata — LERK — by-sa — 3.0",
+                    "source": "https://commons.wikimedia.org/w/index.php?curid=39423790",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
               },
               {
-                "url": "https://images.openai.com/static-rsc-4/ppQ0K_M0kNtdGFSwWB1eTrPHBl_gJV3b3E7GpY57gepul9kdRzNOujJWUe1DSDYSWnJR5SU_7uzEjxPAx1clCCdC0jLLURJSkcVlWz9idSK59CJXsOb1jrxLsRoYTmuknlbyNj-95M3zQ-0bs16q3se58cffB4SLa5BtzBnywgw?purpose=inline",
-                "alt": "｢再開発？金太郎飴ビルを作るだけでしょ｣と思われがちだが…\"東東京\"を｢吸引力のある街｣に変えた施設の実態 | ライフ | 東洋経済オンライン"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/--blIuzzYkUya_cS9iAnRlI38eZv7bfgtBgdwdcMhIp5_JUTTyICcgmJeR7q0Wz1vzxRucIYdee0r0-IbyawcdMv3NgQK9iD2tkS_zLyFb73W7d4rL12JydKfFTOUmq1oLkx4f-dTSYipxzlqsI_v_6rqDuyjmrImq-mhfXgPn0?purpose=inline",
-                "alt": "도쿄 스카이트리(R)라는 거대한 전파탑 밑에 위치한 소라마치(R)의 볼거리와 맛집 - LIVE JAPAN ( 일본여행·추천명소·지역정보 )"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/hPLtRuYo2eAYQRuW2Ll6byaTnsBSwgzyoSZWr_4obmfNdD2RE6dhDxiyQOr1k5Nim775eevqThO1Tu8WBX8UbTtMxabM3MNPwh7zJSQJHYC4tYmx4pHSJ3IG_HPj7YgTpOD6uRFV6J013lu7umTi7YIXO7NSK_eHt3kGg5kEfM0?purpose=inline",
-                "alt": "Tokyo Solamachi (R) Travel Guides (Tokyo Sumida-ku Oshiage 1-1-2)| Japan Travel by NAVITIME - Guides, Transit Search and Itinerary Planner"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/vrVVckizg9sgpYnjK-ZPDGeBSYA6LP-qZSU7L3EpkKBxUxpKoxJ4Q_EtHIlLE4poHeKCyVfGgtbkBIoE-9rJJILkHVrYsb8v12RIvwXQQSnBwTeX9wwmtEvHiA8vQFXKfXwr7MnHflASQTpFTs4502upthry9Ad8W_vYFyEXkSE?purpose=inline",
-                "alt": "『ソラマチに入っているポケモンセンター』by gardenia｜ポケモンセンタースカイツリータウンのクチコミ - フォートラベル"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/_nZrMlgRL2uHogQggAXOJFvsOrI792X34d-RQlaKaR12qsowycWmEmr-WFjd7VujiMxhh6rH6NhzDvsY8uL7ZLircfBXRgJm9Hd-aMVBIXt9ig0nGmAJGdIbIEEvKVAxpw3DDYyXmn3IL_x_5gA9tzlrY7zZpu5Xtov0uIBEiU0?purpose=inline",
-                "alt": "JAPANKURU: # Shopping ♪ Let's take a closer look at TOKYO SKYTREE! Tokyo SKYTREE TOWN and TOKYO SOLAMACHI  - TOUR PLAN"
-              },
-              {
-                "url": "https://images.openai.com/static-rsc-4/_Wj5AqakRGaBje2aV3wuIzdTHyLhojn8E5JC-mgA_i8qfAxJBLILGuB0gtDzijTcVMtg-wOEKMjxWP44RhHAh_ifeeT22LBXt6bOBMB8TU4hmJAfEcR7zwMJHPhoictUbcaHmM1_iIWQIOQw-BNkU_heT65fxhxsP1N_buF5YdM?purpose=inline",
-                "alt": "도쿄 소라마치"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Kita akan menikmati Tokyo Skytree tanpa membeli tiket observatorium. Sudah cukup melihat menaranya dari area dasar, terutama karena malam sebelumnya kita mengunjungi observatorium gratis Shinjuku."
-          },
-          {
-            "type": "paragraph",
-            "text": "Lunch di food court. Miyatake Sanuki Udon: kake/bukkake udon ¥500–850 (Rp57.000–96.900). Bisa menambahkan tempura atau memilih Gindaco takoyaki ¥650–900 (Rp74.100–102.600)."
-          },
-          {
-            "type": "photos",
-            "items": [
-              {
-                "src": "foto/thumb/074.jpg.webp",
-                "full": "foto/074.jpg",
-                "alt": "[Oshiage] Solamachi Tabe-Terrace 3F",
-                "credit": "Toyo Keizai — Tabe Terrace",
-                "source": "https://toyokeizai.net/mwimgs/4/d/-/img_4dbb7f6a3303b83430148c3bb57a63f6270311.jpg",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              },
-              {
-                "src": "foto/thumb/073.jpg.webp",
-                "full": "foto/073.jpg",
-                "alt": "[Shibamata → Oshiage] Kereta",
-                "credit": "Openverse: Keisei-railway-KS10-Keisei-Takasago-station-sign-20150404-for-Koiwa-Shin-shibamata — LERK — by-sa — 3.0",
-                "source": "https://commons.wikimedia.org/w/index.php?curid=39423790",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
-              {
-                "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Solamachi%20Tabe%20Terrace",
-                "label": "Buka lokasi di Google Maps"
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Solamachi%20Tabe%20Terrace",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -1381,30 +1420,36 @@
       },
       "costOriginal": "Total: Gratis (Rp0) masuk",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Cari Pokémon bertema Skytree, plush toys dan merchandise eksklusif. Waktu khusus Gracia🦋 dan Angel⭐ ; cek pembatasan masuk jika ramai."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/118.jpg.webp",
-                "full": "foto/118.jpg",
-                "alt": "[Jewel] Pokémon Center Singapore",
-                "credit": "CNA — Pokémon Center Singapore",
-                "source": "https://dam.mediacorp.sg/image/upload/s--kfa3dy0e--/c_crop%2Ch_1200%2Cw_1600%2Cx_0%2Cy_4/c_fill%2Cg_auto%2Ch_523%2Cw_693/fl_relative%2Cg_south_east%2Cl_mediacorp%3Acna%3Awatermark%3A2021-08%3Acna%2Cw_0.1/f_auto%2Cq_auto/v1/mediacorp/cna/image/2026/06/29/plush_pokemons_front_space_pokemon_center_lindsay_jialin.jpg?itok=EYx3Y1iR",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
+                "type": "paragraph",
+                "text": "Cari Pokémon bertema Skytree, plush toys dan merchandise eksklusif. Waktu khusus Gracia🦋 dan Angel⭐ ; cek pembatasan masuk jika ramai."
+              },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Pokemon%20Center%20Skytree%20Town",
-                "label": "Buka lokasi di Google Maps"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/118.jpg.webp",
+                    "full": "foto/118.jpg",
+                    "alt": "[Jewel] Pokémon Center Singapore",
+                    "credit": "CNA — Pokémon Center Singapore",
+                    "source": "https://dam.mediacorp.sg/image/upload/s--kfa3dy0e--/c_crop%2Ch_1200%2Cw_1600%2Cx_0%2Cy_4/c_fill%2Cg_auto%2Ch_523%2Cw_693/fl_relative%2Cg_south_east%2Cl_mediacorp%3Acna%3Awatermark%3A2021-08%3Acna%2Cw_0.1/f_auto%2Cq_auto/v1/mediacorp/cna/image/2026/06/29/plush_pokemons_front_space_pokemon_center_lindsay_jialin.jpg?itok=EYx3Y1iR",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Pokemon%20Center%20Skytree%20Town",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -1490,29 +1535,35 @@
       },
       "costOriginal": "Total: ¥800–1.100 (Rp91.200–125.400) per porsi",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Matcha soft serve khas Kyoto, lebih ekonomis daripada parfait premium di Ginza. Pesan satu atau dua untuk dicicipi bersama; tidak wajib."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/external-00b0ed3a3d509e8286d32291.jpg.webp",
-                "full": "foto/external-00b0ed3a3d509e8286d32291.jpg",
-                "alt": "Gion Tsujiri Solamachi — Tabelog",
-                "credit": "Gion Tsujiri Solamachi — Tabelog",
-                "source": "https://tabelog.com/tokyo/A1312/A131203/13141261/"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
+                "type": "paragraph",
+                "text": "Matcha soft serve khas Kyoto, lebih ekonomis daripada parfait premium di Ginza. Pesan satu atau dua untuk dicicipi bersama; tidak wajib."
+              },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Gion%20Tsujiri%20Tokyo%20Solamachi",
-                "label": "Buka lokasi di Google Maps"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/external-00b0ed3a3d509e8286d32291.jpg.webp",
+                    "full": "foto/external-00b0ed3a3d509e8286d32291.jpg",
+                    "alt": "Gion Tsujiri Solamachi — Tabelog",
+                    "credit": "Gion Tsujiri Solamachi — Tabelog",
+                    "source": "https://tabelog.com/tokyo/A1312/A131203/13141261/"
+                  }
+                ]
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Gion%20Tsujiri%20Tokyo%20Solamachi",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -1612,30 +1663,36 @@
       },
       "costOriginal": "Total: Belanja pribadi",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Gashapon, toko karakter, oleh-oleh Jepang dan waktu istirahat AC. Tambah waktu di mall jika kegiatan matcha dilewati."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/076.jpg.webp",
-                "full": "foto/076.jpg",
-                "alt": "[Oshiage] Solamachi Mall",
-                "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_%26_Tokyo_Solamachi_20120608.jpg",
-                "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
+                "type": "paragraph",
+                "text": "Gashapon, toko karakter, oleh-oleh Jepang dan waktu istirahat AC. Tambah waktu di mall jika kegiatan matcha dilewati."
+              },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Solamachi",
-                "label": "Buka lokasi di Google Maps"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/076.jpg.webp",
+                    "full": "foto/076.jpg",
+                    "alt": "[Oshiage] Solamachi Mall",
+                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                    "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_%26_Tokyo_Solamachi_20120608.jpg",
+                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+                  }
+                ]
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Solamachi",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -1721,21 +1778,27 @@
       },
       "costOriginal": "Total: Gratis (Rp0)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Kita cukup menikmati menara dari area dasar tanpa membeli tiket observatorium."
-          },
-          {
-            "type": "paragraph",
-            "text": "Foto menara dari area bawah. Karena masih siang, cukup foto singkat dan kembali ke area teduh. Tidak perlu membeli tiket observatorium."
-          },
-          {
-            "type": "links",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Skytree%20plaza",
-                "label": "Buka lokasi di Google Maps"
+                "type": "paragraph",
+                "text": "Kita cukup menikmati menara dari area dasar tanpa membeli tiket observatorium."
+              },
+              {
+                "type": "paragraph",
+                "text": "Foto menara dari area bawah. Karena masih siang, cukup foto singkat dan kembali ke area teduh. Tidak perlu membeli tiket observatorium."
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Skytree%20plaza",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -1988,161 +2051,167 @@
       },
       "costOriginal": "Total: ¥9.900–13.500 (Rp1.128.600–1.539.000) + IC ¥178 (Rp20.292) / dewasa",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "heading",
-            "text": "3. Yukata khusus Vina, Gracia & Angel"
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "topic-1",
+            "type": "information",
+            "title": "3. Yukata khusus Vina, Gracia & Angel",
+            "blocks": [
               {
-                "url": "https://images.openai.com/static-rsc-4/aITP_Az9t-vSOBsc8eqErcPLainIaiwT4Si9XQj5T4cvCN4rKKTY0SksRUTaDuIy5kAGxSMU0DVUZ1-u7fY5rN6Lsz-17zQFsdAkLoqwc_vDL2p_ad-BFrI7cTLEadd58HMmURsH1i4Eqqg5L1F3US4ysTrHkJcAiT4ZZB5n9IA?purpose=inline",
-                "alt": "�y�󑐃����^�������a�y�z�A�N�Z�X�E�c�Ǝ��ԁE������� - ������net"
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/aITP_Az9t-vSOBsc8eqErcPLainIaiwT4Si9XQj5T4cvCN4rKKTY0SksRUTaDuIy5kAGxSMU0DVUZ1-u7fY5rN6Lsz-17zQFsdAkLoqwc_vDL2p_ad-BFrI7cTLEadd58HMmURsH1i4Eqqg5L1F3US4ysTrHkJcAiT4ZZB5n9IA?purpose=inline",
+                    "alt": "�y�󑐃����^�������a�y�z�A�N�Z�X�E�c�Ǝ��ԁE������� - ������net"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/2P_DsSEJrqVekVkm43bPY-Pkq6fuP1sD9OZ-j5g0_UnoWF89SmNB-EWZb8C56N5KAapJMuanlMuumdA2U4ckSDJC-4A47thpNBmesYIQC5rM00_0h4AATAR3bf4btRH2bo5lqhlAoyvg33tWh7M6_uKkyvbz2SClQXy615Yxp6DYSnEuNSvyisA65wWohKEo?purpose=inline",
+                    "alt": "Japanese woman choosing Yukata in rental kimono shop"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/FolfCM_R_ZkIJsbc_CIC6JClGhm1qBXILmasqzuQGwLaIh7gK5n1TEBXh1hAAuaOqZaTKn3Bs7Qx7s2k3Oe8cua2eQ8550RI6WMjGzNsxCFiY-noMGdHEvYOq-gbEQwUjVcC1y-ygn-uayhYodQU66hmVr6-HTL1I6qidxLUVBU?purpose=inline",
+                    "alt": "Introducing Hairstyles and Hair Accessories That Go Well with Yukata! Make Your Summer Festival Even Cuter｜二十歳振袖館Az 横浜港南店"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/mQFt2CrsVEIc7szM7X8k0XdS7mTDxZVVSelmXD0lWVRKG8juYeyu4am49OmaVAbyPDtnbtgtpCiLR4l--dHRqHW0UpHELJvKk0g4GKIaIJX74hzQi4Zr5rSu5Xednaubq2doTZs4TBekJoBuM5iSfnGQz_r3sRXT5hLjP_Ob8Oo?purpose=inline",
+                    "alt": "Asakusa: Kimono Walk with Japanese Traditions & Street Food 2026 - Tokyo - BOOK NOW"
+                  }
+                ]
               },
               {
-                "url": "https://images.openai.com/static-rsc-4/2P_DsSEJrqVekVkm43bPY-Pkq6fuP1sD9OZ-j5g0_UnoWF89SmNB-EWZb8C56N5KAapJMuanlMuumdA2U4ckSDJC-4A47thpNBmesYIQC5rM00_0h4AATAR3bf4btRH2bo5lqhlAoyvg33tWh7M6_uKkyvbz2SClQXy615Yxp6DYSnEuNSvyisA65wWohKEo?purpose=inline",
-                "alt": "Japanese woman choosing Yukata in rental kimono shop"
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/TcozOuf-HA-ZKGq9Uw2b7A2ccyZ0dCm74WYZZm4xCgbDbLF_nHp1je_LjB7nU6h9EJenJ3SPB92kJs9--vD3sRhUVfjl95AbMUdY1j-iWDKyKYjEyyR60gBlsBgQ-IvRj6VZ5N2FHZzQhUPsE58hJMCVchYQxjR37iNVZfnWwoc?purpose=inline",
+                    "alt": "Rexby"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/3mYNOLVZkuxB895zQolGryBlS07NIlr6jYq537q3uZxAWI4kxoX_cumqnqiHwIxkl0n1t9R6566tt3zztkTVl_sFuWjmzQ6TQ_3s5FeoETsZ5cPT6ymd1xCC5CyIkAgOF-4ceTDuJlIQtCa8Y4XEjydu5xvbFzYjEy16QyqRick?purpose=inline",
+                    "alt": "シアーフラワークリップ: 浴衣｜ハニーズ公式通販"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/XlloVqPpD8x-1aI8yU6B8V_G_QQEQxlXk-2LDLuckFutbwfk7M4yDqrrHRnwWI81SP0VuCNd7sVursAeRuepppAgWaFWEuNWCJDYzqa8yMTnoV7hqyPOEty6fiunSopebPWi6XEJfTmDjCvSyeCncsYQH2a_v6zdmPgbpIZ6Flo?purpose=inline",
+                    "alt": "Popular Kimono Rental Shops in Tokyo: Where to Rent Authentic Attire & How to Make It Unforgettable (Local Recommended) | LIVE JAPAN travel guide"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/QUAiiXgoAjItokZqimw-H5BNqIdp55tatxPMty0sSJKhDOB4tlgeiM5zjDRu4CtkBxV1naxAQRe9h9LlC17yCdftJBrlMiDZNVrQ3bvNgyJIFjX7WdWBRxHx9jxobo4SIxLFq8JJLpzTbVgr77MSlDoS9N_RDTEVx-vddZ-lytM?purpose=inline",
+                    "alt": "Walk around Asakusa in a cute yukata! Same-day booking available | Get a student discount at Yui! | column | For kimonos in Asakusa, try Asakusa Kimono Rental Yui"
+                  }
+                ]
               },
               {
-                "url": "https://images.openai.com/static-rsc-4/FolfCM_R_ZkIJsbc_CIC6JClGhm1qBXILmasqzuQGwLaIh7gK5n1TEBXh1hAAuaOqZaTKn3Bs7Qx7s2k3Oe8cua2eQ8550RI6WMjGzNsxCFiY-noMGdHEvYOq-gbEQwUjVcC1y-ygn-uayhYodQU66hmVr6-HTL1I6qidxLUVBU?purpose=inline",
-                "alt": "Introducing Hairstyles and Hair Accessories That Go Well with Yukata! Make Your Summer Festival Even Cuter｜二十歳振袖館Az 横浜港南店"
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/NPa9wBQjo9uR7IXyF7P1CLAUBG2T5e6EB_4zP0UAT8PjngBGmOA7DFRCSc7kQC1x_JAGsetcA_fCay3RJh6NKzENOeFOWp8DjIcjYw0hFnr3W4pI7d01ZHItURlS_rOdgl0yVJjoevSvYi3rcFJRkr1_tqvkVJ_lx45ED3y59Pg?purpose=inline",
+                    "alt": "【楽天市場】浴衣 > 青系浴衣：utatane"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/Pp2AOBY2UWol5474UH_kmTvUCmtZbKb_6zmBMxwYUaT31cBIFF8Ime4FLMOiS1NXM2ptZagcVDbm9LTJB68wYUFb8fmIPEnlL2ys1mBv-ZrTe1zHtdq_Ig4RkPkOrS94QdIccbDEXYRUH1cbuM4RXR9fffcM9mkBMVXSPS2zJIs?purpose=inline",
+                    "alt": "着物レンタルVASARA浅草本店2017年９月22日（金）グランドオープン | 株式会社バサラホールディングスのプレスリリース"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/nbki-O223z4xgjHmWPV2ZLdNbATX7EKCIsxFarPLhspU4tNVO4HhWXQyu8yKA2K1bUYv4zZ9Lfhxz1mU-sEKL4ibr7bkxqD9Swnk9JcbVOCdTz-rphU5dAgAiby1klxiM87LSRX-9d6J91jKJ5SyDCGedABijBB7Xvs0rh-b1y8?purpose=inline",
+                    "alt": "Introducing Hairstyles and Hair Accessories That Go Well with Yukata! Make Your Summer Festival Even Cuter｜二十歳振袖館Az 横浜港南店"
+                  }
+                ]
               },
               {
-                "url": "https://images.openai.com/static-rsc-4/mQFt2CrsVEIc7szM7X8k0XdS7mTDxZVVSelmXD0lWVRKG8juYeyu4am49OmaVAbyPDtnbtgtpCiLR4l--dHRqHW0UpHELJvKk0g4GKIaIJX74hzQi4Zr5rSu5Xednaubq2doTZs4TBekJoBuM5iSfnGQz_r3sRXT5hLjP_Ob8Oo?purpose=inline",
-                "alt": "Asakusa: Kimono Walk with Japanese Traditions & Street Food 2026 - Tokyo - BOOK NOW"
+                "type": "paragraph",
+                "text": "Inilah kesempatan kita membuat foto keluarga yang berbeda dari hari-hari lainnya. Vina dapat memilih yukata dengan motif yang elegan, Gracia bisa memilih warna sesuai seleranya, dan Angel memilih motif bunga yang ceria."
+              },
+              {
+                "type": "paragraph",
+                "text": "Yukata merupakan pakaian tradisional berbahan lebih ringan yang cocok untuk musim panas. Tidak perlu menyewa kimono berlapis-lapis yang lebih tebal."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/LmsJF-BJ_C6Vb6PXmFnSbEdYMkvpWRAvB1_fku94E55IXU4ziEIemQqE6ZSW28LHQ_kxmq1Z2XUwgp5MtqHsoEJTR7lVloxzs62rV403iX_04crPSYCECjSIiY0eREYETLyo6pDIonNQQO5NBaKIiPe7aPC6P1saTUIzu1FoXC8?purpose=inline",
+                    "alt": "Tokyo Asakusa: Traditional Kimono Rental Experience at Wargo"
+                  }
+                ]
               }
             ]
           },
           {
-            "type": "photos",
-            "items": [
+            "id": "topic-2",
+            "type": "information",
+            "title": "[Asakusa] Asakusa Kimono Rental wargo",
+            "blocks": [
               {
-                "url": "https://images.openai.com/static-rsc-4/TcozOuf-HA-ZKGq9Uw2b7A2ccyZ0dCm74WYZZm4xCgbDbLF_nHp1je_LjB7nU6h9EJenJ3SPB92kJs9--vD3sRhUVfjl95AbMUdY1j-iWDKyKYjEyyR60gBlsBgQ-IvRj6VZ5N2FHZzQhUPsE58hJMCVchYQxjR37iNVZfnWwoc?purpose=inline",
-                "alt": "Rexby"
+                "type": "paragraph",
+                "text": "Kandidat penyewaan yukata untuk Vina, Gracia dan Angel. Lokasinya berada di kawasan Asakusa, sehingga mudah dilanjutkan ke Sensoji."
               },
               {
-                "url": "https://images.openai.com/static-rsc-4/3mYNOLVZkuxB895zQolGryBlS07NIlr6jYq537q3uZxAWI4kxoX_cumqnqiHwIxkl0n1t9R6566tt3zztkTVl_sFuWjmzQ6TQ_3s5FeoETsZ5cPT6ymd1xCC5CyIkAgOF-4ceTDuJlIQtCa8Y4XEjydu5xvbFzYjEy16QyqRick?purpose=inline",
-                "alt": "シアーフラワークリップ: 浴衣｜ハニーズ公式通販"
+                "type": "paragraph",
+                "text": "[Lihat paket yukata resmi](https://kyotokimonorental.com/en/shop/8/yukata?utm_source=chatgpt.com)"
               },
               {
-                "url": "https://images.openai.com/static-rsc-4/XlloVqPpD8x-1aI8yU6B8V_G_QQEQxlXk-2LDLuckFutbwfk7M4yDqrrHRnwWI81SP0VuCNd7sVursAeRuepppAgWaFWEuNWCJDYzqa8yMTnoV7hqyPOEty6fiunSopebPWi6XEJfTmDjCvSyeCncsYQH2a_v6zdmPgbpIZ6Flo?purpose=inline",
-                "alt": "Popular Kimono Rental Shops in Tokyo: Where to Rent Authentic Attire & How to Make It Unforgettable (Local Recommended) | LIVE JAPAN travel guide"
+                "type": "paragraph",
+                "text": "Siapkan anggaran hingga Rp1,8 juta apabila perlu tambahan hair styling, aksesori atau paket anak tertentu. Angka di atas adalah target anggaran, bukan harga reservasi yang sudah dikonfirmasi."
               },
               {
-                "url": "https://images.openai.com/static-rsc-4/QUAiiXgoAjItokZqimw-H5BNqIdp55tatxPMty0sSJKhDOB4tlgeiM5zjDRu4CtkBxV1naxAQRe9h9LlC17yCdftJBrlMiDZNVrQ3bvNgyJIFjX7WdWBRxHx9jxobo4SIxLFq8JJLpzTbVgr77MSlDoS9N_RDTEVx-vddZ-lytM?purpose=inline",
-                "alt": "Walk around Asakusa in a cute yukata! Same-day booking available | Get a student discount at Yui! | column | For kimonos in Asakusa, try Asakusa Kimono Rental Yui"
-              }
-            ]
-          },
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/NPa9wBQjo9uR7IXyF7P1CLAUBG2T5e6EB_4zP0UAT8PjngBGmOA7DFRCSc7kQC1x_JAGsetcA_fCay3RJh6NKzENOeFOWp8DjIcjYw0hFnr3W4pI7d01ZHItURlS_rOdgl0yVJjoevSvYi3rcFJRkr1_tqvkVJ_lx45ED3y59Pg?purpose=inline",
-                "alt": "【楽天市場】浴衣 > 青系浴衣：utatane"
+                "type": "paragraph",
+                "text": "Inilah kesempatan membuat foto keluarga yang berbeda. Vina dapat memilih motif elegan, Gracia warna sesuai seleranya, dan Angel motif bunga yang ceria. Ayah siap menjadi fotografer keluarga."
               },
               {
-                "url": "https://images.openai.com/static-rsc-4/Pp2AOBY2UWol5474UH_kmTvUCmtZbKb_6zmBMxwYUaT31cBIFF8Ime4FLMOiS1NXM2ptZagcVDbm9LTJB68wYUFb8fmIPEnlL2ys1mBv-ZrTe1zHtdq_Ig4RkPkOrS94QdIccbDEXYRUH1cbuM4RXR9fffcM9mkBMVXSPS2zJIs?purpose=inline",
-                "alt": "着物レンタルVASARA浅草本店2017年９月22日（金）グランドオープン | 株式会社バサラホールディングスのプレスリリース"
+                "type": "paragraph",
+                "text": "Vina🌷 memilih yukata bermotif elegan, Gracia🦋 memilih warna sesuai selera, dan Angel⭐ motif bunga yang ceria. Pilih obi, ukuran dan aksesori; konfirmasi hair styling serta batas pengembalian. Papa📷 menunggu dan menyiapkan kamera."
               },
               {
-                "url": "https://images.openai.com/static-rsc-4/nbki-O223z4xgjHmWPV2ZLdNbATX7EKCIsxFarPLhspU4tNVO4HhWXQyu8yKA2K1bUYv4zZ9Lfhxz1mU-sEKL4ibr7bkxqD9Swnk9JcbVOCdTz-rphU5dAgAiby1klxiM87LSRX-9d6J91jKJ5SyDCGedABijBB7Xvs0rh-b1y8?purpose=inline",
-                "alt": "Introducing Hairstyles and Hair Accessories That Go Well with Yukata! Make Your Summer Festival Even Cuter｜二十歳振袖館Az 横浜港南店"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Inilah kesempatan kita membuat foto keluarga yang berbeda dari hari-hari lainnya. Vina dapat memilih yukata dengan motif yang elegan, Gracia bisa memilih warna sesuai seleranya, dan Angel memilih motif bunga yang ceria."
-          },
-          {
-            "type": "paragraph",
-            "text": "Yukata merupakan pakaian tradisional berbahan lebih ringan yang cocok untuk musim panas. Tidak perlu menyewa kimono berlapis-lapis yang lebih tebal."
-          },
-          {
-            "type": "photos",
-            "items": [
-              {
-                "url": "https://images.openai.com/static-rsc-4/LmsJF-BJ_C6Vb6PXmFnSbEdYMkvpWRAvB1_fku94E55IXU4ziEIemQqE6ZSW28LHQ_kxmq1Z2XUwgp5MtqHsoEJTR7lVloxzs62rV403iX_04crPSYCECjSIiY0eREYETLyo6pDIonNQQO5NBaKIiPe7aPC6P1saTUIzu1FoXC8?purpose=inline",
-                "alt": "Tokyo Asakusa: Traditional Kimono Rental Experience at Wargo"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "**[Asakusa] Asakusa Kimono Rental wargo**"
-          },
-          {
-            "type": "paragraph",
-            "text": "Kandidat penyewaan yukata untuk Vina, Gracia dan Angel. Lokasinya berada di kawasan Asakusa, sehingga mudah dilanjutkan ke Sensoji."
-          },
-          {
-            "type": "paragraph",
-            "text": "[Lihat paket yukata resmi](https://kyotokimonorental.com/en/shop/8/yukata?utm_source=chatgpt.com)"
-          },
-          {
-            "type": "paragraph",
-            "text": "Siapkan anggaran hingga Rp1,8 juta apabila perlu tambahan hair styling, aksesori atau paket anak tertentu. Angka di atas adalah target anggaran, bukan harga reservasi yang sudah dikonfirmasi."
-          },
-          {
-            "type": "paragraph",
-            "text": "Inilah kesempatan membuat foto keluarga yang berbeda. Vina dapat memilih motif elegan, Gracia warna sesuai seleranya, dan Angel motif bunga yang ceria. Ayah siap menjadi fotografer keluarga."
-          },
-          {
-            "type": "paragraph",
-            "text": "Vina🌷 memilih yukata bermotif elegan, Gracia🦋 memilih warna sesuai selera, dan Angel⭐ motif bunga yang ceria. Pilih obi, ukuran dan aksesori; konfirmasi hair styling serta batas pengembalian. Papa📷 menunggu dan menyiapkan kamera."
-          },
-          {
-            "type": "photos",
-            "items": [
-              {
-                "src": "foto/thumb/online-e9e84d95dad58ccb7a52b321.jpg.webp",
-                "full": "foto/online-e9e84d95dad58ccb7a52b321.jpg",
-                "alt": "Contoh yukata di Asakusa — Triple Guide",
-                "credit": "Contoh yukata di Asakusa — Triple Guide",
-                "source": "https://media.triple.guide/triple-cms/q_70%2Cf_auto/74bfbff2-6088-44e6-aef7-ae03972b2035"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/online-e9e84d95dad58ccb7a52b321.jpg.webp",
+                    "full": "foto/online-e9e84d95dad58ccb7a52b321.jpg",
+                    "alt": "Contoh yukata di Asakusa — Triple Guide",
+                    "credit": "Contoh yukata di Asakusa — Triple Guide",
+                    "source": "https://media.triple.guide/triple-cms/q_70%2Cf_auto/74bfbff2-6088-44e6-aef7-ae03972b2035"
+                  },
+                  {
+                    "src": "foto/thumb/080.jpg.webp",
+                    "full": "foto/080.jpg",
+                    "alt": "[Asakusa] Kaminarimon",
+                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                    "source": "https://commons.wikimedia.org/wiki/File:Kaminarimon.jpg",
+                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+                  },
+                  {
+                    "src": "foto/thumb/081.jpg.webp",
+                    "full": "foto/081.jpg",
+                    "alt": "[Asakusa] Nakamise-dori",
+                    "credit": "flat — Nakamise",
+                    "source": "https://fl-at.jp/images/prep/pp57bb4ca65ff7031/f7550e04303f1901224709567f28ec3c.jpeg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/083.jpg.webp",
+                    "full": "foto/083.jpg",
+                    "alt": "[Asakusa] Denboin-dori",
+                    "credit": "Viator — Denboin-dori malam",
+                    "source": "https://www.viator.com/Asakusa-attractions/Denboin-Street-Denboin-dori/d59194-a101908",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/078.jpg.webp",
+                    "full": "foto/078.jpg",
+                    "alt": "[Oshiage → Asakusa] Metro",
+                    "credit": "Wikimedia Commons: 押上駅（京成・都営）中央口.png — Cedream — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:%E6%8A%BC%E4%B8%8A%E9%A7%85%EF%BC%88%E4%BA%AC%E6%88%90%E3%83%BB%E9%83%BD%E5%96%B6%EF%BC%89%E4%B8%AD%E5%A4%AE%E5%8F%A3.png",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
               },
               {
-                "src": "foto/thumb/080.jpg.webp",
-                "full": "foto/080.jpg",
-                "alt": "[Asakusa] Kaminarimon",
-                "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                "source": "https://commons.wikimedia.org/wiki/File:Kaminarimon.jpg",
-                "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-              },
-              {
-                "src": "foto/thumb/081.jpg.webp",
-                "full": "foto/081.jpg",
-                "alt": "[Asakusa] Nakamise-dori",
-                "credit": "flat — Nakamise",
-                "source": "https://fl-at.jp/images/prep/pp57bb4ca65ff7031/f7550e04303f1901224709567f28ec3c.jpeg",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              },
-              {
-                "src": "foto/thumb/083.jpg.webp",
-                "full": "foto/083.jpg",
-                "alt": "[Asakusa] Denboin-dori",
-                "credit": "Viator — Denboin-dori malam",
-                "source": "https://www.viator.com/Asakusa-attractions/Denboin-Street-Denboin-dori/d59194-a101908",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              },
-              {
-                "src": "foto/thumb/078.jpg.webp",
-                "full": "foto/078.jpg",
-                "alt": "[Oshiage → Asakusa] Metro",
-                "credit": "Wikimedia Commons: 押上駅（京成・都営）中央口.png — Cedream — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:%E6%8A%BC%E4%B8%8A%E9%A7%85%EF%BC%88%E4%BA%AC%E6%88%90%E3%83%BB%E9%83%BD%E5%96%B6%EF%BC%89%E4%B8%AD%E5%A4%AE%E5%8F%A3.png",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
-              {
-                "url": "https://www.google.com/maps/search/?api=1&query=Asakusa%20Kimono%20Rental%20wargo",
-                "label": "Buka lokasi di Google Maps"
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Asakusa%20Kimono%20Rental%20wargo",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -2256,42 +2325,48 @@
       },
       "costOriginal": "Total: Gratis (Rp0)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "heading",
-            "text": "4. Sore: photo session Asakusa"
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "topic-1",
+            "type": "information",
+            "title": "4. Sore: photo session Asakusa",
+            "blocks": [
               {
-                "url": "https://images.openai.com/static-rsc-4/VFuD05VmkZ4Q_YRa4JveJKyOD8VN9CS5jjLEgxV-72o296UIZIy7LS5b952CAQTxhSd7p7Js9TMCgmNDbAzOCktAlHHkeEsIWECO2vfvz3IsVYd8qcOCR4PqOoMj156baH6W95LLpPJMK6Sb0CEZvEyVTlvJvWVvE2gqRH9wZ1k?purpose=inline",
-                "alt": "HOTEL AMANEK ASAKUSA EKIMAE - Prices &  Reviews (Tokyo, Japan)"
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/VFuD05VmkZ4Q_YRa4JveJKyOD8VN9CS5jjLEgxV-72o296UIZIy7LS5b952CAQTxhSd7p7Js9TMCgmNDbAzOCktAlHHkeEsIWECO2vfvz3IsVYd8qcOCR4PqOoMj156baH6W95LLpPJMK6Sb0CEZvEyVTlvJvWVvE2gqRH9wZ1k?purpose=inline",
+                    "alt": "HOTEL AMANEK ASAKUSA EKIMAE - Prices &  Reviews (Tokyo, Japan)"
+                  }
+                ]
               }
             ]
           },
           {
-            "type": "paragraph",
-            "text": "**[Asakusa] Azumabashi & Sumida River — tambahan jika waktu cukup**"
-          },
-          {
-            "type": "paragraph",
-            "text": "Jalan sekitar 5–10 menit dari Kaminarimon untuk melihat Tokyo Skytree, sungai dan Asahi Golden Flame."
-          },
-          {
-            "type": "paragraph",
-            "text": "Durasi foto 15–20 menit. Jika kunjungan ini mengganggu pengembalian yukata, lakukan setelah mengembalikannya atau dilewati."
-          },
-          {
-            "type": "paragraph",
-            "text": "Foto Vina🌷 , Gracia🦋 dan Angel⭐ dengan yukata di depan lentera merah besar Kaminarimon."
-          },
-          {
-            "type": "links",
-            "items": [
+            "id": "topic-2",
+            "type": "information",
+            "title": "[Asakusa] Azumabashi & Sumida River — tambahan jika waktu cukup",
+            "blocks": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Kaminarimon%20Asakusa",
-                "label": "Buka lokasi di Google Maps"
+                "type": "paragraph",
+                "text": "Jalan sekitar 5–10 menit dari Kaminarimon untuk melihat Tokyo Skytree, sungai dan Asahi Golden Flame."
+              },
+              {
+                "type": "paragraph",
+                "text": "Durasi foto 15–20 menit. Jika kunjungan ini mengganggu pengembalian yukata, lakukan setelah mengembalikannya atau dilewati."
+              },
+              {
+                "type": "paragraph",
+                "text": "Foto Vina🌷 , Gracia🦋 dan Angel⭐ dengan yukata di depan lentera merah besar Kaminarimon."
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Kaminarimon%20Asakusa",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -2398,50 +2473,56 @@
       },
       "costOriginal": "Total: Snack ¥800–1.600 (Rp91.200–182.400)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Foto berjalan bersama melewati toko tradisional, lihat souvenir dan cicipi ningyo-yaki atau senbei."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/chat-ce14f806de196c7f359df597.jpg.webp",
-                "full": "foto/chat-ce14f806de196c7f359df597.jpg",
-                "alt": "Nakamise, Asakusa, Tokyo as seen from the Asakusa Culture Tourist Information Center 20190420 2.jpg",
-                "credit": "DXR — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Nakamise,_Asakusa,_Tokyo_as_seen_from_the_Asakusa_Culture_Tourist_Information_Center_20190420_2.jpg"
+                "type": "paragraph",
+                "text": "Foto berjalan bersama melewati toko tradisional, lihat souvenir dan cicipi ningyo-yaki atau senbei."
               },
               {
-                "src": "foto/thumb/chat-31638799e9361821f629d44e.jpg.webp",
-                "full": "foto/chat-31638799e9361821f629d44e.jpg",
-                "alt": "Nakamise, Asakusa, Tokyo as seen from the Asakusa Culture Tourist Information Center 20190420 3.jpg",
-                "credit": "DXR — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Nakamise,_Asakusa,_Tokyo_as_seen_from_the_Asakusa_Culture_Tourist_Information_Center_20190420_3.jpg"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/chat-ce14f806de196c7f359df597.jpg.webp",
+                    "full": "foto/chat-ce14f806de196c7f359df597.jpg",
+                    "alt": "Nakamise, Asakusa, Tokyo as seen from the Asakusa Culture Tourist Information Center 20190420 2.jpg",
+                    "credit": "DXR — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Nakamise,_Asakusa,_Tokyo_as_seen_from_the_Asakusa_Culture_Tourist_Information_Center_20190420_2.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-31638799e9361821f629d44e.jpg.webp",
+                    "full": "foto/chat-31638799e9361821f629d44e.jpg",
+                    "alt": "Nakamise, Asakusa, Tokyo as seen from the Asakusa Culture Tourist Information Center 20190420 3.jpg",
+                    "credit": "DXR — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Nakamise,_Asakusa,_Tokyo_as_seen_from_the_Asakusa_Culture_Tourist_Information_Center_20190420_3.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-d0806494951540f97702ad98.jpg.webp",
+                    "full": "foto/chat-d0806494951540f97702ad98.jpg",
+                    "alt": "Nakamise, Asakusa, Tokyo as seen from the Asakusa Culture Tourist Information Center 20190420 1.jpg",
+                    "credit": "DXR — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Nakamise,_Asakusa,_Tokyo_as_seen_from_the_Asakusa_Culture_Tourist_Information_Center_20190420_1.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-68c5c3a7526f986028c76b87.jpg.webp",
+                    "full": "foto/chat-68c5c3a7526f986028c76b87.jpg",
+                    "alt": "Asakusa sensoji07s3200.jpg",
+                    "credit": "663highland — CC BY 2.5",
+                    "source": "https://commons.wikimedia.org/wiki/File:Asakusa_sensoji07s3200.jpg"
+                  }
+                ]
               },
               {
-                "src": "foto/thumb/chat-d0806494951540f97702ad98.jpg.webp",
-                "full": "foto/chat-d0806494951540f97702ad98.jpg",
-                "alt": "Nakamise, Asakusa, Tokyo as seen from the Asakusa Culture Tourist Information Center 20190420 1.jpg",
-                "credit": "DXR — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Nakamise,_Asakusa,_Tokyo_as_seen_from_the_Asakusa_Culture_Tourist_Information_Center_20190420_1.jpg"
-              },
-              {
-                "src": "foto/thumb/chat-68c5c3a7526f986028c76b87.jpg.webp",
-                "full": "foto/chat-68c5c3a7526f986028c76b87.jpg",
-                "alt": "Asakusa sensoji07s3200.jpg",
-                "credit": "663highland — CC BY 2.5",
-                "source": "https://commons.wikimedia.org/wiki/File:Asakusa_sensoji07s3200.jpg"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
-              {
-                "url": "https://www.google.com/maps/search/?api=1&query=Nakamise%20Shopping%20Street",
-                "label": "Buka lokasi di Google Maps"
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Nakamise%20Shopping%20Street",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -2526,29 +2607,35 @@
       },
       "costOriginal": "Total: Gratis (Rp0)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Foto pagoda lima tingkat, gerbang besar dan sandal jerami raksasa dengan yukata."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/external-fbeacfdee527835841bcd550.jpg.webp",
-                "full": "foto/external-fbeacfdee527835841bcd550.jpg",
-                "alt": "Hozomon — situs resmi Sensoji",
-                "credit": "Hozomon — situs resmi Sensoji",
-                "source": "https://www.senso-ji.jp/english/"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
+                "type": "paragraph",
+                "text": "Foto pagoda lima tingkat, gerbang besar dan sandal jerami raksasa dengan yukata."
+              },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Hozomon%20Gate%20Sensoji%20Asakusa",
-                "label": "Buka lokasi di Google Maps"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/external-fbeacfdee527835841bcd550.jpg.webp",
+                    "full": "foto/external-fbeacfdee527835841bcd550.jpg",
+                    "alt": "Hozomon — situs resmi Sensoji",
+                    "credit": "Hozomon — situs resmi Sensoji",
+                    "source": "https://www.senso-ji.jp/english/"
+                  }
+                ]
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Hozomon%20Gate%20Sensoji%20Asakusa",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -2647,30 +2734,36 @@
       },
       "costOriginal": "Total: Gratis (Rp0)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Foto keluarga, lihat bangunan kuil, dupa dan arsitektur Jepang. Jika ingin masuk ruang utama, usahakan sebelum pukul 17.00 dan perhatikan jam tutup."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/082.jpg.webp",
-                "full": "foto/082.jpg",
-                "alt": "[Asakusa] Hozomon & Sensoji",
-                "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                "source": "https://commons.wikimedia.org/wiki/File:Yukata_at_an_incense_counter_in_Asakusa_(55583505747).jpg",
-                "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
+                "type": "paragraph",
+                "text": "Foto keluarga, lihat bangunan kuil, dupa dan arsitektur Jepang. Jika ingin masuk ruang utama, usahakan sebelum pukul 17.00 dan perhatikan jam tutup."
+              },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Sensoji%20Main%20Hall%20Asakusa",
-                "label": "Buka lokasi di Google Maps"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/082.jpg.webp",
+                    "full": "foto/082.jpg",
+                    "alt": "[Asakusa] Hozomon & Sensoji",
+                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                    "source": "https://commons.wikimedia.org/wiki/File:Yukata_at_an_incense_counter_in_Asakusa_(55583505747).jpg",
+                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+                  }
+                ]
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Sensoji%20Main%20Hall%20Asakusa",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -2756,17 +2849,23 @@
       },
       "costOriginal": "Total: Gratis (Rp0)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Foto tambahan berlatar toko dan jalan bernuansa Edo sebelum kembali ke tempat sewa yukata."
-          },
-          {
-            "type": "links",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Denboin%20Street%20Asakusa",
-                "label": "Buka lokasi di Google Maps"
+                "type": "paragraph",
+                "text": "Foto tambahan berlatar toko dan jalan bernuansa Edo sebelum kembali ke tempat sewa yukata."
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Denboin%20Street%20Asakusa",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -2979,86 +3078,89 @@
       },
       "costOriginal": "Total: IC ¥178 (Rp20.292) / dewasa",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "heading",
-            "text": "5. Malam: Akihabara & Tokyo Station"
-          },
-          {
-            "type": "paragraph",
-            "text": "Setelah menikmati Jepang tradisional, sekarang giliran anak-anak menjelajahi kawasan teknologi, anime dan game Jepang."
-          },
-          {
-            "type": "paragraph",
-            "text": "Setelah kembali, mulai pisahkan pakaian kotor, oleh-oleh, kosmetik dan barang tax-free. Besok kita akan check-out dan membawa semua koper langsung menuju Ueno, lalu Narita."
-          },
-          {
-            "type": "paragraph",
-            "text": "Lihat anime figures, collectible, action figure dan toko karakter Jepang. Gracia🦋 dan Angel⭐ memilih toko yang disukai sebelum jam tutup."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "topic-1",
+            "type": "information",
+            "title": "5. Malam: Akihabara & Tokyo Station",
+            "blocks": [
               {
-                "src": "foto/thumb/chat-7f34f3f74ff3374744d264b5.jpg.webp",
-                "full": "foto/chat-7f34f3f74ff3374744d264b5.jpg",
-                "alt": "AKIHABARA New Radio Kaikan.jpg",
-                "credit": "Yuukokusya — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:AKIHABARA_New_Radio_Kaikan.jpg"
+                "type": "paragraph",
+                "text": "Setelah menikmati Jepang tradisional, sekarang giliran anak-anak menjelajahi kawasan teknologi, anime dan game Jepang."
               },
               {
-                "src": "foto/thumb/chat-b93e2be20d9e9dd999e356d0.jpg.webp",
-                "full": "foto/chat-b93e2be20d9e9dd999e356d0.jpg",
-                "alt": "Akihabara Radio Kaikan Shopping Building (53416976349).jpg",
-                "credit": "Stephen Kelly from San Francisco, CA, USA — CC BY 2.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Akihabara_Radio_Kaikan_Shopping_Building_(53416976349).jpg"
+                "type": "paragraph",
+                "text": "Setelah kembali, mulai pisahkan pakaian kotor, oleh-oleh, kosmetik dan barang tax-free. Besok kita akan check-out dan membawa semua koper langsung menuju Ueno, lalu Narita."
               },
               {
-                "src": "foto/thumb/chat-1f9e8c1ab9b473df0868d4cd.jpg.webp",
-                "full": "foto/chat-1f9e8c1ab9b473df0868d4cd.jpg",
-                "alt": "Akihabara Radio Kaikan 1st -01.jpg",
-                "credit": "Aimaimyi — CC BY-SA 3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Akihabara_Radio_Kaikan_1st_-01.jpg"
+                "type": "paragraph",
+                "text": "Lihat anime figures, collectible, action figure dan toko karakter Jepang. Gracia🦋 dan Angel⭐ memilih toko yang disukai sebelum jam tutup."
               },
               {
-                "src": "foto/thumb/chat-494312adfb5cff7e147916c0.jpg.webp",
-                "full": "foto/chat-494312adfb5cff7e147916c0.jpg",
-                "alt": "AKIHABARA RADIO KAIKAN.jpg",
-                "credit": "Tokumeigakarinoaoshima — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:AKIHABARA_RADIO_KAIKAN.jpg"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/chat-7f34f3f74ff3374744d264b5.jpg.webp",
+                    "full": "foto/chat-7f34f3f74ff3374744d264b5.jpg",
+                    "alt": "AKIHABARA New Radio Kaikan.jpg",
+                    "credit": "Yuukokusya — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:AKIHABARA_New_Radio_Kaikan.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-b93e2be20d9e9dd999e356d0.jpg.webp",
+                    "full": "foto/chat-b93e2be20d9e9dd999e356d0.jpg",
+                    "alt": "Akihabara Radio Kaikan Shopping Building (53416976349).jpg",
+                    "credit": "Stephen Kelly from San Francisco, CA, USA — CC BY 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Akihabara_Radio_Kaikan_Shopping_Building_(53416976349).jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-1f9e8c1ab9b473df0868d4cd.jpg.webp",
+                    "full": "foto/chat-1f9e8c1ab9b473df0868d4cd.jpg",
+                    "alt": "Akihabara Radio Kaikan 1st -01.jpg",
+                    "credit": "Aimaimyi — CC BY-SA 3.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Akihabara_Radio_Kaikan_1st_-01.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-494312adfb5cff7e147916c0.jpg.webp",
+                    "full": "foto/chat-494312adfb5cff7e147916c0.jpg",
+                    "alt": "AKIHABARA RADIO KAIKAN.jpg",
+                    "credit": "Tokumeigakarinoaoshima — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:AKIHABARA_RADIO_KAIKAN.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/086.jpg.webp",
+                    "full": "foto/086.jpg",
+                    "alt": "[Akihabara] Radio Kaikan",
+                    "credit": "Tsukuba Express — Radio Kaikan",
+                    "source": "https://www.mir.co.jp/zh-cn/sightseeing/img/akihabara_im06.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/084.jpg.webp",
+                    "full": "foto/084.jpg",
+                    "alt": "[Asakusa] Kembali yukata",
+                    "credit": "Openverse: Yukata, obi, geta og hårpynt — karrochan — by-nc-nd — 2.0",
+                    "source": "https://www.flickr.com/photos/41363356@N08/4845935828",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/085.jpg.webp",
+                    "full": "foto/085.jpg",
+                    "alt": "[Asakusa → Akihabara] Metro",
+                    "credit": "Openverse: Bench of The Subway Station / 駅のベンチ — Dakiny — by-nc-nd — 2.0",
+                    "source": "https://www.flickr.com/photos/55658968@N00/14792992148",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
               },
               {
-                "src": "foto/thumb/086.jpg.webp",
-                "full": "foto/086.jpg",
-                "alt": "[Akihabara] Radio Kaikan",
-                "credit": "Tsukuba Express — Radio Kaikan",
-                "source": "https://www.mir.co.jp/zh-cn/sightseeing/img/akihabara_im06.jpg",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              },
-              {
-                "src": "foto/thumb/084.jpg.webp",
-                "full": "foto/084.jpg",
-                "alt": "[Asakusa] Kembali yukata",
-                "credit": "Openverse: Yukata, obi, geta og hårpynt — karrochan — by-nc-nd — 2.0",
-                "source": "https://www.flickr.com/photos/41363356@N08/4845935828",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              },
-              {
-                "src": "foto/thumb/085.jpg.webp",
-                "full": "foto/085.jpg",
-                "alt": "[Asakusa → Akihabara] Metro",
-                "credit": "Openverse: Bench of The Subway Station / 駅のベンチ — Dakiny — by-nc-nd — 2.0",
-                "source": "https://www.flickr.com/photos/55658968@N00/14792992148",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
-              {
-                "url": "https://www.google.com/maps/search/?api=1&query=Akihabara%20Radio%20Kaikan",
-                "label": "Buka lokasi di Google Maps"
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Akihabara%20Radio%20Kaikan",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -3153,38 +3255,44 @@
       },
       "costOriginal": "Total: ramen ¥1.720 (Rp196.080) / tempura ¥2.600–3.600 (Rp296.400–410.400) (4 porsi)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Hidakaya Chuka Soba ¥430 (Rp49.020). Tambahkan gyoza sekitar ¥300 (Rp34.200) sesuai kebutuhan. Alternatif Tenya Tendon ¥650–900 (Rp74.100–102.600) atau Saizeriya."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/087.jpg.webp",
-                "full": "foto/087.jpg",
-                "alt": "[Akihabara] Dinner Hidakaya",
-                "credit": "Wikimedia Commons: Asagaya Tanabata 2015 04.JPG — ITA-ATU — Public domain",
-                "source": "https://commons.wikimedia.org/wiki/File:Asagaya_Tanabata_2015_04.JPG",
-                "sourceArchive": "KREDIT_FOTO.csv"
+                "type": "paragraph",
+                "text": "Hidakaya Chuka Soba ¥430 (Rp49.020). Tambahkan gyoza sekitar ¥300 (Rp34.200) sesuai kebutuhan. Alternatif Tenya Tendon ¥650–900 (Rp74.100–102.600) atau Saizeriya."
               },
               {
-                "src": "foto/thumb/022.jpg.webp",
-                "full": "foto/022.jpg",
-                "alt": "[Shibuya] Ichiran — dinner",
-                "credit": "Referensi foto sebelumnya — tabelog.com",
-                "source": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/231679/cd178692489f6e5cafb8188c95410fd7.jpg?api=v2&token=83f761e",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/087.jpg.webp",
+                    "full": "foto/087.jpg",
+                    "alt": "[Akihabara] Dinner Hidakaya",
+                    "credit": "Wikimedia Commons: Asagaya Tanabata 2015 04.JPG — ITA-ATU — Public domain",
+                    "source": "https://commons.wikimedia.org/wiki/File:Asagaya_Tanabata_2015_04.JPG",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/022.jpg.webp",
+                    "full": "foto/022.jpg",
+                    "alt": "[Shibuya] Ichiran — dinner",
+                    "credit": "Referensi foto sebelumnya — tabelog.com",
+                    "source": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/231679/cd178692489f6e5cafb8188c95410fd7.jpg?api=v2&token=83f761e",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
+              },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Hidakaya%20Akihabara",
-                "label": "Buka lokasi di Google Maps"
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Hidakaya%20Akihabara",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -3292,50 +3400,56 @@
       },
       "costOriginal": "Total: Gratis (Rp0)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Lihat kamera, headphone, gadget, mainan, LEGO dan peralatan elektronik. Periksa kompatibilitas sebelum membeli."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/chat-6d57b681cd01af63dccd698d.jpg.webp",
-                "full": "foto/chat-6d57b681cd01af63dccd698d.jpg",
-                "alt": "Yodobashi-Akiba 2015.JPG",
-                "credit": "正和 — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Yodobashi-Akiba_2015.JPG"
+                "type": "paragraph",
+                "text": "Lihat kamera, headphone, gadget, mainan, LEGO dan peralatan elektronik. Periksa kompatibilitas sebelum membeli."
               },
               {
-                "src": "foto/thumb/chat-03519032732b61e28136e805.jpg.webp",
-                "full": "foto/chat-03519032732b61e28136e805.jpg",
-                "alt": "20240114 Yodobashi Akiba 21.31.17.jpg",
-                "credit": "Matthide127 — CC0",
-                "source": "https://commons.wikimedia.org/wiki/File:20240114_Yodobashi_Akiba_21.31.17.jpg"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/chat-6d57b681cd01af63dccd698d.jpg.webp",
+                    "full": "foto/chat-6d57b681cd01af63dccd698d.jpg",
+                    "alt": "Yodobashi-Akiba 2015.JPG",
+                    "credit": "正和 — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Yodobashi-Akiba_2015.JPG"
+                  },
+                  {
+                    "src": "foto/thumb/chat-03519032732b61e28136e805.jpg.webp",
+                    "full": "foto/chat-03519032732b61e28136e805.jpg",
+                    "alt": "20240114 Yodobashi Akiba 21.31.17.jpg",
+                    "credit": "Matthide127 — CC0",
+                    "source": "https://commons.wikimedia.org/wiki/File:20240114_Yodobashi_Akiba_21.31.17.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-666f13c48cfc529343b9301b.jpg.webp",
+                    "full": "foto/chat-666f13c48cfc529343b9301b.jpg",
+                    "alt": "Yodobashi Akiba Corridor - JACK IN THE DONUTS (2018-10-15, 10.36 by Michael Ocampo).jpg",
+                    "credit": "JACK IN THE DONUTS (44864644784).jpg : Michael Ocampo from United States derivative work: User:Clusternote — CC BY 3.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Yodobashi_Akiba_Corridor_-_JACK_IN_THE_DONUTS_(2018-10-15,_10.36_by_Michael_Ocampo).jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-320cfa3d0d9eb889be8aa077.jpg.webp",
+                    "full": "foto/chat-320cfa3d0d9eb889be8aa077.jpg",
+                    "alt": "Yodobashi Akiba mall.jpg",
+                    "credit": "bfishadow — CC BY 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Yodobashi_Akiba_mall.jpg"
+                  }
+                ]
               },
               {
-                "src": "foto/thumb/chat-666f13c48cfc529343b9301b.jpg.webp",
-                "full": "foto/chat-666f13c48cfc529343b9301b.jpg",
-                "alt": "Yodobashi Akiba Corridor - JACK IN THE DONUTS (2018-10-15, 10.36 by Michael Ocampo).jpg",
-                "credit": "JACK IN THE DONUTS (44864644784).jpg : Michael Ocampo from United States derivative work: User:Clusternote — CC BY 3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Yodobashi_Akiba_Corridor_-_JACK_IN_THE_DONUTS_(2018-10-15,_10.36_by_Michael_Ocampo).jpg"
-              },
-              {
-                "src": "foto/thumb/chat-320cfa3d0d9eb889be8aa077.jpg.webp",
-                "full": "foto/chat-320cfa3d0d9eb889be8aa077.jpg",
-                "alt": "Yodobashi Akiba mall.jpg",
-                "credit": "bfishadow — CC BY 2.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Yodobashi_Akiba_mall.jpg"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
-              {
-                "url": "https://www.google.com/maps/search/?api=1&query=Yodobashi%20Akiba",
-                "label": "Buka lokasi di Google Maps"
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Yodobashi%20Akiba",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -3422,30 +3536,36 @@
       },
       "costOriginal": "Total: Gratis (Rp0)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Foto papan iklan anime dan jalan penuh lampu di kawasan Electric Town dan Chuo-dori."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/088.jpg.webp",
-                "full": "foto/088.jpg",
-                "alt": "[Akihabara] Yodobashi Akiba & Electric Town",
-                "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                "source": "https://commons.wikimedia.org/wiki/File:Akihabara_Night.jpg",
-                "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
+                "type": "paragraph",
+                "text": "Foto papan iklan anime dan jalan penuh lampu di kawasan Electric Town dan Chuo-dori."
+              },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Akihabara%20Electric%20Town%20Chuo%20Dori",
-                "label": "Buka lokasi di Google Maps"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/088.jpg.webp",
+                    "full": "foto/088.jpg",
+                    "alt": "[Akihabara] Yodobashi Akiba & Electric Town",
+                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                    "source": "https://commons.wikimedia.org/wiki/File:Akihabara_Night.jpg",
+                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+                  }
+                ]
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Akihabara%20Electric%20Town%20Chuo%20Dori",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -3546,30 +3666,36 @@
       },
       "costOriginal": "Total: IC ¥155 (Rp17.670) / dewasa + foto gratis",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Foto stasiun bata merah yang bersejarah dan Marunouchi Plaza. Nikmati arsitektur Tokyo pada malam hari."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/089.jpg.webp",
-                "full": "foto/089.jpg",
-                "alt": "[Marunouchi] Tokyo Station & KITTE",
-                "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
-                "source": "https://commons.wikimedia.org/wiki/File:Tokyo-Station-Night.jpg",
-                "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
+                "type": "paragraph",
+                "text": "Foto stasiun bata merah yang bersejarah dan Marunouchi Plaza. Nikmati arsitektur Tokyo pada malam hari."
+              },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Station%20Marunouchi%20Plaza",
-                "label": "Buka lokasi di Google Maps"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/089.jpg.webp",
+                    "full": "foto/089.jpg",
+                    "alt": "[Marunouchi] Tokyo Station & KITTE",
+                    "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                    "source": "https://commons.wikimedia.org/wiki/File:Tokyo-Station-Night.jpg",
+                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+                  }
+                ]
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Station%20Marunouchi%20Plaza",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -3655,29 +3781,35 @@
       },
       "costOriginal": "Total: Gratis (Rp0)",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Foto arsitektur gedung KITTE dan suasana Tokyo malam. Tidak perlu masuk jika toko sudah tutup."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/external-0a9bf7c16d356bd8ac238fd6.jpg.webp",
-                "full": "foto/external-0a9bf7c16d356bd8ac238fd6.jpg",
-                "alt": "KITTE Marunouchi — foto referensi",
-                "credit": "KITTE Marunouchi — foto referensi",
-                "source": "https://note.com/dateannnai/n/n89ae648e6070"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
+                "type": "paragraph",
+                "text": "Foto arsitektur gedung KITTE dan suasana Tokyo malam. Tidak perlu masuk jika toko sudah tutup."
+              },
               {
-                "url": "https://www.google.com/maps/search/?api=1&query=KITTE%20Marunouchi",
-                "label": "Buka lokasi di Google Maps"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/external-0a9bf7c16d356bd8ac238fd6.jpg.webp",
+                    "full": "foto/external-0a9bf7c16d356bd8ac238fd6.jpg",
+                    "alt": "KITTE Marunouchi — foto referensi",
+                    "credit": "KITTE Marunouchi — foto referensi",
+                    "source": "https://note.com/dateannnai/n/n89ae648e6070"
+                  }
+                ]
+              },
+              {
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=KITTE%20Marunouchi",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -3840,59 +3972,65 @@
       },
       "costOriginal": "Total: IC ¥399–499 (Rp45.486–56.886) / dewasa + belanja pribadi",
       "narrative": {
-        "blocks": [
+        "records": [
           {
-            "type": "paragraph",
-            "text": "Belanja utama Vina🌷 : kosmetik, skincare, KitKat, souvenir. Bandingkan catatan hari pertama; sisakan waktu kasir dan registrasi tax-free. Referensi tutup 23.00. Stok belum dijamin."
-          },
-          {
-            "type": "photos",
-            "items": [
+            "id": "overview",
+            "type": "overview",
+            "blocks": [
               {
-                "src": "foto/thumb/091.jpg.webp",
-                "full": "foto/091.jpg",
-                "alt": "[Kamata] Don Quijote Keikyu-Kamata",
-                "credit": "Referensi foto sebelumnya — www.bcnretail.com",
-                "source": "https://bcnretail.kuroco.app/files/topics/376369_ext_75_0.jpg?v=1699304403",
-                "sourceArchive": "KREDIT_FOTO.csv"
+                "type": "paragraph",
+                "text": "Belanja utama Vina🌷 : kosmetik, skincare, KitKat, souvenir. Bandingkan catatan hari pertama; sisakan waktu kasir dan registrasi tax-free. Referensi tutup 23.00. Stok belum dijamin."
               },
               {
-                "src": "foto/thumb/chat-3efc0b4e7c90aec8eea80c3e.jpg.webp",
-                "full": "foto/chat-3efc0b4e7c90aec8eea80c3e.jpg",
-                "alt": "JREast-Keihin-tohoku-line-JK17-Kamata-station-sign-20161112-124625.jpg",
-                "credit": "LERK — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:JREast-Keihin-tohoku-line-JK17-Kamata-station-sign-20161112-124625.jpg"
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/091.jpg.webp",
+                    "full": "foto/091.jpg",
+                    "alt": "[Kamata] Don Quijote Keikyu-Kamata",
+                    "credit": "Referensi foto sebelumnya — www.bcnretail.com",
+                    "source": "https://bcnretail.kuroco.app/files/topics/376369_ext_75_0.jpg?v=1699304403",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/chat-3efc0b4e7c90aec8eea80c3e.jpg.webp",
+                    "full": "foto/chat-3efc0b4e7c90aec8eea80c3e.jpg",
+                    "alt": "JREast-Keihin-tohoku-line-JK17-Kamata-station-sign-20161112-124625.jpg",
+                    "credit": "LERK — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:JREast-Keihin-tohoku-line-JK17-Kamata-station-sign-20161112-124625.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-1ad56312b6a8cd133eeed5fe.jpg.webp",
+                    "full": "foto/chat-1ad56312b6a8cd133eeed5fe.jpg",
+                    "alt": "JR Tokyo Station Platform 5・6 (Yamanote Line・Keihin-Tohoku Line).jpg",
+                    "credit": "Mister0124 — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:JR_Tokyo_Station_Platform_5%E3%83%BB6_(Yamanote_Line%E3%83%BBKeihin-Tohoku_Line).jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-8c3e406c4dc922a094bee9f3.jpg.webp",
+                    "full": "foto/chat-8c3e406c4dc922a094bee9f3.jpg",
+                    "alt": "JR Tokyo Station Platform 3・4 (Keihin-Tohoku Line・Yamanote Line).jpg",
+                    "credit": "Mister0124 — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:JR_Tokyo_Station_Platform_3%E3%83%BB4_(Keihin-Tohoku_Line%E3%83%BBYamanote_Line).jpg"
+                  },
+                  {
+                    "src": "foto/thumb/090.jpg.webp",
+                    "full": "foto/090.jpg",
+                    "alt": "[Marunouchi → Kamata] Kereta",
+                    "credit": "Wikimedia Commons: 京浜東北線のJR東日本E233系電車.jpg — 延岡 — CC0",
+                    "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E6%B5%9C%E6%9D%B1%E5%8C%97%E7%B7%9A%E3%81%AEJR%E6%9D%B1%E6%97%A5%E6%9C%ACE233%E7%B3%BB%E9%9B%BB%E8%BB%8A.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
               },
               {
-                "src": "foto/thumb/chat-1ad56312b6a8cd133eeed5fe.jpg.webp",
-                "full": "foto/chat-1ad56312b6a8cd133eeed5fe.jpg",
-                "alt": "JR Tokyo Station Platform 5・6 (Yamanote Line・Keihin-Tohoku Line).jpg",
-                "credit": "Mister0124 — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:JR_Tokyo_Station_Platform_5%E3%83%BB6_(Yamanote_Line%E3%83%BBKeihin-Tohoku_Line).jpg"
-              },
-              {
-                "src": "foto/thumb/chat-8c3e406c4dc922a094bee9f3.jpg.webp",
-                "full": "foto/chat-8c3e406c4dc922a094bee9f3.jpg",
-                "alt": "JR Tokyo Station Platform 3・4 (Keihin-Tohoku Line・Yamanote Line).jpg",
-                "credit": "Mister0124 — CC BY-SA 4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:JR_Tokyo_Station_Platform_3%E3%83%BB4_(Keihin-Tohoku_Line%E3%83%BBYamanote_Line).jpg"
-              },
-              {
-                "src": "foto/thumb/090.jpg.webp",
-                "full": "foto/090.jpg",
-                "alt": "[Marunouchi → Kamata] Kereta",
-                "credit": "Wikimedia Commons: 京浜東北線のJR東日本E233系電車.jpg — 延岡 — CC0",
-                "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E6%B5%9C%E6%9D%B1%E5%8C%97%E7%B7%9A%E3%81%AEJR%E6%9D%B1%E6%97%A5%E6%9C%ACE233%E7%B3%BB%E9%9B%BB%E8%BB%8A.jpg",
-                "sourceArchive": "KREDIT_FOTO.csv"
-              }
-            ]
-          },
-          {
-            "type": "links",
-            "items": [
-              {
-                "url": "https://www.google.com/maps/search/?api=1&query=Don%20Quijote%20Keikyu%20Kamata",
-                "label": "Buka lokasi di Google Maps"
+                "type": "links",
+                "items": [
+                  {
+                    "url": "https://www.google.com/maps/search/?api=1&query=Don%20Quijote%20Keikyu%20Kamata",
+                    "label": "Buka lokasi di Google Maps"
+                  }
+                ]
               }
             ]
           }
@@ -3981,84 +4119,89 @@
     ]
   },
   "narrative": {
-    "blocks": [
+    "records": [
       {
-        "type": "heading",
-        "text": "Traditional Japan & Yukata Day"
+        "id": "topic-1",
+        "type": "information",
+        "title": "Traditional Japan & Yukata Day",
+        "blocks": []
       },
       {
-        "type": "paragraph",
-        "text": "**Shibamata → Skytree → Asakusa → Akihabara → Tokyo Station**"
-      },
-      {
-        "type": "photos",
-        "items": [
+        "id": "topic-2",
+        "type": "information",
+        "title": "Shibamata → Skytree → Asakusa → Akihabara → Tokyo Station",
+        "blocks": [
           {
-            "url": "https://images.openai.com/static-rsc-4/WLohL_-vH6zriHPwkd2cDeM5ulVXrxnfF834S3R2uxHRhk6Wt_JiPT_SI32MsbmeuiyfLFIXPG8N66CheH0aQJp4jhrmCKX2ETu2Mb15VnBMW93aZ99r9IsDNtVafuelybujLpQnANXBxDzy-A49-3O6QXMqqMmN1Wbnh7g_kp8?purpose=inline",
-            "alt": "Rincones secretos de Tokio para descubrir la cultura más auténtica de la ciudad | Inout Viajes"
+            "type": "photos",
+            "items": [
+              {
+                "url": "https://images.openai.com/static-rsc-4/WLohL_-vH6zriHPwkd2cDeM5ulVXrxnfF834S3R2uxHRhk6Wt_JiPT_SI32MsbmeuiyfLFIXPG8N66CheH0aQJp4jhrmCKX2ETu2Mb15VnBMW93aZ99r9IsDNtVafuelybujLpQnANXBxDzy-A49-3O6QXMqqMmN1Wbnh7g_kp8?purpose=inline",
+                "alt": "Rincones secretos de Tokio para descubrir la cultura más auténtica de la ciudad | Inout Viajes"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/y1pmG8QHPklR7vR6Na7JWYpjxnnlKfpFj9xG6kHJAyuK0e4HXuiZWG6jfq7jnrtq5buD3ZJr_z5JIvL3lYEm2rFN4p4kn35JMsnPEwC_Oeg75-GWKCtYP8JHDBHMWdgJUbDTawKWZblDMEbBPENtSi0J0YbnntIAf2oXxSHZUnr1uN3MAuAOc8AivnqWNnQn?purpose=inline",
+                "alt": "Asian mom and daughters wearing traditional Japanese clothing in Japan. Attractive family traveler feel happy and relax enjoy wearing kimono traveling and visiting Asakusa during holiday vacation trip"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/1ed6GeoREc75MuAqiK4b9WuCYmH8EmVUZSVzWIiA95cKM2XGmfGdNkH5GpKpqDiw9FzWmG8ipu8WKx2DM5WG6FeB692QRL_cLxdeJKVpb7rWNgmTql5mUXoQ5faG2SCeaWA7Jm5tYkk-A2gpjBjZbrB9id7Fsn5C8Oo5512pNOKzKs9HuBZu8rbxw9zbbABe?purpose=inline",
+                "alt": "Akihabara, Tokyo, Japan"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/jdbNLZzZjKJb5KxSV-pH5O4xSZS1ibDyl3oSchvKCmzL2JkUsZVsbv2InWe84wfcZbgB_Fl36jqG2p7JsJdZjq1Gs0Wesby2zBAaB4gqoUnvmNlzxdGdWdiDNvitV0cRskrU9c8dL-NkYZP8z6m0DvgaDpcG6QbByL7jTllmFV8?purpose=inline",
+                "alt": "VASARA Kimono Rental Asakusa Flagship Store"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/K7QBtGbYoB2anQEaO5bBQy6rtaTeBLvrzguzdExI3xIbkzixFpoEgCxscdKQ8fCxf18AWpOOpqUeS0OIuKZqFyyPV6NM7-0W90i8gFymbvDiOcYdWBEC-rdh_jto2sBkcL1_-2FJXAX_t_6JXgeGTmlq3aZ0P4gtjKaS8TIOhhQ?purpose=inline",
+                "alt": "ギャップ東京　〜柴又で見つける幸せなもの〜｜誰かの散歩マガジン サンポー"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/yzd6JNbepihrOInl6xQKU8lp2_4lLP9HOrsbPU0SnV7k1Jt8nFQgbLJOPZ7K8GxsIXqs2MNJC9l9kzo2-REh7omo4yPP9yQ_5Y0QtaWdKCdP7-iXO9fX9PCOD64TQc9FQUL8Apxs1Xw_xuXwAesXeYYcXd2qwptQ6YnF5Iv1Alg?purpose=inline",
+                "alt": "Tokyo Family Photo Experience (Paare und Freunde können ebenfalls fotografiert werden) zur Verfügung gestellt von 東京の地元のプロの写真家との写真撮影 | Asakusa, Japan - Tripadvisor"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/ArRHXppvZDmCvAyypsce9WB7OUyMY0uOU0co7Def_Oo7r2kZo0RUqwcZ7k_CPeBmLV2t6TMJFmeMV1AzH_88F_-PTMXDnH-s8_2Oj4uFabsIZ2hhdWOgUbt4f1V0EA9VQjZC1jLBeZ_fkGhIIfjmvn6D5jVEPzZv_Ch-w44X0HQ?purpose=inline",
+                "alt": "Anime Lifestyle - Nipino.com - Bridging Japan and the Philippines Online"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/5ESEZlE5E6voaIsX2Ei_PKqLWLjSObGyshIeu4T9jkKXpHc2nMXvd2H36Hf8n26gBKryWynzWsR_t2ZThY2KvPoVx0hxMEwjJkH2E6g2U_HPQd18ZjQ0Jq5U_suGZwODz2ke7hbK_uYc39Ea7IZJt7VXutM4wqE01GFKT0cbS5Y?purpose=inline",
+                "alt": "【淺草和服拍照景點2025】避開雷門人潮！攝影師推薦4個絕美秘境 (淺草寺後方及東側機位)"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/TpcuMSLv-U8tEcQsV8wUYQBniQ-9c3hCuU9MqsMYzG6IpO8EwtwkwF7k5srdEmd533pIrevrPSvK5kcK0bNHnHPzGodH6N9ZpedxoVs5OMLAnpXGREI46eujvnc_m0Pbp9LNtcpwAr0Kvq8OKi4dfkBzNyFyBn0DBUPshnnl7JI?purpose=inline",
+                "alt": "Sensoji Temple"
+              }
+            ]
           },
           {
-            "url": "https://images.openai.com/static-rsc-4/y1pmG8QHPklR7vR6Na7JWYpjxnnlKfpFj9xG6kHJAyuK0e4HXuiZWG6jfq7jnrtq5buD3ZJr_z5JIvL3lYEm2rFN4p4kn35JMsnPEwC_Oeg75-GWKCtYP8JHDBHMWdgJUbDTawKWZblDMEbBPENtSi0J0YbnntIAf2oXxSHZUnr1uN3MAuAOc8AivnqWNnQn?purpose=inline",
-            "alt": "Asian mom and daughters wearing traditional Japanese clothing in Japan. Attractive family traveler feel happy and relax enjoy wearing kimono traveling and visiting Asakusa during holiday vacation trip"
+            "type": "photos",
+            "items": [
+              {
+                "url": "https://images.openai.com/static-rsc-4/LPiqRehx9_FAGtqN9alnpO-Nt2RKKfXEyUqwy47NY7geilJLieEKeKjvk5KUnMfUCCc-a0uM_SNqGakQwHuD-1FDSQ2MG_LzBtCgNdGGi0pGsxyR4eLHndaFLkqKSt73WkLXBIeUUVjas4xv3MnE73MtmDob7fXsJyNKonYrxW0?purpose=inline",
+                "alt": "柴又のパワースポットと寅さんの名言巡り"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/9aTWaTKcnYUCiAchCAiPPd7x8iqbRSqHHgEPkzvqbG7OuaoOOSnUNb6lU8HhTP9U_UdCU97jL80a0152Z7yme0OSVg1HV8bHGyvxtp1NUKrjHA50BCQ3l3c546eaJ_9ocXnHPNgYoarH1B1fNjEYNmlEEMaK7y2QvCPjKrjIWWE?purpose=inline",
+                "alt": "まだまだ暑い夏の浅草を満喫するなら！大吉の「浴衣レンタル」が 断然 おすすめ！ | kimono-daikichiのブログ"
+              }
+            ]
           },
           {
-            "url": "https://images.openai.com/static-rsc-4/1ed6GeoREc75MuAqiK4b9WuCYmH8EmVUZSVzWIiA95cKM2XGmfGdNkH5GpKpqDiw9FzWmG8ipu8WKx2DM5WG6FeB692QRL_cLxdeJKVpb7rWNgmTql5mUXoQ5faG2SCeaWA7Jm5tYkk-A2gpjBjZbrB9id7Fsn5C8Oo5512pNOKzKs9HuBZu8rbxw9zbbABe?purpose=inline",
-            "alt": "Akihabara, Tokyo, Japan"
+            "type": "paragraph",
+            "text": "Hari ini akan menjadi salah satu hari paling spesial untuk **Vina, Gracia dan Angel**. Kita mulai dengan menikmati jalanan Jepang tempo dulu, mengunjungi rumah tradisional asli, lalu sore hari ketiganya akan mengenakan yukata dan berfoto bersama di Asakusa."
           },
           {
-            "url": "https://images.openai.com/static-rsc-4/jdbNLZzZjKJb5KxSV-pH5O4xSZS1ibDyl3oSchvKCmzL2JkUsZVsbv2InWe84wfcZbgB_Fl36jqG2p7JsJdZjq1Gs0Wesby2zBAaB4gqoUnvmNlzxdGdWdiDNvitV0cRskrU9c8dL-NkYZP8z6m0DvgaDpcG6QbByL7jTllmFV8?purpose=inline",
-            "alt": "VASARA Kimono Rental Asakusa Flagship Store"
+            "type": "paragraph",
+            "text": "Ayah menjadi fotografer keluarga. Kita tidak perlu mengeluarkan biaya fotografer profesional atau menyewa yukata untuk empat orang."
           },
           {
-            "url": "https://images.openai.com/static-rsc-4/K7QBtGbYoB2anQEaO5bBQy6rtaTeBLvrzguzdExI3xIbkzixFpoEgCxscdKQ8fCxf18AWpOOpqUeS0OIuKZqFyyPV6NM7-0W90i8gFymbvDiOcYdWBEC-rdh_jto2sBkcL1_-2FJXAX_t_6JXgeGTmlq3aZ0P4gtjKaS8TIOhhQ?purpose=inline",
-            "alt": "ギャップ東京　〜柴又で見つける幸せなもの〜｜誰かの散歩マガジン サンポー"
+            "type": "paragraph",
+            "text": "Hari untuk membuat kenangan keluarga dengan suasana Jepang tradisional."
           },
           {
-            "url": "https://images.openai.com/static-rsc-4/yzd6JNbepihrOInl6xQKU8lp2_4lLP9HOrsbPU0SnV7k1Jt8nFQgbLJOPZ7K8GxsIXqs2MNJC9l9kzo2-REh7omo4yPP9yQ_5Y0QtaWdKCdP7-iXO9fX9PCOD64TQc9FQUL8Apxs1Xw_xuXwAesXeYYcXd2qwptQ6YnF5Iv1Alg?purpose=inline",
-            "alt": "Tokyo Family Photo Experience (Paare und Freunde können ebenfalls fotografiert werden) zur Verfügung gestellt von 東京の地元のプロの写真家との写真撮影 | Asakusa, Japan - Tripadvisor"
-          },
-          {
-            "url": "https://images.openai.com/static-rsc-4/ArRHXppvZDmCvAyypsce9WB7OUyMY0uOU0co7Def_Oo7r2kZo0RUqwcZ7k_CPeBmLV2t6TMJFmeMV1AzH_88F_-PTMXDnH-s8_2Oj4uFabsIZ2hhdWOgUbt4f1V0EA9VQjZC1jLBeZ_fkGhIIfjmvn6D5jVEPzZv_Ch-w44X0HQ?purpose=inline",
-            "alt": "Anime Lifestyle - Nipino.com - Bridging Japan and the Philippines Online"
-          },
-          {
-            "url": "https://images.openai.com/static-rsc-4/5ESEZlE5E6voaIsX2Ei_PKqLWLjSObGyshIeu4T9jkKXpHc2nMXvd2H36Hf8n26gBKryWynzWsR_t2ZThY2KvPoVx0hxMEwjJkH2E6g2U_HPQd18ZjQ0Jq5U_suGZwODz2ke7hbK_uYc39Ea7IZJt7VXutM4wqE01GFKT0cbS5Y?purpose=inline",
-            "alt": "【淺草和服拍照景點2025】避開雷門人潮！攝影師推薦4個絕美秘境 (淺草寺後方及東側機位)"
-          },
-          {
-            "url": "https://images.openai.com/static-rsc-4/TpcuMSLv-U8tEcQsV8wUYQBniQ-9c3hCuU9MqsMYzG6IpO8EwtwkwF7k5srdEmd533pIrevrPSvK5kcK0bNHnHPzGodH6N9ZpedxoVs5OMLAnpXGREI46eujvnc_m0Pbp9LNtcpwAr0Kvq8OKi4dfkBzNyFyBn0DBUPshnnl7JI?purpose=inline",
-            "alt": "Sensoji Temple"
+            "type": "paragraph",
+            "text": "DAY 05 — Sabtu · 17 Juli 2027 Hari spesial Vina🌷 , Gracia🦋 dan Angel⭐ mengenakan yukata, dengan Papa📷 sebagai fotografer keluarga."
           }
         ]
-      },
-      {
-        "type": "photos",
-        "items": [
-          {
-            "url": "https://images.openai.com/static-rsc-4/LPiqRehx9_FAGtqN9alnpO-Nt2RKKfXEyUqwy47NY7geilJLieEKeKjvk5KUnMfUCCc-a0uM_SNqGakQwHuD-1FDSQ2MG_LzBtCgNdGGi0pGsxyR4eLHndaFLkqKSt73WkLXBIeUUVjas4xv3MnE73MtmDob7fXsJyNKonYrxW0?purpose=inline",
-            "alt": "柴又のパワースポットと寅さんの名言巡り"
-          },
-          {
-            "url": "https://images.openai.com/static-rsc-4/9aTWaTKcnYUCiAchCAiPPd7x8iqbRSqHHgEPkzvqbG7OuaoOOSnUNb6lU8HhTP9U_UdCU97jL80a0152Z7yme0OSVg1HV8bHGyvxtp1NUKrjHA50BCQ3l3c546eaJ_9ocXnHPNgYoarH1B1fNjEYNmlEEMaK7y2QvCPjKrjIWWE?purpose=inline",
-            "alt": "まだまだ暑い夏の浅草を満喫するなら！大吉の「浴衣レンタル」が 断然 おすすめ！ | kimono-daikichiのブログ"
-          }
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "Hari ini akan menjadi salah satu hari paling spesial untuk **Vina, Gracia dan Angel**. Kita mulai dengan menikmati jalanan Jepang tempo dulu, mengunjungi rumah tradisional asli, lalu sore hari ketiganya akan mengenakan yukata dan berfoto bersama di Asakusa."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ayah menjadi fotografer keluarga. Kita tidak perlu mengeluarkan biaya fotografer profesional atau menyewa yukata untuk empat orang."
-      },
-      {
-        "type": "paragraph",
-        "text": "Hari untuk membuat kenangan keluarga dengan suasana Jepang tradisional."
-      },
-      {
-        "type": "paragraph",
-        "text": "DAY 05 — Sabtu · 17 Juli 2027 Hari spesial Vina🌷 , Gracia🦋 dan Angel⭐ mengenakan yukata, dengan Papa📷 sebagai fotografer keluarga."
       }
     ]
   }
