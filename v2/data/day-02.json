@@ -15,7 +15,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/027.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-2-1-detail1",
@@ -30,7 +32,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/027.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-3-0",
@@ -49,7 +53,9 @@
           ],
           "critical": false,
           "optional": true,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-3-1",
@@ -59,7 +65,9 @@
           "links": [],
           "critical": false,
           "optional": true,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-3-2",
@@ -69,7 +77,9 @@
           "links": [],
           "critical": false,
           "optional": true,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-3-3",
@@ -79,7 +89,9 @@
           "links": [],
           "critical": false,
           "optional": true,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/011.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-3-3-sub1",
@@ -89,7 +101,9 @@
           "links": [],
           "critical": false,
           "optional": true,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/011.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-3-3-sub2",
@@ -126,7 +140,9 @@
           "links": [],
           "critical": false,
           "optional": true,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/009.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -151,6 +167,44 @@
           "alt": "[Kōjiya → Shinjuku] Komuter",
           "credit": "Openverse: Keikyu 1000 Series (2nd Generation) : 京急1000形電車 (2代) — Dakiny — by-nc-nd — 2.0",
           "source": "https://www.flickr.com/photos/55658968@N00/16157625598",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/027.jpg.webp",
+          "full": "foto/027.jpg",
+          "alt": "[Shibuya → Kōjiya] Pulang Sho",
+          "credit": "Nexture — kereta di stasiun Kōjiya",
+          "source": "https://cdn.img-asp.jp/cms/577037_4_0_0_1.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/007.jpg.webp",
+          "full": "foto/007.jpg",
+          "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
+          "credit": "Wikimedia Commons — Kōjiya south station building",
+          "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+          "full": "foto/chat-ca6319cb73f10068e996169b.jpg",
+          "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg",
+          "credit": "othree — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2013-04-04_Platforms_of_Shinagawa_Station_(Keikyu).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
+          "full": "foto/chat-9e8eb9ef109fd1de6ccd073a.jpg",
+          "alt": "JR Yamanote-Line Meguro Station Central Gates.jpg",
+          "credit": "Mister0124 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Central_Gates.jpg"
+        },
+        {
+          "src": "foto/thumb/011.jpg.webp",
+          "full": "foto/011.jpg",
+          "alt": "[Meguro → Harajuku] Kereta dan bus",
+          "credit": "Wikimedia Commons: JR Yamanote-Line Meguro Station Platform.jpg — Mister0124 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Platform.jpg",
           "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
@@ -192,7 +246,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-5aaf847d9e840c3baef185a7.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -235,7 +291,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/011.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-5-0-sub1",
@@ -245,7 +303,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/011.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-5-1",
@@ -255,7 +315,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-5-1-sub1",
@@ -276,7 +338,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/012.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s14-6-0",
@@ -291,7 +355,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/043.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-6-1",
@@ -301,7 +367,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/012.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -357,6 +425,14 @@
           "alt": "JREast-Yamanote-line-JY22-Meguro-station-sign-20170907-152022.jpg",
           "credit": "LERK — CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:JREast-Yamanote-line-JY22-Meguro-station-sign-20170907-152022.jpg"
+        },
+        {
+          "src": "foto/thumb/011.jpg.webp",
+          "full": "foto/011.jpg",
+          "alt": "[Meguro → Harajuku] Kereta dan bus",
+          "credit": "Wikimedia Commons: JR Yamanote-Line Meguro Station Platform.jpg — Mister0124 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Platform.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Cari udon, nasi set atau makanan Jepang di Harakado. Pilihan hemat: Matsuya Gyumeshi ¥480 (Rp54.720) atau Marugame Kake Udon ¥390 (Rp44.460) jika cabang sesuai rute. Anggaran food hall ¥700–1.000 (Rp79.800–114.000) per porsi.",
@@ -397,7 +473,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-8527c6905d451fab81856afd.jpg.webp",
+          "photoMatch": "metadata"
         },
         {
           "id": "s14-7-1-sub1",
@@ -407,7 +485,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-8527c6905d451fab81856afd.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -479,7 +559,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-0eeb76152ad40bc7b56a4974.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -558,7 +640,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-23cdcc19ff98e44d9b04f48d.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -637,7 +721,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/016.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -693,7 +779,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/017.jpg.webp",
+          "photoMatch": "metadata"
         },
         {
           "id": "s14-11-1",
@@ -870,7 +958,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-b2d523b33043493e7cdeb948.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s14-104-1-sub1",
@@ -880,7 +970,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-b2d523b33043493e7cdeb948.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -1040,7 +1132,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/011.jpg.webp",
+          "photoMatch": "metadata"
         },
         {
           "id": "s14-14-1",
@@ -1050,7 +1144,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-14-2",
@@ -1060,7 +1156,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/011.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-14-3",
@@ -1070,7 +1168,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-11d197dae5f4583ac124bb53.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s14-105-0",
@@ -1085,7 +1185,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-11d197dae5f4583ac124bb53.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s14-105-1",
@@ -1114,6 +1216,13 @@
           "credit": "Wikimedia Commons: JR Yamanote-Line Meguro Station Platform.jpg — Mister0124 — CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Platform.jpg",
           "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
+          "full": "foto/chat-9e8eb9ef109fd1de6ccd073a.jpg",
+          "alt": "JR Yamanote-Line Meguro Station Central Gates.jpg",
+          "credit": "Mister0124 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Central_Gates.jpg"
         }
       ],
       "description": "Foto keluarga bersama patung anjing legendaris yang terkenal karena kesetiaannya kepada sang pemilik.",
@@ -1224,7 +1333,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-7cc339bfd6140e5b74fd8e0f.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-15-1-sub1",
@@ -1234,7 +1345,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-7cc339bfd6140e5b74fd8e0f.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-16-1",
@@ -1326,7 +1439,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/118.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-17-2",
@@ -1336,7 +1451,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/023.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -1355,6 +1472,14 @@
           "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
           "source": "https://commons.wikimedia.org/wiki/File:Product_display_in_Don_Quijote_Shibuya_branch.jpg",
           "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+        },
+        {
+          "src": "foto/thumb/118.jpg.webp",
+          "full": "foto/118.jpg",
+          "alt": "[Jewel] Pokémon Center Singapore",
+          "credit": "CNA — Pokémon Center Singapore",
+          "source": "https://dam.mediacorp.sg/image/upload/s--kfa3dy0e--/c_crop%2Ch_1200%2Cw_1600%2Cx_0%2Cy_4/c_fill%2Cg_auto%2Ch_523%2Cw_693/fl_relative%2Cg_south_east%2Cl_mediacorp%3Acna%3Awatermark%3A2021-08%3Acna%2Cw_0.1/f_auto%2Cq_auto/v1/mediacorp/cna/image/2026/06/29/plush_pokemons_front_space_pokemon_center_lindsay_jialin.jpg?itok=EYx3Y1iR",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Pokémon Center, Nintendo TOKYO, Capcom Store, karakter game dan merchandise Jepang untuk Gracia🦋 dan Angel⭐ . Lihat Mario dan Mewtwo; cek timed entry jika ramai dan jam tutup toko.",
@@ -1395,7 +1520,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-d1780bb97190885efe6ada2f.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -1466,7 +1593,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-c5c2ac6850b9e30b4aee4c3d.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -1513,7 +1642,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-6fa66e0cd598e3d43b871498.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s14-20-1",
@@ -1523,7 +1654,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-6fa66e0cd598e3d43b871498.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [

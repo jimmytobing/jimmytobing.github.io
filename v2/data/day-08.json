@@ -55,7 +55,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-15380d55006c3957ac2559ad.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s19-108-0",
@@ -70,7 +72,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/133.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s19-108-booking",
@@ -80,7 +84,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s20-0-0",
@@ -184,6 +190,13 @@
           "alt": "Contoh Premium Queen Cabin YOTELAIR (hotel belum dipilih; bukan kamar 4 orang)",
           "credit": "Contoh Premium Queen Cabin YOTELAIR (hotel belum dipilih; bukan kamar 4 orang)",
           "source": "https://www.yotel.com/en/hotels/yotelair-singapore-changi-airport"
+        },
+        {
+          "src": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "full": "foto/chat-9f991b6993e9fc21d71cb463.jpg",
+          "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg",
+          "credit": "Simon_sees from Australia — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Scoot,_Boeing_787-9_Dreamliner,_9V-OJC_(20263290186).jpg"
         }
       ],
       "description": "Coba kaya toast, telur setengah matang dan kopi atau teh khas Singapura sebelum berangkat. Pilih kopitiam atau food court yang dekat.",
@@ -217,7 +230,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/028.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s20-1-1",
@@ -227,7 +242,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-909c15595af2b0555df187c7.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s20-1-2",
@@ -246,7 +263,9 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-909c15595af2b0555df187c7.jpg.webp",
+          "photoMatch": "metadata"
         },
         {
           "id": "s20-2-1",
@@ -256,7 +275,9 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-6d868e4c612f2807b2ba765e.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s20-3-0",
@@ -286,7 +307,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-5b404fa9bf95ff7cc1a1961e.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s20-4-0",
@@ -301,7 +324,9 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": true
+          "fixed": true,
+          "photoSrc": "foto/thumb/chat-909c15595af2b0555df187c7.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s20-4-1",
@@ -311,7 +336,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-5b404fa9bf95ff7cc1a1961e.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s20-4-2",
@@ -321,7 +348,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-5b404fa9bf95ff7cc1a1961e.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s20-5-0",
@@ -336,7 +365,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/001.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s20-5-1",
@@ -346,7 +377,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-5b404fa9bf95ff7cc1a1961e.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -433,6 +466,22 @@
           "alt": "Scoot Airbus A320 9V-TRL Singapore 2025 (04).jpg",
           "credit": "Bahnfrend — CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Scoot_Airbus_A320_9V-TRL_Singapore_2025_(04).jpg"
+        },
+        {
+          "src": "foto/thumb/028.jpg.webp",
+          "full": "foto/028.jpg",
+          "alt": "Contoh onigiri konbini untuk sarapan",
+          "credit": "Wikimedia Commons: Onigiri at a convenience store by typester in Kamakura.jpg — typester from Kamakura , Kanagawa — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Onigiri_at_a_convenience_store_by_typester_in_Kamakura.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/001.jpg.webp",
+          "full": "foto/001.jpg",
+          "alt": "[Jakarta] Terminal 3 Soekarno-Hatta",
+          "credit": "Kompas — Terminal 3",
+          "source": "https://asset.kompas.com/crops/39UhFnD1YKwLurjRzi1s78-yt6w%3D/103x144%3A983x730/1200x800/data/photo/2021/04/23/6082cffaa85f1.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "",

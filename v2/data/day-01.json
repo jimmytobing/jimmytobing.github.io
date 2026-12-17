@@ -57,7 +57,9 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s13-1-0",
@@ -76,7 +78,9 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/001.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s13-1-1",
@@ -97,7 +101,9 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/001.jpg.webp",
+          "photoMatch": "metadata"
         },
         {
           "id": "s13-2-0",
@@ -123,7 +129,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s13-2-2",
@@ -164,7 +172,9 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s13-3-2",
@@ -174,7 +184,9 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s13-3-3",
@@ -184,7 +196,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s13-3-4",
@@ -194,7 +208,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s13-3-5",
@@ -204,7 +220,9 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s13-3-6",
@@ -214,7 +232,9 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s13-4-0",
@@ -229,7 +249,9 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": true
+          "fixed": true,
+          "photoSrc": "foto/thumb/chat-c3b6e6d3a75f68804286abb5.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s13-4-1",
@@ -239,7 +261,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-8a50c0c1ece2557d8287cbb1.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s13-4-2",
@@ -249,7 +273,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s13-4-3",
@@ -259,7 +285,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s13-4-4",
@@ -269,7 +297,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s13-4-5",
@@ -279,7 +309,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-bd96ba168471f8f851f711f0.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-0-0",
@@ -298,7 +330,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-bd96ba168471f8f851f711f0.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-0-1",
@@ -308,7 +342,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s14-0-2",
@@ -318,7 +354,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s14-0-3",
@@ -328,7 +366,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-bd96ba168471f8f851f711f0.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-1-0",
@@ -358,7 +398,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-1-2",
@@ -368,7 +410,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s14-101-0",
@@ -383,7 +427,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-2-0",
@@ -398,7 +444,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category"
         }
       ],
       "photos": [
@@ -548,6 +596,21 @@
           "alt": "[Changi] Scoot check-in",
           "credit": "Singapore Airlines — foto kiosk Scoot",
           "source": "https://www.singaporeair.com/en_UK/sg/plan-travel/partner-airlines/scoot/sia-scoot-codeshare-flights/",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/chat-8a50c0c1ece2557d8287cbb1.jpg.webp",
+          "full": "foto/chat-8a50c0c1ece2557d8287cbb1.jpg",
+          "alt": "Onigiri Bought at a Convenience Store.jpg",
+          "credit": "user:Amagase — CC BY-SA 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Onigiri_Bought_at_a_Convenience_Store.jpg"
+        },
+        {
+          "src": "foto/thumb/007.jpg.webp",
+          "full": "foto/007.jpg",
+          "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
+          "credit": "Wikimedia Commons — Kōjiya south station building",
+          "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
           "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],

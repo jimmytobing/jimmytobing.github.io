@@ -67,7 +67,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-c30ce5f62d02ede8c1a2789a.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s19-2-0",
@@ -114,7 +116,9 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/111.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s19-3-0",
@@ -175,7 +179,9 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/114.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s19-5-0",
@@ -190,7 +196,9 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": true
+          "fixed": true,
+          "photoSrc": "foto/thumb/114.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s19-5-1",
@@ -200,7 +208,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/028.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s19-5-2",
@@ -210,7 +220,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/117.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s19-5-3",
@@ -220,7 +232,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/117.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s19-5-4",
@@ -230,7 +244,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/115.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s19-6-0",
@@ -260,7 +276,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/113.jpg.webp",
+          "photoMatch": "metadata"
         },
         {
           "id": "s19-7-0",
@@ -290,7 +308,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/117.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s19-8-0",
@@ -448,6 +468,21 @@
           "alt": "Departure hall Narita — Travel Pockets (foto referensi)",
           "credit": "Departure hall Narita — Travel Pockets (foto referensi)",
           "source": "https://www.thetravelpockets.com/new-blog/jal-economy-seat-review-roundtrip-from-lax-to-nrt"
+        },
+        {
+          "src": "foto/thumb/114.jpg.webp",
+          "full": "foto/114.jpg",
+          "alt": "[Penerbangan] TR895 Narita–Singapura",
+          "credit": "Openverse: Scoot, Boeing 787-9 9V-OJE 'Happy 50th Birthday Singapore!!' NRT — masak2_ukon — by-sa — 2.0",
+          "source": ""
+        },
+        {
+          "src": "foto/thumb/028.jpg.webp",
+          "full": "foto/028.jpg",
+          "alt": "Contoh onigiri konbini untuk sarapan",
+          "credit": "Wikimedia Commons: Onigiri at a convenience store by typester in Kamakura.jpg — typester from Kamakura , Kanagawa — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Onigiri_at_a_convenience_store_by_typester_in_Kamakura.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Foto Vina🌷 dan anak-anak di depan air terjun indoor yang menjadi ikon Changi. Lihat Rain Vortex dari area publik Jewel dan periksa jam operasional.",
@@ -488,7 +523,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-8c9ccd8c8b72d07bfe6e03fc.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -538,7 +575,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-cc456130e8a7500dbc8cb9c7.jpg.webp",
+          "photoMatch": "category"
         }
       ],
       "photos": [
@@ -613,7 +652,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-2bce746d83f58947e51c1b39.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s19-10-3",
@@ -645,7 +686,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-2bce746d83f58947e51c1b39.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -791,7 +834,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-53f01fcc10bc69e2bf11ee4b.jpg.webp",
+          "photoMatch": "metadata"
         }
       ],
       "photos": [
@@ -991,7 +1036,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/124.jpg.webp",
+          "photoMatch": "metadata"
         },
         {
           "id": "s19-15-1",
@@ -1001,7 +1048,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/124.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -1052,7 +1101,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-1d3a820f12cd8f78ff959a1c.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -1196,7 +1247,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-a43df1fe958f2e53222f6db9.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s19-18-1",
@@ -1271,7 +1324,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-decd826aa19ec45c0d67ca85.jpg.webp",
+          "photoMatch": "metadata"
         },
         {
           "id": "s19-20-0",
@@ -1281,7 +1336,9 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": true
+          "fixed": true,
+          "photoSrc": "foto/thumb/chat-decd826aa19ec45c0d67ca85.jpg.webp",
+          "photoMatch": "metadata"
         }
       ],
       "photos": [
@@ -1323,7 +1380,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-5f9ccaa9165d1f080875e150.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s19-106-1",
@@ -1333,7 +1392,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-5f9ccaa9165d1f080875e150.jpg.webp",
+          "photoMatch": "metadata"
         }
       ],
       "photos": [
@@ -1376,7 +1437,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-f34e8acf996522e6af2d5a49.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s19-21-3",
@@ -1402,7 +1465,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/131.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -1482,7 +1547,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-0055fc5921c6d06d3c4ac421.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [

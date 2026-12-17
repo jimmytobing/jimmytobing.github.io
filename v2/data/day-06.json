@@ -46,7 +46,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s17-26-booking",
@@ -56,7 +58,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/110.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s18-0-0",
@@ -71,7 +75,9 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s18-0-1",
@@ -81,7 +87,9 @@
           "links": [],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/028.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s18-1-0",
@@ -111,7 +119,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s18-1-2",
@@ -121,7 +131,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s18-1-3",
@@ -131,7 +143,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/095.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s18-1-4",
@@ -172,7 +186,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-2ee329648510ee2a534d30f1.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s18-2-0",
@@ -303,6 +319,37 @@
           "alt": "Loker Keisei-Ueno — Bigfang",
           "credit": "Loker Keisei-Ueno — Bigfang",
           "source": "https://www.bigfang.tw/blog/post/keisei-ueno-station"
+        },
+        {
+          "src": "foto/thumb/007.jpg.webp",
+          "full": "foto/007.jpg",
+          "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
+          "credit": "Wikimedia Commons — Kōjiya south station building",
+          "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/110.jpg.webp",
+          "full": "foto/110.jpg",
+          "alt": "[Narita] Shuttle menuju T1",
+          "credit": "Toyoko Inn — shuttle Narita",
+          "source": "https://www.toyoko-inn.com/search/detail/00288/",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/028.jpg.webp",
+          "full": "foto/028.jpg",
+          "alt": "Contoh onigiri konbini untuk sarapan",
+          "credit": "Wikimedia Commons: Onigiri at a convenience store by typester in Kamakura.jpg — typester from Kamakura , Kanagawa — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Onigiri_at_a_convenience_store_by_typester_in_Kamakura.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+          "full": "foto/chat-ca6319cb73f10068e996169b.jpg",
+          "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg",
+          "credit": "othree — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2013-04-04_Platforms_of_Shinagawa_Station_(Keikyu).jpg"
         }
       ],
       "description": "Lihat bunga lotus merah muda jika sedang mekar. Ini alternatif bunga musim panas yang nyata karena sakura tidak mekar pada Juli.",
@@ -343,7 +390,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-f2b8e19879328926eac8d878.jpg.webp",
+          "photoMatch": "metadata"
         }
       ],
       "photos": [
@@ -393,7 +442,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/096.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -452,7 +503,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-853ddefc577262513f685b63.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -512,7 +565,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-15c04b087bdd6825448b63e9.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s18-5-1",
@@ -522,7 +577,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-15c04b087bdd6825448b63e9.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -648,7 +705,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-2b1b6623835154c764c76c46.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s18-7-0",
@@ -663,7 +722,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-829c0aba855a47c5d45731aa.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s18-7-1",
@@ -673,7 +734,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/100.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -781,7 +844,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/101.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -855,7 +920,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s18-10-0",
@@ -885,7 +952,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/103.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s18-105-0",
@@ -906,7 +975,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/103.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -967,6 +1038,14 @@
           "alt": "Keisei-railway-KS40-Keisei-narita-station-sign-20200809-071102.jpg",
           "credit": "LERK — CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Keisei-railway-KS40-Keisei-narita-station-sign-20200809-071102.jpg"
+        },
+        {
+          "src": "foto/thumb/007.jpg.webp",
+          "full": "foto/007.jpg",
+          "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
+          "credit": "Wikimedia Commons — Kōjiya south station building",
+          "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "Istirahat dalam ruangan sambil menunggu panas mulai berkurang. Pesan minuman sederhana dan siapkan tenaga menuju Naritasan.",
@@ -1007,7 +1086,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-2da79fb3c4af52da1a75bd62.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -1064,7 +1145,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-1a031c13af43738f4d46353a.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -1118,7 +1201,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/105.jpg.webp",
+          "photoMatch": "category"
         }
       ],
       "photos": [
@@ -1153,7 +1238,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/105.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s18-13-1",
@@ -1163,7 +1250,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-095f855f23b91af4b5ceef33.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -1187,6 +1276,14 @@
           "alt": "JP 日本 Japan 沖繩 OKINAWA Mihama the Beach Tower Hotel restaurant 夜鳴拉麵 night Yonaki soba 蕎麥湯麵 noodle soup 碗 bowel January 2025 R12S 02.jpg",
           "credit": "Naha Mama Pavilionz — CC0",
           "source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E6%B2%96%E7%B9%A9_OKINAWA_Mihama_the_Beach_Tower_Hotel_restaurant_%E5%A4%9C%E9%B3%B4%E6%8B%89%E9%BA%B5_night_Yonaki_soba_%E8%95%8E%E9%BA%A5%E6%B9%AF%E9%BA%B5_noodle_soup_%E7%A2%97_bowel_January_2025_R12S_02.jpg"
+        },
+        {
+          "src": "foto/thumb/105.jpg.webp",
+          "full": "foto/105.jpg",
+          "alt": "[Narita] Omotesando",
+          "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+          "source": "https://commons.wikimedia.org/wiki/File:Naritasan_Omotesando_-_Apr_12%2C_2015.jpg",
+          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
         }
       ],
       "description": "Unagi khas Narita jika ingin mencoba hidangan spesial. Alternatif hemat Matsuya, Yoshinoya, ramen atau udon sekitar ¥500–1.000 (Rp57.000–114.000) per porsi.",
@@ -1220,7 +1317,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/107.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s18-14-1",
@@ -1230,7 +1329,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-abc7c017fbaaa1e3f32dcc5e.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s18-14-2",
@@ -1251,7 +1352,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-6f7063842b0d392aade7b131.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s18-tax-h1",
@@ -1266,7 +1369,9 @@
           ],
           "critical": false,
           "optional": true,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/107.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s18-107-1",
@@ -1285,7 +1390,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/011.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s18-107-2",
@@ -1311,7 +1418,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/107.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s18-15-1",
@@ -1321,7 +1430,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/027.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s18-15-2",
@@ -1331,7 +1442,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/107.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s18-15-3",
@@ -1341,7 +1454,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/107.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s18-15-booking",
@@ -1351,7 +1466,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/107.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -1384,6 +1501,29 @@
           "alt": "Lobi Toyoko Inn Narita Airport Shinkan — 4travel (kandidat hotel)",
           "credit": "Lobi Toyoko Inn Narita Airport Shinkan — 4travel (kandidat hotel)",
           "source": "https://4travel.jp/travelogue/12045285"
+        },
+        {
+          "src": "foto/thumb/chat-abc7c017fbaaa1e3f32dcc5e.jpg.webp",
+          "full": "foto/chat-abc7c017fbaaa1e3f32dcc5e.jpg",
+          "alt": "JREast-Yamanote-line-JY22-Meguro-station-platform-20200608-144654.jpg",
+          "credit": "LERK — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:JREast-Yamanote-line-JY22-Meguro-station-platform-20200608-144654.jpg"
+        },
+        {
+          "src": "foto/thumb/011.jpg.webp",
+          "full": "foto/011.jpg",
+          "alt": "[Meguro → Harajuku] Kereta dan bus",
+          "credit": "Wikimedia Commons: JR Yamanote-Line Meguro Station Platform.jpg — Mister0124 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Platform.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/027.jpg.webp",
+          "full": "foto/027.jpg",
+          "alt": "[Shibuya → Kōjiya] Pulang Sho",
+          "credit": "Nexture — kereta di stasiun Kōjiya",
+          "source": "https://cdn.img-asp.jp/cms/577037_4_0_0_1.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],
       "description": "",

@@ -24,7 +24,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/027.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s14-21-1",
@@ -34,7 +36,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-21-2",
@@ -44,7 +48,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-21-2-sub1",
@@ -54,7 +60,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-ec9bab5f2382b7c6a85aaca7.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-21-3",
@@ -64,7 +72,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s14-21-booking",
@@ -90,7 +100,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s15-1-0",
@@ -109,7 +121,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/027.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s15-1-1",
@@ -119,7 +133,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s15-1-2",
@@ -129,7 +145,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s15-1-3",
@@ -139,7 +157,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-1b7aaa968880b546cbbedcfd.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s15-1-4",
@@ -169,7 +189,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-ed73723481acb482776d8bc6.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s15-3-0",
@@ -215,7 +237,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-22eb03ef039f7999e434f843.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -333,6 +357,42 @@
           "credit": "Nexture — kereta di stasiun Kōjiya",
           "source": "https://cdn.img-asp.jp/cms/577037_4_0_0_1.jpg",
           "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
+          "full": "foto/chat-9e8eb9ef109fd1de6ccd073a.jpg",
+          "alt": "JR Yamanote-Line Meguro Station Central Gates.jpg",
+          "credit": "Mister0124 — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Central_Gates.jpg"
+        },
+        {
+          "src": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+          "full": "foto/chat-ca6319cb73f10068e996169b.jpg",
+          "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg",
+          "credit": "othree — CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2013-04-04_Platforms_of_Shinagawa_Station_(Keikyu).jpg"
+        },
+        {
+          "src": "foto/thumb/chat-ec9bab5f2382b7c6a85aaca7.jpg.webp",
+          "full": "foto/chat-ec9bab5f2382b7c6a85aaca7.jpg",
+          "alt": "Keikyu-railway-KK12-Kojiya-station-sign-20210621-115843.jpg",
+          "credit": "LERK — CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-sign-20210621-115843.jpg"
+        },
+        {
+          "src": "foto/thumb/007.jpg.webp",
+          "full": "foto/007.jpg",
+          "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
+          "credit": "Wikimedia Commons — Kōjiya south station building",
+          "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/chat-1b7aaa968880b546cbbedcfd.jpg.webp",
+          "full": "foto/chat-1b7aaa968880b546cbbedcfd.jpg",
+          "alt": "Shinjuku Station Yamanote Line platform (39081838475).jpg",
+          "credit": "W & J from Earth — CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Station_Yamanote_Line_platform_(39081838475).jpg"
         }
       ],
       "description": "Kolam mata air jernih dari kawasan Gunung Fuji. Lihat ikan, air biru dan pantulan rumah tradisional; foto keluarga dari jalur umum.",
@@ -490,7 +550,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/external-d16c030fe1e0fb6b34cc1c1a.jpg.webp",
+          "photoMatch": "category"
         }
       ],
       "photos": [
@@ -562,7 +624,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/035.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -597,7 +661,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/036.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s15-8-1",
@@ -607,7 +673,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/036.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s15-8-2",
@@ -617,7 +685,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/036.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -659,7 +729,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/037.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s15-9-1",
@@ -669,7 +741,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/037.jpg.webp",
+          "photoMatch": "context"
         },
         {
           "id": "s15-9-2",
@@ -679,7 +753,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/037.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -734,7 +810,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/039.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -823,7 +901,9 @@
           ],
           "critical": true,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/041.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s15-14-0",
@@ -858,7 +938,9 @@
           ],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/043.jpg.webp",
+          "photoMatch": "category"
         },
         {
           "id": "s15-15-1",
@@ -868,7 +950,9 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "photoSrc": "foto/thumb/043.jpg.webp",
+          "photoMatch": "context"
         }
       ],
       "photos": [
@@ -943,6 +1027,14 @@
           "alt": "[Oshino → Shinjuku] Highway bus",
           "credit": "Openverse: Fujikyu-shinjuku-numazuline-20060722 — Linearcity — by-sa — 3.0",
           "source": "https://commons.wikimedia.org/w/index.php?curid=2205869",
+          "sourceArchive": "KREDIT_FOTO.csv"
+        },
+        {
+          "src": "foto/thumb/043.jpg.webp",
+          "full": "foto/043.jpg",
+          "alt": "[Shinjuku] Dinner Matsuya",
+          "credit": "Referensi foto sebelumnya — prtimes.jp",
+          "source": "https://prcdn.freetls.fastly.net/release_image/47538/920/47538-920-7a287915e4678b101e08f6919fedbb79-2268x2268.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
           "sourceArchive": "KREDIT_FOTO.csv"
         }
       ],

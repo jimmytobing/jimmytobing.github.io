@@ -18,3 +18,6 @@ Native checkbox dots with 44px touch targets, connected task rail, tri-state act
 
 ## 2.3 Curated Photo Timeline Edition
 Collage displays at most three photos (hero above two supporting photos); remaining originals remain available via lightbox navigation. Timeline photos use existing local activity metadata matches, 152/376 tasks mapped; unmatched tasks deliberately have no photo pending review. Photo buttons are separate from checklist labels and support zoom. No new dependencies.
+
+## 2.4 Complete Visual Timeline
+All 376 tasks reference local photos. 152 retained mappings, 94 new metadata/category matches, 130 contextual activity references (labelled in UI). These are not individually visually verified. No new images downloaded.
