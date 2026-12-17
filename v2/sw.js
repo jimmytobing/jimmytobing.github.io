@@ -1,14 +1,14 @@
-const CACHE='family-trip-v2-preview-29';
+const CACHE='family-trip-v2-preview-30';
 const THUMBS='family-trip-v2-thumbnails-1';
 const CORE=['./','./index.html','./assets/app.css','./assets/photo-unavailable.svg','./assets/tailwind.min.css','./vendor/daisyui.css','./vendor/lucide.min.js','./assets/Quicksand.woff2','./src/app.js','./src/xperince.js','./data/xperince.json','./src/components.js','./src/pages.js','./src/extras.js','./data/extras.json','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-maskable-512.png','./assets/apple-touch-icon.png','./src/storage.js','./src/legacy.js','./vendor/react.production.min.js','./vendor/react-dom.production.min.js','./vendor/htm.umd.js','./manifest.webmanifest','./data/days.json',...Array.from({length:8},(_,i)=>'./data/day-'+String(i+1).padStart(2,'0')+'.json')];
 const base=new URL('./',self.location);
 const entry=new URL('index.html',base).href;
 const coreUrls=new Set(CORE.map(p=>new URL(p,base).href));
 self.addEventListener('install',event=>{
-  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)));
+  event.waitUntil(caches.open(CACHE).then(async cache=>{await cache.addAll(CORE.map(p=>new Request(new URL(p,base),{cache:'reload'})));await self.skipWaiting()}));
 });
 self.addEventListener('activate',event=>{
-  event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('family-trip-v2-preview-')&&k!==CACHE).map(k=>caches.delete(k)))));
+  event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('family-trip-v2-preview-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})());
 });
 async function cachedCore(key,request){
   const cache=await caches.open(CACHE);
