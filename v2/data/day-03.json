@@ -69,8 +69,8 @@
         {
           "id": "s14-21-booking",
           "text": "H-1 · sebelum tidur — Cek e-ticket bus PP Oshino besok, halte, jam dan QR offline; jika belum punya tiket, cek ketersediaan segera.",
-          "clock": "",
-          "detail": "H-1 · sebelum tidur — Cek e-ticket bus PP Oshino besok, halte, jam dan QR offline; jika belum punya tiket, cek ketersediaan segera.",
+          "clock": "H-1 · sebelum tidur",
+          "detail": "Cek e-ticket bus PP Oshino besok, halte, jam dan QR offline; jika belum punya tiket, cek ketersediaan segera.",
           "links": [],
           "critical": false,
           "optional": false,

@@ -39,8 +39,8 @@
         {
           "id": "s16-20-booking",
           "text": "H-1 · sebelum tidur — Konfirmasi reservasi yukata besok, alamat toko, ukuran dan batas retur.",
-          "clock": "",
-          "detail": "H-1 · sebelum tidur — Konfirmasi reservasi yukata besok, alamat toko, ukuran dan batas retur.",
+          "clock": "H-1 · sebelum tidur",
+          "detail": "Konfirmasi reservasi yukata besok, alamat toko, ukuran dan batas retur.",
           "links": [],
           "critical": false,
           "optional": false,

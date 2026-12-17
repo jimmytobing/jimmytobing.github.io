@@ -49,8 +49,8 @@
         {
           "id": "s17-26-booking",
           "text": "H-1 · sebelum tidur — Cek tiket kereta Narita jika memilih layanan reservasi; kereta reguler tidak wajib pesan H-1. Konfirmasi shuttle hotel.",
-          "clock": "",
-          "detail": "H-1 · sebelum tidur — Cek tiket kereta Narita jika memilih layanan reservasi; kereta reguler tidak wajib pesan H-1. Konfirmasi shuttle hotel.",
+          "clock": "H-1 · sebelum tidur",
+          "detail": "Cek tiket kereta Narita jika memilih layanan reservasi; kereta reguler tidak wajib pesan H-1. Konfirmasi shuttle hotel.",
           "links": [],
           "critical": false,
           "optional": false,
@@ -1312,8 +1312,8 @@
         {
           "id": "s18-15-booking",
           "text": "H-1 · sebelum tidur — Konfirmasi shuttle dini hari dan check-in online Scoot jika tersedia.",
-          "clock": "",
-          "detail": "H-1 · sebelum tidur — Konfirmasi shuttle dini hari dan check-in online Scoot jika tersedia.",
+          "clock": "H-1 · sebelum tidur",
+          "detail": "Konfirmasi shuttle dini hari dan check-in online Scoot jika tersedia.",
           "links": [],
           "critical": false,
           "optional": false,

@@ -43,7 +43,8 @@ jobs:
               tasks.extend(t['id'] for a in d['activities'] for t in a['tasks'])
           assert len(activities)==102 and len(tasks)==376
           assert sum(len(a['photos']) for a in activities)==400
-          assert all(t.get('clock') and t.get('detail') for a in activities for t in a['tasks'])
+          missing=[t['id'] for a in activities for t in a['tasks'] if not t.get('clock') or not t.get('detail')]
+          assert not missing, f'Missing task details: {missing}'
           assert len(set(tasks))==len(tasks), 'duplicate task IDs'
           print('Verified', len(activities), 'activities and', len(tasks), 'tasks')
           PY

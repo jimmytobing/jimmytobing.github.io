@@ -73,8 +73,8 @@
         {
           "id": "s19-108-booking",
           "text": "H-1 · sebelum tidur — Cek boarding pass Scoot besok dan terminal keberangkatan.",
-          "clock": "",
-          "detail": "H-1 · sebelum tidur — Cek boarding pass Scoot besok dan terminal keberangkatan.",
+          "clock": "H-1 · sebelum tidur",
+          "detail": "Cek boarding pass Scoot besok dan terminal keberangkatan.",
           "links": [],
           "critical": false,
           "optional": false,
