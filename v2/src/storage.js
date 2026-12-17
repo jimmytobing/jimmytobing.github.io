@@ -7,6 +7,7 @@ export function saveProgress(id,value){return saveProgressBatch([id],value)}
 export function saveProgressBatch(ids,value){return write(previewKey,{...read(previewKey),...Object.fromEntries(ids.map(id=>[id,value]))})}
 export function loadPrep(){return {...read(legacyPrepKey),...read(prepKey)}}
 export function savePrep(id,value){return write(prepKey,{...read(prepKey),[id]:value})}
+export function resetPrep(ids){return write(prepKey,Object.fromEntries(ids.map(id=>[id,false])))}
 export function loadBudget(){return read(budgetKey)}
 export function saveBudget(value){return write(budgetKey,value)}
 export function exportBackup(days,extras){const ids=new Set(days.flatMap(d=>d.activities.flatMap(a=>a.tasks.map(t=>t.id))));const pids=new Set(extras.prep.map(t=>t.id));const filter=(obj,valid)=>Object.fromEntries([...valid].map(k=>[k,obj[k]===true]));return {schema:'family-trip-v2',version:1,created:new Date().toISOString(),progress:filter(loadProgress(),ids),prep:filter(loadPrep(),pids),budget:loadBudget(),theme:localStorage.getItem(themeKey)==='dark'?'dark':'light'}}

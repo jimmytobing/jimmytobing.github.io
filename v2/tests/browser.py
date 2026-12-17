@@ -38,9 +38,18 @@ with sync_playwright() as p:
     page.get_by_role('link',name='Itinerary',exact=True).click()
     expect(page.get_by_role('button',name='Day 01')).to_be_visible()
     expect(page.locator('article').first).to_be_visible()
+    page.get_by_role('button',name='Tutup semua timeline').click()
+    expect(page.get_by_role('checkbox')).to_have_count(0)
+    page.get_by_role('button',name='Buka semua timeline').click()
     first=page.get_by_role('checkbox').first
     expect(first).to_be_checked()
     first.uncheck()
+    page.get_by_role('link',name='Cetak itinerary',exact=True).click()
+    expect(page.locator('.print-day')).to_have_count(8)
+    expect(page.locator('.print-activity')).to_have_count(102)
+    expect(page.locator('.print-task')).to_have_count(376)
+    expect(page.get_by_role('button',name='Cetak / Simpan PDF')).to_be_visible()
+    page.get_by_role('link',name='Kembali ke itinerary').click()
     page.reload()
     expect(page.get_by_role('checkbox').first).not_to_be_checked()
     assert page.evaluate("JSON.parse(localStorage.getItem('family-trip-2027-timeline-v2'))['s13-0-0']") is True
@@ -119,6 +128,17 @@ with sync_playwright() as p:
     page.get_by_role('link',name='Lainnya',exact=True).click()
     page.get_by_role('link',name='Checklist persiapan',exact=True).click()
     expect(page.get_by_role('checkbox').first).not_to_be_checked()
+    page.get_by_role('checkbox').first.check()
+    page.once('dialog',lambda d:d.accept())
+    page.get_by_role('button',name='Reset checklist persiapan').click()
+    expect(page.get_by_role('checkbox').first).not_to_be_checked()
+    page.get_by_role('link',name='Checklist',exact=True).click()
+    page.get_by_role('button',name='Day 01').click()
+    page.get_by_role('checkbox').first.check()
+    page.once('dialog',lambda d:d.accept())
+    page.get_by_role('button',name='Reset checklist perjalanan').click()
+    expect(page.get_by_role('checkbox').first).not_to_be_checked()
+    assert page.evaluate("localStorage.getItem('family-trip-2027-timeline-v2')")==legacy
     # Test legacy alias semantics in isolation, without writing legacy state.
     result=page.evaluate("""async () => {
       const {projectLegacy}=await import('./src/legacy.js');

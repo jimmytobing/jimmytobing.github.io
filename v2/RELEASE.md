@@ -5,12 +5,12 @@ Target: personal use in a private repository. Preserve original photos and credi
 ## Verified baseline
 - Commit `9849cc8b4128eb115ff647d2445d0bb80875ab71` passed [Run #13](https://github.com/jimmytobing/jimmytobing.github.io/actions/runs/49950849020) across Chromium mobile/desktop and WebKit mobile, with all previously implemented modules including accommodation, offline, backup/restore, CSP, and data integrity.
 - Master baseline: `981e6572f08a8683c444c72be872a67a75232327`. Keep legacy root intact; draft PR #1 is not a deployment.
-- New commits must pass regression CI. Photo metadata is retained; local files and completeness are checked, not publication rights.
+- New commits must pass regression CI. Run #14 passed on generated-assets commit `e6769d976a4a4251eec8798eba5bdacb3a817fcc` including the cover and 405 unique photo files. Photo metadata is retained; local files and completeness are checked, not publication rights.
 
 ## Technical completion gates
 - All browser matrix jobs pass against exact generated-assets commit.
 - Cover, accommodation, 8 days, 102 activities, 376 timeline tasks, preparation, budget, food, reservation guide, references, local gallery and offline placeholders.
-- Source parity audit, local files and integrity, no external runtime requests, read-only legacy storage, validated backup/restore.
+- Expand/collapse, confirmed preview-only reset and all-days print view (text, no photos); source parity audit, local files and integrity, no external runtime requests, read-only legacy storage, validated backup/restore.
 - Verify actual iOS Safari and Android Chrome installation on physical devices; emulation cannot certify device installation.
 - Check travel facts before departure; migration does not verify current fares or bookings.
 
