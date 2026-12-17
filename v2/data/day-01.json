@@ -810,6 +810,17 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "source-table-tip",
+            "type": "tips",
+            "title": "Catatan praktis",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Usahakan tidur selama penerbangan Singapura–Haneda karena tiba dini hari. Pastikan taksi resmi dapat memuat empat penumpang beserta koper."
+              }
+            ]
           }
         ]
       }
