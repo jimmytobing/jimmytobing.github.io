@@ -1241,7 +1241,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "3. Ameyoko — belanja terakhir Vina",
             "blocks": [
               {
                 "type": "photos",
@@ -2252,7 +2251,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "5. Hotel Narita malam terakhir",
             "blocks": [
               {
                 "type": "photos",
@@ -2383,5 +2381,57 @@
   ],
   "narrative": {
     "records": []
-  }
+  },
+  "groups": [
+    {
+      "id": "day-6-group-1",
+      "title": "Ueno, Nezu dan Yanaka",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s18-2",
+        "s18-102",
+        "s18-3",
+        "s18-4",
+        "s18-5",
+        "s18-103",
+        "s18-7"
+      ]
+    },
+    {
+      "id": "day-6-group-2",
+      "title": "Ameyoko — belanja terakhir Vina",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s18-8"
+      ]
+    },
+    {
+      "id": "day-6-group-3",
+      "title": "Narita — kota tua sebelum pulang",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s18-105",
+        "s18-11",
+        "s18-106",
+        "s18-12",
+        "s18-13"
+      ]
+    },
+    {
+      "id": "day-6-group-4",
+      "title": "Hotel Narita malam terakhir",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s18-evening"
+      ]
+    }
+  ]
 }
