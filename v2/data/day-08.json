@@ -9,31 +9,96 @@
       "tasks": [
         {
           "id": "s19-23-0",
-          "text": "19 Jul · 22.15–23.15 SGT · 1 jam🚆 Berjalan ke Raffles Place, naik East West Line, transit Tanah Merah dan lanjut ke Changi Airport; periksa sambungan terakhir.Gunakan Grab atau taksi jika sambungan MRT terakhir tidak memungkinkan.Biaya transport: S$8–12 (Rp113.600–170.400) jika MRT"
+          "text": "🚆 Berjalan ke Raffles Place, naik East West Line, transit Tanah Merah dan lanjut ke Changi Airport; periksa sambungan terakhir.",
+          "clock": "19 Jul · 22.15–23.15 SGT · 1 jam",
+          "detail": "🚆 Berjalan ke Raffles Place, naik East West Line, transit Tanah Merah dan lanjut ke Changi Airport; periksa sambungan terakhir. Gunakan Grab atau taksi jika sambungan MRT terakhir tidak memungkinkan. Biaya transport: S$8–12 (Rp113.600–170.400) jika MRT",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Changi%20Airport%20MRT",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Lau%20Pa%20Sat%20Satay%20Street&destination=Changi%20Airport%20MRT&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-24-0",
-          "text": "19 Jul · 23.15–23.30 SGT · 15 menit🚶 Jalan 5–15 menit di terminal. (Changi Airport MRT → Jewel Changi baggage storage).Sudah termasuk/dibayar: Sudah dianggarkan"
+          "text": "🚶 Jalan 5–15 menit di terminal. (Changi Airport MRT → Jewel Changi baggage storage).",
+          "clock": "19 Jul · 23.15–23.30 SGT · 15 menit",
+          "detail": "🚶 Jalan 5–15 menit di terminal. (Changi Airport MRT → Jewel Changi baggage storage). Sudah termasuk/dibayar: Sudah dianggarkan",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Jewel%20Changi%20baggage%20storage",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Changi%20Airport%20MRT&destination=Jewel%20Changi%20baggage%20storage&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-24-1",
-          "text": "19 Jul · 23.30–23.35 SGT · 5 menit🧳 Ambil barang titipan dan periksa kelengkapannya.Ambil semua barang yang dititipkan di bandara sebelum menuju penginapan. Pastikan jam pengambilan sesuai rencana."
+          "text": "🧳 Ambil barang titipan dan periksa kelengkapannya.",
+          "clock": "19 Jul · 23.30–23.35 SGT · 5 menit",
+          "detail": "🧳 Ambil barang titipan dan periksa kelengkapannya. Ambil semua barang yang dititipkan di bandara sebelum menuju penginapan. Pastikan jam pengambilan sesuai rencana.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-108-0",
-          "text": "19 Jul · 23.35 SGT–20 Jul · 00.00 SGT · 25 menit🔑 Transfer ke hotel transit, check-in dan bersiap tidur; target selesai tengah malam.Hotel belum dipilih; pastikan menerima empat tamu dan mengizinkan check-in larut malam.Biaya hotel: S$170–280 (Rp2.414.000–3.976.000) (keluarga)"
+          "text": "🔑 Transfer ke hotel transit, check-in dan bersiap tidur; target selesai tengah malam.",
+          "clock": "19 Jul · 23.35 SGT–20 Jul · 00.00 SGT · 25 menit",
+          "detail": "🔑 Transfer ke hotel transit, check-in dan bersiap tidur; target selesai tengah malam. Hotel belum dipilih; pastikan menerima empat tamu dan mengizinkan check-in larut malam. Biaya hotel: S$170–280 (Rp2.414.000–3.976.000) (keluarga)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Hotels%20near%20Changi%20Airport%20Singapore",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-108-booking",
-          "text": "H-1 · sebelum tidur — Cek boarding pass Scoot besok dan terminal keberangkatan."
+          "text": "H-1 · sebelum tidur — Cek boarding pass Scoot besok dan terminal keberangkatan.",
+          "clock": "",
+          "detail": "H-1 · sebelum tidur — Cek boarding pass Scoot besok dan terminal keberangkatan.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s20-0-0",
-          "text": "20 Jul · 07.00–07.05 SGT · 5 menit🔑 Ambil tas & hotel transit — Jalan sesuai lokasi hotel. (Singapore → Changi Airport kaya toast (pilihan belum final))."
+          "text": "🔑 Ambil tas & hotel transit — Jalan sesuai lokasi hotel. (Singapore → Changi Airport kaya toast (pilihan belum final)).",
+          "clock": "20 Jul · 07.00–07.05 SGT · 5 menit",
+          "detail": "🔑 Ambil tas & hotel transit — Jalan sesuai lokasi hotel. (Singapore → Changi Airport kaya toast (pilihan belum final)).",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s20-0-1",
-          "text": "20 Jul · 07.05–08.00 SGT · 55 menit🍽️ Sarapan kaya toast.Biaya: S$20–32 (Rp284.000–454.400) keluarga"
+          "text": "🍽️ Sarapan kaya toast.",
+          "clock": "20 Jul · 07.05–08.00 SGT · 55 menit",
+          "detail": "🍽️ Sarapan kaya toast. Biaya: S$20–32 (Rp284.000–454.400) keluarga",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -114,6 +179,15 @@
           "credit": "Contoh Premium Queen Cabin YOTELAIR (hotel belum dipilih; bukan kamar 4 orang)",
           "source": "https://www.yotel.com/en/hotels/yotelair-singapore-changi-airport"
         }
+      ],
+      "description": "Coba kaya toast, telur setengah matang dan kopi atau teh khas Singapura sebelum berangkat. Pilih kopitiam atau food court yang dekat.",
+      "cost": "Total: S$198–324 (Rp2.811.600–4.600.800) jika MRT",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Changi%20Airport%20kaya%20toast",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -122,47 +196,150 @@
       "tasks": [
         {
           "id": "s20-1-0",
-          "text": "20 Jul · 08.00–08.10 SGT · 10 menit🍽️ Selesaikan sarapan dan siapkan barang."
+          "text": "🍽️ Selesaikan sarapan dan siapkan barang.",
+          "clock": "20 Jul · 08.00–08.10 SGT · 10 menit",
+          "detail": "🍽️ Selesaikan sarapan dan siapkan barang.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Changi%20Airport%20Terminal%201",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Changi%20Airport%20kaya%20toast&destination=Changi%20Airport%20Terminal%201&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s20-1-1",
-          "text": "20 Jul · 08.10–08.50 SGT · 40 menit📍 Transfer ke Changi sesuai lokasi menginap"
+          "text": "📍 Transfer ke Changi sesuai lokasi menginap",
+          "clock": "20 Jul · 08.10–08.50 SGT · 40 menit",
+          "detail": "📍 Transfer ke Changi sesuai lokasi menginap",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s20-1-2",
-          "text": "20 Jul · 08.50–09.25 SGT · 35 menit🚶 Menuju Terminal 1 dan berjalan ke konter Scoot.Kembali ke Terminal 1 dari penginapan. Pastikan semua koper dan tas sudah diambil dari penitipan jika ada.Biaya: Sesuai pilihanSudah termasuk/dibayar: Tiket dibeli"
+          "text": "🚶 Menuju Terminal 1 dan berjalan ke konter Scoot.",
+          "clock": "20 Jul · 08.50–09.25 SGT · 35 menit",
+          "detail": "🚶 Menuju Terminal 1 dan berjalan ke konter Scoot. Kembali ke Terminal 1 dari penginapan. Pastikan semua koper dan tas sudah diambil dari penitipan jika ada. Biaya: Sesuai pilihan Sudah termasuk/dibayar: Tiket dibeli",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Changi%20Airport%20Terminal%201%20check%20in",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Changi%20Airport%20Terminal%201&destination=Changi%20Airport%20Terminal%201%20check%20in&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s20-2-1",
-          "text": "20 Jul · 09.25–10.30 SGT · 1 jam 5 menit🧳 Check-in Scoot dan serahkan bagasi.Serahkan bagasi jika diperlukan, cek boarding pass TR308, imigrasi dan pemeriksaan keamanan sesuai gate."
+          "text": "🧳 Check-in Scoot dan serahkan bagasi.",
+          "clock": "20 Jul · 09.25–10.30 SGT · 1 jam 5 menit",
+          "detail": "🧳 Check-in Scoot dan serahkan bagasi. Serahkan bagasi jika diperlukan, cek boarding pass TR308, imigrasi dan pemeriksaan keamanan sesuai gate.",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s20-3-0",
-          "text": "20 Jul · 10.30–10.50 SGT · 20 menit🚶 Jalan 5–20m. (Changi Airport Terminal 1 check in → Changi Airport Terminal 1 departures).Biaya: Belanja pribadi"
+          "text": "🚶 Jalan 5–20m. (Changi Airport Terminal 1 check in → Changi Airport Terminal 1 departures).",
+          "clock": "20 Jul · 10.30–10.50 SGT · 20 menit",
+          "detail": "🚶 Jalan 5–20m. (Changi Airport Terminal 1 check in → Changi Airport Terminal 1 departures). Biaya: Belanja pribadi",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Changi%20Airport%20Terminal%201%20departures",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Changi%20Airport%20Terminal%201%20check%20in&destination=Changi%20Airport%20Terminal%201%20departures&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s20-3-1",
-          "text": "20 Jul · 10.50–11.30 SGT · 40 menit🎫 Toilet, isi air dan menuju gate.Belanja ringan terakhir, toilet, mengisi air minum dan menuju gate. Jangan tambah wisata di luar terminal."
+          "text": "🎫 Toilet, isi air dan menuju gate.",
+          "clock": "20 Jul · 10.50–11.30 SGT · 40 menit",
+          "detail": "🎫 Toilet, isi air dan menuju gate. Belanja ringan terakhir, toilet, mengisi air minum dan menuju gate. Jangan tambah wisata di luar terminal.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s20-4-0",
-          "text": "20 Jul · 12.10–12.30 SGT · 20 menit✈️ Takeoff Changi T1Penerbangan pulang sekitar 2 jam 5 menit. Kembali ke Indonesia dengan oleh-oleh dan kenangan perjalanan bersama Vina🌷, Gracia🦋 dan Angel⭐.Sudah termasuk/dibayar: Tiket dibeli"
+          "text": "✈️ Takeoff Changi T1",
+          "clock": "20 Jul · 12.10–12.30 SGT · 20 menit",
+          "detail": "✈️ Takeoff Changi T1 Penerbangan pulang sekitar 2 jam 5 menit. Kembali ke Indonesia dengan oleh-oleh dan kenangan perjalanan bersama Vina🌷 , Gracia🦋 dan Angel⭐ . Sudah termasuk/dibayar: Tiket dibeli",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Soekarno%20Hatta%20Terminal%203",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": true
         },
         {
           "id": "s20-4-1",
-          "text": "20 Jul · 12.30–13.40 SGT · 1 jam 10 menit🍽️ Istirahat dan makan ringan jika tersedia"
+          "text": "🍽️ Istirahat dan makan ringan jika tersedia",
+          "clock": "20 Jul · 12.30–13.40 SGT · 1 jam 10 menit",
+          "detail": "🍽️ Istirahat dan makan ringan jika tersedia",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s20-4-2",
-          "text": "20 Jul · 13.40 SGT–13.15 WIB · 35 menit✈️ Persiapan mendarat dan tiba Jakarta T3"
+          "text": "✈️ Persiapan mendarat dan tiba Jakarta T3",
+          "clock": "20 Jul · 13.40 SGT–13.15 WIB · 35 menit",
+          "detail": "✈️ Persiapan mendarat dan tiba Jakarta T3",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s20-5-0",
-          "text": "20 Jul · 13.15–13.35 WIB · 20 menit🚶 Jalan 10–20m. (Soekarno Hatta Terminal 3 → Soekarno Hatta Terminal 3 arrivals).🕒 Jakarta: mundurkan 1 jam dari SGT (WIB/UTC+7)."
+          "text": "🚶 Jalan 10–20m. (Soekarno Hatta Terminal 3 → Soekarno Hatta Terminal 3 arrivals).",
+          "clock": "20 Jul · 13.15–13.35 WIB · 20 menit",
+          "detail": "🚶 Jalan 10–20m. (Soekarno Hatta Terminal 3 → Soekarno Hatta Terminal 3 arrivals). 🕒 Jakarta: mundurkan 1 jam dari SGT (WIB/UTC+7).",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Soekarno%20Hatta%20Terminal%203&destination=Soekarno%20Hatta%20Terminal%203%20arrivals&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s20-5-1",
-          "text": "20 Jul · 13.35–14.30 WIB · 55 menit🛂 Imigrasi, ambil koper dan Bea Cukai.Imigrasi, pengambilan bagasi dan pemeriksaan Bea Cukai sesuai ketentuan yang berlaku. Setelah semua barang lengkap, perjalanan pulang menuju rumah.Biaya: Transport rumah sesuai kebutuhan"
+          "text": "🛂 Imigrasi, ambil koper dan Bea Cukai.",
+          "clock": "20 Jul · 13.35–14.30 WIB · 55 menit",
+          "detail": "🛂 Imigrasi, ambil koper dan Bea Cukai. Imigrasi, pengambilan bagasi dan pemeriksaan Bea Cukai sesuai ketentuan yang berlaku. Setelah semua barang lengkap, perjalanan pulang menuju rumah. Biaya: Transport rumah sesuai kebutuhan",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -250,7 +427,17 @@
           "credit": "Bahnfrend — CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Scoot_Airbus_A320_9V-TRL_Singapore_2025_(04).jpg"
         }
+      ],
+      "description": "",
+      "cost": "Total: Belanja, makan dan transport pulang sesuai kebutuhan",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Soekarno%20Hatta%20Terminal%203%20arrivals",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     }
-  ]
+  ],
+  "intro": "DAY 08 — Selasa · 20 Juli 2027 Pulang bersama membawa oleh-oleh, pengalaman baru dan kenangan liburan keluarga."
 }

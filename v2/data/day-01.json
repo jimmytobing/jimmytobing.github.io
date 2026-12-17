@@ -9,131 +9,388 @@
       "tasks": [
         {
           "id": "s13-0-0",
-          "text": "13 Jul · Sebelum 08.00 WIB · durasi belum ditentukan🚶 Antar menuju Terminal 3 Soekarno-Hatta; siapkan waktu jalan 10–20 menit menuju konter.Sudah termasuk/dibayar: Tiket dibeli"
+          "text": "🚶 Antar menuju Terminal 3 Soekarno-Hatta; siapkan waktu jalan 10–20 menit menuju konter.",
+          "clock": "13 Jul · Sebelum 08.00 WIB · durasi belum ditentukan",
+          "detail": "🚶 Antar menuju Terminal 3 Soekarno-Hatta; siapkan waktu jalan 10–20 menit menuju konter. Sudah termasuk/dibayar: Tiket dibeli",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Soekarno%20Hatta%20Terminal%203%20Jakarta",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&destination=Soekarno%20Hatta%20Terminal%203%20Jakarta&travelmode=driving",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-0-1",
-          "text": "13 Jul · 08.00–08.20 WIB · 20 menit📍 Tiba di konter Scoot."
+          "text": "📍 Tiba di konter Scoot.",
+          "clock": "13 Jul · 08.00–08.20 WIB · 20 menit",
+          "detail": "📍 Tiba di konter Scoot.",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-0-2",
-          "text": "13 Jul · 08.20–09.10 WIB · 50 menit🧳 Check-in dan serahkan bagasi.Check-in Scoot, serahkan koper dan pastikan boarding pass kedua penerbangan. Vina🌷 menyimpan dokumen perjalanan keluarga; Gracia🦋 dan Angel⭐ menyiapkan hiburan offline.Simpan paspor, tiket, visa waiver, alamat Sho dan konfirmasi penginapan secara offline."
+          "text": "🧳 Check-in dan serahkan bagasi.",
+          "clock": "13 Jul · 08.20–09.10 WIB · 50 menit",
+          "detail": "🧳 Check-in dan serahkan bagasi. Check-in Scoot, serahkan koper dan pastikan boarding pass kedua penerbangan. Vina🌷 menyimpan dokumen perjalanan keluarga; Gracia🦋 dan Angel⭐ menyiapkan hiburan offline. Simpan paspor, tiket, visa waiver, alamat Sho dan konfirmasi penginapan secara offline.",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-0-3",
-          "text": "13 Jul · 09.10–09.30 WIB · 20 menit🛂 Persiapan imigrasi."
+          "text": "🛂 Persiapan imigrasi.",
+          "clock": "13 Jul · 09.10–09.30 WIB · 20 menit",
+          "detail": "🛂 Persiapan imigrasi.",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-1-0",
-          "text": "13 Jul · 09.30–10.15 WIB · 45 menit🛂 Imigrasi dan security Terminal 3.Imigrasi, sarapan atau early lunch, toilet dan menuju gate. Isi ulang botol minum jika tersedia setelah pemeriksaan keamanan."
+          "text": "🛂 Imigrasi dan security Terminal 3.",
+          "clock": "13 Jul · 09.30–10.15 WIB · 45 menit",
+          "detail": "🛂 Imigrasi dan security Terminal 3. Imigrasi, sarapan atau early lunch, toilet dan menuju gate. Isi ulang botol minum jika tersedia setelah pemeriksaan keamanan.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Soekarno%20Hatta%20Terminal%203%20departures",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Soekarno%20Hatta%20Terminal%203%20Jakarta&destination=Soekarno%20Hatta%20Terminal%203%20departures&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-1-1",
-          "text": "13 Jul · 10.15–10.50 WIB · 35 menit🍽️ Makan dan isi air.Biaya makan: sesuai pilihan (nominal belum ditentukan)"
+          "text": "🍽️ Makan dan isi air.",
+          "clock": "13 Jul · 10.15–10.50 WIB · 35 menit",
+          "detail": "🍽️ Makan dan isi air. Biaya makan: sesuai pilihan (nominal belum ditentukan)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-1-2",
-          "text": "13 Jul · 10.50–11.15 WIB · 25 menit🚶 Jalan menuju gate; alokasi jalan dalam terminal 10–25 menit."
+          "text": "🚶 Jalan menuju gate; alokasi jalan dalam terminal 10–25 menit.",
+          "clock": "13 Jul · 10.50–11.15 WIB · 25 menit",
+          "detail": "🚶 Jalan menuju gate; alokasi jalan dalam terminal 10–25 menit.",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-2-0",
-          "text": "13 Jul · 11.55–12.15 WIB · 20 menit✈️ Lepas landas dari Jakarta dan persiapan kabin.Sudah termasuk/dibayar: Tiket dibeli"
+          "text": "✈️ Lepas landas dari Jakarta dan persiapan kabin.",
+          "clock": "13 Jul · 11.55–12.15 WIB · 20 menit",
+          "detail": "✈️ Lepas landas dari Jakarta dan persiapan kabin. Sudah termasuk/dibayar: Tiket dibeli",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Changi%20Airport%20Terminal%201",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": true
         },
         {
           "id": "s13-2-1",
-          "text": "13 Jul · 12.15–13.15 WIB · 1 jam🍽️ Istirahat, snack atau minum jika tersediaScoot; durasi aktual 1j50 karena beda zona waktu. Istirahat dan hiburan anak."
+          "text": "🍽️ Istirahat, snack atau minum jika tersedia",
+          "clock": "13 Jul · 12.15–13.15 WIB · 1 jam",
+          "detail": "🍽️ Istirahat, snack atau minum jika tersedia Scoot; durasi aktual 1j50 karena beda zona waktu. Istirahat dan hiburan anak.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-2-2",
-          "text": "13 Jul · 13.15 WIB–14.45 SGT · 30 menit✈️ Persiapan mendarat dan tiba Changi T1"
+          "text": "✈️ Persiapan mendarat dan tiba Changi T1",
+          "clock": "13 Jul · 13.15 WIB–14.45 SGT · 30 menit",
+          "detail": "✈️ Persiapan mendarat dan tiba Changi T1",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-3-0",
-          "text": "13 Jul · 14.45–15.00 SGT · 15 menit✈️ Tiba dan turun dari pesawat.🕒 Singapura: SGT (UTC+8), WIB +1 jam. Aktifkan zona otomatis."
+          "text": "✈️ Tiba dan turun dari pesawat.",
+          "clock": "13 Jul · 14.45–15.00 SGT · 15 menit",
+          "detail": "✈️ Tiba dan turun dari pesawat. 🕒 Singapura: SGT (UTC+8), WIB +1 jam. Aktifkan zona otomatis.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Changi%20Airport%20Terminal%201%20transit",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Changi%20Airport%20Terminal%201&destination=Changi%20Airport%20Terminal%201%20transit&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-3-1",
-          "text": "13 Jul · 15.00–15.10 SGT · 10 menit🎫 Cek boarding pass dan gate TR-804.Transit 2 jam 10 menit. Isi ulang botol, toilet, periksa gate dan jangan keluar menuju Jewel. Tidak perlu menyewa transit cabin box."
+          "text": "🎫 Cek boarding pass dan gate TR-804.",
+          "clock": "13 Jul · 15.00–15.10 SGT · 10 menit",
+          "detail": "🎫 Cek boarding pass dan gate TR-804. Transit 2 jam 10 menit. Isi ulang botol, toilet, periksa gate dan jangan keluar menuju Jewel. Tidak perlu menyewa transit cabin box.",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-3-2",
-          "text": "13 Jul · 15.10–15.35 SGT · 25 menit🚶 Jalan menuju gate keberangkatan."
+          "text": "🚶 Jalan menuju gate keberangkatan.",
+          "clock": "13 Jul · 15.10–15.35 SGT · 25 menit",
+          "detail": "🚶 Jalan menuju gate keberangkatan.",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-3-3",
-          "text": "13 Jul · 15.35–15.50 SGT · 15 menit🚿 Toilet dan isi air."
+          "text": "🚿 Toilet dan isi air.",
+          "clock": "13 Jul · 15.35–15.50 SGT · 15 menit",
+          "detail": "🚿 Toilet dan isi air.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-3-4",
-          "text": "13 Jul · 15.50–16.05 SGT · 15 menit🍽️ Istirahat atau snack jika waktu memungkinkan."
+          "text": "🍽️ Istirahat atau snack jika waktu memungkinkan.",
+          "clock": "13 Jul · 15.50–16.05 SGT · 15 menit",
+          "detail": "🍽️ Istirahat atau snack jika waktu memungkinkan.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-3-5",
-          "text": "13 Jul · 16.05–16.15 SGT · 10 menit🎫 Pemeriksaan keamanan sesuai prosedur gate."
+          "text": "🎫 Pemeriksaan keamanan sesuai prosedur gate.",
+          "clock": "13 Jul · 16.05–16.15 SGT · 10 menit",
+          "detail": "🎫 Pemeriksaan keamanan sesuai prosedur gate.",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-3-6",
-          "text": "13 Jul · 16.15–16.55 SGT · 40 menit🎫 Boarding TR-804 sesuai panggilan gate dan persiapan keberangkatan.Biaya transit: sesuai kebutuhan (nominal belum ditentukan)"
+          "text": "🎫 Boarding TR-804 sesuai panggilan gate dan persiapan keberangkatan.",
+          "clock": "13 Jul · 16.15–16.55 SGT · 40 menit",
+          "detail": "🎫 Boarding TR-804 sesuai panggilan gate dan persiapan keberangkatan. Biaya transit: sesuai kebutuhan (nominal belum ditentukan)",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-4-0",
-          "text": "13 Jul · 16.55–17.20 SGT · 25 menit✈️ Lepas landas dari Changi dan persiapan kabin.Sudah termasuk/dibayar: Tiket dibeli"
+          "text": "✈️ Lepas landas dari Changi dan persiapan kabin.",
+          "clock": "13 Jul · 16.55–17.20 SGT · 25 menit",
+          "detail": "✈️ Lepas landas dari Changi dan persiapan kabin. Sudah termasuk/dibayar: Tiket dibeli",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Haneda%20Airport%20Terminal%203",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": true
         },
         {
           "id": "s13-4-1",
-          "text": "13 Jul · 17.20–18.15 SGT · 55 menit🍽️ Makan bekal yang diizinkan atau pesan makanan jika tersedia"
+          "text": "🍽️ Makan bekal yang diizinkan atau pesan makanan jika tersedia",
+          "clock": "13 Jul · 17.20–18.15 SGT · 55 menit",
+          "detail": "🍽️ Makan bekal yang diizinkan atau pesan makanan jika tersedia",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-4-2",
-          "text": "13 Jul · 18.15–18.30 SGT · 15 menit🚿 Ke toilet dan bersiap tidur.Coba tidur selama penerbangan karena kita mendarat dini hari. Siapkan headphone, bantal leher dan jaket ringan."
+          "text": "🚿 Ke toilet dan bersiap tidur.",
+          "clock": "13 Jul · 18.15–18.30 SGT · 15 menit",
+          "detail": "🚿 Ke toilet dan bersiap tidur. Coba tidur selama penerbangan karena kita mendarat dini hari. Siapkan headphone, bantal leher dan jaket ringan.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-4-3",
-          "text": "13 Jul · 18.30 SGT–14 Jul · 00.15 JST · 4 jam 45 menit🛏️ Tidur dan istirahat bersama Vina, Gracia dan Angel"
+          "text": "🛏️ Tidur dan istirahat bersama Vina, Gracia dan Angel",
+          "clock": "13 Jul · 18.30 SGT–14 Jul · 00.15 JST · 4 jam 45 menit",
+          "detail": "🛏️ Tidur dan istirahat bersama Vina, Gracia dan Angel",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-4-4",
-          "text": "14 Jul · 00.15–00.40 JST · 25 menit🧳 Bangun, rapikan barang dan siapkan paspor."
+          "text": "🧳 Bangun, rapikan barang dan siapkan paspor.",
+          "clock": "14 Jul · 00.15–00.40 JST · 25 menit",
+          "detail": "🧳 Bangun, rapikan barang dan siapkan paspor.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s13-4-5",
-          "text": "14 Jul · 00.40–01.00 JST · 20 menit✈️ Persiapan mendarat dan tiba Haneda"
+          "text": "✈️ Persiapan mendarat dan tiba Haneda",
+          "clock": "14 Jul · 00.40–01.00 JST · 20 menit",
+          "detail": "✈️ Persiapan mendarat dan tiba Haneda",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-0-0",
-          "text": "14 Jul · 01.00–01.15 JST · 15 menit✈️ Turun pesawat dan berjalan menuju imigrasi Haneda.Biaya: Gratis (Rp0)"
+          "text": "✈️ Turun pesawat dan berjalan menuju imigrasi Haneda.",
+          "clock": "14 Jul · 01.00–01.15 JST · 15 menit",
+          "detail": "✈️ Turun pesawat dan berjalan menuju imigrasi Haneda. Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Haneda%20Airport%20Terminal%203%20arrival",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Haneda%20Airport%20Terminal%203&destination=Haneda%20Airport%20Terminal%203%20arrival&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-0-1",
-          "text": "14 Jul · 01.15–01.45 JST · 30 menit🛂 Imigrasi."
+          "text": "🛂 Imigrasi.",
+          "clock": "14 Jul · 01.15–01.45 JST · 30 menit",
+          "detail": "🛂 Imigrasi.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-0-2",
-          "text": "14 Jul · 01.45–02.00 JST · 15 menit🧳 Ambil koper."
+          "text": "🧳 Ambil koper.",
+          "clock": "14 Jul · 01.45–02.00 JST · 15 menit",
+          "detail": "🧳 Ambil koper.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-0-3",
-          "text": "14 Jul · 02.00–02.15 JST · 15 menit🚕 Customs dan menuju antrean taksi.Imigrasi Jepang, pengambilan bagasi dan customs. Waktu keluar terminal bergantung pada antrean.🕒 Jepang: JST (UTC+9), WIB +2 jam / SGT +1 jam."
+          "text": "🚕 Customs dan menuju antrean taksi.",
+          "clock": "14 Jul · 02.00–02.15 JST · 15 menit",
+          "detail": "🚕 Customs dan menuju antrean taksi. Imigrasi Jepang, pengambilan bagasi dan customs. Waktu keluar terminal bergantung pada antrean. 🕒 Jepang: JST (UTC+9), WIB +2 jam / SGT +1 jam.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-1-0",
-          "text": "14 Jul · 02.15–02.20 JST · 5 menit⏳ Antre dan naik taksi resmi Haneda T3Langsung menuju apartemen dengan taksi resmi, sesuai rekomendasi Sho. Pastikan kendaraan dapat membawa empat penumpang beserta seluruh koper."
+          "text": "⏳ Antre dan naik taksi resmi Haneda T3",
+          "clock": "14 Jul · 02.15–02.20 JST · 5 menit",
+          "detail": "⏳ Antre dan naik taksi resmi Haneda T3 Langsung menuju apartemen dengan taksi resmi, sesuai rekomendasi Sho. Pastikan kendaraan dapat membawa empat penumpang beserta seluruh koper.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=35.554844%2C139.734501",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Haneda%20Airport%20Terminal%203&destination=35.554844%2C139.734501&travelmode=driving",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-1-1",
-          "text": "14 Jul · 02.20–02.40 JST · 20 menit🚕 Taksi menuju apartemen ShoBiaya taksi: ¥3.500–5.000 (Rp399.000–570.000) (keluarga, satu kendaraan)"
+          "text": "🚕 Taksi menuju apartemen Sho",
+          "clock": "14 Jul · 02.20–02.40 JST · 20 menit",
+          "detail": "🚕 Taksi menuju apartemen Sho Biaya taksi: ¥3.500–5.000 (Rp399.000–570.000) (keluarga, satu kendaraan)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-1-2",
-          "text": "14 Jul · 02.40–02.45 JST · 5 menit🧳 Turun dan ambil koper"
+          "text": "🧳 Turun dan ambil koper",
+          "clock": "14 Jul · 02.40–02.45 JST · 5 menit",
+          "detail": "🧳 Turun dan ambil koper",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-101-0",
-          "text": "14 Jul · 02.45–03.00 JST · 15 menit🚶 Tiba di Apartment Sho, bawa koper naik tangga, ambil kunci dan lakukan self-check-in.Sho mengizinkan kedatangan dini hari jika reservasi dimulai tanggal 13 Juli; unit berada di lantai 2 tanpa lift.Sudah termasuk/dibayar: Termasuk sewa"
+          "text": "🚶 Tiba di Apartment Sho, bawa koper naik tangga, ambil kunci dan lakukan self-check-in.",
+          "clock": "14 Jul · 02.45–03.00 JST · 15 menit",
+          "detail": "🚶 Tiba di Apartment Sho, bawa koper naik tangga, ambil kunci dan lakukan self-check-in. Sho mengizinkan kedatangan dini hari jika reservasi dimulai tanggal 13 Juli; unit berada di lantai 2 tanpa lift. Sudah termasuk/dibayar: Termasuk sewa",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=35.554844%2C139.734501",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-2-0",
-          "text": "14 Jul · 03.00–08.45 JST · 5 jam 45 menit🛏️ Tidur di apartemen Sho.Utamakan istirahat yang cukup setelah penerbangan malam."
+          "text": "🛏️ Tidur di apartemen Sho.",
+          "clock": "14 Jul · 03.00–08.45 JST · 5 jam 45 menit",
+          "detail": "🛏️ Tidur di apartemen Sho. Utamakan istirahat yang cukup setelah penerbangan malam.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=35.554844%2C139.734501",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -225,7 +482,7 @@
           "src": "foto/thumb/chat-245132a9615847048967ff35.jpg.webp",
           "full": "foto/chat-245132a9615847048967ff35.jpg",
           "alt": "Singapore Changi Airport, Terminal 1, Transit Lounge 2, Dec 05.JPG",
-          "credit": "— Copyrighted free use",
+          "credit": " — Copyrighted free use",
           "source": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport,_Terminal_1,_Transit_Lounge_2,_Dec_05.JPG"
         },
         {
@@ -284,7 +541,12 @@
           "credit": "Singapore Airlines — foto kiosk Scoot",
           "source": ""
         }
-      ]
+      ],
+      "description": "",
+      "cost": "Total: ¥3.500–5.000 (Rp399.000–570.000) (taksi keluarga) + makan/transit sesuai kebutuhan",
+      "optional": false,
+      "links": []
     }
-  ]
+  ],
+  "intro": "DAY 01 — Selasa · 13 Juli 2027 – Rabu · 14 Juli, 08.45 JST Petualangan Papa📷 , Vina🌷 , Gracia🦋 dan Angel⭐ menuju Negeri Sakura dimulai!"
 }

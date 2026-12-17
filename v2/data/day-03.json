@@ -9,67 +9,209 @@
       "tasks": [
         {
           "id": "s14-21-0",
-          "text": "14 Jul · 21.55–22.05 JST · 10 menit🚶 MEGA Don Quijote → JR Shibuya; jalan 7–10 menit."
+          "text": "🚶 MEGA Don Quijote → JR Shibuya; jalan 7–10 menit.",
+          "clock": "14 Jul · 21.55–22.05 JST · 10 menit",
+          "detail": "🚶 MEGA Don Quijote → JR Shibuya; jalan 7–10 menit.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=35.554844%2C139.734501",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Mega%20Don%20Quijote%20Shibuya%20Honten&destination=35.554844%2C139.734501&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-21-1",
-          "text": "14 Jul · 22.05–22.30 JST · 25 menit🚆 JR Yamanote → Shinagawa (13–17 menit di kereta).Kembali dengan kereta reguler; cek kereta terakhir. Gracia🦋 dan Angel⭐ siap istirahat.IC dewasa/orang: JR ¥199–209 (Rp22.686–23.826)"
+          "text": "🚆 JR Yamanote → Shinagawa (13–17 menit di kereta).",
+          "clock": "14 Jul · 22.05–22.30 JST · 25 menit",
+          "detail": "🚆 JR Yamanote → Shinagawa (13–17 menit di kereta). Kembali dengan kereta reguler; cek kereta terakhir. Gracia🦋 dan Angel⭐ siap istirahat. IC dewasa/orang: JR ¥199–209 (Rp22.686–23.826)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-21-2",
-          "text": "14 Jul · 22.30–22.35 JST · 5 menit🔁 Transit Shinagawa ke Keikyu."
+          "text": "🔁 Transit Shinagawa ke Keikyu.",
+          "clock": "14 Jul · 22.30–22.35 JST · 5 menit",
+          "detail": "🔁 Transit Shinagawa ke Keikyu.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-21-2-sub1",
-          "text": "14 Jul · 22.35–22.53 JST · 18 menit🚆 Keikyu menuju Kōjiya; transit jika diperlukan.IC dewasa/orang: Keikyu ¥200–300 (Rp22.800–34.200)"
+          "text": "🚆 Keikyu menuju Kōjiya; transit jika diperlukan.",
+          "clock": "14 Jul · 22.35–22.53 JST · 18 menit",
+          "detail": "🚆 Keikyu menuju Kōjiya; transit jika diperlukan. IC dewasa/orang: Keikyu ¥200–300 (Rp22.800–34.200)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-21-3",
-          "text": "14 Jul · 22.53–23.00 JST · 7 menit🚶 Jalan 7 menit ke apartemen Sho; konfirmasi alamat."
+          "text": "🚶 Jalan 7 menit ke apartemen Sho; konfirmasi alamat.",
+          "clock": "14 Jul · 22.53–23.00 JST · 7 menit",
+          "detail": "🚶 Jalan 7 menit ke apartemen Sho; konfirmasi alamat.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s14-21-booking",
-          "text": "H-1 · sebelum tidur — Cek e-ticket bus PP Oshino besok, halte, jam dan QR offline; jika belum punya tiket, cek ketersediaan segera."
+          "text": "H-1 · sebelum tidur — Cek e-ticket bus PP Oshino besok, halte, jam dan QR offline; jika belum punya tiket, cek ketersediaan segera.",
+          "clock": "",
+          "detail": "H-1 · sebelum tidur — Cek e-ticket bus PP Oshino besok, halte, jam dan QR offline; jika belum punya tiket, cek ketersediaan segera.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-0-0",
-          "text": "15 Jul · 06.10–06.40 JST · 30 menit🍽️ Sarapan di apartemen, siapkan bekal dan perlengkapan perjalanan.Sarapan lebih awal. Siapkan bekal, power bank, sunscreen, topi, air minum dan payung lipat untuk perjalanan ke desa Gunung Fuji.Biaya: ¥1.200–2.000 (Rp136.800–228.000)"
+          "text": "🍽️ Sarapan di apartemen, siapkan bekal dan perlengkapan perjalanan.",
+          "clock": "15 Jul · 06.10–06.40 JST · 30 menit",
+          "detail": "🍽️ Sarapan di apartemen, siapkan bekal dan perlengkapan perjalanan. Sarapan lebih awal. Siapkan bekal, power bank, sunscreen, topi, air minum dan payung lipat untuk perjalanan ke desa Gunung Fuji. Biaya: ¥1.200–2.000 (Rp136.800–228.000)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=35.554844%2C139.734501",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-1-0",
-          "text": "15 Jul · 06.40–06.47 JST · 7 menit🚶 Jalan ke Kōjiya.Naik kereta reguler, bukan taksi, agar hemat. Vina🌷 menyimpan e-ticket bus."
+          "text": "🚶 Jalan ke Kōjiya.",
+          "clock": "15 Jul · 06.40–06.47 JST · 7 menit",
+          "detail": "🚶 Jalan ke Kōjiya. Naik kereta reguler, bukan taksi, agar hemat. Vina🌷 menyimpan e-ticket bus.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Busta%20Shinjuku",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=35.554844%2C139.734501&destination=Busta%20Shinjuku&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-1-1",
-          "text": "15 Jul · 06.47–07.10 JST · 23 menit🚆 Keikyu menuju Shinagawa, termasuk tunggu.IC dewasa/orang: Keikyu ¥200–300 (Rp22.800–34.200)"
+          "text": "🚆 Keikyu menuju Shinagawa, termasuk tunggu.",
+          "clock": "15 Jul · 06.47–07.10 JST · 23 menit",
+          "detail": "🚆 Keikyu menuju Shinagawa, termasuk tunggu. IC dewasa/orang: Keikyu ¥200–300 (Rp22.800–34.200)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-1-2",
-          "text": "15 Jul · 07.10–07.15 JST · 5 menit🔁 Transit JR."
+          "text": "🔁 Transit JR.",
+          "clock": "15 Jul · 07.10–07.15 JST · 5 menit",
+          "detail": "🔁 Transit JR.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-1-3",
-          "text": "15 Jul · 07.15–07.37 JST · 22 menit🚆 JR Yamanote menuju Shinjuku.IC dewasa/orang: JR ¥253 (Rp28.842)"
+          "text": "🚆 JR Yamanote menuju Shinjuku.",
+          "clock": "15 Jul · 07.15–07.37 JST · 22 menit",
+          "detail": "🚆 JR Yamanote menuju Shinjuku. IC dewasa/orang: JR ¥253 (Rp28.842)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-1-4",
-          "text": "15 Jul · 07.37–07.55 JST · 18 menit🚶 Keluar melalui JR New South Exit dan menuju terminal Busta Shinjuku lantai 4."
+          "text": "🚶 Keluar melalui JR New South Exit dan menuju terminal Busta Shinjuku lantai 4.",
+          "clock": "15 Jul · 07.37–07.55 JST · 18 menit",
+          "detail": "🚶 Keluar melalui JR New South Exit dan menuju terminal Busta Shinjuku lantai 4.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Shinjuku%20Expressway%20Bus%20Terminal",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Busta%20Shinjuku&destination=Shinjuku%20Expressway%20Bus%20Terminal&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-2-1",
-          "text": "15 Jul · 07.55–08.15 JST · 20 menit🎫 Cek tiket dan platform, ke toilet, lalu bersiap naik bus.Menuju lantai 4 terminal highway bus, cek platform dan tiket reservasi empat penumpang, toilet serta beli air minum.Tiket bus: dihitung pada perjalanan bus, bukan biaya tambahan"
+          "text": "🎫 Cek tiket dan platform, ke toilet, lalu bersiap naik bus.",
+          "clock": "15 Jul · 07.55–08.15 JST · 20 menit",
+          "detail": "🎫 Cek tiket dan platform, ke toilet, lalu bersiap naik bus. Menuju lantai 4 terminal highway bus, cek platform dan tiket reservasi empat penumpang, toilet serta beli air minum. Tiket bus: dihitung pada perjalanan bus, bukan biaya tambahan",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-3-0",
-          "text": "15 Jul · 08.15–10.26 JST · 2 jam 11 menit🚌 Naik highway bus langsung menuju Oshino dan turun di halte sesuai tiket.Target jadwal langsung. Pesan PP mulai 15 Juni 2027 jika jendela 1 bulan tetap berlaku. Hindari pindah bus di Kawaguchiko. Fuji mungkin tertutup awan."
+          "text": "🚌 Naik highway bus langsung menuju Oshino dan turun di halte sesuai tiket.",
+          "clock": "15 Jul · 08.15–10.26 JST · 2 jam 11 menit",
+          "detail": "🚌 Naik highway bus langsung menuju Oshino dan turun di halte sesuai tiket. Target jadwal langsung. Pesan PP mulai 15 Juni 2027 jika jendela 1 bulan tetap berlaku. Hindari pindah bus di Kawaguchiko. Fuji mungkin tertutup awan.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20bus%20stop%20Yamanashi",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Shinjuku%20Expressway%20Bus%20Terminal&destination=Oshino%20Hakkai%20bus%20stop%20Yamanashi&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": true
         },
         {
           "id": "s15-3-2",
-          "text": "15 Jul · 10.26–10.35 JST · 9 menit🚶 Berjalan dari halte Oshino Hakkai menuju Wakuike Pond.Biaya reservasi: ¥8.750 (Rp997.500) keluarga estimasiBiaya: Gratis (Rp0)"
+          "text": "🚶 Berjalan dari halte Oshino Hakkai menuju Wakuike Pond.",
+          "clock": "15 Jul · 10.26–10.35 JST · 9 menit",
+          "detail": "🚶 Berjalan dari halte Oshino Hakkai menuju Wakuike Pond. Biaya reservasi: ¥8.750 (Rp997.500) keluarga estimasi Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Oshino%20Hakkai%20bus%20stop%20Yamanashi&destination=Wakuike%20Pond%20Oshino&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-4-1",
-          "text": "15 Jul · 10.35–10.40 JST · 5 menit📍 Lihat kolam Wakuike dan foto keluarga."
+          "text": "📍 Lihat kolam Wakuike dan foto keluarga.",
+          "clock": "15 Jul · 10.35–10.40 JST · 5 menit",
+          "detail": "📍 Lihat kolam Wakuike dan foto keluarga.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -185,6 +327,15 @@
           "credit": "Nexture — kereta di stasiun Kōjiya",
           "source": ""
         }
+      ],
+      "description": "Kolam mata air jernih dari kawasan Gunung Fuji. Lihat ikan, air biru dan pantulan rumah tradisional; foto keluarga dari jalur umum.",
+      "cost": "Total: ¥9.950–10.750 (Rp1.134.300–1.225.500) + IC ¥852–1.062 (Rp97.128–121.068) / dewasa",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Wakuike%20Pond%20Oshino",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -193,11 +344,28 @@
       "tasks": [
         {
           "id": "s15-101-0",
-          "text": "15 Jul · 10.40–10.45 JST · 5 menit🚶 Jalan 2–5 menit dalam desa. (Wakuike Pond Oshino → Oshino Hakkai Waterwheel).Biaya: Gratis (Rp0)"
+          "text": "🚶 Jalan 2–5 menit dalam desa. (Wakuike Pond Oshino → Oshino Hakkai Waterwheel).",
+          "clock": "15 Jul · 10.40–10.45 JST · 5 menit",
+          "detail": "🚶 Jalan 2–5 menit dalam desa. (Wakuike Pond Oshino → Oshino Hakkai Waterwheel). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Wakuike%20Pond%20Oshino&destination=Oshino%20Hakkai%20Waterwheel&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-101-1",
-          "text": "15 Jul · 10.45–10.50 JST · 5 menit📷 Foto kincir air dan rumah jerami."
+          "text": "📷 Foto kincir air dan rumah jerami.",
+          "clock": "15 Jul · 10.45–10.50 JST · 5 menit",
+          "detail": "📷 Foto kincir air dan rumah jerami.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -208,6 +376,15 @@
           "credit": "andy_travel / Lemon8 — referensi musim berbeda",
           "source": "https://www.lemon8-app.com/andy_travel/7242282933212561925?region=jp"
         }
+      ],
+      "description": "Lihat kincir air tradisional dengan latar rumah beratap jerami. Ambil foto Vina🌷 dan anak-anak untuk mendapatkan suasana pedesaan Jepang, tanpa masuk museum berbayar.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20Waterwheel",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -216,11 +393,28 @@
       "tasks": [
         {
           "id": "s15-5-0",
-          "text": "15 Jul · 10.50–11.00 JST · 10 menit🚶 Jalan 5–10m. (Oshino Hakkai Waterwheel → Oshino Hakkai village).Biaya: Gratis (Rp0)"
+          "text": "🚶 Jalan 5–10m. (Oshino Hakkai Waterwheel → Oshino Hakkai village).",
+          "clock": "15 Jul · 10.50–11.00 JST · 10 menit",
+          "detail": "🚶 Jalan 5–10m. (Oshino Hakkai Waterwheel → Oshino Hakkai village). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Oshino%20Hakkai%20Waterwheel&destination=Oshino%20Hakkai%20village&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-5-1",
-          "text": "15 Jul · 11.00–11.10 JST · 10 menit📷 Jelajahi jalan desa dan kolam pusat; foto Fuji jika terlihat."
+          "text": "📷 Jelajahi jalan desa dan kolam pusat; foto Fuji jika terlihat.",
+          "clock": "15 Jul · 11.00–11.10 JST · 10 menit",
+          "detail": "📷 Jelajahi jalan desa dan kolam pusat; foto Fuji jika terlihat.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -245,6 +439,15 @@
           "credit": "www.japan.travel — gambar utama halaman (perlu tinjau)",
           "source": ""
         }
+      ],
+      "description": "Jalan kecil desa, rumah Jepang, jembatan dan aliran air. Lihat Kagamiike, Nigoriike atau Okamaike sesuai waktu. Ambil foto berlatar Fuji jika cuaca cerah.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20village",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -253,11 +456,28 @@
       "tasks": [
         {
           "id": "s15-6-0",
-          "text": "15 Jul · 11.10–11.15 JST · 5 menit🚶 Jalan 3–5m. (Oshino Hakkai village → Ikemoto Chaya Oshino)."
+          "text": "🚶 Jalan 3–5m. (Oshino Hakkai village → Ikemoto Chaya Oshino).",
+          "clock": "15 Jul · 11.10–11.15 JST · 5 menit",
+          "detail": "🚶 Jalan 3–5m. (Oshino Hakkai village → Ikemoto Chaya Oshino).",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Oshino%20Hakkai%20village&destination=Ikemoto%20Chaya%20Oshino&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-6-1",
-          "text": "15 Jul · 11.15–12.00 JST · 45 menit🍽️ Lunch soba/udon atau hōtō.Biaya: hemat ¥3.200–4.800 (Rp364.800–547.200) / hōtō ¥4.800–6.800 (Rp547.200–775.200) (4 porsi)"
+          "text": "🍽️ Lunch soba/udon atau hōtō.",
+          "clock": "15 Jul · 11.15–12.00 JST · 45 menit",
+          "detail": "🍽️ Lunch soba/udon atau hōtō. Biaya: hemat ¥3.200–4.800 (Rp364.800–547.200) / hōtō ¥4.800–6.800 (Rp547.200–775.200) (4 porsi)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -289,6 +509,15 @@
           "credit": "Referensi foto sebelumnya — www.tripadvisor.jp",
           "source": ""
         }
+      ],
+      "description": "Coba hōtō, mi tebal khas Yamanashi dengan labu, sayuran dan kuah miso, anggaran ¥1.200–1.700 (Rp136.800–193.800). Alternatif hemat zaru soba (mi dingin)/udon ¥800–1.200 (Rp91.200–136.800). Harga dan cabang belum terkonfirmasi; foto soba contoh Men Dokoro Biwa.",
+      "cost": "Total: hemat ¥3.200–4.800 (Rp364.800–547.200) / hōtō ¥4.800–6.800 (Rp547.200–775.200) (4 porsi)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Ikemoto%20Chaya%20Oshino",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -297,11 +526,28 @@
       "tasks": [
         {
           "id": "s15-7-0",
-          "text": "15 Jul · 12.00–12.05 JST · 5 menit🚶 Jalan singkat 2–5m antar toko. (Ikemoto Chaya Oshino → Oshino Hakkai souvenir shops)."
+          "text": "🚶 Jalan singkat 2–5m antar toko. (Ikemoto Chaya Oshino → Oshino Hakkai souvenir shops).",
+          "clock": "15 Jul · 12.00–12.05 JST · 5 menit",
+          "detail": "🚶 Jalan singkat 2–5m antar toko. (Ikemoto Chaya Oshino → Oshino Hakkai souvenir shops).",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Ikemoto%20Chaya%20Oshino&destination=Oshino%20Hakkai%20souvenir%20shops&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-7-1",
-          "text": "15 Jul · 12.05–13.00 JST · 55 menit📍 Cicipi jajanan dan lihat souvenir.Biaya: ¥800–1.500 (Rp91.200–171.000)"
+          "text": "📍 Cicipi jajanan dan lihat souvenir.",
+          "clock": "15 Jul · 12.05–13.00 JST · 55 menit",
+          "detail": "📍 Cicipi jajanan dan lihat souvenir. Biaya: ¥800–1.500 (Rp91.200–171.000)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -312,6 +558,15 @@
           "credit": "www.jalan.net — gambar utama halaman (perlu tinjau)",
           "source": ""
         }
+      ],
+      "description": "Tofu, kusamochi panggang, souvenir dan snack. Angel⭐ bisa memilih satu jajanan; istirahat di toko teduh/AC bila ada.",
+      "cost": "Total: ¥800–1.500 (Rp91.200–171.000)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20souvenir%20shops",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -320,15 +575,33 @@
       "tasks": [
         {
           "id": "s15-8-0",
-          "text": "15 Jul · 13.00–13.10 JST · 10 menit🍽️ Cari toko buah lokal"
+          "text": "🍽️ Cari toko buah lokal",
+          "clock": "15 Jul · 13.00–13.10 JST · 10 menit",
+          "detail": "🍽️ Cari toko buah lokal",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-8-1",
-          "text": "15 Jul · 13.10–13.35 JST · 25 menit📍 Pilih dan beli buah musim panas.Biaya: ¥1.000–2.000 (Rp114.000–228.000)"
+          "text": "📍 Pilih dan beli buah musim panas.",
+          "clock": "15 Jul · 13.10–13.35 JST · 25 menit",
+          "detail": "📍 Pilih dan beli buah musim panas. Biaya: ¥1.000–2.000 (Rp114.000–228.000)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-8-2",
-          "text": "15 Jul · 13.35–13.45 JST · 10 menit🍽️ Cicipi buah dan bersiap istirahat"
+          "text": "🍽️ Cicipi buah dan bersiap istirahat",
+          "clock": "15 Jul · 13.35–13.45 JST · 10 menit",
+          "detail": "🍽️ Cicipi buah dan bersiap istirahat",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -346,6 +619,15 @@
           "credit": "skyseeker — CC BY 2.0",
           "source": "https://commons.wikimedia.org/wiki/File:Yummy_peach_-_Flickr_-_skyseeker.jpg"
         }
+      ],
+      "description": "Cari summer strawberry (夏いちご) jika ada. Stroberi biasa di luar musim; belum ada penjual Oshino terkonfirmasi. Persik dan blueberry Yamanashi alternatif yang lebih realistis.",
+      "cost": "Total: ¥1.000–2.000 (Rp114.000–228.000)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20local%20produce",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -354,15 +636,33 @@
       "tasks": [
         {
           "id": "s15-9-0",
-          "text": "15 Jul · 13.45–14.00 JST · 15 menit☕ Pesan minuman di kafeBiaya: ¥150–500 (Rp17.100–57.000)/porsi"
+          "text": "☕ Pesan minuman di kafe",
+          "clock": "15 Jul · 13.45–14.00 JST · 15 menit",
+          "detail": "☕ Pesan minuman di kafe Biaya: ¥150–500 (Rp17.100–57.000)/porsi",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-9-1",
-          "text": "15 Jul · 14.00–15.20 JST · 1 jam 20 menit🛏️ Istirahat di dalam ruangan"
+          "text": "🛏️ Istirahat di dalam ruangan",
+          "clock": "15 Jul · 14.00–15.20 JST · 1 jam 20 menit",
+          "detail": "🛏️ Istirahat di dalam ruangan",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-9-2",
-          "text": "15 Jul · 15.20–15.35 JST · 15 menit🚿 Ke toilet dan bersiap meninggalkan kafe."
+          "text": "🚿 Ke toilet dan bersiap meninggalkan kafe.",
+          "clock": "15 Jul · 15.20–15.35 JST · 15 menit",
+          "detail": "🚿 Ke toilet dan bersiap meninggalkan kafe.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -373,6 +673,15 @@
           "credit": "Jalan — Oshino food stalls",
           "source": ""
         }
+      ],
+      "description": "Minuman teh dingin atau air konbini. Jika ingin matcha, cukup soft serve atau minuman murah, bukan kafe premium. Tunggu suhu nyaman sebelum jalan jauh.",
+      "cost": "Total: ¥150–500 (Rp17.100–57.000)/porsi / (Rp17–57 rb)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20cafe",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -381,11 +690,32 @@
       "tasks": [
         {
           "id": "s15-10-0",
-          "text": "15 Jul · 15.35–16.00 JST · 25 menit🚶 Jalan dari kafe melalui jalan desa menuju Deguchi Pond; bawa air minum dan topi.Dari area Ohashi Bridge mengikuti jalan desa ke arah Deguchi-ike, sekitar 1 km/20 menit menurut peta resmi. Lewat rumah, sungai dan persawahan; gunakan trotoar bila tersedia.Biaya: Gratis (Rp0)"
+          "text": "🚶 Jalan dari kafe melalui jalan desa menuju Deguchi Pond; bawa air minum dan topi.",
+          "clock": "15 Jul · 15.35–16.00 JST · 25 menit",
+          "detail": "🚶 Jalan dari kafe melalui jalan desa menuju Deguchi Pond; bawa air minum dan topi. Dari area Ohashi Bridge mengikuti jalan desa ke arah Deguchi-ike, sekitar 1 km/20 menit menurut peta resmi. Lewat rumah, sungai dan persawahan; gunakan trotoar bila tersedia. Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Deguchiike%20Pond%20Oshino",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Oshino%20Hakkai%20cafe&destination=Deguchiike%20Pond%20Oshino&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-11-1",
-          "text": "15 Jul · 16.00–16.10 JST · 10 menit📷 Foto kolam dan torii kecil, lalu berangkat tepat waktu."
+          "text": "📷 Foto kolam dan torii kecil, lalu berangkat tepat waktu.",
+          "clock": "15 Jul · 16.00–16.10 JST · 10 menit",
+          "detail": "📷 Foto kolam dan torii kecil, lalu berangkat tepat waktu.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -424,6 +754,15 @@
           "credit": "sightunpacked.com — gambar utama halaman (perlu tinjau)",
           "source": ""
         }
+      ],
+      "description": "Kolam paling besar di antara delapan kolam, lebih sepi dan dikelilingi pohon. Ada kuil kecil/torii dekat kolam; spot foto Vina🌷 dan anak-anak yang berbeda dari pusat desa. Jangan masuk area privat. Perhatikan waktu bus pulang.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Deguchiike%20Pond%20Oshino",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -432,23 +771,81 @@
       "tasks": [
         {
           "id": "s15-12-0",
-          "text": "15 Jul · 16.10–16.35 JST · 25 menit🚶 Kembali ke halte bus. — Deguchiike Pond Oshino — Jalan 20–25 menit → Oshino Hakkai highway bus stop KanzurubashiKembali melalui jalan desa; peta resmi menunjukkan halte arah Shinjuku di sisi Kanzurubashi Bridge, berbeda dari beberapa halte arah Tokyo Station. Ikuti tiket.Biaya: Gratis (Rp0)"
+          "text": "🚶 Kembali ke halte bus. — Deguchiike Pond Oshino — Jalan 20–25 menit → Oshino Hakkai highway bus stop Kanzurubashi",
+          "clock": "15 Jul · 16.10–16.35 JST · 25 menit",
+          "detail": "🚶 Kembali ke halte bus. — Deguchiike Pond Oshino — Jalan 20–25 menit → Oshino Hakkai highway bus stop Kanzurubashi Kembali melalui jalan desa; peta resmi menunjukkan halte arah Shinjuku di sisi Kanzurubashi Bridge, berbeda dari beberapa halte arah Tokyo Station. Ikuti tiket. Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20highway%20bus%20stop%20Kanzurubashi",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Deguchiike%20Pond%20Oshino&destination=Oshino%20Hakkai%20highway%20bus%20stop%20Kanzurubashi&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-13-0",
-          "text": "15 Jul · 16.35–17.00 JST · 25 menit🚌 Cek tiket dan lokasi halte, lalu tunggu bus.Tiba minimal 20–30m sebelum bus. Target 17.00 hanya jika sudah dipesan. Jika panas ekstrem, Deguchi tetap direncanakan tetapi keselamatan didahulukan; pesan bus lebih sore bila perlu.Biaya: tidak ada biaya tambahan"
+          "text": "🚌 Cek tiket dan lokasi halte, lalu tunggu bus.",
+          "clock": "15 Jul · 16.35–17.00 JST · 25 menit",
+          "detail": "🚌 Cek tiket dan lokasi halte, lalu tunggu bus. Tiba minimal 20–30m sebelum bus. Target 17.00 hanya jika sudah dipesan. Jika panas ekstrem, Deguchi tetap direncanakan tetapi keselamatan didahulukan; pesan bus lebih sore bila perlu. Biaya: tidak ada biaya tambahan",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Oshino%20Hakkai%20bus%20stop%20Kanzurubashi",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-14-0",
-          "text": "15 Jul · 17.00–19.30 JST · 2 jam 30 menit🚌 Naik highway bus pulang sesuai tiket dan turun di Busta Shinjuku.Pulang langsung; bila jadwal aktual berbeda, geser semua slot. Jangan ambil destinasi tambahan yang berisiko.Biaya reservasi: ¥8.750 (Rp997.500) estimasi"
+          "text": "🚌 Naik highway bus pulang sesuai tiket dan turun di Busta Shinjuku.",
+          "clock": "15 Jul · 17.00–19.30 JST · 2 jam 30 menit",
+          "detail": "🚌 Naik highway bus pulang sesuai tiket dan turun di Busta Shinjuku. Pulang langsung; bila jadwal aktual berbeda, geser semua slot. Jangan ambil destinasi tambahan yang berisiko. Biaya reservasi: ¥8.750 (Rp997.500) estimasi",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Busta%20Shinjuku",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Oshino%20Hakkai%20bus%20stop%20Kanzurubashi&destination=Busta%20Shinjuku&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": true
         },
         {
           "id": "s15-15-0",
-          "text": "15 Jul · 19.30–19.40 JST · 10 menit🚶 Jalan 5–10m ke cabang terdekat. (Busta Shinjuku → Matsuya Shinjuku)."
+          "text": "🚶 Jalan 5–10m ke cabang terdekat. (Busta Shinjuku → Matsuya Shinjuku).",
+          "clock": "15 Jul · 19.30–19.40 JST · 10 menit",
+          "detail": "🚶 Jalan 5–10m ke cabang terdekat. (Busta Shinjuku → Matsuya Shinjuku).",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Busta%20Shinjuku&destination=Matsuya%20Shinjuku&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s15-15-1",
-          "text": "15 Jul · 19.40–20.15 JST · 35 menit🍽️ Dinner hemat.Biaya: ¥1.920 (Rp218.880) empat porsi"
+          "text": "🍽️ Dinner hemat.",
+          "clock": "15 Jul · 19.40–20.15 JST · 35 menit",
+          "detail": "🍽️ Dinner hemat. Biaya: ¥1.920 (Rp218.880) empat porsi",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -522,7 +919,17 @@
           "credit": "Openverse: Fujikyu-shinjuku-numazuline-20060722 — Linearcity — by-sa — 3.0",
           "source": ""
         }
+      ],
+      "description": "Matsuya Gyumeshi ¥480 (Rp54.720) untuk makan malam hemat. Alternatif CoCo Ichibanya Japanese Curry ¥650–1.100 (Rp74.100–125.400) per porsi atau Hidakaya Chuka Soba ¥430 (Rp49.020). Hindari antre panjang.",
+      "cost": "Total: ¥10.670 (Rp1.216.380)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Matsuya%20Shinjuku",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     }
-  ]
+  ],
+  "intro": "DAY 03 — Kamis · 15 Juli 2027 Menikmati keindahan pedesaan Jepang, berburu buah musim panas dan mengabadikan foto keluarga di kaki Gunung Fuji."
 }

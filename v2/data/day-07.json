@@ -9,91 +9,303 @@
       "tasks": [
         {
           "id": "s19-0-0",
-          "text": "19 Jul · 03.35–04.05 JST · 30 menit🔑 Bangun, mandi, periksa paspor, koper dan bukti belanja tax-free.Susun kosmetik agar mudah ditunjukkan kepada Customs.Sudah termasuk/dibayar: Termasuk sewa"
+          "text": "🔑 Bangun, mandi, periksa paspor, koper dan bukti belanja tax-free.",
+          "clock": "19 Jul · 03.35–04.05 JST · 30 menit",
+          "detail": "🔑 Bangun, mandi, periksa paspor, koper dan bukti belanja tax-free. Susun kosmetik agar mudah ditunjukkan kepada Customs. Sudah termasuk/dibayar: Termasuk sewa",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Toyoko%20Inn%20Narita%20Airport%20Shinkan",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-101-0",
-          "text": "19 Jul · 04.05–04.20 JST · 15 menit🔑 Check-out hotel satu kali, menuju halte dan tunggu shuttle pukul 04.20.Gunakan taksi cadangan jika shuttle penuh.Sudah termasuk/dibayar: Termasuk sewa"
+          "text": "🔑 Check-out hotel satu kali, menuju halte dan tunggu shuttle pukul 04.20.",
+          "clock": "19 Jul · 04.05–04.20 JST · 15 menit",
+          "detail": "🔑 Check-out hotel satu kali, menuju halte dan tunggu shuttle pukul 04.20. Gunakan taksi cadangan jika shuttle penuh. Sudah termasuk/dibayar: Termasuk sewa",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Toyoko%20Inn%20Narita%20Airport%20Shinkan",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-1-0",
-          "text": "19 Jul · 04.20–04.55 JST · 35 menit🔑 Naik shuttle hotel paling awal menuju Narita Terminal 1; target berangkat 04.20.Biaya: Gratis (Rp0) jika hotel menyediakan"
+          "text": "🔑 Naik shuttle hotel paling awal menuju Narita Terminal 1; target berangkat 04.20.",
+          "clock": "19 Jul · 04.20–04.55 JST · 35 menit",
+          "detail": "🔑 Naik shuttle hotel paling awal menuju Narita Terminal 1; target berangkat 04.20. Biaya: Gratis (Rp0) jika hotel menyediakan",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Narita%20Airport%20Terminal%201",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Toyoko%20Inn%20Narita%20Airport%20Shinkan&destination=Narita%20Airport%20Terminal%201&travelmode=driving",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-1-2",
-          "text": "19 Jul · 04.55–05.00 JST · 5 menit📍 Turun di Narita Terminal 1 dan berjalan menuju terminal.Target shuttle paling awal; konfirmasi kembali jadwal aktual. Turun Terminal 1, bukan T2/T3."
+          "text": "📍 Turun di Narita Terminal 1 dan berjalan menuju terminal.",
+          "clock": "19 Jul · 04.55–05.00 JST · 5 menit",
+          "detail": "📍 Turun di Narita Terminal 1 dan berjalan menuju terminal. Target shuttle paling awal; konfirmasi kembali jadwal aktual. Turun Terminal 1, bukan T2/T3.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-2-0",
-          "text": "19 Jul · 05.00–05.10 JST · 10 menit🚶 Menuju area Customs Tax Refund, Central Building lantai 4, sebelum security."
+          "text": "🚶 Menuju area Customs Tax Refund, Central Building lantai 4, sebelum security.",
+          "clock": "19 Jul · 05.00–05.10 JST · 10 menit",
+          "detail": "🚶 Menuju area Customs Tax Refund, Central Building lantai 4, sebelum security.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Narita%20Airport%20Terminal%201",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-2-1",
-          "text": "19 Jul · 05.10–05.30 JST · 20 menit🛂 Siapkan dokumen dan barang tax-free; tunggu Customs buka pukul 05.30.Biaya: Proses refund, bukan biaya baruJika H-1 sudah berhasil dan petugas memastikan konfirmasi masih berlaku, periksa bukti konfirmasi dan lanjutkan persiapan check-in tanpa mengulang. Jika belum, siapkan paspor pembeli, bukti belanja dan metode refund. Visit Japan Web dapat digunakan melalui Wi-Fi khusus Customs; jangan mengandalkan proses sebelum jam buka."
+          "text": "🛂 Siapkan dokumen dan barang tax-free; tunggu Customs buka pukul 05.30.",
+          "clock": "19 Jul · 05.10–05.30 JST · 20 menit",
+          "detail": "🛂 Siapkan dokumen dan barang tax-free; tunggu Customs buka pukul 05.30. Biaya: Proses refund, bukan biaya baru Jika H-1 sudah berhasil dan petugas memastikan konfirmasi masih berlaku, periksa bukti konfirmasi dan lanjutkan persiapan check-in tanpa mengulang. Jika belum, siapkan paspor pembeli, bukti belanja dan metode refund. Visit Japan Web dapat digunakan melalui Wi-Fi khusus Customs; jangan mengandalkan proses sebelum jam buka.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Narita%20Airport%20Terminal%201",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-102-1",
-          "text": "19 Jul · 05.30–06.00 JST · 30 menit🛂 Cadangan: selesaikan konfirmasi ekspor dan pemeriksaan Customs sebelum bag drop.Biaya: Refund sesuai metode terdaftarBiaya: Refund diproses tokoHanya diperlukan jika H-1 belum berhasil atau petugas meminta konfirmasi ulang. Jika berhasil H-1 dan tetap berlaku, gunakan slot ini sebagai buffer menuju Scoot. Jika antre panjang, minta arahan petugas dan prioritaskan batas check-in."
+          "text": "🛂 Cadangan: selesaikan konfirmasi ekspor dan pemeriksaan Customs sebelum bag drop.",
+          "clock": "19 Jul · 05.30–06.00 JST · 30 menit",
+          "detail": "🛂 Cadangan: selesaikan konfirmasi ekspor dan pemeriksaan Customs sebelum bag drop. Biaya: Refund sesuai metode terdaftar Biaya: Refund diproses toko Hanya diperlukan jika H-1 belum berhasil atau petugas meminta konfirmasi ulang. Jika berhasil H-1 dan tetap berlaku, gunakan slot ini sebagai buffer menuju Scoot. Jika antre panjang, minta arahan petugas dan prioritaskan batas check-in.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Narita%20Airport%20Terminal%201",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-3-0",
-          "text": "19 Jul · 06.00–06.30 JST · 30 menit📍 Check-in Scoot TR895, serahkan bagasi dan verifikasi boarding pass/gate satu kali. Target selesai 06.30; batas pada tiket 06.50.Sudah termasuk/dibayar: Tiket dibeliSerahkan koper berisi barang tax-free hanya setelah konfirmasi Customs selesai dan masih berlaku. Refund non-tunai mengikuti metode toko; refund tunai dapat diproses di kiosk setelah konfirmasi jika operator mendukung."
+          "text": "📍 Check-in Scoot TR895, serahkan bagasi dan verifikasi boarding pass/gate satu kali. Target selesai 06.30; batas pada tiket 06.50.",
+          "clock": "19 Jul · 06.00–06.30 JST · 30 menit",
+          "detail": "📍 Check-in Scoot TR895, serahkan bagasi dan verifikasi boarding pass/gate satu kali. Target selesai 06.30; batas pada tiket 06.50. Sudah termasuk/dibayar: Tiket dibeli Serahkan koper berisi barang tax-free hanya setelah konfirmasi Customs selesai dan masih berlaku. Refund non-tunai mengikuti metode toko; refund tunai dapat diproses di kiosk setelah konfirmasi jika operator mendukung.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Narita%20Airport%20Terminal%201%20check%20in",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Narita%20Airport%20Terminal%201%20departure&destination=Narita%20Airport%20Terminal%201%20check%20in&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-4-0",
-          "text": "19 Jul · 06.30–06.55 JST · 25 menit🚶 Jalan 10–25m. (Narita Airport Terminal 1 check in → Narita Airport Terminal 1 departures).Biaya: Sesuai kebutuhan"
+          "text": "🚶 Jalan 10–25m. (Narita Airport Terminal 1 check in → Narita Airport Terminal 1 departures).",
+          "clock": "19 Jul · 06.30–06.55 JST · 25 menit",
+          "detail": "🚶 Jalan 10–25m. (Narita Airport Terminal 1 check in → Narita Airport Terminal 1 departures). Biaya: Sesuai kebutuhan",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Narita%20Airport%20Terminal%201%20departures",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Narita%20Airport%20Terminal%201%20check%20in&destination=Narita%20Airport%20Terminal%201%20departures&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-4-1",
-          "text": "19 Jul · 06.55–07.35 JST · 40 menit🎫 Security, imigrasi, sarapan dan menuju gate.Security, imigrasi, sarapan ringan atau onigiri, kemudian menuju gate dan bersiap boarding."
+          "text": "🎫 Security, imigrasi, sarapan dan menuju gate.",
+          "clock": "19 Jul · 06.55–07.35 JST · 40 menit",
+          "detail": "🎫 Security, imigrasi, sarapan dan menuju gate. Security, imigrasi, sarapan ringan atau onigiri, kemudian menuju gate dan bersiap boarding.",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-4-boarding",
-          "text": "19 Jul · 07.35–08.20 JST · 45 menit🎫 Buffer di gate dan boarding TR895 sesuai panggilan maskapai.Sudah berada di gate sebelum boarding; ikuti batas boarding pada boarding pass, jangan menunggu hingga pukul 08.20."
+          "text": "🎫 Buffer di gate dan boarding TR895 sesuai panggilan maskapai.",
+          "clock": "19 Jul · 07.35–08.20 JST · 45 menit",
+          "detail": "🎫 Buffer di gate dan boarding TR895 sesuai panggilan maskapai. Sudah berada di gate sebelum boarding; ikuti batas boarding pada boarding pass, jangan menunggu hingga pukul 08.20.",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-5-0",
-          "text": "19 Jul · 08.20–08.45 JST · 25 menit✈️ Takeoff Narita T1Sudah termasuk/dibayar: Tiket dibeli"
+          "text": "✈️ Takeoff Narita T1",
+          "clock": "19 Jul · 08.20–08.45 JST · 25 menit",
+          "detail": "✈️ Takeoff Narita T1 Sudah termasuk/dibayar: Tiket dibeli",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Changi%20Airport%20Terminal%201",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": true,
+          "optional": false,
+          "fixed": true
         },
         {
           "id": "s19-5-1",
-          "text": "19 Jul · 08.45–09.30 JST · 45 menit🍽️ Sarapan jika tersedia"
+          "text": "🍽️ Sarapan jika tersedia",
+          "clock": "19 Jul · 08.45–09.30 JST · 45 menit",
+          "detail": "🍽️ Sarapan jika tersedia",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-5-2",
-          "text": "19 Jul · 09.30–13.30 JST · 4 jam🛏️ Tidur atau istirahatIstirahat di pesawat dan siapkan energi untuk wisata sore dan malam. Pastikan kepada Scoot apakah bagasi diteruskan ke Jakarta atau harus diambil di Singapura."
+          "text": "🛏️ Tidur atau istirahat",
+          "clock": "19 Jul · 09.30–13.30 JST · 4 jam",
+          "detail": "🛏️ Tidur atau istirahat Istirahat di pesawat dan siapkan energi untuk wisata sore dan malam. Pastikan kepada Scoot apakah bagasi diteruskan ke Jakarta atau harus diambil di Singapura.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-5-3",
-          "text": "19 Jul · 13.30 JST–14.05 SGT · 1 jam 35 menit🍽️ Bangun, makan ringan dan persiapan tiba"
+          "text": "🍽️ Bangun, makan ringan dan persiapan tiba",
+          "clock": "19 Jul · 13.30 JST–14.05 SGT · 1 jam 35 menit",
+          "detail": "🍽️ Bangun, makan ringan dan persiapan tiba",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-5-4",
-          "text": "19 Jul · 14.05–14.35 SGT · 30 menit✈️ Persiapan mendarat dan tiba Changi T1"
+          "text": "✈️ Persiapan mendarat dan tiba Changi T1",
+          "clock": "19 Jul · 14.05–14.35 SGT · 30 menit",
+          "detail": "✈️ Persiapan mendarat dan tiba Changi T1",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-6-0",
-          "text": "19 Jul · 14.35–14.55 SGT · 20 menit🚶 Jalan 10–20m. (Changi Airport Terminal 1 → Changi Airport Terminal 1 arrival).Biaya: Gratis (Rp0)"
+          "text": "🚶 Jalan 10–20m. (Changi Airport Terminal 1 → Changi Airport Terminal 1 arrival).",
+          "clock": "19 Jul · 14.35–14.55 SGT · 20 menit",
+          "detail": "🚶 Jalan 10–20m. (Changi Airport Terminal 1 → Changi Airport Terminal 1 arrival). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Changi%20Airport%20Terminal%201%20arrival",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Changi%20Airport%20Terminal%201&destination=Changi%20Airport%20Terminal%201%20arrival&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-6-1",
-          "text": "19 Jul · 14.55–15.35 SGT · 40 menit🛂 Imigrasi dan ambil bagasi bila diperlukan.Imigrasi Singapura dan pengambilan koper apabila diperlukan. Lengkapi SG Arrival Card gratis pada 17–19 Juli 2027 untuk masuk Singapura.🕒 Singapura: mundurkan 1 jam dari JST (SGT/UTC+8)."
+          "text": "🛂 Imigrasi dan ambil bagasi bila diperlukan.",
+          "clock": "19 Jul · 14.55–15.35 SGT · 40 menit",
+          "detail": "🛂 Imigrasi dan ambil bagasi bila diperlukan. Imigrasi Singapura dan pengambilan koper apabila diperlukan. Lengkapi SG Arrival Card gratis pada 17–19 Juli 2027 untuk masuk Singapura. 🕒 Singapura: mundurkan 1 jam dari JST (SGT/UTC+8).",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-7-0",
-          "text": "19 Jul · 15.35–15.45 SGT · 10 menit🚶 Jalan 5–10m. (Changi Airport Terminal 1 arrival → Jewel Changi baggage storage)."
+          "text": "🚶 Jalan 5–10m. (Changi Airport Terminal 1 arrival → Jewel Changi baggage storage).",
+          "clock": "19 Jul · 15.35–15.45 SGT · 10 menit",
+          "detail": "🚶 Jalan 5–10m. (Changi Airport Terminal 1 arrival → Jewel Changi baggage storage).",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Jewel%20Changi%20baggage%20storage",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Changi%20Airport%20Terminal%201%20arrival&destination=Jewel%20Changi%20baggage%20storage&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-7-1",
-          "text": "19 Jul · 15.45–15.55 SGT · 10 menit🧳 Titip barang dan simpan bukti.Titipkan tas kabin atau koper yang tidak perlu dibawa berwisata. Jika bagasi diteruskan langsung ke Jakarta, cukup titip tas yang diperlukan. Jangan tinggalkan paspor.Cadangan penitipan: S$30–70 (Rp426.000–994.000) (keluarga)"
+          "text": "🧳 Titip barang dan simpan bukti.",
+          "clock": "19 Jul · 15.45–15.55 SGT · 10 menit",
+          "detail": "🧳 Titip barang dan simpan bukti. Titipkan tas kabin atau koper yang tidak perlu dibawa berwisata. Jika bagasi diteruskan langsung ke Jakarta, cukup titip tas yang diperlukan. Jangan tinggalkan paspor. Cadangan penitipan: S$30–70 (Rp426.000–994.000) (keluarga)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-8-0",
-          "text": "19 Jul · 15.55–16.05 SGT · 10 menit🚶 Berjalan dari penitipan bagasi ke Rain Vortex melalui penghubung T1–Jewel.Biaya: Gratis (Rp0)"
+          "text": "🚶 Berjalan dari penitipan bagasi ke Rain Vortex melalui penghubung T1–Jewel.",
+          "clock": "19 Jul · 15.55–16.05 SGT · 10 menit",
+          "detail": "🚶 Berjalan dari penitipan bagasi ke Rain Vortex melalui penghubung T1–Jewel. Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Jewel%20Changi%20baggage%20storage&destination=Jewel%20Changi%20Rain%20Vortex&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-8-1",
-          "text": "19 Jul · 16.05–16.15 SGT · 10 menit📷 Foto Rain Vortex."
+          "text": "📷 Foto Rain Vortex.",
+          "clock": "19 Jul · 16.05–16.15 SGT · 10 menit",
+          "detail": "📷 Foto Rain Vortex.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -216,6 +428,15 @@
           "credit": "Departure hall Narita — Travel Pockets (foto referensi)",
           "source": "https://www.thetravelpockets.com/new-blog/jal-economy-seat-review-roundtrip-from-lax-to-nrt"
         }
+      ],
+      "description": "Foto Vina🌷 dan anak-anak di depan air terjun indoor yang menjadi ikon Changi. Lihat Rain Vortex dari area publik Jewel dan periksa jam operasional.",
+      "cost": "Total: S$30–70 (Rp426.000–994.000) cadangan penitipan + kebutuhan lain",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Jewel%20Changi%20Rain%20Vortex",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -224,11 +445,28 @@
       "tasks": [
         {
           "id": "s19-104-0",
-          "text": "19 Jul · 16.15–16.25 SGT · 10 menit🚶 Jalan 5–10 menit; gunakan lift bila perlu. (Jewel Changi Rain Vortex → Jewel Changi Shiseido Forest Valley).Biaya: Gratis (Rp0)"
+          "text": "🚶 Jalan 5–10 menit; gunakan lift bila perlu. (Jewel Changi Rain Vortex → Jewel Changi Shiseido Forest Valley).",
+          "clock": "19 Jul · 16.15–16.25 SGT · 10 menit",
+          "detail": "🚶 Jalan 5–10 menit; gunakan lift bila perlu. (Jewel Changi Rain Vortex → Jewel Changi Shiseido Forest Valley). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Jewel%20Changi%20Rain%20Vortex&destination=Jewel%20Changi%20Shiseido%20Forest%20Valley&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-104-1",
-          "text": "19 Jul · 16.25–16.30 SGT · 5 menit📍 Jelajahi taman tropis indoor."
+          "text": "📍 Jelajahi taman tropis indoor.",
+          "clock": "19 Jul · 16.25–16.30 SGT · 5 menit",
+          "detail": "📍 Jelajahi taman tropis indoor.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -239,6 +477,15 @@
           "credit": "Forest Valley — Moodie Davitt Report",
           "source": "https://moodiedavittreport.com/shiseido-travel-retail-celebrates-renewed-jewel-changi-airport-partnership-with-free-trinity-forum-tickets-to-jewel-canopy-park/"
         }
+      ],
+      "description": "Lihat taman tropis indoor bertingkat dan air terjun dari sudut berbeda. Gunakan lift bila perlu untuk mengurangi berjalan.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Jewel%20Changi%20Shiseido%20Forest%20Valley",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -247,11 +494,28 @@
       "tasks": [
         {
           "id": "s19-9-0",
-          "text": "19 Jul · 16.30–16.38 SGT · 8 menit🚶 Jalan 5–8m. (Jewel Changi Shiseido Forest Valley → Pokemon Center Singapore Jewel).Biaya: Gratis (Rp0) masuk"
+          "text": "🚶 Jalan 5–8m. (Jewel Changi Shiseido Forest Valley → Pokemon Center Singapore Jewel).",
+          "clock": "19 Jul · 16.30–16.38 SGT · 8 menit",
+          "detail": "🚶 Jalan 5–8m. (Jewel Changi Shiseido Forest Valley → Pokemon Center Singapore Jewel). Biaya: Gratis (Rp0) masuk",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Jewel%20Changi%20Shiseido%20Forest%20Valley&destination=Pokemon%20Center%20Singapore%20Jewel&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-9-1",
-          "text": "19 Jul · 16.38–16.50 SGT · 12 menit📍 Lihat merchandise Pokémon."
+          "text": "📍 Lihat merchandise Pokémon.",
+          "clock": "19 Jul · 16.38–16.50 SGT · 12 menit",
+          "detail": "📍 Lihat merchandise Pokémon.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -283,6 +547,15 @@
           "credit": "Photograph by Mike Peel ( www.mikepeel.net ). — CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:At_Jewel_Changi,_Singapore_2023_69.jpg"
         }
+      ],
+      "description": "Gracia🦋 dan Angel⭐ membandingkan merchandise Pokémon Singapura dengan toko Pokémon di Tokyo.",
+      "cost": "Total: Gratis (Rp0) masuk",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Pokemon%20Center%20Singapore%20Jewel",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -291,23 +564,62 @@
       "tasks": [
         {
           "id": "s19-10-0",
-          "text": "19 Jul · 16.50–17.10 SGT · 20 menit🚶 Berjalan dari Jewel ke stasiun MRT Changi Airport dan tunggu kereta.Perjalanan dari Jewel menuju pusat kota Singapura untuk memulai wisata Marina Bay."
+          "text": "🚶 Berjalan dari Jewel ke stasiun MRT Changi Airport dan tunggu kereta.",
+          "clock": "19 Jul · 16.50–17.10 SGT · 20 menit",
+          "detail": "🚶 Berjalan dari Jewel ke stasiun MRT Changi Airport dan tunggu kereta. Perjalanan dari Jewel menuju pusat kota Singapura untuk memulai wisata Marina Bay.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Place%20MRT%20Station%20Singapore",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Pokemon%20Center%20Singapore%20Jewel&destination=Raffles%20Place%20MRT%20Station%20Singapore&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-10-2",
-          "text": "19 Jul · 17.10–17.22 SGT · 12 menit🚆 MRT ke Tanah Merah"
+          "text": "🚆 MRT ke Tanah Merah",
+          "clock": "19 Jul · 17.10–17.22 SGT · 12 menit",
+          "detail": "🚆 MRT ke Tanah Merah",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-10-3",
-          "text": "19 Jul · 17.22–17.45 SGT · 23 menit🔁 Transit di Tanah Merah ke East West Line menuju Raffles Place."
+          "text": "🔁 Transit di Tanah Merah ke East West Line menuju Raffles Place.",
+          "clock": "19 Jul · 17.22–17.45 SGT · 23 menit",
+          "detail": "🔁 Transit di Tanah Merah ke East West Line menuju Raffles Place.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-10-5",
-          "text": "19 Jul · 17.45–17.50 SGT · 5 menit🚉 Keluar dari stasiun Raffles Place.Biaya: S$8–12 (Rp113.600–170.400) keluarga"
+          "text": "🚉 Keluar dari stasiun Raffles Place.",
+          "clock": "19 Jul · 17.45–17.50 SGT · 5 menit",
+          "detail": "🚉 Keluar dari stasiun Raffles Place. Biaya: S$8–12 (Rp113.600–170.400) keluarga",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-105-0",
-          "text": "19 Jul · 17.50–18.00 SGT · 10 menit🚶 Jalan menuju Merlion.Biaya: Gratis (Rp0)"
+          "text": "🚶 Jalan menuju Merlion.",
+          "clock": "19 Jul · 17.50–18.00 SGT · 10 menit",
+          "detail": "🚶 Jalan menuju Merlion. Biaya: Gratis (Rp0)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -325,6 +637,15 @@
           "credit": "Wikimedia Commons: Changi Airport MRT Station 202407.jpg — Fanz226 — CC BY-SA 4.0",
           "source": ""
         }
+      ],
+      "description": "Keluar dari stasiun menuju kawasan Fullerton dan Merlion Park; ikuti jalur pejalan kaki ke waterfront.",
+      "cost": "Total: S$8–12 (Rp113.600–170.400)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Place%20MRT%20Station%20Singapore",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -333,11 +654,28 @@
       "tasks": [
         {
           "id": "s19-11-0",
-          "text": "19 Jul · 18.00–18.05 SGT · 5 menit🚶 Jalan 2–5m. (Raffles Place MRT Station Singapore → Merlion Park Singapore).Biaya: Gratis (Rp0)"
+          "text": "🚶 Jalan 2–5m. (Raffles Place MRT Station Singapore → Merlion Park Singapore).",
+          "clock": "19 Jul · 18.00–18.05 SGT · 5 menit",
+          "detail": "🚶 Jalan 2–5m. (Raffles Place MRT Station Singapore → Merlion Park Singapore). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Raffles%20Place%20MRT%20Station%20Singapore&destination=Merlion%20Park%20Singapore&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-11-1",
-          "text": "19 Jul · 18.05–18.20 SGT · 15 menit📷 Foto Merlion dan Marina Bay Sands."
+          "text": "📷 Foto Merlion dan Marina Bay Sands.",
+          "clock": "19 Jul · 18.05–18.20 SGT · 15 menit",
+          "detail": "📷 Foto Merlion dan Marina Bay Sands.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -383,6 +721,15 @@
           "credit": "Dominik Gehl Photography — Fullerton",
           "source": ""
         }
+      ],
+      "description": "Foto Vina🌷 , Gracia🦋 dan Angel⭐ dengan patung Merlion berkepala singa dan Marina Bay Sands sebagai latar di seberang teluk.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Merlion%20Park%20Singapore",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -391,11 +738,28 @@
       "tasks": [
         {
           "id": "s19-12-0",
-          "text": "19 Jul · 18.20–18.25 SGT · 5 menit🚶 Jalan 3–5m. (Merlion Park Singapore → Fullerton Hotel Singapore).Biaya: Gratis (Rp0) area luar"
+          "text": "🚶 Jalan 3–5m. (Merlion Park Singapore → Fullerton Hotel Singapore).",
+          "clock": "19 Jul · 18.20–18.25 SGT · 5 menit",
+          "detail": "🚶 Jalan 3–5m. (Merlion Park Singapore → Fullerton Hotel Singapore). Biaya: Gratis (Rp0) area luar",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Merlion%20Park%20Singapore&destination=Fullerton%20Hotel%20Singapore&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-12-1",
-          "text": "19 Jul · 18.25–18.30 SGT · 5 menit📷 Foto Fullerton dan skyline."
+          "text": "📷 Foto Fullerton dan skyline.",
+          "clock": "19 Jul · 18.25–18.30 SGT · 5 menit",
+          "detail": "📷 Foto Fullerton dan skyline.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -434,6 +798,15 @@
           "credit": "Roots Singapore — Jubilee Bridge",
           "source": ""
         }
+      ],
+      "description": "Foto bangunan klasik The Fullerton Hotel dan pemandangan gedung pencakar langit di sekitar teluk.",
+      "cost": "Total: Gratis (Rp0) area luar",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Fullerton%20Hotel%20Singapore",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -442,11 +815,28 @@
       "tasks": [
         {
           "id": "s19-13-0",
-          "text": "19 Jul · 18.30–18.46 SGT · 16 menit🚶 Jalan 15–20m. (Fullerton Hotel Singapore → Esplanade Jubilee Bridge Singapore).Biaya: Gratis (Rp0)"
+          "text": "🚶 Jalan 15–20m. (Fullerton Hotel Singapore → Esplanade Jubilee Bridge Singapore).",
+          "clock": "19 Jul · 18.30–18.46 SGT · 16 menit",
+          "detail": "🚶 Jalan 15–20m. (Fullerton Hotel Singapore → Esplanade Jubilee Bridge Singapore). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Fullerton%20Hotel%20Singapore&destination=Esplanade%20Jubilee%20Bridge%20Singapore&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-13-1",
-          "text": "19 Jul · 18.46–18.50 SGT · 4 menit🚶 Jalan Jubilee Bridge dan Esplanade."
+          "text": "🚶 Jalan Jubilee Bridge dan Esplanade.",
+          "clock": "19 Jul · 18.46–18.50 SGT · 4 menit",
+          "detail": "🚶 Jalan Jubilee Bridge dan Esplanade.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -485,6 +875,15 @@
           "credit": "Triple Guide — Helix Bridge",
           "source": ""
         }
+      ],
+      "description": "Lihat bangunan teater berbentuk durian dan panorama Marina Bay dari Jubilee Bridge serta kawasan Esplanade.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Esplanade%20Jubilee%20Bridge%20Singapore",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -493,11 +892,28 @@
       "tasks": [
         {
           "id": "s19-14-0",
-          "text": "19 Jul · 18.50–19.06 SGT · 16 menit🚶 Jalan 15–20m termasuk pendekatan. (Esplanade Jubilee Bridge Singapore → Helix Bridge Singapore).Biaya: Gratis (Rp0)"
+          "text": "🚶 Jalan 15–20m termasuk pendekatan. (Esplanade Jubilee Bridge Singapore → Helix Bridge Singapore).",
+          "clock": "19 Jul · 18.50–19.06 SGT · 16 menit",
+          "detail": "🚶 Jalan 15–20m termasuk pendekatan. (Esplanade Jubilee Bridge Singapore → Helix Bridge Singapore). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Esplanade%20Jubilee%20Bridge%20Singapore&destination=Helix%20Bridge%20Singapore&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-14-1",
-          "text": "19 Jul · 19.06–19.10 SGT · 4 menit🚶 Susuri Helix Bridge."
+          "text": "🚶 Susuri Helix Bridge.",
+          "clock": "19 Jul · 19.06–19.10 SGT · 4 menit",
+          "detail": "🚶 Susuri Helix Bridge.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -508,6 +924,15 @@
           "credit": "Triple Guide — Helix Bridge",
           "source": ""
         }
+      ],
+      "description": "Menyeberang menuju Marina Bay Sands. Foto struktur jembatan berbentuk DNA dan skyline Singapura bersama keluarga.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Helix%20Bridge%20Singapore",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -516,11 +941,28 @@
       "tasks": [
         {
           "id": "s19-15-0",
-          "text": "19 Jul · 19.10–19.15 SGT · 5 menit🚶 Jalan 3–5m. (Helix Bridge Singapore → ArtScience Museum Singapore).Biaya: Gratis (Rp0)"
+          "text": "🚶 Jalan 3–5m. (Helix Bridge Singapore → ArtScience Museum Singapore).",
+          "clock": "19 Jul · 19.10–19.15 SGT · 5 menit",
+          "detail": "🚶 Jalan 3–5m. (Helix Bridge Singapore → ArtScience Museum Singapore). Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Helix%20Bridge%20Singapore&destination=ArtScience%20Museum%20Singapore&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-15-1",
-          "text": "19 Jul · 19.15–19.20 SGT · 5 menit📷 Foto gedung lotus dari luar."
+          "text": "📷 Foto gedung lotus dari luar.",
+          "clock": "19 Jul · 19.15–19.20 SGT · 5 menit",
+          "detail": "📷 Foto gedung lotus dari luar.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -531,6 +973,15 @@
           "credit": "GlobalTix — ArtScience Museum",
           "source": ""
         }
+      ],
+      "description": "Foto gedung ArtScience Museum berbentuk bunga lotus dan kolam refleksi. Tidak perlu masuk museum.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ArtScience%20Museum%20Singapore",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -539,11 +990,28 @@
       "tasks": [
         {
           "id": "s19-16-0",
-          "text": "19 Jul · 19.20–19.25 SGT · 5 menit🚶 Jalan 3–5m. (ArtScience Museum Singapore → The Shoppes Marina Bay Sands).Biaya: Gratis (Rp0) masuk"
+          "text": "🚶 Jalan 3–5m. (ArtScience Museum Singapore → The Shoppes Marina Bay Sands).",
+          "clock": "19 Jul · 19.20–19.25 SGT · 5 menit",
+          "detail": "🚶 Jalan 3–5m. (ArtScience Museum Singapore → The Shoppes Marina Bay Sands). Biaya: Gratis (Rp0) masuk",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=ArtScience%20Museum%20Singapore&destination=The%20Shoppes%20Marina%20Bay%20Sands&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-16-1",
-          "text": "19 Jul · 19.25–19.35 SGT · 10 menit📍 Lihat kanal dan interior mall."
+          "text": "📍 Lihat kanal dan interior mall.",
+          "clock": "19 Jul · 19.25–19.35 SGT · 10 menit",
+          "detail": "📍 Lihat kanal dan interior mall.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -582,6 +1050,15 @@
           "credit": "Vietjet — The Shoppes",
           "source": ""
         }
+      ],
+      "description": "Mall dengan interior mewah, kanal indoor, jembatan kecil dan toko fashion. Cukup menikmati suasana tanpa membeli barang premium atau tiket SkyPark.",
+      "cost": "Total: Gratis (Rp0) masuk",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=The%20Shoppes%20Marina%20Bay%20Sands",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -590,11 +1067,28 @@
       "tasks": [
         {
           "id": "s19-17-0",
-          "text": "19 Jul · 19.35–19.45 SGT · 10 menit🚶 Jalan 5–10m dalam mall. (The Shoppes Marina Bay Sands → Rasapura Masters Marina Bay Sands)."
+          "text": "🚶 Jalan 5–10m dalam mall. (The Shoppes Marina Bay Sands → Rasapura Masters Marina Bay Sands).",
+          "clock": "19 Jul · 19.35–19.45 SGT · 10 menit",
+          "detail": "🚶 Jalan 5–10m dalam mall. (The Shoppes Marina Bay Sands → Rasapura Masters Marina Bay Sands).",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=The%20Shoppes%20Marina%20Bay%20Sands&destination=Rasapura%20Masters%20Marina%20Bay%20Sands&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-17-1",
-          "text": "19 Jul · 19.45–19.55 SGT · 10 menit🍽️ Makan malam cepat di MBS jika memungkinkan; jika antre, langsung lanjut dan makan di Lau Pa Sat.Biaya: S$28–48 (Rp397.600–681.600) bila makan di MBS"
+          "text": "🍽️ Makan malam cepat di MBS jika memungkinkan; jika antre, langsung lanjut dan makan di Lau Pa Sat.",
+          "clock": "19 Jul · 19.45–19.55 SGT · 10 menit",
+          "detail": "🍽️ Makan malam cepat di MBS jika memungkinkan; jika antre, langsung lanjut dan makan di Lau Pa Sat. Biaya: S$28–48 (Rp397.600–681.600) bila makan di MBS",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -626,6 +1120,15 @@
           "credit": "Referensi foto sebelumnya — danielfooddiary.com",
           "source": ""
         }
+      ],
+      "description": "Dinner cepat di Rasapura Masters: Hainanese chicken rice, laksa atau nasi lemak, anggaran S$7–12 (Rp99.400–170.400) per porsi. Jika antre panjang, makan setelah pertunjukan atau di Lau Pa Sat.",
+      "cost": "Total: S$28–48 (Rp397.600–681.600) bila makan di MBS",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Rasapura%20Masters%20Marina%20Bay%20Sands",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -634,11 +1137,28 @@
       "tasks": [
         {
           "id": "s19-18-0",
-          "text": "19 Jul · 19.55–20.00 SGT · 5 menit📍 Rasapura Masters → Event Plaza Spectra; cari posisi.Biaya: Gratis (Rp0)"
+          "text": "📍 Rasapura Masters → Event Plaza Spectra; cari posisi.",
+          "clock": "19 Jul · 19.55–20.00 SGT · 5 menit",
+          "detail": "📍 Rasapura Masters → Event Plaza Spectra; cari posisi. Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Rasapura%20Masters%20Marina%20Bay%20Sands&destination=Spectra%20Marina%20Bay%20Sands&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-18-1",
-          "text": "19 Jul · 20.00–20.15 SGT · 15 menit🎆 Tonton Spectra Light & Water Show sesuai jadwal aktual."
+          "text": "🎆 Tonton Spectra Light & Water Show sesuai jadwal aktual.",
+          "clock": "19 Jul · 20.00–20.15 SGT · 15 menit",
+          "detail": "🎆 Tonton Spectra Light & Water Show sesuai jadwal aktual.",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": true
         }
       ],
       "photos": [
@@ -670,6 +1190,15 @@
           "credit": "Rocks n' Scapes — CC BY 2.0",
           "source": "https://commons.wikimedia.org/wiki/File:The_Marina_Bay_Sands_proudly_showing_off_its_lasers.jpg"
         }
+      ],
+      "description": "Pertunjukan air, laser, cahaya dan musik di Event Plaza depan Marina Bay Sands. Vina🌷 , Gracia🦋 dan Angel⭐ menikmati pertunjukan gratis selama 15 menit; cari posisi dengan pandangan terbuka.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Spectra%20Marina%20Bay%20Sands",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -678,11 +1207,32 @@
       "tasks": [
         {
           "id": "s19-19-0",
-          "text": "19 Jul · 20.15–20.45 SGT · 30 menit🚶 Berjalan dari Spectra menuju Supertree Grove dan cari posisi menonton.Jika terlambat, nikmati taman tanpa mengejar pertunjukan.Biaya: Gratis (Rp0)"
+          "text": "🚶 Berjalan dari Spectra menuju Supertree Grove dan cari posisi menonton.",
+          "clock": "19 Jul · 20.15–20.45 SGT · 30 menit",
+          "detail": "🚶 Berjalan dari Spectra menuju Supertree Grove dan cari posisi menonton. Jika terlambat, nikmati taman tanpa mengejar pertunjukan. Biaya: Gratis (Rp0)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Supertree%20Grove%20Gardens%20by%20the%20Bay",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Spectra%20Marina%20Bay%20Sands&destination=Supertree%20Grove%20Gardens%20by%20the%20Bay&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-20-0",
-          "text": "19 Jul · 20.45–21.00 SGT · 15 menit🚶 Nikmati Garden Rhapsody sesuai jadwal aktual di Supertree Grove.Biaya: Gratis (Rp0)"
+          "text": "🚶 Nikmati Garden Rhapsody sesuai jadwal aktual di Supertree Grove.",
+          "clock": "19 Jul · 20.45–21.00 SGT · 15 menit",
+          "detail": "🚶 Nikmati Garden Rhapsody sesuai jadwal aktual di Supertree Grove. Biaya: Gratis (Rp0)",
+          "links": [],
+          "critical": true,
+          "optional": false,
+          "fixed": true
         }
       ],
       "photos": [
@@ -700,6 +1250,15 @@
           "credit": "Openverse: The Big Picture.. — Ferry Octavian — by-nc-nd — 2.0",
           "source": ""
         }
+      ],
+      "description": "Pertunjukan musik dan lampu pada pohon-pohon raksasa Supertree. Cari posisi dengan pandangan terbuka sebelum pertunjukan dimulai. Jadwal target harus diperiksa kembali.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Supertree%20Grove%20Gardens%20by%20the%20Bay",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -708,11 +1267,23 @@
       "tasks": [
         {
           "id": "s19-106-0",
-          "text": "19 Jul · 21.00–21.10 SGT · 10 menit🚶 Jalan 5–10 menit di taman.Biaya: Gratis (Rp0)"
+          "text": "🚶 Jalan 5–10 menit di taman.",
+          "clock": "19 Jul · 21.00–21.10 SGT · 10 menit",
+          "detail": "🚶 Jalan 5–10 menit di taman. Biaya: Gratis (Rp0)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-106-1",
-          "text": "19 Jul · 21.10–21.15 SGT · 5 menit📷 Foto keluarga di bawah Supertree."
+          "text": "📷 Foto keluarga di bawah Supertree.",
+          "clock": "19 Jul · 21.10–21.15 SGT · 5 menit",
+          "detail": "📷 Foto keluarga di bawah Supertree.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -723,6 +1294,15 @@
           "credit": "Johan Jönsson ( Julle ) — CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Singapore,_augusti_2023_04.jpg"
         }
+      ],
+      "description": "Foto bersama di bawah Supertree yang bercahaya. Nikmati suasana taman malam tanpa membeli tiket Cloud Forest, Flower Dome atau OCBC Skyway.",
+      "cost": "Total: Gratis (Rp0)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Supertree%20Grove%20Gardens%20by%20the%20Bay",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -731,15 +1311,47 @@
       "tasks": [
         {
           "id": "s19-21-0",
-          "text": "19 Jul · 21.15–21.36 SGT · 21 menit🚆 Berjalan ke Bayfront, naik Downtown Line satu stasiun dan turun di Downtown.IC dewasa/orang: MRT S$1.20–1.80 (Rp17.040–25.560)"
+          "text": "🚆 Berjalan ke Bayfront, naik Downtown Line satu stasiun dan turun di Downtown.",
+          "clock": "19 Jul · 21.15–21.36 SGT · 21 menit",
+          "detail": "🚆 Berjalan ke Bayfront, naik Downtown Line satu stasiun dan turun di Downtown. IC dewasa/orang: MRT S$1.20–1.80 (Rp17.040–25.560)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Lau%20Pa%20Sat%20Singapore",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Supertree%20Grove%20Singapore&destination=Lau%20Pa%20Sat%20Singapore&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-21-3",
-          "text": "19 Jul · 21.36–21.45 SGT · 9 menit🚶 Berjalan dari stasiun Downtown menuju Lau Pa Sat."
+          "text": "🚶 Berjalan dari stasiun Downtown menuju Lau Pa Sat.",
+          "clock": "19 Jul · 21.36–21.45 SGT · 9 menit",
+          "detail": "🚶 Berjalan dari stasiun Downtown menuju Lau Pa Sat.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Lau%20Pa%20Sat%20Singapore&destination=Downtown%20%20Lau%20Pa%20Sat%20Singapore&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-22-1",
-          "text": "19 Jul · 21.45–21.55 SGT · 10 menit🍽️ Lihat hawker centre; dinner jika belum makan.Biaya: S$20–32 (Rp284.000–454.400) bila makan"
+          "text": "🍽️ Lihat hawker centre; dinner jika belum makan.",
+          "clock": "19 Jul · 21.45–21.55 SGT · 10 menit",
+          "detail": "🍽️ Lihat hawker centre; dinner jika belum makan. Biaya: S$20–32 (Rp284.000–454.400) bila makan",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -778,6 +1390,15 @@
           "credit": "Wikimedia Commons: Bayfront MRT Station - Platform Level.jpg — HagenPapa2014 — CC BY-SA 4.0",
           "source": ""
         }
+      ],
+      "description": "Lihat bangunan hawker centre bersejarah dan suasana kuliner malam. Jika belum dinner, chicken rice atau mi sekitar S$5–8 (Rp71.000–113.600) per porsi.",
+      "cost": "Total: S$20–32 (Rp284.000–454.400) bila makan + IC S$1.20–1.80 (Rp17.040–25.560) / dewasa",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Downtown%20%20Lau%20Pa%20Sat%20Singapore",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     },
     {
@@ -786,11 +1407,28 @@
       "tasks": [
         {
           "id": "s19-107-0",
-          "text": "19 Jul · 21.55–21.58 SGT · 3 menit🚶 Jalan 1–3 menit di samping Lau Pa Sat. (Downtown Lau Pa Sat Singapore → Satay Street Lau Pa Sat Singapore)."
+          "text": "🚶 Jalan 1–3 menit di samping Lau Pa Sat. (Downtown Lau Pa Sat Singapore → Satay Street Lau Pa Sat Singapore).",
+          "clock": "19 Jul · 21.55–21.58 SGT · 3 menit",
+          "detail": "🚶 Jalan 1–3 menit di samping Lau Pa Sat. (Downtown Lau Pa Sat Singapore → Satay Street Lau Pa Sat Singapore).",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Downtown%20%20Lau%20Pa%20Sat%20Singapore&destination=Satay%20Street%20Lau%20Pa%20Sat%20Singapore&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         },
         {
           "id": "s19-107-1",
-          "text": "19 Jul · 21.58–22.15 SGT · 17 menit📍 Cicipi sate jika masih lapar.Biaya: Opsional S$15–30 (Rp213.000–426.000)"
+          "text": "📍 Cicipi sate jika masih lapar.",
+          "clock": "19 Jul · 21.58–22.15 SGT · 17 menit",
+          "detail": "📍 Cicipi sate jika masih lapar. Biaya: Opsional S$15–30 (Rp213.000–426.000)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false
         }
       ],
       "photos": [
@@ -801,7 +1439,17 @@
           "credit": "Satay Street — Wikimedia Commons",
           "source": "https://commons.wikimedia.org/wiki/File:Satay_Street_Lau_Pa_Sat_Singapore.jpg"
         }
+      ],
+      "description": "Pesan sate ayam atau sapi dengan saus kacang untuk dicicipi bersama jika masih lapar. Tidak perlu makan malam dua kali.",
+      "cost": "Total: Opsional S$15–30 (Rp213.000–426.000)",
+      "optional": false,
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Satay%20Street%20Lau%20Pa%20Sat%20Singapore",
+          "label": "Buka lokasi di Google Maps"
+        }
       ]
     }
-  ]
+  ],
+  "intro": "DAY 07 — Senin · 19 Juli 2027 Petualangan malam bersama Vina🌷 dan anak-anak di bawah gemerlap Marina Bay dan Supertree."
 }
