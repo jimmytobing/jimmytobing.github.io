@@ -531,7 +531,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "2. Siang: Tsukiji dan Ginza",
             "blocks": [
               {
                 "type": "photos",
@@ -1871,7 +1870,6 @@
           {
             "id": "topic-1",
             "type": "information",
-            "title": "4. Malam: Shinjuku, sushi dan Tokyo Night & Light",
             "blocks": [
               {
                 "type": "photos",
@@ -2400,5 +2398,61 @@
   ],
   "narrative": {
     "records": []
-  }
+  },
+  "groups": [
+    {
+      "id": "day-4-group-1",
+      "title": "Pagi: Hie Shrine",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s16-2",
+        "s16-101"
+      ]
+    },
+    {
+      "id": "day-4-group-2",
+      "title": "Siang: Tsukiji dan Ginza",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s16-4",
+        "s16-5",
+        "s16-6",
+        "s16-7",
+        "s16-8",
+        "s16-9",
+        "s16-10"
+      ]
+    },
+    {
+      "id": "day-4-group-3",
+      "title": "Sore: Zojoji, Tokyo Tower dan Roppongi",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s16-12",
+        "s16-102",
+        "s16-13",
+        "s16-14"
+      ]
+    },
+    {
+      "id": "day-4-group-4",
+      "title": "Malam: Shinjuku, sushi dan Tokyo Night & Light",
+      "narrative": {
+        "records": []
+      },
+      "activityIds": [
+        "s16-15",
+        "s16-17",
+        "s16-18",
+        "s16-19",
+        "s16-103"
+      ]
+    }
+  ]
 }
