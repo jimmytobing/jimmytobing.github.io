@@ -171,7 +171,8 @@
           "full": "foto/142.jpg",
           "alt": "Hidakaya — Chuka Soba",
           "credit": "Wikimedia Commons — Chuka Soba",
-          "source": ""
+          "source": "https://commons.wikimedia.org/wiki/File:Hidakaya_Chuka-soba.jpg",
+          "sourceArchive": "Canonical Commons file page matched to legacy image URL"
         }
       ]
     },
@@ -514,5 +515,54 @@
       "url": "https://www.tokyo-haneda.com/en/access/taxi/index.html",
       "label": "Haneda taxi"
     }
-  ]
+  ],
+  "accommodation": {
+    "title": "Our home in Tokyo — apartemen Sho",
+    "details": [
+      "🌷 Sarapan: roti, telur, nasi dan onigiri; Vina🌷 menyiapkan bekal.",
+      "🛏️ 31,54 m² / 1DK, 4 tamu; 3 tempat tidur, dapur lengkap, lantai 2 tanpa lift.",
+      "🚉 Kōjiya 7 menit. Check-in 16.00; masuk 14 Jul 02.00–03.00 jika sewa mulai 13 Jul. Check-out 18 Jul 11.00; malam terakhir Narita."
+    ],
+    "links": [
+      {
+        "url": "https://www.airbnb.co.id/rooms/1621721066903718620?modal=PHOTO_TOUR_SCROLLABLE",
+        "label": "Galeri asli apartemen Sho di Airbnb"
+      },
+      {
+        "url": "https://www.google.com/maps?q=35.554844,139.734501",
+        "label": "Titik perkiraan apartemen"
+      }
+    ],
+    "photos": [
+      {
+        "src": "foto/thumb/007.jpg.webp",
+        "full": "foto/007.jpg",
+        "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
+        "credit": "Wikimedia Commons — Kōjiya south station building",
+        "source": ""
+      },
+      {
+        "src": "foto/thumb/093.jpg.webp",
+        "full": "foto/093.jpg",
+        "alt": "[Kōjiya] Check-out Sho",
+        "credit": "Wikimedia Commons: Packing Suitcase in Car Boot for a Holiday.jpg — Familydestinationsguide.com Images — CC BY 2.0",
+        "source": ""
+      },
+      {
+        "src": "foto/thumb/091.jpg.webp",
+        "full": "foto/091.jpg",
+        "alt": "[Kamata] Don Quijote Keikyu-Kamata",
+        "credit": "Referensi foto sebelumnya — www.bcnretail.com",
+        "source": "https://bcnretail.kuroco.app/files/topics/376369_ext_75_0.jpg?v=1699304403",
+        "sourceArchive": "KREDIT_FOTO.csv"
+      },
+      {
+        "src": "foto/thumb/008.jpg.webp",
+        "full": "foto/008.jpg",
+        "alt": "[Kōjiya] Tidur & sarapan",
+        "credit": "Hatena Blog — contoh sarapan konbini",
+        "source": ""
+      }
+    ]
+  }
 }

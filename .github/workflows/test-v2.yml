@@ -43,6 +43,7 @@ jobs:
               assert len(data)==item['bytes'] and hashlib.sha256(data).hexdigest()==item['sha256'], name
           extras=json.loads((root/'data/extras.json').read_text())
           assert len(extras['prep'])==10 and len(extras['budget']['items'])==10 and len(extras['food'])==12 and len(extras['queue'])==16 and len(extras['sources'])==24
+          assert len(extras['accommodation']['photos'])==4 and len(extras['accommodation']['links'])==2
           days=json.loads((root/'data/days.json').read_text())
           assert len(days)==8
           activities=[]; tasks=[]

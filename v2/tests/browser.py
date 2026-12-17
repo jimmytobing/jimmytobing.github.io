@@ -66,6 +66,11 @@ with sync_playwright() as p:
     page.get_by_role('link',name='Lainnya',exact=True).click()
     expect(page.get_by_role('heading',name='Tampilan')).to_be_visible()
     # Extended module and backup tests, before exercising the original offline gate.
+    page.get_by_role('link',name='Penginapan',exact=True).click()
+    expect(page.get_by_role('heading',name='Penginapan',exact=True)).to_be_visible()
+    expect(page.get_by_role('heading',name='Our home in Tokyo — apartemen Sho')).to_be_visible()
+    expect(page.get_by_role('button',name=re.compile('^Perbesar foto'))).to_have_count(4)
+    page.get_by_role('link',name='Lainnya',exact=True).click()
     page.get_by_role('link',name='Food guide',exact=True).click()
     expect(page.get_by_role('heading',name='Food guide',exact=True)).to_be_visible()
     expect(page.locator('article')).to_have_count(12)
@@ -154,23 +159,26 @@ with sync_playwright() as p:
         photo.click()
         page.wait_for_function("document.querySelector('dialog[open] img')?.naturalWidth > 0")
         page.locator('dialog[open]').get_by_role('button',name='Tutup foto').click()
-    # Uncached photos must return an intentional local placeholder, never reject.
-    # The opt-in download must instead return the actual image bytes.
+    # Use a never-requested URL for the cache-miss case. HTTP cache may
+    # legitimately contain previously viewed photos, even with origin offline.
     photo_state=page.evaluate("""async () => {
       const data=await (await fetch('./data/day-01.json')).json();
       const path='../'+data.activities[0].photos[0].src;
       const cache=await caches.open('family-trip-v2-thumbnails-1');
       const cached=await cache.match(path);
-      // Bypass the browser HTTP cache, not the explicit service-worker cache.
-      // A previously viewed photo may otherwise remain in the HTTP cache.
-      const response=await fetch(path,{cache:'no-store'});
-      return {cached:!!cached,ok:response.ok,type:response.headers.get('Content-Type'),fallback:response.headers.get('X-Family-Photo-Fallback')};
+      const missUrl=new URL(path,location.href);
+      missUrl.searchParams.set('offline-test-miss',String(Date.now())+'-'+Math.random());
+      if(await cache.match(missUrl.href))throw Error('Cache-miss fixture already cached');
+      const miss=await fetch(missUrl.href,{cache:'no-store'});
+      const result={cached:!!cached,missOk:miss.ok,missType:miss.headers.get('Content-Type'),missFallback:miss.headers.get('X-Family-Photo-Fallback')};
+      if(cached){const hit=await fetch(path,{cache:'no-store'});result.hitOk=hit.ok;result.hitType=hit.headers.get('Content-Type');result.hitFallback=hit.headers.get('X-Family-Photo-Fallback');}
+      return result;
     }""")
-    assert photo_state['ok'], photo_state
+    assert photo_state['missOk'] and photo_state['missFallback']=='1' and photo_state['missType']=='image/svg+xml',photo_state
     if engine=='chromium' and os.environ.get('TEST_WIDTH','390')=='390':
-        assert photo_state['cached'] and photo_state['fallback'] is None and photo_state['type'].startswith('image/'),photo_state
+        assert photo_state['cached'] and photo_state['hitOk'] and photo_state['hitFallback'] is None and photo_state['hitType'].startswith('image/'),photo_state
     else:
-        assert not photo_state['cached'] and photo_state['fallback']=='1' and photo_state['type']=='image/svg+xml',photo_state
+        assert not photo_state['cached'],photo_state
     page.get_by_role('button',name='Day 08').click()
     expect(page.get_by_text('Home sweet home',exact=True)).to_be_visible()
     assert not asset_failures, asset_failures
