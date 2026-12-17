@@ -1,4 +1,4 @@
-const CACHE='family-trip-v2-preview-32';
+const CACHE='family-trip-v2-preview-33';
 const THUMBS='family-trip-v2-thumbnails-1';
 const CORE=['./','./index.html','./assets/app.css','./assets/photo-unavailable.svg','./assets/tailwind.min.css','./vendor/daisyui.css','./vendor/lucide.min.js','./assets/Quicksand.woff2','./src/app.js','./src/xperince.js','./data/xperince-217.json','./src/components.js','./src/pages.js','./src/extras.js','./data/extras.json','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-maskable-512.png','./assets/apple-touch-icon.png','./src/storage.js','./src/legacy.js','./vendor/react.production.min.js','./vendor/react-dom.production.min.js','./vendor/htm.umd.js','./manifest.webmanifest','./data/days.json',...Array.from({length:8},(_,i)=>'./data/day-'+String(i+1).padStart(2,'0')+'.json')];
 const base=new URL('./',self.location);
