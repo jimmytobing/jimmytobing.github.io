@@ -44,6 +44,7 @@ jobs:
           extras=json.loads((root/'data/extras.json').read_text())
           assert len(extras['prep'])==10 and len(extras['budget']['items'])==10 and len(extras['food'])==12 and len(extras['queue'])==16 and len(extras['sources'])==24
           assert len(extras['accommodation']['photos'])==4 and len(extras['accommodation']['links'])==2
+          assert len(extras['cover']['photos'])==4 and extras['cover']['title']
           days=json.loads((root/'data/days.json').read_text())
           assert len(days)==8
           activities=[]; tasks=[]
@@ -70,7 +71,10 @@ jobs:
               data=(Path('v2/assets')/name).read_bytes()
               assert data[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',data[16:24])==(size,size),name
           report=json.loads(subprocess.check_output(['python3','v2/tests/photo_audit.py']))
-          assert report['references']==414 and report['unique']==398 and report['missing_credit']==0
+          assert report['references']==422 and report['missing_credit']==0
+          for photo in report['photos']:
+              assert (Path('.')/photo['thumbnail']).is_file(), photo['thumbnail']
+              assert (Path('.')/photo['full']).is_file(), photo['full']
           print('Photo metadata audit:',{k:v for k,v in report.items() if k!='photos'})
           PY
       - name: Install browser test tooling

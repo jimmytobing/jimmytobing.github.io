@@ -1,21 +1,22 @@
-# Release checklist — Family Adventure 2.0
-Production root remains the legacy site. Draft PR #1 is not a deployment. All checks must be recorded for the exact generated-assets commit.
+# Family Adventure 2.0 — release candidate checklist
+
+Target: personal use in a private repository. Preserve original photos and credits. Per owner instruction (17 December 2026), photo-publication permission review is not a development gate; permissions have not been independently verified. Do not publish the private itinerary to a new public host.
 
 ## Verified baseline
-- Commit `5a9e185b02883c11d31d5ed23e80f639063dc0e9` passed every automated job in [Run #10](https://github.com/jimmytobing/jimmytobing.github.io/actions/runs/49948367719): Chromium 390 and 1280, WebKit 390, offline origin shutdown and fallback, backup/restore, CSP and local asset integrity. Subsequent commits must pass regression CI.
-- Master baseline: `981e6572f08a8683c444c72be872a67a75232327`; comparison at the tested baseline contained only added files, no edits to legacy root. Draft PR #1 stays unmerged.
+- Commit `9849cc8b4128eb115ff647d2445d0bb80875ab71` passed [Run #13](https://github.com/jimmytobing/jimmytobing.github.io/actions/runs/49950849020) across Chromium mobile/desktop and WebKit mobile, with all previously implemented modules including accommodation, offline, backup/restore, CSP, and data integrity.
+- Master baseline: `981e6572f08a8683c444c72be872a67a75232327`. Keep legacy root intact; draft PR #1 is not a deployment.
+- New commits must pass regression CI. Photo metadata is retained; local files and completeness are checked, not publication rights.
 
-- Accommodation section from legacy source restored in v2, including original notes, 4 contextual photos and 2 links. Physical-device and photo-rights gates remain open.
+## Technical completion gates
+- All browser matrix jobs pass against exact generated-assets commit.
+- Cover, accommodation, 8 days, 102 activities, 376 timeline tasks, preparation, budget, food, reservation guide, references, local gallery and offline placeholders.
+- Source parity audit, local files and integrity, no external runtime requests, read-only legacy storage, validated backup/restore.
+- Verify actual iOS Safari and Android Chrome installation on physical devices; emulation cannot certify device installation.
+- Check travel facts before departure; migration does not verify current fares or bookings.
 
-## Gates
-- CI: vendor/UI integrity, source parity, Chromium mobile/desktop, WebKit mobile emulation, backup/restore including malformed input, localStorage legacy preservation, photo dialog, guides, CSP, offline core with origin server stopped on each engine (Chromium additionally uses browser offline emulation), and cached thumbnail. Uncached optional photos must render an explicit local placeholder; placeholder responses must not be stored as downloaded photos. WebKit Linux is an engine test, not proof of physical Safari installability.
-- Confirm actual iOS Safari and Android Chrome install/add-to-home-screen on physical devices; browser emulation is not equivalent.
-- Review all photo usage rights: credits are not permission. Run `python3 v2/tests/photo_audit.py` for inventory. All 398 unique thumbnail records remain unverified; After canonical matching, 4 of 401 unique photo records (including accommodation) still lack a source URL. All permissions remain unverified.json for conflicting records. Do not claim permission or release without rights review. Preserve legacy references; use approved replacements or omit unlicensed assets before release.
-- Review public repository exposure of family details, lodging and itinerary. No new third-party services or data exports.
-- Check travel facts before departure; this migration does not verify current fares or bookings.
-- Review full visual and semantic parity with original, including day notes and task details.
-
-## Deployment and rollback (only with explicit production approval)
-1. Record current master SHA and tested v2 SHA; confirm clean PR and review diff. Keep legacy index.html intact. 
-2. Merge approved preview into master only after quality/rights gates; GitHub Pages serves /v2/ alongside legacy. Verify HTTPS, local assets, offline and manifest. Do not redirect root automatically.
-3. If regression: keep root intact, revert the merge commit on master using normal Git review, not force push. Existing installed previews may retain cached assets; publish a scoped service-worker update or removal plan before withdrawing /v2/. Do not delete localStorage legacy keys. Export preview backup first.
+## Private deployment and rollback
+- Current development must not change repository visibility, merge PR, or publish Pages without explicit owner approval.
+- Before private release, verify repository visibility AND hosting access restrictions. Private GitHub repository does not automatically imply private Pages. A local HTTPS/localhost static server is a development alternative.
+- Record original master and exact tested release SHA; export backup; retain original index.html.
+- After explicit approval and privacy confirmation, deploy /v2/ alongside the legacy root. Verify access, HTTPS, manifest and offline operation.
+- Roll back by reverting the approved merge (no force push); keep legacy storage untouched. Existing installed previews may retain cache, so use a scoped service-worker update/removal plan if withdrawing v2.

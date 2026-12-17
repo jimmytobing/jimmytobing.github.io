@@ -25,6 +25,8 @@ with sync_playwright() as p:
     page.on('console',lambda m: csp.append(m.text) if m.text.startswith('CSP-VIOLATION:') else None)
     context.add_init_script("document.addEventListener('securitypolicyviolation',e=>console.error('CSP-VIOLATION:'+e.violatedDirective+':'+e.blockedURI))")
     page.goto(url)
+    expect(page.get_by_role('heading',name='Japan & Singapore Family Adventure 2027')).to_be_visible()
+    expect(page.get_by_role('button',name=re.compile('^Perbesar foto'))).to_have_count(4)
     expect(page.get_by_test_id('day-count')).to_have_text('8')
     expect(page.get_by_test_id('activity-count')).to_have_text('102')
     expect(page.get_by_test_id('task-count')).to_have_text('1/376')

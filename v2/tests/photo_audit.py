@@ -3,7 +3,9 @@ import json,re
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 photos=[p for file in sorted((root/'data').glob('day-*.json')) for a in json.loads(file.read_text())['activities'] for p in a['photos']]
-photos += [p for f in json.loads((root/'data/extras.json').read_text())['food'] for p in f['photos']]
+extras=json.loads((root/'data/extras.json').read_text())
+photos += [p for f in extras['food'] for p in f['photos']]
+photos += extras['accommodation']['photos'] + extras['cover']['photos']
 unique={p['src']:p for p in photos}
 rows=[]
 for p in unique.values():

@@ -539,14 +539,16 @@
         "full": "foto/007.jpg",
         "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
         "credit": "Wikimedia Commons — Kōjiya south station building",
-        "source": ""
+        "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
+        "sourceArchive": "KREDIT_FOTO.csv"
       },
       {
         "src": "foto/thumb/093.jpg.webp",
         "full": "foto/093.jpg",
         "alt": "[Kōjiya] Check-out Sho",
         "credit": "Wikimedia Commons: Packing Suitcase in Car Boot for a Holiday.jpg — Familydestinationsguide.com Images — CC BY 2.0",
-        "source": ""
+        "source": "https://commons.wikimedia.org/wiki/File:Packing_Suitcase_in_Car_Boot_for_a_Holiday.jpg",
+        "sourceArchive": "KREDIT_FOTO.csv"
       },
       {
         "src": "foto/thumb/091.jpg.webp",
@@ -561,7 +563,43 @@
         "full": "foto/008.jpg",
         "alt": "[Kōjiya] Tidur & sarapan",
         "credit": "Hatena Blog — contoh sarapan konbini",
-        "source": ""
+        "source": "https://cdn-ak.f.st-hatena.com/images/fotolife/a/amino-san-tomato/20260316/20260316000152.png",
+        "sourceArchive": "KREDIT_FOTO.csv"
+      }
+    ]
+  },
+  "cover": {
+    "title": "Japan & Singapore Family Adventure 2027",
+    "dedication": "A special journey for Vina🌷, Gracia🦋 & Angel⭐ ♥",
+    "note": "Bambu, yukata, Fuji, kuliner, belanja dan gemerlap Marina Bay.",
+    "photos": [
+      {
+        "src": "foto/thumb/external-2aa2a7227a61f342f25865b8.jpg.webp",
+        "full": "foto/external-2aa2a7227a61f342f25865b8.jpg",
+        "alt": "Shibuya Scramble Crossing — panorama senja",
+        "credit": "https://www.entrepreneur.com/en-au/news-and-trends/tokyo-unveils-worlds-first-digital-art-museum-without-any/316262",
+        "source": "https://www.entrepreneur.com/en-au/news-and-trends/tokyo-unveils-worlds-first-digital-art-museum-without-any/316262"
+      },
+      {
+        "src": "foto/thumb/external-49108eabeb239c3faf11a8ac.jpg.webp",
+        "full": "foto/external-49108eabeb239c3faf11a8ac.jpg",
+        "alt": "Asakusa — pengalaman yukata keluarga",
+        "credit": "https://travel-buddies.com/tokyo-family-photo-experience-photos-of-couples-and-friends-also-available/",
+        "source": "https://travel-buddies.com/tokyo-family-photo-experience-photos-of-couples-and-friends-also-available/"
+      },
+      {
+        "src": "foto/thumb/online-1ad80d3429ba2834d7f839a7.jpg.webp",
+        "full": "foto/online-1ad80d3429ba2834d7f839a7.jpg",
+        "alt": "Oshino Hakkai — desa tradisional dan Gunung Fuji",
+        "credit": "https://www.mount-fuji.com/best-views/",
+        "source": "https://www.mount-fuji.com/best-views/"
+      },
+      {
+        "src": "foto/thumb/external-045d60a858cca939a1699fe6.jpg.webp",
+        "full": "foto/external-045d60a858cca939a1699fe6.jpg",
+        "alt": "Marina Bay — Merlion dan skyline senja",
+        "credit": "https://tripcabinet.com/package/singapore-short-trip-package-3-days-city-gardens-getaway",
+        "source": "https://tripcabinet.com/package/singapore-short-trip-package-3-days-city-gardens-getaway"
       }
     ]
   }
