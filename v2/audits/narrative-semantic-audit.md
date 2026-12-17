@@ -279,3 +279,21 @@ Original image URLs absent from active narrative are listed below. A missing URL
   }
 ]
 ```
+
+## Canonical data migration verification
+
+```json
+{
+  "days": 8,
+  "activities": 102,
+  "records": 145,
+  "photos": 589,
+  "remoteOnly": 169,
+  "emptyRecords": 0,
+  "legacyFields": 0,
+  "missingTaskPhotos": 0,
+  "optionalTests": 14
+}
+```
+
+All five redundant top-level narrative fields removed. Compatibility views are derived in app.js. Source table inventory: [source-table-inventory.md](source-table-inventory.md). Semantic equivalence of all source rows and visual equivalence of replacement photos remain unverified. Browser testing excluded.
