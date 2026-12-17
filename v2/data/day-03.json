@@ -1672,6 +1672,26 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "restored-local-photos",
+            "type": "photography",
+            "title": "Foto referensi tambahan",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/037.jpg.webp",
+                    "full": "foto/037.jpg",
+                    "alt": "[Oshino] Indoor rest",
+                    "credit": "Jalan — Oshino food stalls",
+                    "source": "https://www.jalan.net/news/article/804662/",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
