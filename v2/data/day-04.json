@@ -323,7 +323,152 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: ¥1.200–2.000 (Rp136.800–228.000) + IC ¥1.031–1.281 (Rp117.534–146.034) / dewasa"
+      "costOriginal": "Total: ¥1.200–2.000 (Rp136.800–228.000) + IC ¥1.031–1.281 (Rp117.534–146.034) / dewasa",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Foto Vina🌷 dan anak-anak di tangga dengan deretan gerbang torii merah Sanno Inari. Alternatif Fushimi Inari di Kyoto."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/chat-944cf42fb2cabd679490858b.jpg.webp",
+                "full": "foto/chat-944cf42fb2cabd679490858b.jpg",
+                "alt": "Torii, Hie Shrine, Nagatachō, Tokyo - Jun 24, 2013 (1).jpg",
+                "credit": "Dick Thomas Johnson — CC BY 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Torii,_Hie_Shrine,_Nagatach%C5%8D,_Tokyo_-_Jun_24,_2013_(1).jpg"
+              },
+              {
+                "src": "foto/thumb/chat-26335401da997839b9f2a8eb.jpg.webp",
+                "full": "foto/chat-26335401da997839b9f2a8eb.jpg",
+                "alt": "Hie Shrine Torii entrance from the side.jpg",
+                "credit": "Immanuelle — CC BY 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Hie_Shrine_Torii_entrance_from_the_side.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-a2308f8b7999df7665c39e8f.jpg.webp",
+                "full": "foto/chat-a2308f8b7999df7665c39e8f.jpg",
+                "alt": "Torii of Hie-jinja Shrine, Komae.jpg",
+                "credit": "イカしたイカ — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Torii_of_Hie-jinja_Shrine,_Komae.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-46bb4d858dda5814fdd2e7c8.jpg.webp",
+                "full": "foto/chat-46bb4d858dda5814fdd2e7c8.jpg",
+                "alt": "Torii in snow, Hie Shrine, Nagatacho, Tokyo - Jan 6, 2022.jpg",
+                "credit": "Hetarllen Mumriken — CC0",
+                "source": "https://commons.wikimedia.org/wiki/File:Torii_in_snow,_Hie_Shrine,_Nagatacho,_Tokyo_-_Jan_6,_2022.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-2f642843b0a700b5847fd5c7.jpg.webp",
+                "full": "foto/chat-2f642843b0a700b5847fd5c7.jpg",
+                "alt": "Platfome at Tameike-sannō(Ginza Line).JPG",
+                "credit": "GOXZ7 — CC BY-SA 3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Platfome_at_Tameike-sann%C5%8D(Ginza_Line).JPG"
+              },
+              {
+                "src": "foto/thumb/chat-bb83054235109d2c7e31b853.jpg.webp",
+                "full": "foto/chat-bb83054235109d2c7e31b853.jpg",
+                "alt": "Tokyo-Metro Tameike-sanno-STA Platform1-2.jpg",
+                "credit": "MaedaAkihiko — CC0",
+                "source": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Tameike-sanno-STA_Platform1-2.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-a475a9d127a241b4a755a083.jpg.webp",
+                "full": "foto/chat-a475a9d127a241b4a755a083.jpg",
+                "alt": "TokyoMetro-G06-Tameike-Sanno-station-platform.jpg",
+                "credit": "LERK — CC BY 3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:TokyoMetro-G06-Tameike-Sanno-station-platform.jpg"
+              },
+              {
+                "src": "foto/thumb/046.jpg.webp",
+                "full": "foto/046.jpg",
+                "alt": "[Kōjiya → Akasaka] Komuter",
+                "credit": "Wikimedia Commons: Tameike-sanno station-platforms-feb20-2015.jpg — Nesnad — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Tameike-sanno_station-platforms-feb20-2015.jpg",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              },
+              {
+                "src": "foto/thumb/chat-04e4ff732b1020cea23f977b.jpg.webp",
+                "full": "foto/chat-04e4ff732b1020cea23f977b.jpg",
+                "alt": "朝食 2014 (15003666635).jpg",
+                "credit": "zenjiro — CC BY 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%9D%E9%A3%9F_2014_(15003666635).jpg"
+              },
+              {
+                "src": "foto/thumb/chat-606b8aa519e95170f39aba48.jpg.webp",
+                "full": "foto/chat-606b8aa519e95170f39aba48.jpg",
+                "alt": "今日も元気だ目玉焼きがうまい (52730775531).jpg",
+                "credit": "__U___ — CC BY 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%8A%E6%97%A5%E3%82%82%E5%85%83%E6%B0%97%E3%81%A0%E7%9B%AE%E7%8E%89%E7%84%BC%E3%81%8D%E3%81%8C%E3%81%86%E3%81%BE%E3%81%84_(52730775531).jpg"
+              },
+              {
+                "src": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+                "full": "foto/chat-ca6319cb73f10068e996169b.jpg",
+                "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg",
+                "credit": "othree — CC BY 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:2013-04-04_Platforms_of_Shinagawa_Station_(Keikyu).jpg"
+              },
+              {
+                "src": "foto/thumb/chat-9c85bc9f6ad1bff78fc51d8f.jpg.webp",
+                "full": "foto/chat-9c85bc9f6ad1bff78fc51d8f.jpg",
+                "alt": "Keikyu-Shinagawa-Sta-Platform.JPG",
+                "credit": "Nyao148 — CC BY-SA 3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Keikyu-Shinagawa-Sta-Platform.JPG"
+              },
+              {
+                "src": "foto/thumb/chat-57e50aeef5ff1d8211bed32d.jpg.webp",
+                "full": "foto/chat-57e50aeef5ff1d8211bed32d.jpg",
+                "alt": "Keikyu-Shinagawa-STA Home3.jpg",
+                "credit": "MaedaAkihiko — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Keikyu-Shinagawa-STA_Home3.jpg"
+              },
+              {
+                "src": "foto/thumb/044.jpg.webp",
+                "full": "foto/044.jpg",
+                "alt": "[Shinjuku → Kōjiya] Pulang",
+                "credit": "Wikimedia Commons: Keikyu shinagawa station for sengakuji.JPG — Toshinori baba — CC BY-SA 3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Keikyu_shinagawa_station_for_sengakuji.JPG",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              },
+              {
+                "src": "foto/thumb/007.jpg.webp",
+                "full": "foto/007.jpg",
+                "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
+                "credit": "Wikimedia Commons — Kōjiya south station building",
+                "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              },
+              {
+                "src": "foto/thumb/028.jpg.webp",
+                "full": "foto/028.jpg",
+                "alt": "Contoh onigiri konbini untuk sarapan",
+                "credit": "Wikimedia Commons: Onigiri at a convenience store by typester in Kamakura.jpg — typester from Kamakura , Kanagawa — CC BY-SA 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Onigiri_at_a_convenience_store_by_typester_in_Kamakura.jpg",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              },
+              {
+                "src": "foto/thumb/chat-ec9bab5f2382b7c6a85aaca7.jpg.webp",
+                "full": "foto/chat-ec9bab5f2382b7c6a85aaca7.jpg",
+                "alt": "Keikyu-railway-KK12-Kojiya-station-sign-20210621-115843.jpg",
+                "credit": "LERK — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-sign-20210621-115843.jpg"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Hie%20Shrine%20Sanno%20Inari%20Tokyo",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-101",
@@ -409,7 +554,44 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: Gratis (Rp0)"
+      "costOriginal": "Total: Gratis (Rp0)",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Lihat bangunan kuil utama dan patung monyet yang menjadi simbol khas kuil ini. Hormati pengunjung yang beribadah."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/047.jpg.webp",
+                "full": "foto/047.jpg",
+                "alt": "[Akasaka] Hie Shrine",
+                "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                "source": "https://commons.wikimedia.org/wiki/File:Hie_Shrine_Tokyo.jpg",
+                "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+              },
+              {
+                "src": "foto/thumb/external-e93a722a21eef06697678983.jpg.webp",
+                "full": "foto/external-e93a722a21eef06697678983.jpg",
+                "alt": "Hie Shrine Main Hall — ANA InterContinental",
+                "credit": "Hie Shrine Main Hall — ANA InterContinental",
+                "source": "https://anaintercontinental-tokyo.jp/en/location/hie-shrine/"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Hie%20Shrine%20Main%20Hall%20Tokyo",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-4",
@@ -602,7 +784,123 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: ¥150–400 (Rp17.100–45.600) per snack + IC ¥178–209 (Rp20.292–23.826) / dewasa"
+      "costOriginal": "Total: ¥150–400 (Rp17.100–45.600) per snack + IC ¥178–209 (Rp20.292–23.826) / dewasa",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "2. Siang: Tsukiji dan Ginza"
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "url": "https://images.openai.com/static-rsc-4/aghwm5kjkb71_Y5ddKtTIaXzPt_Aaz_oUYxkRIabZmq8qKe9m84n0XpcDYbbF83KpKYFZ_G4FBvA3RD3NU9pgVEawO3WD7b44Hu1xPbud_jbq9n_9-XxfAs-aAtNuxnVSC-8MO4xEKoTTTMjyOsZwXXgIOZVcniqXYRdn5fSbDc?purpose=inline",
+                "alt": "Tokyo Street Food Guide: 15 Must Eat Dishes + Where to Find Them!"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/keeoBzwKAK4bkiNop4ZkyhWK2pERr-r0lTJGoEXUlW9FvL4fkzF1r7oB3f6gBn3I3A4iSdyWVA5rNARfvy9hpVRGg2C5a3jlfBGmuq2vETdL6GqBgza4DaoZk9y-GyAZS2-qvl1vjvOfBQU5HPXlOBWfA27Dgv8vUN25PVXut80?purpose=inline",
+                "alt": "Ginza Six Could Be the World’s Coolest Mall | Architectural Digest"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/KaniSp3ZIPS6Rla_S4s1zbw8pwki9jgvgblylzzLWEfHhhZlIf9eUetpz6ahcbg4FZ1U1zt3F8PS4iJJCqZo5a_OrIKKUtwSb-LnYdbKgufde4sWObXXLT8jisZnNTlF7A3b6dn1p-36UJ46V8mCVf9aLCBKsP2kYcPufSB3DkM?purpose=inline",
+                "alt": "Must-visit in Tokyo Ginza! The Ultimate Guide to the World's Largest UNIQLO Flagship Store | Trip.com Tokyo"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/pbeEqj_myp6gTDOBSlV1Dzm-B7SobaYnkGvnLsPSNlWnT0Fl3NyrTZT8c0DwX15r-7x2FBN6C28YjorUZKGjWFSRqOz-uLhO8SXpj_vnCAdHIMQIHI1083Uxq95Xn0UcvO6U801fSatJjTkI09BxQZOG4RRlnpqFm4jRWqXP6cU?purpose=inline",
+                "alt": "Tokio: Tsukiji-Fischmarkt Street Food Tour - Klook Deutschland"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/CRh_auhmn_Gj7PggAhREhzgY1flo7qLR0b-Wxzmr5ryhqvhpsESzhO7JwYow3uEwr8uOAhfV53NqWfeTQzWM2J2bsdBGSk5U2pmEZ8JdXrcOhXsXIsfvV9CcQGBJUX88v0Dv9A3kspAKMZgqytuOLoOLslZ2Vmd4dWNs5NCbgZU?purpose=inline",
+                "alt": "塩田千春《6つの船》 | ぴあエンタメ情報"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/zIp3Jabac7-WHcX0njgG6sJqJmzlJ8bBgG8uQNXOYUYhFBq-V6uz0moFK2rA8iV5KZ2_DiM-TfM43LyyRkFwr_OlelnopYMGmVnecBzXDAW-1mQfaV2zR0U5DGA1K8d92JYNP3UnlEnieGX1---3cx19pYEbrj60NJ0gpknOJLs?purpose=inline",
+                "alt": "UNIQLO Japan | FAST RETAILING CO., LTD."
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/INFyI9LfcVnSEanQiKN9y9ojB4rwcA4w7smL5ZU08k6IVfruQ0vlFA_fJwn55FnIoVHFnpy7otJA--rMV6DhwLv3DLBXchZmLFqMPxUMMKI1EQLsBaClby6Ex60c1DGW2m87zCxcXUeK-tQ2RzXvxlU7VTDEwfmEYpkQJPb9p_0?purpose=inline",
+                "alt": "築地場外市場"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/9XWGkgzKizX6hZ_uLys6cKEgGV9kRlP68I3XzYS6i3VblJZcO2dY8xGec3-TKJSngLWJNCC4tBv_cnkuDGmD-wLwed7-wAN-6-MxcBJIhJqLOWDk70K6bee10hlxcxslIFroEpXJgNQrnlaVgURz4IMkJjj6DqUt3CRxxQHJdAg?purpose=inline",
+                "alt": "「GINZA SIX」1年で2,000万人来館 | 最新不動産ニュースサイト「R.E.port」"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Ginza merupakan kawasan belanja kelas atas Tokyo, tetapi kita tidak harus berbelanja barang mahal. UNIQLO, MUJI, restoran cepat saji dan supermarket department store tetap cocok untuk perjalanan dengan anggaran hemat."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Strategi untuk Vina:** kosmetik premium dapat dilihat di department store Ginza, tetapi untuk kosmetik sehari-hari, kita tetap mengutamakan Matsumoto Kiyoshi, Donki dan drugstore lain yang lebih ekonomis."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lihat toko seafood, tuna, telur gulung tamagoyaki dan jajanan Jepang. Cicipi satu-dua snack dan periksa harga sebelum membeli; utamakan restoran indoor saat tengah hari."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/049.jpg.webp",
+                "full": "foto/049.jpg",
+                "alt": "[Tsukiji] Outer Market",
+                "credit": "www.gotokyo.org — gambar utama halaman (perlu tinjau)",
+                "source": "https://www.gotokyo.org/en/spot/65/",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              },
+              {
+                "src": "foto/thumb/144.jpg.webp",
+                "full": "foto/144.jpg",
+                "alt": "Yoshinoya — Gyudon Namimori",
+                "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                "source": "https://commons.wikimedia.org/wiki/File:Gyuu-don_001.jpg",
+                "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+              },
+              {
+                "src": "foto/thumb/chat-d5dde8b13fa99bc09a3cbe60.jpg.webp",
+                "full": "foto/chat-d5dde8b13fa99bc09a3cbe60.jpg",
+                "alt": "Tokyo-Metro-Hibiya-Line-03-101F-20190603.jpg",
+                "credit": "TRR2000 — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro-Hibiya-Line-03-101F-20190603.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-866400069b214b8f637ee5fd.jpg.webp",
+                "full": "foto/chat-866400069b214b8f637ee5fd.jpg",
+                "alt": "Hibiya Station (Tokyo Metro) (2082541961).jpg",
+                "credit": "Hideyuki KAMON — CC BY-SA 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Hibiya_Station_(Tokyo_Metro)_(2082541961).jpg"
+              },
+              {
+                "src": "foto/thumb/chat-c08cf7190ec42238dbc91f5c.jpg.webp",
+                "full": "foto/chat-c08cf7190ec42238dbc91f5c.jpg",
+                "alt": "Tokyo-Metro-Hibiya-Line-13000-Series-Railway-Transport-20190422.jpg",
+                "credit": "TRR2000 — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro-Hibiya-Line-13000-Series-Railway-Transport-20190422.jpg"
+              },
+              {
+                "src": "foto/thumb/048.jpg.webp",
+                "full": "foto/048.jpg",
+                "alt": "[Akasaka → Tsukiji] Metro",
+                "credit": "Wikimedia Commons: 東京メトロ13000系13122編成.jpg — えぬはち — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD13000%E7%B3%BB13122%E7%B7%A8%E6%88%90.jpg",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Tsukiji%20Outer%20Market",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-5",
@@ -703,7 +1001,57 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: hemat ¥1.920–1.992 (Rp218.880–227.088) / seafood ¥4.800–7.200 (Rp547.200–820.800) (4 porsi)"
+      "costOriginal": "Total: hemat ¥1.920–1.992 (Rp218.880–227.088) / seafood ¥4.800–7.200 (Rp547.200–820.800) (4 porsi)",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Jika ingin seafood, pilih kaisendon sederhana ¥1.200–1.800 (Rp136.800–205.200) per porsi; satu mangkuk bisa dicicipi bersama. Alternatif hemat: Yoshinoya Gyudon ¥498 (Rp56.772) atau Matsuya ¥480 (Rp54.720)."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/chat-aec078a706051b0e170b11c7.jpg.webp",
+                "full": "foto/chat-aec078a706051b0e170b11c7.jpg",
+                "alt": "Cheese Gyudon of Yoshinoya 01.jpg",
+                "credit": "ノボホショコロトソ — CC BY 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Cheese_Gyudon_of_Yoshinoya_01.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-be4643cb7679f347eaa439b1.jpg.webp",
+                "full": "foto/chat-be4643cb7679f347eaa439b1.jpg",
+                "alt": "Gyudon @ Yoshinoya @ Shimbashi (9493194182).jpg",
+                "credit": "Guilhem Vellut from Annecy, France — CC BY 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Gyudon_@_Yoshinoya_@_Shimbashi_(9493194182).jpg"
+              },
+              {
+                "src": "foto/thumb/chat-ed4c8c2689645b421486605b.jpg.webp",
+                "full": "foto/chat-ed4c8c2689645b421486605b.jpg",
+                "alt": "Yoshinoya gyudon Jakarta.jpg",
+                "credit": "Cun Cun — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Yoshinoya_gyudon_Jakarta.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-2fb935f6fd25658be9f36d17.jpg.webp",
+                "full": "foto/chat-2fb935f6fd25658be9f36d17.jpg",
+                "alt": "023 Yoshinoya fast food restaurant chain in Japan - gyudon bowl restaurant.jpg",
+                "credit": "Marek Ślusarczyk ( Tupungato ) Photo portfolio — CC BY 3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:023_Yoshinoya_fast_food_restaurant_chain_in_Japan_-_gyudon_bowl_restaurant.jpg"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Yoshinoya%20Tsukiji%20Tokyo",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-6",
@@ -811,7 +1159,57 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: Gratis (Rp0) masuk"
+      "costOriginal": "Total: Gratis (Rp0) masuk",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Ginza merupakan kawasan belanja kelas atas Tokyo, tetapi kita tidak harus berbelanja barang mahal. Vina bisa melihat kosmetik premium dan menikmati suasana mall."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jelajahi atrium, instalasi seni, toko lifestyle dan depachika di basement. Lihat kemasan makanan dan oleh-oleh premium Jepang. Nakamura Tokichi untuk matcha khas Uji tetap opsional."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/051.jpg.webp",
+                "full": "foto/051.jpg",
+                "alt": "[Ginza] GINZA SIX",
+                "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                "source": "https://commons.wikimedia.org/wiki/File:GINZA_SIX_Level_6_2018.jpg",
+                "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+              },
+              {
+                "src": "foto/thumb/054.jpg.webp",
+                "full": "foto/054.jpg",
+                "alt": "[Ginza] Mitsukoshi",
+                "credit": "Wikimedia Commons: モス越 三越 (53198612191).jpg — nakashi from Chofu, Tokyo, JAPAN — CC BY-SA 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:%E3%83%A2%E3%82%B9%E8%B6%8A_%E4%B8%89%E8%B6%8A_(53198612191).jpg",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              },
+              {
+                "src": "foto/thumb/053.jpg.webp",
+                "full": "foto/053.jpg",
+                "alt": "[Ginza] MUJI Ginza",
+                "credit": "Mindtrip — MUJI Ginza",
+                "source": "https://mindtrip.ai/attraction/tokyo/muji-ginza/at-Syjxjo9N",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=GINZA%20SIX",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-7",
@@ -891,7 +1289,37 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: Belanja pribadi"
+      "costOriginal": "Total: Belanja pribadi",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Vina🌷 dan Gracia🦋 mencari AIRism, pakaian musim panas dan koleksi Jepang di flagship 12 lantai. Bandingkan harga dengan Indonesia sebelum membeli."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/052.jpg.webp",
+                "full": "foto/052.jpg",
+                "alt": "[Ginza] UNIQLO Flagship",
+                "credit": "Japantrips — UNIQLO Ginza",
+                "source": "https://cdn.shopify.com/s/files/1/0680/4094/9989/files/inside_uniqlo_ginza.jpg?v=1772869766",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=UNIQLO%20Ginza",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-8",
@@ -991,7 +1419,57 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: Belanja pribadi"
+      "costOriginal": "Total: Belanja pribadi",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Stationery, perlengkapan rumah, pakaian sederhana dan snack Jepang. Angel⭐ bisa melihat alat tulis yang unik."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/chat-60a73a3b8e0a432b051a3f75.jpg.webp",
+                "full": "foto/chat-60a73a3b8e0a432b051a3f75.jpg",
+                "alt": "Muji Ginza Lithuania.jpg",
+                "credit": "Zykasaa — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Muji_Ginza_Lithuania.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-24ce94e6d5573444a3ab7f50.jpg.webp",
+                "full": "foto/chat-24ce94e6d5573444a3ab7f50.jpg",
+                "alt": "Suitcases in the Muji Ginza store November 2023.jpg",
+                "credit": "Nick-D — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Suitcases_in_the_Muji_Ginza_store_November_2023.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-44fff6acdfc4867c09806768.jpg.webp",
+                "full": "foto/chat-44fff6acdfc4867c09806768.jpg",
+                "alt": "Mens clothes at the Muji Ginza store November 2023.jpg",
+                "credit": "Nick-D — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Mens_clothes_at_the_Muji_Ginza_store_November_2023.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-d794c204065918cbbd0131b8.jpg.webp",
+                "full": "foto/chat-d794c204065918cbbd0131b8.jpg",
+                "alt": "Tokyo (53442437812).jpg",
+                "credit": "Cambodia4kids.org Beth Kanter from California, USA — CC BY 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Tokyo_(53442437812).jpg"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=MUJI%20Ginza",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-9",
@@ -1070,7 +1548,24 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: Gratis (Rp0) masuk"
+      "costOriginal": "Total: Gratis (Rp0) masuk",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Lihat depachika, makanan siap saji dan kosmetik premium. Untuk kosmetik sehari-hari, Vina🌷 membandingkan harga dengan Matsumoto Kiyoshi dan Donki yang lebih ekonomis."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Ginza%20Mitsukoshi",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-10",
@@ -1171,7 +1666,57 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: ¥600–1.400 (Rp68.400–159.600) keluarga"
+      "costOriginal": "Total: ¥600–1.400 (Rp68.400–159.600) keluarga",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Istirahat dan beli minuman di 7-Eleven Ginza Chikagai; alternatif tetap di mall. Matcha opsional."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/chat-5eecf87249a42bd1b9d26ff9.jpg.webp",
+                "full": "foto/chat-5eecf87249a42bd1b9d26ff9.jpg",
+                "alt": "Green tea glass bottles.jpg",
+                "credit": "おいでやす千年の都 — CC0",
+                "source": "https://commons.wikimedia.org/wiki/File:Green_tea_glass_bottles.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-7ccdbed5e0987e62cae10b4a.jpg.webp",
+                "full": "foto/chat-7ccdbed5e0987e62cae10b4a.jpg",
+                "alt": "Green tea servise01.jpg",
+                "credit": "Miya.m — CC BY-SA 3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Green_tea_servise01.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-a4dec58ee8edb0402a0eefb2.jpg.webp",
+                "full": "foto/chat-a4dec58ee8edb0402a0eefb2.jpg",
+                "alt": "Japanese green tea.jpg",
+                "credit": "Codobai — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Japanese_green_tea.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-15f73925009b0c3b678aa90f.jpg.webp",
+                "full": "foto/chat-15f73925009b0c3b678aa90f.jpg",
+                "alt": "AYATAKA, Green tea.jpg",
+                "credit": "Mj-bird — CC BY-SA 3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:AYATAKA,_Green_tea.jpg"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=7-Eleven%20Ginza%20Chikagai%20Tokyo",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-12",
@@ -1307,7 +1852,59 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: IC ¥178 (Rp20.292) / dewasa"
+      "costOriginal": "Total: IC ¥178 (Rp20.292) / dewasa",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Kuil Buddha bersejarah dengan gerbang kayu besar. Lihat bangunan tradisional dan pelataran kuil; perhatikan jam tutup bangunan."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/chat-e1c49e62ecda0635ffc90f55.jpg.webp",
+                "full": "foto/chat-e1c49e62ecda0635ffc90f55.jpg",
+                "alt": "Zojoji Temple from Tokyo Tower.jpg",
+                "credit": "Ph0kin — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Zojoji_Temple_from_Tokyo_Tower.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-368780003545d79eab207d0e.jpg.webp",
+                "full": "foto/chat-368780003545d79eab207d0e.jpg",
+                "alt": "Zojoji Temple (11697220753).jpg",
+                "credit": "Guilhem Vellut from Annecy, France — CC BY 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Zojoji_Temple_(11697220753).jpg"
+              },
+              {
+                "src": "foto/thumb/057.jpg.webp",
+                "full": "foto/057.jpg",
+                "alt": "[Minato] Zojoji Temple",
+                "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
+                "source": "https://commons.wikimedia.org/wiki/File:Zojoji.jpg",
+                "sourceArchive": "Canonical Commons file page matched to legacy image URL"
+              },
+              {
+                "src": "foto/thumb/056.jpg.webp",
+                "full": "foto/056.jpg",
+                "alt": "[Ginza → Daimon] Metro",
+                "credit": "Wikimedia Commons: Daimon-station-ExitB4.jpg — Tokyo-Good This photo was taken with iPhone 7 — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Daimon-station-ExitB4.jpg",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Zojoji%20Temple%20Tokyo",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-102",
@@ -1381,7 +1978,43 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: Gratis (Rp0)"
+      "costOriginal": "Total: Gratis (Rp0)",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Salah satu lokasi foto keluarga terbaik, memperlihatkan Jepang tradisional dan modern dalam satu frame. Foto Vina🌷 , Gracia🦋 dan Angel⭐ dengan kuil dan Tokyo Tower di belakang."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/chat-66669e431479eda1e63ebf4b.jpg.webp",
+                "full": "foto/chat-66669e431479eda1e63ebf4b.jpg",
+                "alt": "Tokyo Tower and Zojoji temple (7475558188).jpg",
+                "credit": "KimonBerlin — CC BY-SA 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_and_Zojoji_temple_(7475558188).jpg"
+              },
+              {
+                "src": "foto/thumb/chat-55f962fe467edb7ef2e4c58b.jpg.webp",
+                "full": "foto/chat-55f962fe467edb7ef2e4c58b.jpg",
+                "alt": "Tokyo Marathon 2010 Tokyo Tower and Zojoji.jpg",
+                "credit": "Ajtnk — Public domain",
+                "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Marathon_2010_Tokyo_Tower_and_Zojoji.jpg"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Zojoji%20Temple%20Tokyo",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-13",
@@ -1488,7 +2121,65 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: Gratis (Rp0) area umum"
+      "costOriginal": "Total: Gratis (Rp0) area umum",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Foto dari bawah menara merah-putih dan lihat toko souvenir FootTown. Tidak perlu membayar observatorium karena malam nanti ada observatorium gratis."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/chat-13415490d323f1c9fa0caa2e.jpg.webp",
+                "full": "foto/chat-13415490d323f1c9fa0caa2e.jpg",
+                "alt": "Tokyo Tower, Toilets.jpg",
+                "credit": "Otto Domes — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Toilets.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-52b96a2f3c2ecc124895f105.jpg.webp",
+                "full": "foto/chat-52b96a2f3c2ecc124895f105.jpg",
+                "alt": "MOS Burger Tokyo Tower.jpg",
+                "credit": "Abhiramakella — CC0",
+                "source": "https://commons.wikimedia.org/wiki/File:MOS_Burger_Tokyo_Tower.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-c965a92865074f462c6daf32.jpg.webp",
+                "full": "foto/chat-c965a92865074f462c6daf32.jpg",
+                "alt": "Tokyo Tower (9157877788).jpg",
+                "credit": "Guilhem Vellut from Annecy, France — CC BY 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_(9157877788).jpg"
+              },
+              {
+                "src": "foto/thumb/chat-ee9dc3ed9d034164170a084d.jpg.webp",
+                "full": "foto/chat-ee9dc3ed9d034164170a084d.jpg",
+                "alt": "Base of Tokyo Tower in 2006 (245873545).jpg",
+                "credit": "Ian Muttoo — CC BY-SA 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Base_of_Tokyo_Tower_in_2006_(245873545).jpg"
+              },
+              {
+                "src": "foto/thumb/058.jpg.webp",
+                "full": "foto/058.jpg",
+                "alt": "[Minato] Tokyo Tower & FootTown",
+                "credit": "Towers in Tokyo — FootTown",
+                "source": "https://www.towersintokyo.com/images/tokyo-tower-entrance-foot-town.webp",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Tower%20FootTown",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-14",
@@ -1593,7 +2284,37 @@
         "defaultEnabled": true,
         "preserveTransfer": true
       },
-      "costOriginal": "Total: Gratis (Rp0)"
+      "costOriginal": "Total: Gratis (Rp0)",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Foto patung laba-laba raksasa Maman, Mori Tower dan plaza modern. Lewati jika perpindahan terlalu lama agar tidak terlambat ke observatorium."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/059.jpg.webp",
+                "full": "foto/059.jpg",
+                "alt": "[Roppongi] Roppongi Hills",
+                "credit": "All About Japan — Maman",
+                "source": "https://imgcp.aacdn.jp/img-a/1200/auto/global-aaj-front/article/2018/11/5beda4b7ba4af_5beda46664d2a_1270677343.jpg",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Roppongi%20Hills%20Maman",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-15",
@@ -1733,7 +2454,80 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: hemat ¥1.720–1.920 (Rp196.080–218.880) / sushi ¥3.000–3.600 (Rp342.000–410.400) (keluarga) + tarif IC Oedo Line"
+      "costOriginal": "Total: hemat ¥1.720–1.920 (Rp196.080–218.880) / sushi ¥3.000–3.600 (Rp342.000–410.400) (keluarga) + tarif IC Oedo Line",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "4. Malam: Shinjuku, sushi dan Tokyo Night & Light"
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "url": "https://images.openai.com/static-rsc-4/XEkD1uH23HqtBOuHX2ITYlSfaUR4HccxLM_7wbljJJXu5iGtbAi6NDSIYgUJx4UeM2XGB25A1-WoApNozqiPz0A2eWq3YBR9H50zQOkM3DQp0JzN-JBPIP7LOwgXIz5fbzV9aQPBBo230rj8h3EOzC8k1weoPvUL1DxLib4pA0s?purpose=inline",
+                "alt": "Tokyo Metropolitan Government Building | Travel Japan - Japan National Tourism Organization (Official Site)"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/CNA5ufjCFBXPGGiH-_E9T5LK9azcHyqU7Lek9URNoO7rq18ei_OG0EsKNIkKBUD3k6SPUB_DcUJ9_AT2tWG-xhKTsv6Aurg2CAxrtVWEkiTsx7MRutYckbl0Lkk2LR8lbM8vQwcS3pKQd07OBqb_045HhPeM3yh-_MfkBzFhr9U?purpose=inline",
+                "alt": "File:Kabukicho red gate and colorful neon street signs at night, Shinjuku, Tokyo, Japan.jpg - Wikimedia Commons"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/jZI1Z4h2JhZAHiesHaaDAp8dPLu77_rnD2B6IZ-yViUVdwFw9ukP9hzP3ztLUmv00WaybxMunAwjDnoAiXRcgAoYrohDB3BN1FXw_O4ZgRIbCWXzNs4RJKRvJkHpBjxJsjKCXWUHHIPNu5dPFLF27xOHtPjkQu3wNKNljg-TSRA?purpose=inline",
+                "alt": "Une tête de godzilla domine les bâtiments japonais. photo – Image gratuite de Japon sur Unsplash"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/6KIdisDYJxP8ZWiXYyk8xmwHr1NeAZzmVFCu9tTnlS2PDJAWYjEqNO_54hgNeQJL_0woymx7Pktirrd6n-cLEARIxUFtStAK4ojnCQTvBZbC0UbqAlKsb9vpy2nUCsweAYttLFL_a2q1YYrPkfk_QF2dwDtBVq7X8CPnumXTsAQ?purpose=inline",
+                "alt": "新宿・代々木上原を散歩｜休日ぶらりデート旅｜みんなの旅プラン【旅色】｜旅行プランは旅色で。"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/B1nNjntucqEo78dTx6AzcfxcpTq75wYtsu6DAMA7yOSU3AgH5ThBZ57YcSFgXvjwnwk7wr7tiZWcgLlk2UDGnD9bI4Sbce221qQ7kZbsxaFPFqDpEU4A-1jj1SdO-W7gJg4_8Nnn2udqm-1wGVc18bCuqLxDeYw_LFovleDgm_w?purpose=inline",
+                "alt": "신주쿠 5월 여행 날씨와 옷차림, 코스와 경비 총정리 | 트립스토어 블로그"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/8AMzbn0Q4VSsTwvVVWfimti9nizCev0gczT8UDKDy5R0jKCBJ2mTRodCroOdXVeElnZy63gP9i1UYLdBO1jMmdV2qVi5SSvEZdgV0IswhAqPNFxSaNOyB_RsqWjC-ol6UROy-q3OrhnQyEPWMD_NxFwudedEx3Df24EKSCIt6Lc?purpose=inline",
+                "alt": "Hotel Gracery Shinjuku Updates Godzilla Diorama For 2025 With GMK Display | Godzilla - Toho | News"
+              },
+              {
+                "url": "https://images.openai.com/static-rsc-4/BsDIPE-BuyRRc47AaXb6pOqv4q2PqPSv8umYOK4TvafJUoW9D8pFVDpL096dTu2oxWHrNtTOqok14f7hVPQIwE1RuNzY_6Pz5Ex2wZL4brpGvFyoZQ5b5Pv4i4JLfXk3zIC-OEoQTR1f7_imWH7Ag3KgQ7dk2uZscWQOv6YKMr8?purpose=inline",
+                "alt": "東京都庁舎"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Pengalaman sushi conveyor belt di Sushiro Nishiguchi, Palette 6F. Pilih salmon, tuna, tamago, ebi dan inari; 20–24 piring dasar ¥150 (Rp17.100) per piring; batasi pilihan premium. Jika antre panjang, Hidakaya ¥430 (Rp49.020) atau Matsuya ¥480 (Rp54.720)."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/chat-acdf2bc66258ca5e967696a0.jpg.webp",
+                "full": "foto/chat-acdf2bc66258ca5e967696a0.jpg",
+                "alt": "Sushiro Tsurumi store.jpg",
+                "credit": "Tokumeigakarinoaoshima — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Sushiro_Tsurumi_store.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-28e2bd52feaa2e8c64ddcf60.jpg.webp",
+                "full": "foto/chat-28e2bd52feaa2e8c64ddcf60.jpg",
+                "alt": "Sushiro-Asunal-Kanayama.jpg",
+                "credit": "HQA02330 — CC BY-SA 4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Sushiro-Asunal-Kanayama.jpg"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Sushiro%20Shinjuku%20Nishiguchi",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-17",
@@ -1895,7 +2689,81 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: Gratis (Rp0)"
+      "costOriginal": "Total: Gratis (Rp0)",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Naik ke observatorium gratis lantai 45 untuk melihat Tokyo dari ketinggian sekitar 202 m. Gracia🦋 dan Angel⭐ mencari landmark dari balik kaca. Referensi tutup 22.00, masuk terakhir 21.30; cek jadwal aktual."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/chat-ba532a87822aa61c53231551.jpg.webp",
+                "full": "foto/chat-ba532a87822aa61c53231551.jpg",
+                "alt": "Tokyo Metropolitan Government Building at night.jpg",
+                "credit": "Referensi internet — hak penggunaan perlu diperiksa: https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_at_night.jpg",
+                "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_at_night.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-90e143bcaee3b703a485c33e.jpg.webp",
+                "full": "foto/chat-90e143bcaee3b703a485c33e.jpg",
+                "alt": "Westward view from Tokyo Metropolitan Government Building 2024-09-05.jpg",
+                "credit": "Asanagi — CC0",
+                "source": "https://commons.wikimedia.org/wiki/File:Westward_view_from_Tokyo_Metropolitan_Government_Building_2024-09-05.jpg"
+              },
+              {
+                "src": "foto/thumb/chat-bd39326e5a93f19a7d88ff12.jpg.webp",
+                "full": "foto/chat-bd39326e5a93f19a7d88ff12.jpg",
+                "alt": "North Observatory @ Tokyo Metropolitan Government Building (11450157315).jpg",
+                "credit": "Guilhem Vellut from Annecy, France — CC BY 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:North_Observatory_@_Tokyo_Metropolitan_Government_Building_(11450157315).jpg"
+              },
+              {
+                "src": "foto/thumb/chat-5dcc3db21e357a5f7a834cb9.jpg.webp",
+                "full": "foto/chat-5dcc3db21e357a5f7a834cb9.jpg",
+                "alt": "North Observatory @ Tokyo Metropolitan Government Building (11450196904).jpg",
+                "credit": "Guilhem Vellut from Annecy, France — CC BY 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:North_Observatory_@_Tokyo_Metropolitan_Government_Building_(11450196904).jpg"
+              },
+              {
+                "src": "foto/thumb/061.jpg.webp",
+                "full": "foto/061.jpg",
+                "alt": "[Shinjuku] Government Building — antrean",
+                "credit": "Wikimedia Commons: Tokyo Metropolitan Government Building 2016 (28939195472).jpg — Raita Futo — CC BY 2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_2016_(28939195472).jpg",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              },
+              {
+                "src": "foto/thumb/063.jpg.webp",
+                "full": "foto/063.jpg",
+                "alt": "[Shinjuku] TOKYO Night & Light",
+                "credit": "Panasonic — proyeksi Tokyo Night & Light",
+                "source": "https://news.panasonic.com/uploads/tmg_block_page/cover_image/15332/l-jn240226-2-1.jpg",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              },
+              {
+                "src": "foto/thumb/062.jpg.webp",
+                "full": "foto/062.jpg",
+                "alt": "[Shinjuku] South Observatory 45F",
+                "credit": "Time Out — pemandangan South Observatory",
+                "source": "https://media.timeout.com/images/106267980/750/562/image.jpg",
+                "sourceArchive": "KREDIT_FOTO.csv"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Metropolitan%20Government%20Building%20South%20Observatory",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-18",
@@ -1974,7 +2842,24 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: Gratis (Rp0)"
+      "costOriginal": "Total: Gratis (Rp0)",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Saksikan pertunjukan proyeksi cahaya dan animasi pada gedung pemerintahan dari Citizens’ Plaza jika ada jadwal yang sesuai."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Night%20and%20Light",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-19",
@@ -2053,7 +2938,43 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: Gratis (Rp0)"
+      "costOriginal": "Total: Gratis (Rp0)",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Foto kepala Godzilla di atas gedung Toho Cinemas/Hotel Gracery dari jalan utama. Gracia🦋 dan Angel⭐ dapat mengambil foto tanpa perlu masuk hotel; akses teras tidak dijamin."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/chat-01bf956111b1fad833c58c07.jpg.webp",
+                "full": "foto/chat-01bf956111b1fad833c58c07.jpg",
+                "alt": "The iconic Godzilla in Shinjuku area, Tokyo, Japan.jpg",
+                "credit": "Referensi internet — hak penggunaan perlu diperiksa: https://commons.wikimedia.org/wiki/File:The_iconic_Godzilla_in_Shinjuku_area%2C_Tokyo%2C_Japan.jpg",
+                "source": "https://commons.wikimedia.org/wiki/File:The_iconic_Godzilla_in_Shinjuku_area%2C_Tokyo%2C_Japan.jpg"
+              },
+              {
+                "src": "foto/thumb/online-5bfa4151ad56e04e87431976.jpg.webp",
+                "full": "foto/online-5bfa4151ad56e04e87431976.jpg",
+                "alt": "Godzilla Head — BlueStyle, foto arsip",
+                "credit": "Godzilla Head — BlueStyle, foto arsip",
+                "source": "https://livedoor.blogimg.jp/bluestylecom/imgs/8/d/8d4d629e.jpg"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Godzilla%20Head%20Shinjuku",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "s16-103",
@@ -2131,7 +3052,36 @@
         "mode": "required",
         "defaultEnabled": true
       },
-      "costOriginal": "Total: Gratis (Rp0)"
+      "costOriginal": "Total: Gratis (Rp0)",
+      "narrative": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Foto lampu kota dan gerbang merah Kabukicho dari jalan utama. Tidak masuk gang hiburan dewasa atau mengikuti orang yang menawarkan bar."
+          },
+          {
+            "type": "photos",
+            "items": [
+              {
+                "src": "foto/thumb/external-b48fbc329355767a012535a7.jpg.webp",
+                "full": "foto/external-b48fbc329355767a012535a7.jpg",
+                "alt": "Kabukicho Gate — GOOD LUCK TRIP",
+                "credit": "Kabukicho Gate — GOOD LUCK TRIP",
+                "source": "https://www.gltjp.com/en/article/item/21005/"
+              }
+            ]
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "url": "https://www.google.com/maps/search/?api=1&query=Kabukicho%20Ichibangai%20Gate%20Shinjuku",
+                "label": "Buka lokasi di Google Maps"
+              }
+            ]
+          }
+        ]
+      }
     }
   ],
   "intro": "DAY 04 — Jumat · 16 Juli 2027 Belanja Vina🌷 di Ginza, menikmati Tokyo Tower dan melihat gemerlap Tokyo dari ketinggian bersama anak-anak.",
@@ -2178,6 +3128,55 @@
             "text": "Hari ini kita akan melihat dua sisi Tokyo yang sangat berbeda. Pagi hari menikmati suasana kuil tradisional seperti di Kyoto, siang hari menjelajahi Ginza yang modern dan elegan, lalu malam hari melihat Tokyo Tower, gedung pencakar langit dan gemerlap Shinjuku."
           }
         ]
+      }
+    ]
+  },
+  "narrative": {
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Kyoto atmosphere, Ginza shopping & Tokyo by night"
+      },
+      {
+        "type": "photos",
+        "items": [
+          {
+            "url": "https://images.openai.com/static-rsc-4/16uLB7hdVvCbkZMtSAWxkM2iGv6rDOSWDsSr-cr2WbvlKkzOHvW0vFol6bNG3qZbulgxTpQXu9K91IFlYX9B0QWT3LdX1tjLQ6lf6ulVxn43wu0p_J3mJO8qtOclE-F_STZDciPE_tgXrn6pY6P8E5y_rvzeXqpq6ykNgLQSfNI?purpose=inline",
+            "alt": "5 Shrines for Luck in Love Across Tokyo | GOOD LUCK TRIP"
+          },
+          {
+            "url": "https://images.openai.com/static-rsc-4/W9E0hIxt643xtUwq4WUbAIpN-Gdb3uXL-mxIiDLjd2bthdwS2k-kW9J9eZMT8PijZsAH47SRE-ZBNWG5ucgCqsFbbEaeoFh82Dvsz4zmsifOv9IXHjWecbgePSMVd0YyzBhUtHtCqR3Ic9NsC25_fZ4jHKWuTnWgNwgjhT_QgV8?purpose=inline",
+            "alt": "銀座のお土産18選！ HANEDA Shoppingでも買えるおすすめ商品 | HANEDA Shopping 羽田空港公式ネットショップ"
+          },
+          {
+            "url": "https://images.openai.com/static-rsc-4/AL-1jB7Jkm9L-1XG5z4seFaTtfnD3SmePrJMXhvGSVIbNFKmhLZTvX25rIsn8G7Ust1UUHRsRI8EsIp9naUzA__A9eLJMjEzjoe8KmWQGblmIifCZXxqLK3fsncZXl23p8g73aQpc7EHNZpMCZGhl-Rfv3pvpbdx-tPyzF1nWfo?purpose=inline",
+            "alt": "Time in Tokyo: All You Must Know Before You Go (2024) - TokyoTreat Blog"
+          },
+          {
+            "url": "https://images.openai.com/static-rsc-4/XAcraAJluJxTCwgDegRUXWBv8008YgxcbxwKlA59KaPDMynUJ2vPc2LPKIswYf5ZX8_MGo1rpBeN2vDRyhNgU2U1-yeFVf511a3IFoHoN6sok0GH-KFvKYYbmOd5XXkIBJkfBr88fgb3tZ7jlo5ZUV95X0p49devrgLATbxklqY?purpose=inline",
+            "alt": "Hie Shrine, Tokyo - Book Tickets & Tours | GetYourGuide"
+          },
+          {
+            "url": "https://images.openai.com/static-rsc-4/2Ob63M2FsjVOP-58rr5HYgPs0QWG1dZvSyB6gcZh1zZoUUKKidtaNmqW0-lhAqLVNe7LYVxG0iZH0RcUT28WncdVFXtsWhqD2T6No-oDoG6AtWFXnWFo8-DI1ozRcYFWpyWE2n-HFdQv--zRRB93jSZqC7Hv-xwNZljjQcGkO8g?purpose=inline",
+            "alt": "Private Tour of Tokyo Shopping Districts - Tokyo - VELTRA"
+          },
+          {
+            "url": "https://images.openai.com/static-rsc-4/bzMHO_NS-osLcxPoiVQOI4PeYp6qiI63qkR-Iij8y6XfRN72CQvlcV0y8Ys1nNg9647RDNqM2ETXf0X54wq3Ci37TGvscRszO1N_xU8-2oFYZodbeOOlACAfEKCBA1S895hmCoRwcUa3kUicaoSQMMN2xBg1QKp9MJHqHqiETWs?purpose=inline",
+            "alt": "Zojo-ji & Tokyo Tower — Night Temple Skyline (HD Wallpaper) | 2048x1342 | Wallpaper Abyss"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Hari ini kita akan melihat dua sisi Tokyo yang sangat berbeda. Pagi hari menikmati suasana kuil tradisional seperti di Kyoto, siang hari menjelajahi Ginza yang modern dan elegan, lalu malam hari melihat Tokyo Tower, gedung pencakar langit dan gemerlap Shinjuku."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dari suasana tenang hingga gemerlap malam, nikmati perjalanan tanpa terburu-buru."
+      },
+      {
+        "type": "paragraph",
+        "text": "DAY 04 — Jumat · 16 Juli 2027 Belanja Vina🌷 di Ginza, menikmati Tokyo Tower dan melihat gemerlap Tokyo dari ketinggian bersama anak-anak."
       }
     ]
   }
