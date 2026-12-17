@@ -887,6 +887,17 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "source-table-tip",
+            "type": "tips",
+            "title": "Catatan praktis",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Jika ingin matcha khas Uji, pertimbangkan Nakamura Tokichi di GINZA SIX; parfait premium relatif mahal."
+              }
+            ]
           }
         ]
       }
@@ -1932,6 +1943,17 @@
                     "label": "Buka lokasi di Google Maps"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "id": "source-table-tip",
+            "type": "tips",
+            "title": "Catatan praktis",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Jika memilih Sushiro, coba salmon, tuna, tamago, ebi atau inari sesuai selera anak-anak."
               }
             ]
           }
