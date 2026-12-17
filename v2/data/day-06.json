@@ -459,17 +459,6 @@
                 ]
               }
             ]
-          },
-          {
-            "id": "source-table-tip",
-            "type": "tips",
-            "title": "Catatan praktis",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Cari loker besar di luar gerbang tiket dekat Keisei-Ueno agar pengambilan koper lebih praktis."
-              }
-            ]
           }
         ]
       }
@@ -2073,7 +2062,7 @@
           "id": "s18-107-1",
           "text": "⏳ Menuju halte shuttle hotel dan tunggu keberangkatan.",
           "clock": "18 Jul · 19.40–20.00 JST · 20 menit",
-          "detail": "⏳ Menuju halte shuttle hotel dan tunggu keberangkatan. Jika melewati opsi H-1, ambil shuttle yang lebih awal dan majukan waktu istirahat. Periksa jadwal hotel aktual.",
+          "detail": "⏳ Menuju halte shuttle hotel dan tunggu keberangkatan. Jika melewati opsi H-1, ambil shuttle yang lebih awal dan majukan waktu istirahat. Periksa jadwal hotel aktual. Referensi awal halte Toyoko Inn: T1 South Exit S2, halte 16; T2 halte 31-B. Konfirmasi kembali untuk 2027.",
           "links": [
             {
               "url": "https://www.google.com/maps/search/?api=1&query=Toyoko%20Inn%20Narita%20Airport%20Shinkan",
