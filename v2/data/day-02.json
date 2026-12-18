@@ -2699,6 +2699,19 @@
 										"label": "Buka lokasi di Google Maps"
 									}
 								]
+							},
+							{
+								"type": "paragraph",
+								"text": "Referensi baseline MD: Shibuya Loft, alokasi 20 menit (20.25–20.45 pada jadwal lama), akses jalan 2–5 menit. Kosmetik tren, alat makeup, stationery dan hadiah unik. Informasi referensi, bukan blok jadwal tambahan."
+							},
+							{
+								"type": "links",
+								"items": [
+									{
+										"url": "https://www.google.com/maps/search/?api=1&query=Shibuya+Loft",
+										"label": "Shibuya Loft"
+									}
+								]
 							}
 						]
 					}
