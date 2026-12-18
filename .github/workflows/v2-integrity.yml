@@ -37,3 +37,8 @@ jobs:
         run: node v2/tests/verify-no-loss.mjs
       - name: Compare source Markdown headings, POI and narrative levels
         run: node v2/tests/verify-md-coverage.mjs
+      - name: Validate source syntax and JSON
+        run: |
+          for f in v2/src/*.js v2/sw.js; do node --input-type=module --check < "$f" || exit 1; done
+          python -m compileall -q scripts v2/tests v2/tools
+          python -c 'import json,pathlib; [json.loads(p.read_text()) for p in pathlib.Path("v2/data").glob("*.json")]'
