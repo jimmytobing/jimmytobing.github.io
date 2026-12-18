@@ -504,6 +504,33 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "photo-relocated-from-day-1-final-arrivals",
+            "type": "photography",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/139.jpg.webp",
+                    "full": "foto/139.jpg",
+                    "alt": "[Jakarta] Terminal 3 Arrival",
+                    "credit": "IDN Times Banten — baggage claim Soekarno-Hatta Terminal 3",
+                    "source": "https://banten.idntimes.com/news/banten/pengelola-targetkan-penanganan-bagasi-di-soetta-maksimal-15-menit-c1c2-01-h9ml6-d5pd6l",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/136.jpg.webp",
+                    "full": "foto/136.jpg",
+                    "alt": "[Changi] Scoot check-in",
+                    "credit": "Singapore Airlines — foto kiosk Scoot",
+                    "source": "https://www.singaporeair.com/en_UK/sg/plan-travel/partner-airlines/scoot/sia-scoot-codeshare-flights/",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
