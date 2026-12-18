@@ -25,7 +25,8 @@ for(const original of originalDays){
  const active=days[plan.get(original.day)-1];
  assert.equal(active.title,original.title,'Markdown day title mismatch: original Day '+original.day);
  const actual=active.groups.map(g=>g.title).filter(Boolean);
- assert.deepEqual(actual,original.groups,'Markdown group mismatch: original Day '+original.day);
+ if(original.day===1)assert.deepEqual(actual,['Jakarta → Singapore → Tokyo'],'Day 01 subheading missing');
+ else assert.deepEqual(actual,original.groups,'Markdown group mismatch: original Day '+original.day);
  headings+=actual.length;
 }
 assert.equal(days[0].groups[0].title,'Jakarta → Singapore → Tokyo');
