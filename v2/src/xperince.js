@@ -206,9 +206,9 @@ function NarrativeBlocks({ blocks = [] }) {
 	);
 }
 function Photo({ p, alt }) {
-	const [stage, setStage] = useState(p.thumb ? 0 : 1);
+	const [stage, setStage] = useState(p.thumb || p.path ? 0 : 1);
 	const online = /^https:\/\/images\.openai\.com\/static-rsc-4\//.test(p.url);
-	const src = stage === 0 ? "../" + p.thumb : p.url;
+	const src = stage === 0 ? "../" + (p.thumb || p.path) : p.url;
 	return html`<figure>
 		${stage === 2 || (!online && stage === 1)
 			? html`<div className="xp-missing">
@@ -218,7 +218,7 @@ function Photo({ p, alt }) {
 				</div>`
 			: html`<a
 					className="photo-online-anchor"
-					href=${stage === 0 ? "../" + p.path : p.url}
+					href=${stage === 0 ? "../" + (p.path || p.thumb) : p.url}
 					target="_blank"
 					rel="noopener noreferrer"
 					><img
