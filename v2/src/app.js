@@ -248,7 +248,7 @@ function App() {
 					>PREVIEW · 13–20 JULI 2027</small
 				>
 				<h1 className="text-xl sm:text-2xl font-bold">
-					Family Adventure 2.72
+					Family Adventure 2.73
 				</h1>
 			</div>
 			<button
