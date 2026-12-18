@@ -2712,6 +2712,18 @@
 										"label": "Shibuya Loft"
 									}
 								]
+							},
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-bc1dc7b7b3e135f93ec843076363b3c185880a0cf8c272d1f096e10a4ab58ebe.jpg.webp",
+										"full": "foto/baseline-bc1dc7b7b3e135f93ec843076363b3c185880a0cf8c272d1f096e10a4ab58ebe.jpg",
+										"alt": "Shibuya Loft — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/G3tIuLompIDBKsd2cIRWQtK284YcPhJf2aEheryLmes3atHAlEE2b-MmpCZ400MmJcwlhG8YJt9X-VoZbTDlNAf2xFC8hNP4fNGN71YBZxe4rhwmLEH7FM86MKSSPzEGSCgDWrkFrLyzDCc8aOTwWfLmtY63e5EwWu_7CxGx1Bo?purpose=inline"
+									}
+								]
 							}
 						]
 					}

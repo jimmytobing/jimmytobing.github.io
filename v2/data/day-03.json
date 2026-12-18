@@ -1194,6 +1194,51 @@
 								]
 							}
 						]
+					},
+					{
+						"id": "baseline-oishi-reference",
+						"type": "overview",
+						"blocks": [
+							{
+								"type": "paragraph",
+								"text": "Referensi baseline MD, bukan jadwal aktif: Oishi Park, Kawaguchiko. Flower Path 20 menit, Lakeside Fuji View 20 menit, Natural Living Center 15 menit. Bus Red Line sekitar 27–40 menit ditambah waktu tunggu. Rute terbaru tetap Oshino."
+							},
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-66605847a7b197d1fdaa99a38ebbb10a57069d9b9d0b458ea0177ef5af0b59fa.jpg.webp",
+										"full": "foto/baseline-66605847a7b197d1fdaa99a38ebbb10a57069d9b9d0b458ea0177ef5af0b59fa.jpg",
+										"alt": "Oishi Park — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/m8ou7mjM_HuhSuJvK3a-nkOZtLX6JyGBinqu9ros-dnlxmsSzMdVohQZJXIdP-ew88WdeQXKCVaStHvt7ZUwZr_Xfi_lORD__BM5q0OEo64Ppwzw1Bhag-mk3uuf_12AQujL9jMV2cNMv7fP1FARyAX7MbOleMQv645Jbzf_T2It8M0FUEhpbrdY1VKWtS8Z?purpose=inline"
+									},
+									{
+										"src": "foto/thumb/baseline-d9eee3b6f796ae7f7ea6709de7fced4f86c7c84a83235cc237ea3d5cfefc010d.jpg.webp",
+										"full": "foto/baseline-d9eee3b6f796ae7f7ea6709de7fced4f86c7c84a83235cc237ea3d5cfefc010d.jpg",
+										"alt": "Oishi Park — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/poralbYJoAiplPEjfK654WpJMfTnutWEqByznstxHRqWfFcX1se8pB3pO9zkdNa3bla9grVhbFQxkVh_ne75puDrvKNiFqY6kPA97sjYeDxAajt1eDkX-R6mP5FxjufyBpNVgbg_oZbXGDp8zMmaAD_0kIIEuWa-bF8qtuzCtRZiczlf91gWa9vSxtYlWKds?purpose=inline"
+									},
+									{
+										"src": "foto/thumb/baseline-cf97f8f1a78d1dd80d642645ab2c7f54df9a17a9fbc99577cc653e3d238a4c8a.jpg.webp",
+										"full": "foto/baseline-cf97f8f1a78d1dd80d642645ab2c7f54df9a17a9fbc99577cc653e3d238a4c8a.jpg",
+										"alt": "Oishi Park — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/SzTBKCTZ-HH6S71mr7IbjpOslXgR-EkqG61-oqvOG-57Ut46JQhWGAlw6PUvd9msf3W_GoKNmMKkW0OQCySLnoL4Ml4rq4qOOA7FG3rZUdBpoaxcso9_uGHk8jRJOe1lWlvEV_3GyaIqTbV2_q0Lvdaat71DUhPK1nufhhQjNgo?purpose=inline"
+									}
+								]
+							},
+							{
+								"type": "links",
+								"items": [
+									{
+										"url": "https://www.google.com/maps/search/?api=1&query=Oishi+Park+Kawaguchiko",
+										"label": "Oishi Park"
+									}
+								]
+							}
+						]
 					}
 				]
 			}
