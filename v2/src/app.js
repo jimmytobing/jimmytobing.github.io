@@ -90,6 +90,24 @@ function hydrateDays(days) {
 		};
 	});
 }
+function fitDesktopPhone() {
+	const frame = document.querySelector(".app-frame");
+	if (!frame) return;
+	if (!matchMedia("(min-width: 768px)").matches) {
+		frame.style.removeProperty("--phone-scale");
+		return;
+	}
+	const gutter = 32;
+	const width = frame.offsetWidth;
+	const height = frame.offsetHeight;
+	if (!width || !height) return;
+	const scale = Math.min(
+		1,
+		(window.innerWidth - gutter) / width,
+		(window.innerHeight - gutter) / height,
+	);
+	frame.style.setProperty("--phone-scale", String(Math.max(0.1, scale)));
+}
 function getRoute() {
 	const id = location.hash.slice(2);
 	return routes.some((r) => r[0] === id) ||
@@ -160,6 +178,19 @@ function App() {
 		};
 		window.addEventListener("hashchange", onHash);
 		return () => window.removeEventListener("hashchange", onHash);
+	}, []);
+	useEffect(() => {
+		let frame = 0;
+		const fit = () => {
+			cancelAnimationFrame(frame);
+			frame = requestAnimationFrame(fitDesktopPhone);
+		};
+		fit();
+		window.addEventListener("resize", fit);
+		return () => {
+			cancelAnimationFrame(frame);
+			window.removeEventListener("resize", fit);
+		};
 	}, []);
 	useEffect(() => {
 		document.documentElement.dataset.theme = theme;
@@ -248,7 +279,7 @@ function App() {
 					>PREVIEW · 13–20 JULI 2027</small
 				>
 				<h1 className="text-xl sm:text-2xl font-bold">
-					Family Adventure 2.73
+					Family Adventure 2.74
 				</h1>
 			</div>
 			<button
