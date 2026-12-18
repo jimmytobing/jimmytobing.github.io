@@ -3141,8 +3141,7 @@
                   }
                 ]
               }
-            ],
-            "status": "shopping-guide"
+            ]
           },
           {
             "id": "topic-4",
@@ -3162,8 +3161,7 @@
                   }
                 ]
               }
-            ],
-            "status": "shopping-guide"
+            ]
           },
           {
             "id": "topic-5",
@@ -3183,8 +3181,7 @@
                   }
                 ]
               }
-            ],
-            "status": "shopping-guide"
+            ]
           },
           {
             "id": "shibuya-topic-6",
@@ -3195,8 +3192,7 @@
                 "type": "paragraph",
                 "text": "KitKat berbagai rasa, Pocky, snack khas Jepang serta hadiah kecil untuk keluarga di Indonesia."
               }
-            ],
-            "status": "shopping-guide"
+            ]
           }
         ]
       },
