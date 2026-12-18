@@ -401,6 +401,25 @@
 										"label": "Imperial Palace East Gardens"
 									}
 								]
+							},
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-c59db94a71334e94bb750aa55513395000b069dc7d6627cc29a09c69aea05c78.jpg.webp",
+										"full": "foto/baseline-c59db94a71334e94bb750aa55513395000b069dc7d6627cc29a09c69aea05c78.jpg",
+										"alt": "Imperial Palace East Gardens — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/u7UzW-08Gs1h4dwjWG7hnAG8C4C7xMdPldMXhAqJBhlhzNwXAbof1d8w8oPyXthuUOktgmiXrSSOK06mHDVIL4GablxXRR4SwdsroqNRPdV400gSreVag7JH983wFEi1UejfUrjqNXtBwx9WQZ6hqYm_Kig6w29qoetPvzrStc8?purpose=inline"
+									},
+									{
+										"src": "foto/thumb/baseline-9ab92051791b3a1d87eb09bcd48676e99a3582b8939305efe7c3eca031c9cb6d.jpg.webp",
+										"full": "foto/baseline-9ab92051791b3a1d87eb09bcd48676e99a3582b8939305efe7c3eca031c9cb6d.jpg",
+										"alt": "Imperial Palace East Gardens — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/wvbqYIoKlZyFJ4adQ4px8zk0LmmWrT8Zm2LZRsqvLCZKYjkQcfjknKhcw4OSUxJQbPnxR1cwPst9qeqyDiqo1rQsoRDll-RVYU-FFcyRyxCNAjdLx37vDXXSu1cdaZUj-74Xd95s5tcCWosh4Fwl4SR6oj-7T1x3L0vnQ4b1pZM?purpose=inline"
+									}
+								]
 							}
 						]
 					}
@@ -836,6 +855,25 @@
 									{
 										"url": "https://www.google.com/maps/search/?api=1&query=Nakamura+Tokichi+Ginza+Six",
 										"label": "Nakamura Tokichi Ginza"
+									}
+								]
+							},
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-186835c4e5e80250f8b20988709fb9869bfd6376bc17dab85cec204c6126726e.jpg.webp",
+										"full": "foto/baseline-186835c4e5e80250f8b20988709fb9869bfd6376bc17dab85cec204c6126726e.jpg",
+										"alt": "Nakamura Tokichi — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/rx9nB37WmkOUl94i6SFKaoJzMCjNJz06GhccAvKIV_Dc1lm66seKpkltoPxzyLEMrpBUYuU4onT8ZNLSx4wxsTBGe6YpMbqiMot8Nc0ZL47ALSWXPfI74OV-MWtUp7044uQKQaMtrMITtrtIPBOqOggx7lV7YZxQgNmTFRxyif8?purpose=inline"
+									},
+									{
+										"src": "foto/thumb/baseline-9aef21388c3e372544dc1e28527d1fc0e86b7fb1c343f62010a1ffecdaf45626.jpg.webp",
+										"full": "foto/baseline-9aef21388c3e372544dc1e28527d1fc0e86b7fb1c343f62010a1ffecdaf45626.jpg",
+										"alt": "Nakamura Tokichi — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/vthld9ASmtylCVi7dchr9MqjDRBcb1n8EYjtN4ZT2KfvCzlAjCNZQTOrWQzbX34UF2wngwYtf-EDFjh7LXRBNYSOF3kAoXA_phlZKwufPuqsxbZIxHbU-Sl9Q45FP-dJp9idrfZrATQncMCkVTDop3RjbxM8iGJIAqrDs1QQYMk?purpose=inline"
 									}
 								]
 							}
