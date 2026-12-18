@@ -129,7 +129,7 @@
 				{
 					"id": "s18-101-1",
 					"text": "🧳 Titip koper dan simpan bukti.",
-					"clock": "18 Jul · 08.20–08.30 JST · 10 menit",
+					"clock": "18 Jul · 08.30–08.45 JST · 15 menit",
 					"detail": "🧳 Titip koper dan simpan bukti. Cari loker besar di luar gerbang tiket dekat Keisei-Ueno agar praktis saat mengambil koper. Jika penuh, gunakan penitipan bagasi berlayanan; simpan bukti dan bawa paspor. Biaya: ¥1.500–3.500 (Rp171.000–399.000)",
 					"links": [],
 					"critical": false,
@@ -164,7 +164,7 @@
 						"s18-1-4",
 						"s18-101-0"
 					],
-					"clock": "18 Jul · 07.15–08.20 JST · 1 jam 5 menit",
+					"clock": "18 Jul · 07.15–08.30 JST · 1 jam 15 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				},
@@ -172,7 +172,7 @@
 					"ids": [
 						"s18-101-1"
 					],
-					"clock": "18 Jul · 08.20–08.30 JST · 10 menit",
+					"clock": "18 Jul · 08.30–08.45 JST · 15 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				}
@@ -422,7 +422,7 @@
 				{
 					"id": "s18-102-1",
 					"text": "📷 Foto Bentendo dengan latar kolam.",
-					"clock": "18 Jul · 09.00–09.10 JST · 10 menit",
+					"clock": "18 Jul · 09.00–09.05 JST · 5 menit",
 					"detail": "📷 Foto Bentendo dengan latar kolam.",
 					"links": [],
 					"critical": false,
@@ -447,7 +447,7 @@
 					"ids": [
 						"s18-102-1"
 					],
-					"clock": "18 Jul · 09.00–09.10 JST · 10 menit",
+					"clock": "18 Jul · 09.00–09.05 JST · 5 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				}
@@ -598,7 +598,7 @@
 				{
 					"id": "s18-4-0",
 					"text": "🚕 Hanazono Inari Ueno → Nezu Shrine; jalan 20–25 menit. Alternatif metro dengan transit/taksi pendek.",
-					"clock": "18 Jul · 09.30–09.55 JST · 25 menit",
+					"clock": "18 Jul · 09.30–09.50 JST · 20 menit",
 					"detail": "🚕 Hanazono Inari Ueno → Nezu Shrine; jalan 20–25 menit. Alternatif metro dengan transit/taksi pendek. Biaya: Gratis (Rp0)",
 					"links": [
 						{
@@ -615,7 +615,7 @@
 				{
 					"id": "s18-4-1",
 					"text": "📷 Foto torii dan halaman kuil.",
-					"clock": "18 Jul · 09.55–10.20 JST · 25 menit",
+					"clock": "18 Jul · 09.50–10.10 JST · 20 menit",
 					"detail": "📷 Foto torii dan halaman kuil.",
 					"links": [],
 					"critical": false,
@@ -632,7 +632,7 @@
 					"ids": [
 						"s18-4-0"
 					],
-					"clock": "18 Jul · 09.30–09.55 JST · 25 menit",
+					"clock": "18 Jul · 09.30–09.50 JST · 20 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				},
@@ -640,7 +640,7 @@
 					"ids": [
 						"s18-4-1"
 					],
-					"clock": "18 Jul · 09.55–10.20 JST · 25 menit",
+					"clock": "18 Jul · 09.50–10.10 JST · 20 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				}
@@ -757,7 +757,7 @@
 						"s18-5-0",
 						"s18-5-1"
 					],
-					"clock": "18 Jul · 10.20–10.40 JST · 20 menit",
+					"clock": "18 Jul · 10.20–10.45 JST · 25 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				}
@@ -826,7 +826,7 @@
 				{
 					"id": "s18-103-1",
 					"text": "📷 Foto tangga dan toko Yanaka Ginza.",
-					"clock": "18 Jul · 10.45–11.10 JST · 25 menit",
+					"clock": "18 Jul · 10.45–11.05 JST · 20 menit",
 					"detail": "📷 Foto tangga dan toko Yanaka Ginza.",
 					"links": [],
 					"critical": false,
@@ -850,7 +850,7 @@
 					"ids": [
 						"s18-103-1"
 					],
-					"clock": "18 Jul · 10.45–11.10 JST · 25 menit",
+					"clock": "18 Jul · 10.45–11.05 JST · 20 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				}
@@ -982,7 +982,7 @@
 				{
 					"id": "s18-7-1",
 					"text": "🍽️ Lunch hemat.",
-					"clock": "18 Jul · 11.50–12.20 JST · 30 menit",
+					"clock": "18 Jul · 11.40–12.20 JST · 40 menit",
 					"detail": "🍽️ Lunch hemat. Biaya: ¥1.560–1.992 (Rp177.840–227.088)",
 					"links": [],
 					"critical": false,
@@ -1002,7 +1002,7 @@
 						"s18-6-1",
 						"s18-7-0"
 					],
-					"clock": "18 Jul · 11.10–11.50 JST · 40 menit",
+					"clock": "18 Jul · 11.10–11.40 JST · 30 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				},
@@ -1010,7 +1010,7 @@
 					"ids": [
 						"s18-7-1"
 					],
-					"clock": "18 Jul · 11.50–12.20 JST · 30 menit",
+					"clock": "18 Jul · 11.40–12.20 JST · 40 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				}
@@ -1282,7 +1282,7 @@
 				{
 					"id": "s18-9-0",
 					"text": "🚶 Ambil koper dari loker Keisei-Ueno, periksa barang dan menuju platform kereta Narita.",
-					"clock": "18 Jul · 12.45–13.10 JST · 25 menit",
+					"clock": "18 Jul · 12.45–13.00 JST · 15 menit",
 					"detail": "🚶 Ambil koper dari loker Keisei-Ueno, periksa barang dan menuju platform kereta Narita. Periksa seluruh barang titipan sebelum berangkat. Sudah termasuk/dibayar: Loker sudah dibayar",
 					"links": [
 						{
@@ -1381,7 +1381,7 @@
 				{
 					"id": "s18-105-1",
 					"text": "☕ Istirahat AC dan minum.",
-					"clock": "18 Jul · 15.10–15.45 JST · 35 menit",
+					"clock": "18 Jul · 15.10–15.40 JST · 30 menit",
 					"detail": "☕ Istirahat AC dan minum. Biaya: Minuman tambahan",
 					"links": [],
 					"critical": false,
@@ -1398,7 +1398,7 @@
 					"ids": [
 						"s18-9-0"
 					],
-					"clock": "18 Jul · 12.45–13.10 JST · 25 menit",
+					"clock": "18 Jul · 12.45–13.00 JST · 15 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				},
@@ -1407,7 +1407,7 @@
 						"s18-104-1",
 						"s18-104-2"
 					],
-					"clock": "18 Jul · 13.10–14.30 JST · 1 jam 20 menit",
+					"clock": "18 Jul · 13.00–14.30 JST · 1 jam 30 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				},
@@ -1439,7 +1439,7 @@
 					"ids": [
 						"s18-105-1"
 					],
-					"clock": "18 Jul · 15.10–15.45 JST · 35 menit",
+					"clock": "18 Jul · 15.10–15.40 JST · 30 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				}
@@ -1577,7 +1577,7 @@
 						"s18-11-0",
 						"s18-11-1-sub1"
 					],
-					"clock": "18 Jul · 15.45–16.10 JST · 25 menit",
+					"clock": "18 Jul · 15.45–16.15 JST · 30 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				}
@@ -2165,7 +2165,7 @@
 						"s18-15-2",
 						"s18-15-3"
 					],
-					"clock": "18 Jul · 20.35–21.40 JST · 1 jam 5 menit",
+					"clock": "18 Jul · 20.35–21.00 JST · 25 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-18"
 				},

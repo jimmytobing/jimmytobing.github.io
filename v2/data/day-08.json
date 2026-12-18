@@ -183,7 +183,7 @@
 				{
 					"id": "s20-2-1",
 					"text": "🧳 Check-in Scoot dan serahkan bagasi.",
-					"clock": "20 Jul · 09.25–10.30 SGT · 1 jam 5 menit",
+					"clock": "20 Jul · 09.00–10.30 SGT · 1 jam 30 menit",
 					"detail": "🧳 Check-in Scoot dan serahkan bagasi. Serahkan bagasi jika diperlukan, cek boarding pass TR308, imigrasi dan pemeriksaan keamanan sesuai gate.",
 					"links": [],
 					"critical": true,
@@ -313,7 +313,7 @@
 						"s20-1-1",
 						"s20-1-2"
 					],
-					"clock": "20 Jul · 08.10–09.25 SGT · 1 jam 15 menit",
+					"clock": "20 Jul · 08.10–09.00 SGT · 50 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-20"
 				},
@@ -321,7 +321,7 @@
 					"ids": [
 						"s20-2-1"
 					],
-					"clock": "20 Jul · 09.25–10.30 SGT · 1 jam 5 menit",
+					"clock": "20 Jul · 09.00–10.30 SGT · 1 jam 30 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-20"
 				},

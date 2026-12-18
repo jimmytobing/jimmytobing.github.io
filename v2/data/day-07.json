@@ -2538,7 +2538,7 @@
 				{
 					"id": "s19-22-1",
 					"text": "🍽️ Lihat hawker centre; dinner jika belum makan.",
-					"clock": "19 Jul · 21.45–21.55 SGT · 10 menit",
+					"clock": "19 Jul · 21.40–21.55 SGT · 15 menit",
 					"detail": "🍽️ Lihat hawker centre; dinner jika belum makan. Biaya: S$20–32 (Rp284.000–454.400) bila makan",
 					"links": [],
 					"critical": false,
@@ -2560,7 +2560,7 @@
 						"s19-21-0",
 						"s19-21-3"
 					],
-					"clock": "19 Jul · 21.15–21.45 SGT · 30 menit",
+					"clock": "19 Jul · 21.15–21.40 SGT · 25 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-19"
 				},
@@ -2568,7 +2568,7 @@
 					"ids": [
 						"s19-22-1"
 					],
-					"clock": "19 Jul · 21.45–21.55 SGT · 10 menit",
+					"clock": "19 Jul · 21.40–21.55 SGT · 15 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-19"
 				}
