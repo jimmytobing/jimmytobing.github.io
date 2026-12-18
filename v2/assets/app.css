@@ -995,3 +995,24 @@ body {
 .family-gracia { color: #7044aa; }
 .family-angel { color: #a15d08; }
 .family-identity { display: inline-flex; align-items: center; gap: .2em; }
+
+.photo-online-anchor {
+	position: relative;
+	display: block;
+}
+.photo-cloud {
+	position: absolute;
+	top: 6px;
+	right: 6px;
+	z-index: 2;
+	background: rgba(0,0,0,.72);
+	color: white;
+	border-radius: 999px;
+	padding: 4px;
+	line-height: 0;
+	pointer-events: none;
+}
+.photo-cloud svg {
+	width: 16px;
+	height: 16px;
+}

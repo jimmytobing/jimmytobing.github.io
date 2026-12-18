@@ -113,7 +113,9 @@ export function Links({ items = [] }) {
 			</div>`
 		: null;
 }
+const onlinePhoto = (p) => typeof p === "string" && /^https:\/\/images\.openai\.com\/static-rsc-4\//.test(p);
 const photoUrl = (p) =>
+	onlinePhoto(p) ? p :
 	typeof p === "string" &&
 	/^foto\/[\w./%-]+$/i.test(p) &&
 	!p.split("/").includes("..")
@@ -124,7 +126,7 @@ export function Gallery({ photos = [], compact = false }) {
 		[isOpen, setOpen] = React.useState(false);
 	const [zoom, setZoom] = React.useState(false);
 	const dialog = React.useRef(null);
-	const items = photos.filter((p) => photoUrl(p.src));
+	const items = photos.map((p) => ({ ...p, src: photoUrl(p.src) ? p.src : p.url })).filter((p) => photoUrl(p.src));
 	const item = items[selected];
 	function open(i) {
 		setSelected(i);
@@ -157,6 +159,7 @@ export function Gallery({ photos = [], compact = false }) {
 									decoding="async"
 									src=${photoUrl(p.src)}
 									alt=${p.alt} />
+								${onlinePhoto(p.src) && html`<span className="photo-cloud" title="Foto online"><${Icon} name="Cloud" /></span>`}
 							</button>`,
 					)}
 				</div>

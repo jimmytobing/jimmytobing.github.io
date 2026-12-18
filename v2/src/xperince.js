@@ -217,6 +217,7 @@ function Photo({ p, alt }) {
 					>
 				</div>`
 			: html`<a
+					className="photo-online-anchor"
 					href=${stage === 0 ? "../" + p.path : p.url}
 					target="_blank"
 					rel="noopener noreferrer"
@@ -228,7 +229,7 @@ function Photo({ p, alt }) {
 						src=${src}
 						alt=${alt}
 						onError=${() => setStage((s) => Math.min(2, s + 1))}
-				/></a>`}
+				/>${stage === 1 && html`<span className="photo-cloud" title="Foto online"><${Icon} name="Cloud" /></span>`}</a>`}
 		<figcaption>${alt}<${PhotoAttribution} p=${p} /></figcaption>
 	</figure>`;
 }
