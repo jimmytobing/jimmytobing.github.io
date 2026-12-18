@@ -212,7 +212,42 @@
         "defaultEnabled": true
       },
       "narrative": {
-        "records": []
+        "records": [
+          {
+            "id": "photo-relocated-from-day1-journey",
+            "type": "photography",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/external-bd96ba168471f8f851f711f0.jpg.webp",
+                    "full": "foto/external-bd96ba168471f8f851f711f0.jpg",
+                    "alt": "Pangkalan taksi Haneda — NAVITIME",
+                    "credit": "Pangkalan taksi Haneda — NAVITIME",
+                    "source": "https://japantravel.navitime.com/en/area/jp/guide/NTJnews0031-en/"
+                  },
+                  {
+                    "src": "foto/thumb/006.jpg.webp",
+                    "full": "foto/006.jpg",
+                    "alt": "[Haneda] Terminal 3 Arrival",
+                    "credit": "note.com — lobi kedatangan Haneda",
+                    "source": "https://assets.st-note.com/img/1766747043-uAEDOHoL23WlJTypRFrhQnYs.png?width=1200",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/007.jpg.webp",
+                    "full": "foto/007.jpg",
+                    "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
+                    "credit": "Wikimedia Commons — Kōjiya south station building",
+                    "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -462,22 +497,6 @@
                     "sourceArchive": "KREDIT_FOTO.csv"
                   },
                   {
-                    "src": "foto/thumb/029.jpg.webp",
-                    "full": "foto/029.jpg",
-                    "alt": "[Kōjiya → Shinjuku] Komuter",
-                    "credit": "Openverse: Keikyu 1000 Series (2nd Generation) : 京急1000形電車 (2代) — Dakiny — by-nc-nd — 2.0",
-                    "source": "https://www.flickr.com/photos/55658968@N00/16157625598",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/027.jpg.webp",
-                    "full": "foto/027.jpg",
-                    "alt": "[Shibuya → Kōjiya] Pulang Sho",
-                    "credit": "Nexture — kereta di stasiun Kōjiya",
-                    "source": "https://cdn.img-asp.jp/cms/577037_4_0_0_1.jpg",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
                     "src": "foto/thumb/007.jpg.webp",
                     "full": "foto/007.jpg",
                     "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
@@ -498,14 +517,6 @@
                     "alt": "JR Yamanote-Line Meguro Station Central Gates.jpg",
                     "credit": "Mister0124 — CC BY-SA 4.0",
                     "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Central_Gates.jpg"
-                  },
-                  {
-                    "src": "foto/thumb/011.jpg.webp",
-                    "full": "foto/011.jpg",
-                    "alt": "[Meguro → Harajuku] Kereta dan bus",
-                    "credit": "Wikimedia Commons: JR Yamanote-Line Meguro Station Platform.jpg — Mister0124 — CC BY-SA 4.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Platform.jpg",
-                    "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
               },
@@ -819,6 +830,25 @@
                   {
                     "url": "https://www.google.com/maps/search/?api=1&query=Harajuku%20Matsuya%20restaurant",
                     "label": "Buka lokasi di Google Maps"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "photo-relocated-from-s14-4",
+            "type": "photography",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/011.jpg.webp",
+                    "full": "foto/011.jpg",
+                    "alt": "[Meguro → Harajuku] Kereta dan bus",
+                    "credit": "Wikimedia Commons: JR Yamanote-Line Meguro Station Platform.jpg — Mister0124 — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:JR_Yamanote-Line_Meguro_Station_Platform.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
               }
@@ -2932,6 +2962,164 @@
           }
         ]
       }
+    },
+    {
+      "id": "s14-return-home",
+      "title": "[Shibuya → Kōjiya] Pulang ke apartemen Sho",
+      "tasks": [
+        {
+          "id": "s14-21-0",
+          "text": "🚶 MEGA Don Quijote → JR Shibuya; jalan 7–10 menit.",
+          "clock": "14 Jul · 21.55–22.05 JST · 10 menit",
+          "detail": "🚶 MEGA Don Quijote → JR Shibuya; jalan 7–10 menit.",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=35.554844%2C139.734501",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Mega%20Don%20Quijote%20Shibuya%20Honten&destination=35.554844%2C139.734501&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/027.jpg.webp",
+          "photoMatch": "context"
+        },
+        {
+          "id": "s14-21-1",
+          "text": "🚆 JR Yamanote → Shinagawa (13–17 menit di kereta).",
+          "clock": "14 Jul · 22.05–22.30 JST · 25 menit",
+          "detail": "🚆 JR Yamanote → Shinagawa (13–17 menit di kereta). Kembali dengan kereta reguler; cek kereta terakhir. Gracia🦋 dan Angel⭐ siap istirahat. IC dewasa/orang: JR ¥199–209 (Rp22.686–23.826)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9e8eb9ef109fd1de6ccd073a.jpg.webp",
+          "photoMatch": "category",
+          "stepCost": "IC dewasa/orang: JR ¥199–209 (Rp22.686–23.826)"
+        },
+        {
+          "id": "s14-21-2",
+          "text": "🔁 Transit Shinagawa ke Keikyu.",
+          "clock": "14 Jul · 22.30–22.35 JST · 5 menit",
+          "detail": "🔁 Transit Shinagawa ke Keikyu.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+          "photoMatch": "category"
+        },
+        {
+          "id": "s14-21-2-sub1",
+          "text": "🚆 Keikyu menuju Kōjiya; transit jika diperlukan.",
+          "clock": "14 Jul · 22.35–22.53 JST · 18 menit",
+          "detail": "🚆 Keikyu menuju Kōjiya; transit jika diperlukan. IC dewasa/orang: Keikyu ¥200–300 (Rp22.800–34.200)",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-ec9bab5f2382b7c6a85aaca7.jpg.webp",
+          "photoMatch": "category",
+          "stepCost": "IC dewasa/orang: Keikyu ¥200–300 (Rp22.800–34.200)"
+        },
+        {
+          "id": "s14-21-3",
+          "text": "🚶 Jalan 7 menit ke apartemen Sho; konfirmasi alamat.",
+          "clock": "14 Jul · 22.53–23.00 JST · 7 menit",
+          "detail": "🚶 Jalan 7 menit ke apartemen Sho; konfirmasi alamat.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/007.jpg.webp",
+          "photoMatch": "category"
+        },
+        {
+          "id": "s14-21-booking",
+          "text": "H-1 · sebelum tidur — Cek e-ticket bus PP Oshino besok, halte, jam dan QR offline; jika belum punya tiket, cek ketersediaan segera.",
+          "clock": "H-1 · sebelum tidur",
+          "detail": "Cek e-ticket bus PP Oshino besok, halte, jam dan QR offline; jika belum punya tiket, cek ketersediaan segera.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/031.jpg.webp"
+        }
+      ],
+      "cost": "Total: IC ¥399–509 (Rp45.486–58.026) / dewasa",
+      "optional": false,
+      "timelineGroups": [
+        {
+          "ids": [
+            "s14-21-0",
+            "s14-21-1",
+            "s14-21-2",
+            "s14-21-2-sub1",
+            "s14-21-3"
+          ],
+          "clock": "14 Jul · 21.55–23.00 JST · 1 jam 5 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-14"
+        },
+        {
+          "ids": [
+            "s14-21-booking"
+          ],
+          "clock": "H-1 · sebelum tidur",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-14"
+        }
+      ],
+      "selection": {
+        "mode": "required",
+        "defaultEnabled": true
+      },
+      "narrative": {
+        "records": [
+          {
+            "id": "photo-relocated-from-s14-4",
+            "type": "photography",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/027.jpg.webp",
+                    "full": "foto/027.jpg",
+                    "alt": "[Shibuya → Kōjiya] Pulang Sho",
+                    "credit": "Nexture — kereta di stasiun Kōjiya",
+                    "source": "https://cdn.img-asp.jp/cms/577037_4_0_0_1.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "photo-relocated-from-s15-4",
+            "type": "photography",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/027.jpg.webp",
+                    "full": "foto/027.jpg",
+                    "alt": "[Shibuya → Kōjiya] Pulang Sho",
+                    "credit": "Nexture — kereta di stasiun Kōjiya",
+                    "source": "https://cdn.img-asp.jp/cms/577037_4_0_0_1.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ],
   "narrative": {
@@ -3011,7 +3199,8 @@
         "s14-17",
         "s14-18",
         "s14-19",
-        "s14-20"
+        "s14-20",
+        "s14-return-home"
       ]
     }
   ]
