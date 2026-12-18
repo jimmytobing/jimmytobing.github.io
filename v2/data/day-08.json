@@ -8,93 +8,6 @@
       "title": "[Singapore] Sarapan kaya toast",
       "tasks": [
         {
-          "id": "s19-23-0",
-          "text": "🚆 Berjalan ke Raffles Place, naik East West Line, transit Tanah Merah dan lanjut ke Changi Airport; periksa sambungan terakhir.",
-          "clock": "19 Jul · 22.15–23.15 SGT · 1 jam",
-          "detail": "🚆 Berjalan ke Raffles Place, naik East West Line, transit Tanah Merah dan lanjut ke Changi Airport; periksa sambungan terakhir. Gunakan Grab atau taksi jika sambungan MRT terakhir tidak memungkinkan. Biaya transport: S$8–12 (Rp113.600–170.400) jika MRT",
-          "links": [
-            {
-              "url": "https://www.google.com/maps/search/?api=1&query=Changi%20Airport%20MRT",
-              "label": "Buka lokasi di Google Maps"
-            },
-            {
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Lau%20Pa%20Sat%20Satay%20Street&destination=Changi%20Airport%20MRT&travelmode=transit",
-              "label": "Buka navigasi Google Maps"
-            }
-          ],
-          "critical": false,
-          "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/chat-b364d33a5d4cc57b0767a62e.jpg.webp",
-          "editorialNotes": [
-            "Periksa sambungan MRT terakhir ke Changi; jika sudah terlalu malam gunakan taksi atau Grab."
-          ],
-          "stepCost": "Biaya transport: S$8–12 (Rp113.600–170.400) jika MRT"
-        },
-        {
-          "id": "s19-24-0",
-          "text": "🚶 Jalan 5–15 menit di terminal. (Changi Airport MRT → Jewel Changi baggage storage).",
-          "clock": "19 Jul · 23.15–23.30 SGT · 15 menit",
-          "detail": "🚶 Jalan 5–15 menit di terminal. (Changi Airport MRT → Jewel Changi baggage storage). Sudah termasuk/dibayar: Sudah dianggarkan",
-          "links": [
-            {
-              "url": "https://www.google.com/maps/search/?api=1&query=Jewel%20Changi%20baggage%20storage",
-              "label": "Buka lokasi di Google Maps"
-            },
-            {
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Changi%20Airport%20MRT&destination=Jewel%20Changi%20baggage%20storage&travelmode=walking",
-              "label": "Buka navigasi Google Maps"
-            }
-          ],
-          "critical": false,
-          "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/132.jpg.webp",
-          "stepCost": "Sudah termasuk/dibayar: Sudah dianggarkan"
-        },
-        {
-          "id": "s19-24-1",
-          "text": "🧳 Ambil barang titipan dan periksa kelengkapannya.",
-          "clock": "19 Jul · 23.30–23.35 SGT · 5 menit",
-          "detail": "🧳 Ambil barang titipan dan periksa kelengkapannya. Ambil semua barang yang dititipkan di bandara sebelum menuju penginapan. Pastikan jam pengambilan sesuai rencana.",
-          "links": [],
-          "critical": false,
-          "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/chat-15380d55006c3957ac2559ad.jpg.webp",
-          "photoMatch": "context"
-        },
-        {
-          "id": "s19-108-0",
-          "text": "🔑 Transfer ke hotel transit, check-in dan bersiap tidur; target selesai tengah malam.",
-          "clock": "19 Jul · 23.35 SGT–20 Jul · 00.00 SGT · 25 menit",
-          "detail": "🔑 Transfer ke hotel transit, check-in dan bersiap tidur; target selesai tengah malam. Hotel belum dipilih; pastikan menerima empat tamu dan mengizinkan check-in larut malam. Biaya hotel: S$170–280 (Rp2.414.000–3.976.000) (keluarga)",
-          "links": [
-            {
-              "url": "https://www.google.com/maps/search/?api=1&query=Hotels%20near%20Changi%20Airport%20Singapore",
-              "label": "Buka lokasi di Google Maps"
-            }
-          ],
-          "critical": false,
-          "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/133.jpg.webp",
-          "photoMatch": "context",
-          "stepCost": "Biaya hotel: S$170–280 (Rp2.414.000–3.976.000) (keluarga)"
-        },
-        {
-          "id": "s19-108-booking",
-          "text": "H-1 · sebelum tidur — Cek boarding pass Scoot besok dan terminal keberangkatan.",
-          "clock": "H-1 · sebelum tidur",
-          "detail": "Cek boarding pass Scoot besok dan terminal keberangkatan.",
-          "links": [],
-          "critical": false,
-          "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
-          "photoMatch": "category"
-        },
-        {
           "id": "s20-0-0",
           "text": "🔑 Ambil tas & hotel transit — Jalan sesuai lokasi hotel. (Singapore → Changi Airport kaya toast (pilihan belum final)).",
           "clock": "20 Jul · 07.00–07.05 SGT · 5 menit",
@@ -118,49 +31,9 @@
           "stepCost": "Biaya: S$20–32 (Rp284.000–454.400) keluarga"
         }
       ],
-      "cost": "Total: S$198–324 (Rp2.811.600–4.600.800) jika MRT",
+      "cost": "Total: S$20–32 (Rp284.000–454.400) untuk sarapan",
       "optional": false,
       "timelineGroups": [
-        {
-          "ids": [
-            "s19-23-0"
-          ],
-          "clock": "19 Jul · 22.15–23.15 SGT · 1 jam",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-24-0"
-          ],
-          "clock": "19 Jul · 23.15–23.30 SGT · 15 menit",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-24-1"
-          ],
-          "clock": "19 Jul · 23.30–23.35 SGT · 5 menit",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-108-0"
-          ],
-          "clock": "19 Jul · 23.35 SGT–20 Jul · 00.00 SGT · 25 menit",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-19"
-        },
-        {
-          "ids": [
-            "s19-108-booking"
-          ],
-          "clock": "H-1 · sebelum tidur",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-19"
-        },
         {
           "ids": [
             "s20-0-0"
@@ -225,64 +98,6 @@
                     "source": "https://commons.wikimedia.org/wiki/File:Kaya_butter_steamed_bread_from_Ya_Kun_Kaya_Toast,_Singapore_-_20160716-02.jpg"
                   },
                   {
-                    "src": "foto/thumb/external-98401eae5f900f153ad1b7ef.jpg.webp",
-                    "full": "foto/external-98401eae5f900f153ad1b7ef.jpg",
-                    "alt": "Ilustrasi layanan penitipan bagasi — NOL",
-                    "credit": "Ilustrasi layanan penitipan bagasi — NOL",
-                    "source": "https://travel.interpark.com/tna/products/5364be79-cb01-4ea8-b588-6a2ae508a88d"
-                  },
-                  {
-                    "src": "foto/thumb/chat-b364d33a5d4cc57b0767a62e.jpg.webp",
-                    "full": "foto/chat-b364d33a5d4cc57b0767a62e.jpg",
-                    "alt": "Raffles Place MRT Station 202407.jpg",
-                    "credit": "Fanz226 — CC BY-SA 4.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Raffles_Place_MRT_Station_202407.jpg"
-                  },
-                  {
-                    "src": "foto/thumb/chat-e7541b0231d1baba484ea426.jpg.webp",
-                    "full": "foto/chat-e7541b0231d1baba484ea426.jpg",
-                    "alt": "Raffles place Mrt station - 202405.jpg",
-                    "credit": "Fanz226 — CC BY-SA 4.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Raffles_place_Mrt_station_-_202405.jpg"
-                  },
-                  {
-                    "src": "foto/thumb/chat-6ffb686e2ddc972f566a4023.jpg.webp",
-                    "full": "foto/chat-6ffb686e2ddc972f566a4023.jpg",
-                    "alt": "NS26 EW14 Raffles Place MRT concourse 20200918 152451.jpg",
-                    "credit": "zhenkang — CC BY-SA 4.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:NS26_EW14_Raffles_Place_MRT_concourse_20200918_152451.jpg"
-                  },
-                  {
-                    "src": "foto/thumb/132.jpg.webp",
-                    "full": "foto/132.jpg",
-                    "alt": "[Downtown → Changi] MRT pulang",
-                    "credit": "Openverse: NS26 Raffles Place MRT Station Platform 202412 — Fanz226 — by-sa — 4.0",
-                    "source": "https://commons.wikimedia.org/w/index.php?curid=156463148",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/133.jpg.webp",
-                    "full": "foto/133.jpg",
-                    "alt": "[Singapore] Area hotel bandara (hotel belum dipilih)",
-                    "credit": "Tripadvisor — Crowne Plaza Changi, contoh hotel kawasan bandara; hotel keluarga BELUM dipilih",
-                    "source": "https://www.tripadvisor.com/Hotel_Feature-g294265-d1086295-zft9166-Crowne_Plaza_Changi_Airport_By_IHG.html",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/external-09c874da4307fd83d71c82dc.jpg.webp",
-                    "full": "foto/external-09c874da4307fd83d71c82dc.jpg",
-                    "alt": "Contoh Premium Queen Cabin YOTELAIR (hotel belum dipilih; bukan kamar 4 orang)",
-                    "credit": "Contoh Premium Queen Cabin YOTELAIR (hotel belum dipilih; bukan kamar 4 orang)",
-                    "source": "https://www.yotel.com/en/hotels/yotelair-singapore-changi-airport"
-                  },
-                  {
-                    "src": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
-                    "full": "foto/chat-9f991b6993e9fc21d71cb463.jpg",
-                    "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg",
-                    "credit": "Simon_sees from Australia — CC BY 2.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Scoot,_Boeing_787-9_Dreamliner,_9V-OJC_(20263290186).jpg"
-                  },
-                  {
                     "src": "foto/thumb/134.jpg.webp",
                     "full": "foto/134.jpg",
                     "alt": "[Singapore] Sarapan kaya toast",
@@ -304,7 +119,8 @@
             ]
           }
         ]
-      }
+      },
+      "costBeforeCrossDayFix": "Total: S$198–324 (Rp2.811.600–4.600.800) jika MRT"
     },
     {
       "id": "s20-5",
@@ -666,6 +482,24 @@
                   {
                     "url": "https://www.google.com/maps/search/?api=1&query=Soekarno%20Hatta%20Terminal%203%20arrivals",
                     "label": "Buka lokasi di Google Maps"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "photo-relocated-grouping",
+            "type": "photography",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+                    "full": "foto/chat-9f991b6993e9fc21d71cb463.jpg",
+                    "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg",
+                    "credit": "Simon_sees from Australia — CC BY 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Scoot,_Boeing_787-9_Dreamliner,_9V-OJC_(20263290186).jpg"
                   }
                 ]
               }
