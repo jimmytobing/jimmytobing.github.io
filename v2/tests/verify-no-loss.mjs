@@ -49,7 +49,16 @@ function withoutClock(task){
 	const {clock,...rest}=task;
 	return rest;
 }
-same(a.tasks.map(withoutClock),normalized.map(withoutClock),'Original non-timing task content changed');
+// Explicitly approved Ichiran queue correction; no other text edits allowed.
+const expectedTasks=a.tasks.map(task=>{
+	const v=withoutClock(task);
+	if(v.id==='s14-15-0'){
+		v.text=v.text.replace('alokasi antre 45m','alokasi antre 32m');
+		v.detail=v.detail.replace('alokasi antre 45m','alokasi antre 32m');
+	}
+	return v;
+});
+same(expectedTasks,normalized.map(withoutClock),'Original non-timing task content changed');
 for(const task of z.tasks){
 	assert.ok(typeof task.clock==='string'&&task.clock.trim(),'Missing task clock '+task.id);
 }
