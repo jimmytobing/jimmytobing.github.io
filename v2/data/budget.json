@@ -1,1 +1,307 @@
-{"blocks":[{"type":"heading","level":1,"text":"**06. Family budget planner**"},{"type":"heading","level":2,"text":"**Estimasi pengeluaran Jepang**"},{"type":"cards","headers":["Komponen","Anggaran keluarga"],"rows":[["Airbnb Sho 5 malam","Sesuai harga reservasi"],["Taksi Haneda → Sho","Rp399–570 ribu"],["Kereta Tokyo 14 Juli","Rp456–684 ribu"],["Kereta Tokyo 15 Juli","Rp456–741 ribu"],["Transportasi Fuji 16 Juli","Rp2,17–2,90 juta"],["Kereta Tokyo 17 Juli","Rp456–684 ribu"],["Transportasi Tokyo–Narita 18 Juli","Rp684 ribu–1,03 juta"],["Loker koper","Rp300–800 ribu"],["Makanan dan minuman Jepang","Rp5–8,5 juta"],["Sewa yukata Vina, Gracia dan Angel","Rp1,13–1,80 juta"],["Tiket atraksi dasar","Rp50–150 ribu"],["Hotel Narita","Rp1,60–2,51 juta"],["**Subtotal Jepang di luar Airbnb**","**±Rp12,70–20,37 juta**"],["Transit Singapura","Rp4,08–6,99 juta"],["**Total Jepang & Singapura di luar Airbnb**","**±Rp16,78–27,36 juta**"]]},{"type":"line","text":"Belum termasuk tiket pesawat yang sudah dibeli, kosmetik Vina, oleh-oleh, sepatu, asuransi perjalanan dan pengeluaran pribadi."},{"type":"heading","level":2,"text":"**Kalkulator anggaran keluarga**"},{"type":"line","text":"Isi sesuai harga reservasi dan anggaran sebenarnya. Angka awal merupakan contoh perencanaan, bukan harga Airbnb yang telah dikonfirmasi."},{"type":"line","text":"Airbnb Sho 5 malam (Rp)"},{"type":"line","text":"Hotel Narita (Rp)"},{"type":"line","text":"Taksi Haneda (Rp)"},{"type":"line","text":"Kereta dan bus Jepang (Rp)"},{"type":"line","text":"Makanan Jepang (Rp)"},{"type":"line","text":"Transit Singapura (Rp)"},{"type":"line","text":"Kosmetik Vina (Rp)"},{"type":"line","text":"Oleh-oleh dan belanja anak (Rp)"},{"type":"line","text":"Yukata Vina, Gracia dan Angel — Rp1.450.000"},{"type":"line","text":"Subtotal di luar tiket pesawat"},{"type":"heading","level":1,"text":"**Rp30.350.000**"},{"type":"line","text":"Apartemen Sho"},{"type":"line","text":"Rp7.000.000"},{"type":"line","text":"Hotel Narita"},{"type":"line","text":"Rp1.800.000"},{"type":"line","text":"Taksi Haneda"},{"type":"line","text":"Rp500.000"},{"type":"line","text":"Kereta dan bus Jepang"},{"type":"line","text":"Rp5.000.000"},{"type":"line","text":"Makanan Jepang"},{"type":"line","text":"Rp6.000.000"},{"type":"line","text":"Transit Singapore"},{"type":"line","text":"Rp5.000.000"},{"type":"line","text":"Kosmetik Vina"},{"type":"line","text":"Rp2.000.000"},{"type":"line","text":"Oleh-oleh"},{"type":"line","text":"Rp1.000.000"},{"type":"line","text":"Yukata bertiga"},{"type":"line","text":"Rp1.450.000"},{"type":"line","text":"Loker dan atraksi"},{"type":"line","text":"Rp600.000"},{"type":"line","text":"Cadangan anggaran"},{"type":"line","text":"**10%**"},{"type":"line","text":"0%"},{"type":"line","text":"10%"},{"type":"line","text":"25%"},{"type":"line","text":"Total termasuk dana cadangan"},{"type":"heading","level":1,"text":"**Rp33.385.000**"}],"photos":[],"data":{"note":"Anggaran contoh; tiket dan asuransi belum termasuk. Hindari hitung ganda komuter Fuji.","items":[{"id":"b0","label":"Airbnb Sho 5 malam (contoh)","amount":7000000},{"id":"b1","label":"Taksi Haneda","amount":500000},{"id":"b2","label":"Kereta Tokyo, Narita & loker","amount":3300000},{"id":"b3","label":"Bus Fuji PP + komuter hari itu","amount":2350000},{"id":"b4","label":"Makanan Jepang 5 hari","amount":5000000},{"id":"b5","label":"Yukata bertiga","amount":1400000},{"id":"b6","label":"Hotel Narita","amount":1800000},{"id":"b7","label":"Atraksi dasar","amount":100000},{"id":"b8","label":"Singapura (hotel, makan, transport, storage)","amount":5000000},{"id":"b9","label":"Kosmetik & oleh-oleh","amount":3000000}],"reserve":10}}
+{
+	"blocks": [
+		{
+			"type": "heading",
+			"level": 1,
+			"text": "**06. Family budget planner**"
+		},
+		{
+			"type": "heading",
+			"level": 2,
+			"text": "**Estimasi pengeluaran Jepang**"
+		},
+		{
+			"type": "cards",
+			"headers": [
+				"Komponen",
+				"Anggaran keluarga"
+			],
+			"rows": [
+				[
+					"Airbnb Sho 5 malam",
+					"Sesuai harga reservasi"
+				],
+				[
+					"Taksi Haneda → Sho",
+					"Rp399–570 ribu"
+				],
+				[
+					"Kereta Tokyo 14 Juli",
+					"Rp456–684 ribu"
+				],
+				[
+					"Kereta Tokyo 15 Juli",
+					"Rp456–741 ribu"
+				],
+				[
+					"Transportasi Fuji 16 Juli",
+					"Rp2,17–2,90 juta"
+				],
+				[
+					"Kereta Tokyo 17 Juli",
+					"Rp456–684 ribu"
+				],
+				[
+					"Transportasi Tokyo–Narita 18 Juli",
+					"Rp684 ribu–1,03 juta"
+				],
+				[
+					"Loker koper",
+					"Rp300–800 ribu"
+				],
+				[
+					"Makanan dan minuman Jepang",
+					"Rp5–8,5 juta"
+				],
+				[
+					"Sewa yukata Vina, Gracia dan Angel",
+					"Rp1,13–1,80 juta"
+				],
+				[
+					"Tiket atraksi dasar",
+					"Rp50–150 ribu"
+				],
+				[
+					"Hotel Narita",
+					"Rp1,60–2,51 juta"
+				],
+				[
+					"**Subtotal Jepang di luar Airbnb**",
+					"**±Rp12,70–20,37 juta**"
+				],
+				[
+					"Transit Singapura",
+					"Rp4,08–6,99 juta"
+				],
+				[
+					"**Total Jepang & Singapura di luar Airbnb**",
+					"**±Rp16,78–27,36 juta**"
+				]
+			]
+		},
+		{
+			"type": "line",
+			"text": "Belum termasuk tiket pesawat yang sudah dibeli, kosmetik Vina, oleh-oleh, sepatu, asuransi perjalanan dan pengeluaran pribadi."
+		},
+		{
+			"type": "heading",
+			"level": 2,
+			"text": "**Kalkulator anggaran keluarga**"
+		},
+		{
+			"type": "line",
+			"text": "Isi sesuai harga reservasi dan anggaran sebenarnya. Angka awal merupakan contoh perencanaan, bukan harga Airbnb yang telah dikonfirmasi."
+		},
+		{
+			"type": "line",
+			"text": "Airbnb Sho 5 malam (Rp)"
+		},
+		{
+			"type": "line",
+			"text": "Hotel Narita (Rp)"
+		},
+		{
+			"type": "line",
+			"text": "Taksi Haneda (Rp)"
+		},
+		{
+			"type": "line",
+			"text": "Kereta dan bus Jepang (Rp)"
+		},
+		{
+			"type": "line",
+			"text": "Makanan Jepang (Rp)"
+		},
+		{
+			"type": "line",
+			"text": "Transit Singapura (Rp)"
+		},
+		{
+			"type": "line",
+			"text": "Kosmetik Vina (Rp)"
+		},
+		{
+			"type": "line",
+			"text": "Oleh-oleh dan belanja anak (Rp)"
+		},
+		{
+			"type": "line",
+			"text": "Yukata Vina, Gracia dan Angel — Rp1.450.000"
+		},
+		{
+			"type": "line",
+			"text": "Subtotal di luar tiket pesawat"
+		},
+		{
+			"type": "heading",
+			"level": 1,
+			"text": "**Rp30.350.000**"
+		},
+		{
+			"type": "line",
+			"text": "Apartemen Sho"
+		},
+		{
+			"type": "line",
+			"text": "Rp7.000.000"
+		},
+		{
+			"type": "line",
+			"text": "Hotel Narita"
+		},
+		{
+			"type": "line",
+			"text": "Rp1.800.000"
+		},
+		{
+			"type": "line",
+			"text": "Taksi Haneda"
+		},
+		{
+			"type": "line",
+			"text": "Rp500.000"
+		},
+		{
+			"type": "line",
+			"text": "Kereta dan bus Jepang"
+		},
+		{
+			"type": "line",
+			"text": "Rp5.000.000"
+		},
+		{
+			"type": "line",
+			"text": "Makanan Jepang"
+		},
+		{
+			"type": "line",
+			"text": "Rp6.000.000"
+		},
+		{
+			"type": "line",
+			"text": "Transit Singapore"
+		},
+		{
+			"type": "line",
+			"text": "Rp5.000.000"
+		},
+		{
+			"type": "line",
+			"text": "Kosmetik Vina"
+		},
+		{
+			"type": "line",
+			"text": "Rp2.000.000"
+		},
+		{
+			"type": "line",
+			"text": "Oleh-oleh"
+		},
+		{
+			"type": "line",
+			"text": "Rp1.000.000"
+		},
+		{
+			"type": "line",
+			"text": "Yukata bertiga"
+		},
+		{
+			"type": "line",
+			"text": "Rp1.450.000"
+		},
+		{
+			"type": "line",
+			"text": "Loker dan atraksi"
+		},
+		{
+			"type": "line",
+			"text": "Rp600.000"
+		},
+		{
+			"type": "line",
+			"text": "Cadangan anggaran"
+		},
+		{
+			"type": "line",
+			"text": "**10%**"
+		},
+		{
+			"type": "line",
+			"text": "0%"
+		},
+		{
+			"type": "line",
+			"text": "10%"
+		},
+		{
+			"type": "line",
+			"text": "25%"
+		},
+		{
+			"type": "line",
+			"text": "Total termasuk dana cadangan"
+		},
+		{
+			"type": "heading",
+			"level": 1,
+			"text": "**Rp33.385.000**"
+		}
+	],
+	"photos": [],
+	"data": {
+		"note": "Anggaran contoh; tiket dan asuransi belum termasuk. Hindari hitung ganda komuter Fuji.",
+		"items": [
+			{
+				"id": "b0",
+				"label": "Airbnb Sho 5 malam (contoh)",
+				"amount": 7000000
+			},
+			{
+				"id": "b1",
+				"label": "Taksi Haneda",
+				"amount": 500000
+			},
+			{
+				"id": "b2",
+				"label": "Kereta Tokyo, Narita & loker",
+				"amount": 3300000
+			},
+			{
+				"id": "b3",
+				"label": "Bus Fuji PP + komuter hari itu",
+				"amount": 2350000
+			},
+			{
+				"id": "b4",
+				"label": "Makanan Jepang 5 hari",
+				"amount": 5000000
+			},
+			{
+				"id": "b5",
+				"label": "Yukata bertiga",
+				"amount": 1400000
+			},
+			{
+				"id": "b6",
+				"label": "Hotel Narita",
+				"amount": 1800000
+			},
+			{
+				"id": "b7",
+				"label": "Atraksi dasar",
+				"amount": 100000
+			},
+			{
+				"id": "b8",
+				"label": "Singapura (hotel, makan, transport, storage)",
+				"amount": 5000000
+			},
+			{
+				"id": "b9",
+				"label": "Kosmetik & oleh-oleh",
+				"amount": 3000000
+			}
+		],
+		"reserve": 10
+	}
+}

@@ -1,1 +1,99 @@
-{"blocks":[{"type":"heading","level":1,"text":"**08. Our family memories**"},{"type":"photos","items":[{"alt":"STARBUCKS SHIBUYA — The Best View of the World’s Busiest Crossing | Trip.com Tokyo","index":0}]},{"type":"line","text":"**For Vina ❤️**"},{"type":"line","text":"Menikmati kopi dengan pemandangan Shibuya Crossing, berbelanja kosmetik Jepang, mengenakan yukata dan menikmati perjalanan bersama anak-anak."},{"type":"photos","items":[{"alt":"Sanrio in a Nutshell | Sanrio Company, Ltd.","index":1}]},{"type":"line","text":"**For Gracia ❤️**"},{"type":"line","text":"Menjelajahi fashion Harajuku, mall Shibuya, Nintendo, Pokémon, mencoba yukata dan mengambil foto-foto cantik selama perjalanan."},{"type":"photos","items":[{"alt":"Gaming Guide to Tokyo | Tokyo Game Life","index":2}]},{"type":"line","text":"**For Angel ❤️**"},{"type":"line","text":"Melihat karakter Jepang, mencoba makanan baru, berjalan di desa Gunung Fuji dan menyaksikan pohon-pohon raksasa bercahaya di Singapura."},{"type":"photos","items":[{"alt":"View of Mount Fuji by Lake kawaguchiko during sunset in Yamanashi, Japan.","index":3}]},{"type":"line","text":"**For our family ❤️**"},{"type":"line","text":"Delapan hari untuk melihat tempat baru, mencicipi makanan baru, tertawa bersama dan menciptakan kenangan keluarga yang akan selalu kita ingat."}],"photos":[{"url":"https://images.openai.com/static-rsc-4/Tz3lCz92WB_OIkHmebqcQ1aQze8qInOTUBNGHAAcfuYADA5xEk2T_480LlH4Yb0oT0JBfsUPlrMUdk2tvJBB3VCpFZ9HHIghZ0-B1DCagraz_l3A9JSFYkqTV4qgSfniCQ_EjtpQoXHjxz_gyLtDjbaR04rgwxbF9n2g__U4td4?purpose=inline","path":"foto/xperince-364.jpg","thumb":"foto/thumb/xperince-364.jpg.webp"},{"url":"https://images.openai.com/static-rsc-4/OqGVipjAS5k91vQyJ-PO1VbeRj8HKLZDreF_vnvWvz8JxAmWWlZSFkIwnJFcMGKAa7jTr9DCFpX7Mmv5-rfkVngIoNhuAwIwt0VrawX8sUAhDvfB5h7PWrzibtSJuPnfNSWtpYGSbb84v8ZP8KSh6KW9aKDwYbnuOnoyGd6RqBI?purpose=inline","path":"foto/xperince-365.jpg","thumb":"foto/thumb/xperince-365.jpg.webp"},{"url":"https://images.openai.com/static-rsc-4/TD-CFiK5jfUM2n7G8eHR7HmRNbcGAPYVvVEI35H5DM_ko9mrixaEJvqasjgIrF6cvSBw21jekQ_RbUi0AUaQuzINz_DxZNfxo_h6znkDaHU0QZiSvDs3PhNT-etQb-2D_TpMnIEREVmVk0ATcdbh9rfiwI7Sckh5UHoRHSX5fmo?purpose=inline","path":"foto/xperince-366.jpg","thumb":"foto/thumb/xperince-366.jpg.webp"},{"url":"https://images.openai.com/static-rsc-4/dl4sUGOHir0fMA51123BZCc48hXlSZkMWCxWGBron8VyIZsAua6NjdnoHLcWXAgZ-LtuOMWGm2jG2MTBzqdxUgMrEHhUIMMkF7JOeP39Zi5RFifYmf7hPzYoFVAOVVjPaXb6H1ezSGPdd16ToBwKPIrFti7F9Bh7p0iyHBWUZll_qAeHXop33HsJccVcQ14a?purpose=inline","path":"foto/xperince-367.jpg","thumb":"foto/thumb/xperince-367.jpg.webp"}]}
+{
+	"blocks": [
+		{
+			"type": "heading",
+			"level": 1,
+			"text": "**08. Our family memories**"
+		},
+		{
+			"type": "photos",
+			"items": [
+				{
+					"alt": "STARBUCKS SHIBUYA — The Best View of the World’s Busiest Crossing | Trip.com Tokyo",
+					"index": 0
+				}
+			]
+		},
+		{
+			"type": "line",
+			"text": "**For Vina ❤️**"
+		},
+		{
+			"type": "line",
+			"text": "Menikmati kopi dengan pemandangan Shibuya Crossing, berbelanja kosmetik Jepang, mengenakan yukata dan menikmati perjalanan bersama anak-anak."
+		},
+		{
+			"type": "photos",
+			"items": [
+				{
+					"alt": "Sanrio in a Nutshell | Sanrio Company, Ltd.",
+					"index": 1
+				}
+			]
+		},
+		{
+			"type": "line",
+			"text": "**For Gracia ❤️**"
+		},
+		{
+			"type": "line",
+			"text": "Menjelajahi fashion Harajuku, mall Shibuya, Nintendo, Pokémon, mencoba yukata dan mengambil foto-foto cantik selama perjalanan."
+		},
+		{
+			"type": "photos",
+			"items": [
+				{
+					"alt": "Gaming Guide to Tokyo | Tokyo Game Life",
+					"index": 2
+				}
+			]
+		},
+		{
+			"type": "line",
+			"text": "**For Angel ❤️**"
+		},
+		{
+			"type": "line",
+			"text": "Melihat karakter Jepang, mencoba makanan baru, berjalan di desa Gunung Fuji dan menyaksikan pohon-pohon raksasa bercahaya di Singapura."
+		},
+		{
+			"type": "photos",
+			"items": [
+				{
+					"alt": "View of Mount Fuji by Lake kawaguchiko during sunset in Yamanashi, Japan.",
+					"index": 3
+				}
+			]
+		},
+		{
+			"type": "line",
+			"text": "**For our family ❤️**"
+		},
+		{
+			"type": "line",
+			"text": "Delapan hari untuk melihat tempat baru, mencicipi makanan baru, tertawa bersama dan menciptakan kenangan keluarga yang akan selalu kita ingat."
+		}
+	],
+	"photos": [
+		{
+			"url": "https://images.openai.com/static-rsc-4/Tz3lCz92WB_OIkHmebqcQ1aQze8qInOTUBNGHAAcfuYADA5xEk2T_480LlH4Yb0oT0JBfsUPlrMUdk2tvJBB3VCpFZ9HHIghZ0-B1DCagraz_l3A9JSFYkqTV4qgSfniCQ_EjtpQoXHjxz_gyLtDjbaR04rgwxbF9n2g__U4td4?purpose=inline",
+			"path": "foto/xperince-364.jpg",
+			"thumb": "foto/thumb/xperince-364.jpg.webp"
+		},
+		{
+			"url": "https://images.openai.com/static-rsc-4/OqGVipjAS5k91vQyJ-PO1VbeRj8HKLZDreF_vnvWvz8JxAmWWlZSFkIwnJFcMGKAa7jTr9DCFpX7Mmv5-rfkVngIoNhuAwIwt0VrawX8sUAhDvfB5h7PWrzibtSJuPnfNSWtpYGSbb84v8ZP8KSh6KW9aKDwYbnuOnoyGd6RqBI?purpose=inline",
+			"path": "foto/xperince-365.jpg",
+			"thumb": "foto/thumb/xperince-365.jpg.webp"
+		},
+		{
+			"url": "https://images.openai.com/static-rsc-4/TD-CFiK5jfUM2n7G8eHR7HmRNbcGAPYVvVEI35H5DM_ko9mrixaEJvqasjgIrF6cvSBw21jekQ_RbUi0AUaQuzINz_DxZNfxo_h6znkDaHU0QZiSvDs3PhNT-etQb-2D_TpMnIEREVmVk0ATcdbh9rfiwI7Sckh5UHoRHSX5fmo?purpose=inline",
+			"path": "foto/xperince-366.jpg",
+			"thumb": "foto/thumb/xperince-366.jpg.webp"
+		},
+		{
+			"url": "https://images.openai.com/static-rsc-4/dl4sUGOHir0fMA51123BZCc48hXlSZkMWCxWGBron8VyIZsAua6NjdnoHLcWXAgZ-LtuOMWGm2jG2MTBzqdxUgMrEHhUIMMkF7JOeP39Zi5RFifYmf7hPzYoFVAOVVjPaXb6H1ezSGPdd16ToBwKPIrFti7F9Bh7p0iyHBWUZll_qAeHXop33HsJccVcQ14a?purpose=inline",
+			"path": "foto/xperince-367.jpg",
+			"thumb": "foto/thumb/xperince-367.jpg.webp"
+		}
+	]
+}
