@@ -114,7 +114,43 @@
         "defaultEnabled": true
       },
       "narrative": {
-        "records": []
+        "records": [
+          {
+            "id": "photo-relocated-grouping",
+            "type": "photography",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/110.jpg.webp",
+                    "full": "foto/110.jpg",
+                    "alt": "[Narita] Shuttle menuju T1",
+                    "credit": "Toyoko Inn — shuttle Narita",
+                    "source": "https://www.toyoko-inn.com/search/detail/00288/",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/110.jpg.webp",
+                    "full": "foto/110.jpg",
+                    "alt": "[Narita] Shuttle menuju T1",
+                    "credit": "Toyoko Inn — shuttle Narita",
+                    "source": "https://www.toyoko-inn.com/search/detail/00288/",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/109.jpg.webp",
+                    "full": "foto/109.jpg",
+                    "alt": "[Narita] Hotel check-out",
+                    "credit": "4travel — lobi Toyoko Inn Narita",
+                    "source": "https://4travel.jp/travelogue/12045285",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -204,7 +240,70 @@
         "defaultEnabled": true
       },
       "narrative": {
-        "records": []
+        "records": [
+          {
+            "id": "photo-relocated-grouping",
+            "type": "photography",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/111.jpg.webp",
+                    "full": "foto/111.jpg",
+                    "alt": "[Narita] Tax-free Customs Confirmation",
+                    "credit": "All About Japan — ilustrasi foto terminal deklarasi Customs Narita 2019 (kedatangan T3), BUKAN kiosk tax refund baru T1",
+                    "source": "https://allabout-japan.com/en/article/8479/",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/external-bdafab798185c59fcf4a1913.jpg.webp",
+                    "full": "foto/external-bdafab798185c59fcf4a1913.jpg",
+                    "alt": "Customs Narita — foto arsip 2019, bukan kiosk baru",
+                    "credit": "Customs Narita — foto arsip 2019, bukan kiosk baru",
+                    "source": "https://www.tabitowatashi.com/entry/tax-free/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "relocated-s19-8-topic-2",
+            "type": "recommendation",
+            "title": "Tax-free kosmetik Jepang — sebelum keberangkatan dari Narita",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/r_nlVYPVnB7i71P5JVF0zTM_Ijs4kEWeu86hXxWyUT9pVOv63KfjqncsNB5IPi-1WIyoTh2MvcOYb0g_M94H3lhvZ9R2OU0nyoLdjAhGPAAiKLIyhssm4-suPAsXMSfVTaH81w-IpWNkfWcXLOoH3CyOklb9l-5pUnszK0gV87o?purpose=inline",
+                    "alt": "Japan Travel 2026 — Every Policy Change You Need to Know (Taxes, Tax-Free, JR Pass) | Awesomble"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/9iVJKYBRQh7a_pVLNowMUtM97RLRl-3z1Rqjkh-OL9lW_KKg9cymEvcBMY-YR6hODZJXbjFa4SdbJzmWyjrIw1pC8Dcm3PRPWa0dsFEraV7Z8ZrewmQEgewUIhdoIfEXkLCtKzwcncQuFcQoNBNjTvHYhLKURYJJPh2lirgoLEI?purpose=inline",
+                    "alt": "【一時帰国中】免税で買い物で節約上手！ドン・キホーテならクーポンでさらにお得 | うさみライフ"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/2P_3FfLSlt1XHqMgu8OsKUiWIeDsWYuBNMxtLDCg-wwmQH99SU2KmVU_463hZTPJYBADnNiftwVZU42iY7hnONIWK68WlWaYSoDVbRJXWxKAiPk7bsTDo7M13eW-04w0vneu8mktDMUicxmbRUNkHORpDaKDju7YE7gi8qvzTd4?purpose=inline",
+                    "alt": "Departure procedure: International flights | NARITA INTERNATIONAL AIRPORT"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/1NKPIpJG2U6mHYXRxdGRaP6ExNRNJ6NtxCgOgbq5FjeRt5G4TXOfQ7g2WEPejw-elq42kn1oKtk7dJ5t2l2gGXqKc4pXTDqVPnFh97H8V7dUr4DiASFkKzJU1A32ZRK_JBXyLWbXDMNJOMYgDmYbAoxxbSuJUj53lFx0bGxycNs?purpose=inline",
+                    "alt": "2026 日本退稅新制懶人包！11 月起全面改機場退稅，3 大流程、隱藏變動一次看 | 美食旅遊 | udn 女子漾"
+                  },
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/fjgFK0OO-zNPgv923p_X-3WbUry6QbVNE2bnhjVHHIbo39LaOz0FFOlM1t5PIQrFiaTPLx43ARokP1e9BBCMFhJZba9E2daNmDvm6G_t_dFbmIi5jCOGiY5RXZt9vvDcqGv171mjc1u5vlI8chjLQCLnnyfX6RooGC4Cv7qKcFs?purpose=inline",
+                    "alt": "海外在住者必見！一時帰国時に免税で買い物をするときの流れ | 旅と私とドイツ"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "text": "Sejak 1 November 2026, Jepang menerapkan metode pengembalian pajak yang baru. Ketika membeli kosmetik di toko tax-free yang berpartisipasi, Vina membayar harga termasuk pajak terlebih dahulu. Pengembalian diproses setelah Customs memastikan barang yang dibeli benar-benar dibawa keluar Jepang."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -397,7 +496,99 @@
         "defaultEnabled": true
       },
       "narrative": {
-        "records": []
+        "records": [
+          {
+            "id": "photo-relocated-grouping",
+            "type": "photography",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/112.jpg.webp",
+                    "full": "foto/112.jpg",
+                    "alt": "[Narita] Scoot check-in",
+                    "credit": "LCCjp — foto counter Scoot Narita T1, 2022",
+                    "source": "https://zh-cn.dsk.ne.jp/boarding/scoot_tr809_202208.html",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/chat-c30ce5f62d02ede8c1a2789a.jpg.webp",
+                    "full": "foto/chat-c30ce5f62d02ede8c1a2789a.jpg",
+                    "alt": "Departure lobby of Tokyo-Narita Airport Terminal 2.JPG",
+                    "credit": "Nanashinodensyaku — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Departure_lobby_of_Tokyo-Narita_Airport_Terminal_2.JPG"
+                  },
+                  {
+                    "src": "foto/thumb/chat-7f8fb180a9f6b7f84c12cf96.jpg.webp",
+                    "full": "foto/chat-7f8fb180a9f6b7f84c12cf96.jpg",
+                    "alt": "The crowded departure lobby of Tokyo-Narita Airport Terminal 2.JPG",
+                    "credit": "Nanashinodensyaku — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:The_crowded_departure_lobby_of_Tokyo-Narita_Airport_Terminal_2.JPG"
+                  },
+                  {
+                    "src": "foto/thumb/chat-252f77822915154a43319c7b.jpg.webp",
+                    "full": "foto/chat-252f77822915154a43319c7b.jpg",
+                    "alt": "Terminal 1 Departure Lobby of Tokyo Narita Airport (South Wing).JPG",
+                    "credit": "名無し野電車区 — CC BY-SA 3.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Terminal_1_Departure_Lobby_of_Tokyo_Narita_Airport_(South_Wing).JPG"
+                  },
+                  {
+                    "src": "foto/thumb/113.jpg.webp",
+                    "full": "foto/113.jpg",
+                    "alt": "[Narita] Security, imigrasi & gate",
+                    "credit": "Openverse: Narita Airport Terminal 1 - departure board showing flights from satellite 5 — NewbieRunner — by-nc-nd — 2.0",
+                    "source": "https://www.flickr.com/photos/26284978@N02/4886989251",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/chat-41b80a86b41a8b98d765c057.jpg.webp",
+                    "full": "foto/chat-41b80a86b41a8b98d765c057.jpg",
+                    "alt": "Boeing 787-8 ‘9V-OFD’ Scoot - 48275415272.jpg",
+                    "credit": "Alan Wilson — CC BY-SA 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_%E2%80%989V-OFD%E2%80%99_Scoot_-_48275415272.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-da02c34765a3e971afbbcb19.jpg.webp",
+                    "full": "foto/chat-da02c34765a3e971afbbcb19.jpg",
+                    "alt": "Scoot, Boeing 787-9 9V-OJA NRT (20553686814).jpg",
+                    "credit": "Masakatsu Ukon — CC BY-SA 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Scoot,_Boeing_787-9_9V-OJA_NRT_(20553686814).jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-8853f822c8c911d47cae5358.jpg.webp",
+                    "full": "foto/chat-8853f822c8c911d47cae5358.jpg",
+                    "alt": "Boeing 787-8 ‘9V-OFD’ Scoot.jpg",
+                    "credit": "Alan Wilson — CC BY-SA 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_%E2%80%989V-OFD%E2%80%99_Scoot.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/external-bc474185bce96ed01206c900.jpg.webp",
+                    "full": "foto/external-bc474185bce96ed01206c900.jpg",
+                    "alt": "Departure hall Narita — Travel Pockets (foto referensi)",
+                    "credit": "Departure hall Narita — Travel Pockets (foto referensi)",
+                    "source": "https://www.thetravelpockets.com/new-blog/jal-economy-seat-review-roundtrip-from-lax-to-nrt"
+                  },
+                  {
+                    "src": "foto/thumb/114.jpg.webp",
+                    "full": "foto/114.jpg",
+                    "alt": "[Penerbangan] TR895 Narita–Singapura",
+                    "credit": "Openverse: Scoot, Boeing 787-9 9V-OJE 'Happy 50th Birthday Singapore!!' NRT — masak2_ukon — by-sa — 2.0",
+                    "source": ""
+                  },
+                  {
+                    "src": "foto/thumb/028.jpg.webp",
+                    "full": "foto/028.jpg",
+                    "alt": "Contoh onigiri konbini untuk sarapan",
+                    "credit": "Wikimedia Commons: Onigiri at a convenience store by typester in Kamakura.jpg — typester from Kamakura , Kanagawa — CC BY-SA 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Onigiri_at_a_convenience_store_by_typester_in_Kamakura.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -623,64 +814,6 @@
                     "sourceArchive": "Canonical Commons file page matched to legacy image URL"
                   },
                   {
-                    "src": "foto/thumb/112.jpg.webp",
-                    "full": "foto/112.jpg",
-                    "alt": "[Narita] Scoot check-in",
-                    "credit": "LCCjp — foto counter Scoot Narita T1, 2022",
-                    "source": "https://zh-cn.dsk.ne.jp/boarding/scoot_tr809_202208.html",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/chat-c30ce5f62d02ede8c1a2789a.jpg.webp",
-                    "full": "foto/chat-c30ce5f62d02ede8c1a2789a.jpg",
-                    "alt": "Departure lobby of Tokyo-Narita Airport Terminal 2.JPG",
-                    "credit": "Nanashinodensyaku — CC BY-SA 4.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Departure_lobby_of_Tokyo-Narita_Airport_Terminal_2.JPG"
-                  },
-                  {
-                    "src": "foto/thumb/chat-7f8fb180a9f6b7f84c12cf96.jpg.webp",
-                    "full": "foto/chat-7f8fb180a9f6b7f84c12cf96.jpg",
-                    "alt": "The crowded departure lobby of Tokyo-Narita Airport Terminal 2.JPG",
-                    "credit": "Nanashinodensyaku — CC BY-SA 4.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:The_crowded_departure_lobby_of_Tokyo-Narita_Airport_Terminal_2.JPG"
-                  },
-                  {
-                    "src": "foto/thumb/chat-252f77822915154a43319c7b.jpg.webp",
-                    "full": "foto/chat-252f77822915154a43319c7b.jpg",
-                    "alt": "Terminal 1 Departure Lobby of Tokyo Narita Airport (South Wing).JPG",
-                    "credit": "名無し野電車区 — CC BY-SA 3.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Terminal_1_Departure_Lobby_of_Tokyo_Narita_Airport_(South_Wing).JPG"
-                  },
-                  {
-                    "src": "foto/thumb/113.jpg.webp",
-                    "full": "foto/113.jpg",
-                    "alt": "[Narita] Security, imigrasi & gate",
-                    "credit": "Openverse: Narita Airport Terminal 1 - departure board showing flights from satellite 5 — NewbieRunner — by-nc-nd — 2.0",
-                    "source": "https://www.flickr.com/photos/26284978@N02/4886989251",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/chat-41b80a86b41a8b98d765c057.jpg.webp",
-                    "full": "foto/chat-41b80a86b41a8b98d765c057.jpg",
-                    "alt": "Boeing 787-8 ‘9V-OFD’ Scoot - 48275415272.jpg",
-                    "credit": "Alan Wilson — CC BY-SA 2.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_%E2%80%989V-OFD%E2%80%99_Scoot_-_48275415272.jpg"
-                  },
-                  {
-                    "src": "foto/thumb/chat-da02c34765a3e971afbbcb19.jpg.webp",
-                    "full": "foto/chat-da02c34765a3e971afbbcb19.jpg",
-                    "alt": "Scoot, Boeing 787-9 9V-OJA NRT (20553686814).jpg",
-                    "credit": "Masakatsu Ukon — CC BY-SA 2.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Scoot,_Boeing_787-9_9V-OJA_NRT_(20553686814).jpg"
-                  },
-                  {
-                    "src": "foto/thumb/chat-8853f822c8c911d47cae5358.jpg.webp",
-                    "full": "foto/chat-8853f822c8c911d47cae5358.jpg",
-                    "alt": "Boeing 787-8 ‘9V-OFD’ Scoot.jpg",
-                    "credit": "Alan Wilson — CC BY-SA 2.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_%E2%80%989V-OFD%E2%80%99_Scoot.jpg"
-                  },
-                  {
                     "src": "foto/thumb/115.jpg.webp",
                     "full": "foto/115.jpg",
                     "alt": "[Changi] Terminal 1 Arrival",
@@ -694,59 +827,6 @@
                     "alt": "[Changi] Left Baggage",
                     "credit": "Referensi foto sebelumnya — www.nomadicnotes.com",
                     "source": "https://photos.nomadicnotes.com/img/s/v-3/p3376323785-4.jpg",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/110.jpg.webp",
-                    "full": "foto/110.jpg",
-                    "alt": "[Narita] Shuttle menuju T1",
-                    "credit": "Toyoko Inn — shuttle Narita",
-                    "source": "https://www.toyoko-inn.com/search/detail/00288/",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/109.jpg.webp",
-                    "full": "foto/109.jpg",
-                    "alt": "[Narita] Hotel check-out",
-                    "credit": "4travel — lobi Toyoko Inn Narita",
-                    "source": "https://4travel.jp/travelogue/12045285",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/111.jpg.webp",
-                    "full": "foto/111.jpg",
-                    "alt": "[Narita] Tax-free Customs Confirmation",
-                    "credit": "All About Japan — ilustrasi foto terminal deklarasi Customs Narita 2019 (kedatangan T3), BUKAN kiosk tax refund baru T1",
-                    "source": "https://allabout-japan.com/en/article/8479/",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/external-bdafab798185c59fcf4a1913.jpg.webp",
-                    "full": "foto/external-bdafab798185c59fcf4a1913.jpg",
-                    "alt": "Customs Narita — foto arsip 2019, bukan kiosk baru",
-                    "credit": "Customs Narita — foto arsip 2019, bukan kiosk baru",
-                    "source": "https://www.tabitowatashi.com/entry/tax-free/"
-                  },
-                  {
-                    "src": "foto/thumb/external-bc474185bce96ed01206c900.jpg.webp",
-                    "full": "foto/external-bc474185bce96ed01206c900.jpg",
-                    "alt": "Departure hall Narita — Travel Pockets (foto referensi)",
-                    "credit": "Departure hall Narita — Travel Pockets (foto referensi)",
-                    "source": "https://www.thetravelpockets.com/new-blog/jal-economy-seat-review-roundtrip-from-lax-to-nrt"
-                  },
-                  {
-                    "src": "foto/thumb/114.jpg.webp",
-                    "full": "foto/114.jpg",
-                    "alt": "[Penerbangan] TR895 Narita–Singapura",
-                    "credit": "Openverse: Scoot, Boeing 787-9 9V-OJE 'Happy 50th Birthday Singapore!!' NRT — masak2_ukon — by-sa — 2.0",
-                    "source": ""
-                  },
-                  {
-                    "src": "foto/thumb/028.jpg.webp",
-                    "full": "foto/028.jpg",
-                    "alt": "Contoh onigiri konbini untuk sarapan",
-                    "credit": "Wikimedia Commons: Onigiri at a convenience store by typester in Kamakura.jpg — typester from Kamakura , Kanagawa — CC BY-SA 2.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Onigiri_at_a_convenience_store_by_typester_in_Kamakura.jpg",
                     "sourceArchive": "KREDIT_FOTO.csv"
                   }
                 ]
@@ -2708,6 +2788,213 @@
           }
         ]
       }
+    },
+    {
+      "id": "s19-hotel-night",
+      "title": "[Singapura → Changi] Transportasi dan hotel transit",
+      "tasks": [
+        {
+          "id": "s19-23-0",
+          "text": "🚆 Berjalan ke Raffles Place, naik East West Line, transit Tanah Merah dan lanjut ke Changi Airport; periksa sambungan terakhir.",
+          "clock": "19 Jul · 22.15–23.15 SGT · 1 jam",
+          "detail": "🚆 Berjalan ke Raffles Place, naik East West Line, transit Tanah Merah dan lanjut ke Changi Airport; periksa sambungan terakhir. Gunakan Grab atau taksi jika sambungan MRT terakhir tidak memungkinkan. Biaya transport: S$8–12 (Rp113.600–170.400) jika MRT",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Changi%20Airport%20MRT",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Lau%20Pa%20Sat%20Satay%20Street&destination=Changi%20Airport%20MRT&travelmode=transit",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-b364d33a5d4cc57b0767a62e.jpg.webp",
+          "editorialNotes": [
+            "Periksa sambungan MRT terakhir ke Changi; jika sudah terlalu malam gunakan taksi atau Grab."
+          ],
+          "stepCost": "Biaya transport: S$8–12 (Rp113.600–170.400) jika MRT"
+        },
+        {
+          "id": "s19-24-0",
+          "text": "🚶 Jalan 5–15 menit di terminal. (Changi Airport MRT → Jewel Changi baggage storage).",
+          "clock": "19 Jul · 23.15–23.30 SGT · 15 menit",
+          "detail": "🚶 Jalan 5–15 menit di terminal. (Changi Airport MRT → Jewel Changi baggage storage). Sudah termasuk/dibayar: Sudah dianggarkan",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Jewel%20Changi%20baggage%20storage",
+              "label": "Buka lokasi di Google Maps"
+            },
+            {
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Changi%20Airport%20MRT&destination=Jewel%20Changi%20baggage%20storage&travelmode=walking",
+              "label": "Buka navigasi Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/132.jpg.webp",
+          "stepCost": "Sudah termasuk/dibayar: Sudah dianggarkan"
+        },
+        {
+          "id": "s19-24-1",
+          "text": "🧳 Ambil barang titipan dan periksa kelengkapannya.",
+          "clock": "19 Jul · 23.30–23.35 SGT · 5 menit",
+          "detail": "🧳 Ambil barang titipan dan periksa kelengkapannya. Ambil semua barang yang dititipkan di bandara sebelum menuju penginapan. Pastikan jam pengambilan sesuai rencana.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-15380d55006c3957ac2559ad.jpg.webp",
+          "photoMatch": "context"
+        },
+        {
+          "id": "s19-108-0",
+          "text": "🔑 Transfer ke hotel transit, check-in dan bersiap tidur; target selesai tengah malam.",
+          "clock": "19 Jul · 23.35 SGT–20 Jul · 00.00 SGT · 25 menit",
+          "detail": "🔑 Transfer ke hotel transit, check-in dan bersiap tidur; target selesai tengah malam. Hotel belum dipilih; pastikan menerima empat tamu dan mengizinkan check-in larut malam. Biaya hotel: S$170–280 (Rp2.414.000–3.976.000) (keluarga)",
+          "links": [
+            {
+              "url": "https://www.google.com/maps/search/?api=1&query=Hotels%20near%20Changi%20Airport%20Singapore",
+              "label": "Buka lokasi di Google Maps"
+            }
+          ],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/133.jpg.webp",
+          "photoMatch": "context",
+          "stepCost": "Biaya hotel: S$170–280 (Rp2.414.000–3.976.000) (keluarga)"
+        },
+        {
+          "id": "s19-108-booking",
+          "text": "H-1 · sebelum tidur — Cek boarding pass Scoot besok dan terminal keberangkatan.",
+          "clock": "H-1 · sebelum tidur",
+          "detail": "Cek boarding pass Scoot besok dan terminal keberangkatan.",
+          "links": [],
+          "critical": false,
+          "optional": false,
+          "fixed": false,
+          "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
+          "photoMatch": "category"
+        }
+      ],
+      "cost": "Total: S$178–292 (Rp2.527.600–4.146.400) jika MRT dan hotel transit",
+      "optional": false,
+      "timelineGroups": [
+        {
+          "ids": [
+            "s19-23-0"
+          ],
+          "clock": "19 Jul · 22.15–23.15 SGT · 1 jam",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-19"
+        },
+        {
+          "ids": [
+            "s19-24-0"
+          ],
+          "clock": "19 Jul · 23.15–23.30 SGT · 15 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-19"
+        },
+        {
+          "ids": [
+            "s19-24-1"
+          ],
+          "clock": "19 Jul · 23.30–23.35 SGT · 5 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-19"
+        },
+        {
+          "ids": [
+            "s19-108-0"
+          ],
+          "clock": "19 Jul · 23.35 SGT–20 Jul · 00.00 SGT · 25 menit",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-19"
+        },
+        {
+          "ids": [
+            "s19-108-booking"
+          ],
+          "clock": "H-1 · sebelum tidur",
+          "timeStatus": "flexible",
+          "calendarDate": "2027-07-19"
+        }
+      ],
+      "selection": {
+        "mode": "required",
+        "defaultEnabled": true
+      },
+      "narrative": {
+        "records": [
+          {
+            "id": "photo-relocated-grouping",
+            "type": "photography",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/external-98401eae5f900f153ad1b7ef.jpg.webp",
+                    "full": "foto/external-98401eae5f900f153ad1b7ef.jpg",
+                    "alt": "Ilustrasi layanan penitipan bagasi — NOL",
+                    "credit": "Ilustrasi layanan penitipan bagasi — NOL",
+                    "source": "https://travel.interpark.com/tna/products/5364be79-cb01-4ea8-b588-6a2ae508a88d"
+                  },
+                  {
+                    "src": "foto/thumb/chat-b364d33a5d4cc57b0767a62e.jpg.webp",
+                    "full": "foto/chat-b364d33a5d4cc57b0767a62e.jpg",
+                    "alt": "Raffles Place MRT Station 202407.jpg",
+                    "credit": "Fanz226 — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Raffles_Place_MRT_Station_202407.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-e7541b0231d1baba484ea426.jpg.webp",
+                    "full": "foto/chat-e7541b0231d1baba484ea426.jpg",
+                    "alt": "Raffles place Mrt station - 202405.jpg",
+                    "credit": "Fanz226 — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Raffles_place_Mrt_station_-_202405.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-6ffb686e2ddc972f566a4023.jpg.webp",
+                    "full": "foto/chat-6ffb686e2ddc972f566a4023.jpg",
+                    "alt": "NS26 EW14 Raffles Place MRT concourse 20200918 152451.jpg",
+                    "credit": "zhenkang — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:NS26_EW14_Raffles_Place_MRT_concourse_20200918_152451.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/132.jpg.webp",
+                    "full": "foto/132.jpg",
+                    "alt": "[Downtown → Changi] MRT pulang",
+                    "credit": "Openverse: NS26 Raffles Place MRT Station Platform 202412 — Fanz226 — by-sa — 4.0",
+                    "source": "https://commons.wikimedia.org/w/index.php?curid=156463148",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/133.jpg.webp",
+                    "full": "foto/133.jpg",
+                    "alt": "[Singapore] Area hotel bandara (hotel belum dipilih)",
+                    "credit": "Tripadvisor — Crowne Plaza Changi, contoh hotel kawasan bandara; hotel keluarga BELUM dipilih",
+                    "source": "https://www.tripadvisor.com/Hotel_Feature-g294265-d1086295-zft9166-Crowne_Plaza_Changi_Airport_By_IHG.html",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/external-09c874da4307fd83d71c82dc.jpg.webp",
+                    "full": "foto/external-09c874da4307fd83d71c82dc.jpg",
+                    "alt": "Contoh Premium Queen Cabin YOTELAIR (hotel belum dipilih; bukan kamar 4 orang)",
+                    "credit": "Contoh Premium Queen Cabin YOTELAIR (hotel belum dipilih; bukan kamar 4 orang)",
+                    "source": "https://www.yotel.com/en/hotels/yotelair-singapore-changi-airport"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ],
   "narrative": {
@@ -2802,7 +3089,8 @@
       },
       "activityIds": [
         "s19-22",
-        "s19-107"
+        "s19-107",
+        "s19-hotel-night"
       ]
     }
   ]
