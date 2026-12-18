@@ -604,11 +604,11 @@ const familyIcons = {
 export function IconText({ value }) {
 	if (typeof value !== "string") return value;
 	return value
-		.split(/((?:😎|🌸|🦋|🎀)\\uFE0F?\\s*(?:Papa|Vina|Gracia|Angel)\\b|\\p{Extended_Pictographic}\\uFE0F?|[✓−☐])/gu)
+		.split(/((?:😎|🌸|🦋|🎀)\uFE0F?\s*(?:Papa|Vina|Gracia|Angel)\b|\p{Extended_Pictographic}\uFE0F?|[✓−☐])/gu)
 		.map((s, i) => {
-			const family = s.match(/^(?:😎|🌸|🦋|🎀)\\uFE0F?\\s*(Papa|Vina|Gracia|Angel)$/u)?.[1];
+			const family = s.match(/^(?:😎|🌸|🦋|🎀)\uFE0F?\s*(Papa|Vina|Gracia|Angel)$/u)?.[1];
 			if (family) return html`<span key=${i} className=${"family-identity family-" + family.toLowerCase()}><${Icon} name=${familyIcons[family]} />${family}</span>`;
-			const name = emojiIcons[s.replace(/\\uFE0F/g, "")];
+			const name = emojiIcons[s.replace(/\uFE0F/g, "")];
 			return name
 				? html`<span key=${i} className="inline-lucide"><${Icon} name=${name} /></span>`
 				: s;
