@@ -51,11 +51,22 @@ function hydrateDays(days) {
 			intro: d.intro || dayView.summary,
 			activities: d.activities.map((a) => {
 				const v = narrativeView(a);
+				// Prefer the exact POI baseline photo for visits, not unrelated transit steps.
+				const baselinePhoto = v.photos.find((p) =>
+					p.alt === a.title + " — referensi baseline MD" &&
+					p.src?.startsWith("foto/thumb/") && p.full?.startsWith("foto/")
+				);
+				const tasks = (a.tasks || []).map((t) =>
+					baselinePhoto && /^(?:📍|📷|🍽|🛍|☕)/u.test(t.text || "")
+						? {...t, photoSrc: baselinePhoto.src, photoMatch: "baseline-md"}
+						: t
+				);
 				const taskPhotos = (a.tasks || [])
 					.map((t) => photoCatalog.get(t.photoSrc))
 					.filter(Boolean);
 				return {
 					...a,
+					tasks,
 					description: a.description || v.summary,
 					photos: [
 						...new Map(
