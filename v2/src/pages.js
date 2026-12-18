@@ -89,7 +89,7 @@ export function Dashboard({ days, progress, openDay, cover }) {
 				<h2 className="card-title text-xl">Ringkasan perjalanan</h2>
 				<p>13–20 Juli 2027 · Jepang & Singapura</p>
 				<div
-					className="stats stats-vertical sm:stats-horizontal bg-base-200 shadow-sm">
+					className="stats stats-vertical bg-base-200 shadow-sm">
 					<div className="stat">
 						<div className="stat-title">Hari perjalanan</div>
 						<div

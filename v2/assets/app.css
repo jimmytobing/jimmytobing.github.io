@@ -4,6 +4,10 @@
 	font-weight:300 700;
 	font-display:swap
 }
+html {
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
 body {
 	font-family:Quicksand,system-ui,sans-serif
 }
@@ -433,7 +437,7 @@ body {
 	overflow-wrap:anywhere
 }
 .xp-article h1 {
-	font-size:clamp(24px,5vw,38px);
+	font-size:clamp(24px,5cqw,38px);
 	font-weight:800;
 	line-height:1.2;
 	margin:1.6em 0 .5em
@@ -778,7 +782,7 @@ body {
 	margin-top:10px
 }
 .xp-itinerary-group-title {
-	font-size:clamp(17px,3vw,21px);
+	font-size:clamp(17px,3cqw,21px);
 	font-weight:750;
 	line-height:1.35;
 	letter-spacing:-.01em;
@@ -964,7 +968,7 @@ body {
 	}
 	.app-stage > .app-frame {
 		display: inline-grid;
-		border-color: #ff8938;
+		border-color: #800020;
 		transform: scale(var(--phone-scale, 1));
 		transform-origin: center center;
 		will-change: transform;

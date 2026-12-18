@@ -45,7 +45,7 @@ export function Budget({ data }) {
 					biaya aktual.
 				</p>
 				<div
-					className="stats stats-vertical sm:stats-horizontal bg-base-200">
+					className="stats stats-vertical bg-base-200">
 					<div className="stat">
 						<div className="stat-title">Subtotal</div>
 						<div

@@ -278,8 +278,8 @@ function App() {
 				<small className="text-xs opacity-70"
 					>PREVIEW · 13–20 JULI 2027</small
 				>
-				<h1 className="text-xl sm:text-2xl font-bold">
-					Family Adventure 2.74
+				<h1 className="text-xl font-bold">
+					Family Adventure 2.75
 				</h1>
 			</div>
 			<button

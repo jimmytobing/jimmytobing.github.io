@@ -351,7 +351,7 @@ export function Activity({
 	const done = grouped.filter((t) => groupDone(t, progress)).length;
 	return html`<article
 		className="card bg-base-100 shadow-sm border border-base-300">
-		<div className="card-body gap-4 p-4 sm:p-6">
+		<div className="card-body gap-4 p-4">
 			<div className="timeline-activity-heading">
 				<h3 className="card-title text-lg">
 					${html`<${IconText} value=${activity.title} />`}
