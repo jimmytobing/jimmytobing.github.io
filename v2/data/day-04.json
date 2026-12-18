@@ -100,7 +100,7 @@
 				{
 					"id": "s16-2-1",
 					"text": "📷 Foto torii merah Sanno Inari.",
-					"clock": "16 Jul · 08.50–09.10 JST · 20 menit",
+					"clock": "16 Jul · 08.40–09.10 JST · 30 menit",
 					"detail": "📷 Foto torii merah Sanno Inari.",
 					"links": [],
 					"critical": false,
@@ -129,7 +129,7 @@
 						"s16-1-4",
 						"s16-2-0"
 					],
-					"clock": "16 Jul · 07.40–08.50 JST · 1 jam 10 menit",
+					"clock": "16 Jul · 07.40–08.40 JST · 1 jam",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -137,7 +137,7 @@
 					"ids": [
 						"s16-2-1"
 					],
-					"clock": "16 Jul · 08.50–09.10 JST · 20 menit",
+					"clock": "16 Jul · 08.40–09.10 JST · 30 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -299,7 +299,7 @@
 				{
 					"id": "s16-101-0",
 					"text": "🚶 Jalan 3–5 menit dari jalur torii. (Hie Shrine Sanno Inari Tokyo → Hie Shrine Main Hall Tokyo).",
-					"clock": "16 Jul · 09.10–09.15 JST · 5 menit",
+					"clock": "16 Jul · 09.10–09.13 JST · 3 menit",
 					"detail": "🚶 Jalan 3–5 menit dari jalur torii. (Hie Shrine Sanno Inari Tokyo → Hie Shrine Main Hall Tokyo). Biaya: Gratis (Rp0)",
 					"links": [
 						{
@@ -315,7 +315,7 @@
 				{
 					"id": "s16-101-1",
 					"text": "📍 Lihat kuil utama dan patung monyet.",
-					"clock": "16 Jul · 09.15–09.35 JST · 20 menit",
+					"clock": "16 Jul · 09.13–09.25 JST · 12 menit",
 					"detail": "📍 Lihat kuil utama dan patung monyet.",
 					"links": [],
 					"critical": false,
@@ -332,7 +332,7 @@
 					"ids": [
 						"s16-101-0"
 					],
-					"clock": "16 Jul · 09.10–09.15 JST · 5 menit",
+					"clock": "16 Jul · 09.10–09.13 JST · 3 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -340,7 +340,7 @@
 					"ids": [
 						"s16-101-1"
 					],
-					"clock": "16 Jul · 09.15–09.35 JST · 20 menit",
+					"clock": "16 Jul · 09.13–09.25 JST · 12 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -700,7 +700,7 @@
 				{
 					"id": "s16-6-0",
 					"text": "🚶 Jalan 12–18m atau Metro singkat. (Yoshinoya Tsukiji Tokyo → GINZA SIX).",
-					"clock": "16 Jul · 11.45–12.03 JST · 18 menit",
+					"clock": "16 Jul · 11.45–11.59 JST · 14 menit",
 					"detail": "🚶 Jalan 12–18m atau Metro singkat. (Yoshinoya Tsukiji Tokyo → GINZA SIX). Biaya: Gratis (Rp0) masuk",
 					"links": [
 						{
@@ -746,7 +746,7 @@
 					"ids": [
 						"s16-6-0"
 					],
-					"clock": "16 Jul · 11.45–12.03 JST · 18 menit",
+					"clock": "16 Jul · 11.45–11.59 JST · 14 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -755,7 +755,7 @@
 						"s16-6-1",
 						"s16-6-1-sub1"
 					],
-					"clock": "16 Jul · 12.03–12.45 JST · 42 menit",
+					"clock": "16 Jul · 11.59–12.30 JST · 31 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -825,7 +825,7 @@
 				{
 					"id": "s16-7-0",
 					"text": "🚶 Jalan 3–5m. (GINZA SIX → UNIQLO Ginza).",
-					"clock": "16 Jul · 12.45–12.50 JST · 5 menit",
+					"clock": "16 Jul · 12.45–12.49 JST · 4 menit",
 					"detail": "🚶 Jalan 3–5m. (GINZA SIX → UNIQLO Ginza).",
 					"links": [
 						{
@@ -841,7 +841,7 @@
 				{
 					"id": "s16-7-1",
 					"text": "🛍️ Belanja AIRism dan fashion.",
-					"clock": "16 Jul · 12.50–13.45 JST · 55 menit",
+					"clock": "16 Jul · 12.49–13.35 JST · 46 menit",
 					"detail": "🛍️ Belanja AIRism dan fashion. Biaya: Belanja pribadi",
 					"links": [],
 					"critical": false,
@@ -859,7 +859,7 @@
 					"ids": [
 						"s16-7-0"
 					],
-					"clock": "16 Jul · 12.45–12.50 JST · 5 menit",
+					"clock": "16 Jul · 12.45–12.49 JST · 4 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -867,7 +867,7 @@
 					"ids": [
 						"s16-7-1"
 					],
-					"clock": "16 Jul · 12.50–13.45 JST · 55 menit",
+					"clock": "16 Jul · 12.49–13.35 JST · 46 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -929,7 +929,7 @@
 				{
 					"id": "s16-8-0",
 					"text": "🚶 Jalan 5–10m. (UNIQLO Ginza → MUJI Ginza).",
-					"clock": "16 Jul · 13.45–13.55 JST · 10 menit",
+					"clock": "16 Jul · 13.45–13.53 JST · 8 menit",
 					"detail": "🚶 Jalan 5–10m. (UNIQLO Ginza → MUJI Ginza).",
 					"links": [
 						{
@@ -945,7 +945,7 @@
 				{
 					"id": "s16-8-1",
 					"text": "🍽️ Lihat alat tulis, snack dan perlengkapan rumah.",
-					"clock": "16 Jul · 13.55–14.45 JST · 50 menit",
+					"clock": "16 Jul · 13.53–14.35 JST · 42 menit",
 					"detail": "🍽️ Lihat alat tulis, snack dan perlengkapan rumah. Biaya: Belanja pribadi",
 					"links": [],
 					"critical": false,
@@ -963,7 +963,7 @@
 					"ids": [
 						"s16-8-0"
 					],
-					"clock": "16 Jul · 13.45–13.55 JST · 10 menit",
+					"clock": "16 Jul · 13.45–13.53 JST · 8 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -971,7 +971,7 @@
 					"ids": [
 						"s16-8-1"
 					],
-					"clock": "16 Jul · 13.55–14.45 JST · 50 menit",
+					"clock": "16 Jul · 13.53–14.35 JST · 42 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -1053,7 +1053,7 @@
 				{
 					"id": "s16-9-0",
 					"text": "🚶 Jalan 5–8m. (MUJI Ginza → Ginza Mitsukoshi).",
-					"clock": "16 Jul · 14.45–14.53 JST · 8 menit",
+					"clock": "16 Jul · 14.45–14.52 JST · 7 menit",
 					"detail": "🚶 Jalan 5–8m. (MUJI Ginza → Ginza Mitsukoshi). Biaya: Gratis (Rp0) masuk",
 					"links": [
 						{
@@ -1069,7 +1069,7 @@
 				{
 					"id": "s16-9-1",
 					"text": "📍 Kosmetik dan depachika.",
-					"clock": "16 Jul · 14.53–15.30 JST · 37 menit",
+					"clock": "16 Jul · 14.52–15.25 JST · 33 menit",
 					"detail": "📍 Kosmetik dan depachika.",
 					"links": [],
 					"critical": false,
@@ -1086,7 +1086,7 @@
 					"ids": [
 						"s16-9-0"
 					],
-					"clock": "16 Jul · 14.45–14.53 JST · 8 menit",
+					"clock": "16 Jul · 14.45–14.52 JST · 7 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -1094,7 +1094,7 @@
 					"ids": [
 						"s16-9-1"
 					],
-					"clock": "16 Jul · 14.53–15.30 JST · 37 menit",
+					"clock": "16 Jul · 14.52–15.25 JST · 33 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -1314,7 +1314,7 @@
 				{
 					"id": "s16-12-1",
 					"text": "📍 Lihat gerbang dan pelataran kuil.",
-					"clock": "16 Jul · 16.40–16.45 JST · 5 menit",
+					"clock": "16 Jul · 16.36–16.40 JST · 4 menit",
 					"detail": "📍 Lihat gerbang dan pelataran kuil.",
 					"links": [],
 					"critical": false,
@@ -1333,7 +1333,7 @@
 						"s16-11-1",
 						"s16-11-3"
 					],
-					"clock": "16 Jul · 16.00–16.40 JST · 40 menit",
+					"clock": "16 Jul · 16.00–16.36 JST · 36 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -1341,7 +1341,7 @@
 					"ids": [
 						"s16-12-1"
 					],
-					"clock": "16 Jul · 16.40–16.45 JST · 5 menit",
+					"clock": "16 Jul · 16.36–16.40 JST · 4 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -1447,7 +1447,7 @@
 						"s16-102-0",
 						"s16-102-1"
 					],
-					"clock": "16 Jul · 16.45–17.00 JST · 15 menit",
+					"clock": "16 Jul · 16.45–17.10 JST · 25 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -1507,7 +1507,7 @@
 				{
 					"id": "s16-13-0",
 					"text": "🚶 Zojoji → Tokyo Tower FootTown; jalan 10–15 menit.",
-					"clock": "16 Jul · 17.00–17.15 JST · 15 menit",
+					"clock": "16 Jul · 17.00–17.13 JST · 13 menit",
 					"detail": "🚶 Zojoji → Tokyo Tower FootTown; jalan 10–15 menit. Biaya: Gratis (Rp0) area umum",
 					"links": [
 						{
@@ -1523,7 +1523,7 @@
 				{
 					"id": "s16-13-1",
 					"text": "📷 Foto menara dan lihat FootTown.",
-					"clock": "16 Jul · 17.15–17.40 JST · 25 menit",
+					"clock": "16 Jul · 17.13–17.35 JST · 22 menit",
 					"detail": "📷 Foto menara dan lihat FootTown.",
 					"links": [],
 					"critical": false,
@@ -1540,7 +1540,7 @@
 					"ids": [
 						"s16-13-0"
 					],
-					"clock": "16 Jul · 17.00–17.15 JST · 15 menit",
+					"clock": "16 Jul · 17.00–17.13 JST · 13 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -1548,7 +1548,7 @@
 					"ids": [
 						"s16-13-1"
 					],
-					"clock": "16 Jul · 17.15–17.40 JST · 25 menit",
+					"clock": "16 Jul · 17.13–17.35 JST · 22 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -1670,7 +1670,7 @@
 				{
 					"id": "s16-14-4",
 					"text": "📷 Foto Maman dan plaza Roppongi Hills.",
-					"clock": "16 Jul · 18.17–18.20 JST · 3 menit",
+					"clock": "16 Jul · 18.31–18.35 JST · 4 menit",
 					"detail": "📷 Foto Maman dan plaza Roppongi Hills.",
 					"links": [],
 					"critical": false,
@@ -1688,7 +1688,7 @@
 						"s16-14-1",
 						"s16-14-3"
 					],
-					"clock": "16 Jul · 17.40–18.17 JST · 37 menit",
+					"clock": "16 Jul · 17.40–18.31 JST · 51 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -1696,7 +1696,7 @@
 					"ids": [
 						"s16-14-4"
 					],
-					"clock": "16 Jul · 18.17–18.20 JST · 3 menit",
+					"clock": "16 Jul · 18.31–18.35 JST · 4 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -1781,7 +1781,7 @@
 				{
 					"id": "s16-15-4",
 					"text": "🍽️ Makan malam sushi di Sushiro atau alternatif hemat.",
-					"clock": "16 Jul · 19.05–19.25 JST · 20 menit",
+					"clock": "16 Jul · 19.02–19.20 JST · 18 menit",
 					"detail": "🍽️ Makan malam sushi di Sushiro atau alternatif hemat. Biaya: hemat ¥1.720–1.920 (Rp196.080–218.880) / sushi ¥3.000–3.600 (Rp342.000–410.400) (20–24 piring dasar)",
 					"links": [],
 					"critical": false,
@@ -1800,7 +1800,7 @@
 						"s16-15-0",
 						"s16-15-2"
 					],
-					"clock": "16 Jul · 18.20–19.05 JST · 45 menit",
+					"clock": "16 Jul · 18.20–19.02 JST · 42 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -1808,7 +1808,7 @@
 					"ids": [
 						"s16-15-4"
 					],
-					"clock": "16 Jul · 19.05–19.25 JST · 20 menit",
+					"clock": "16 Jul · 19.02–19.20 JST · 18 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -1881,7 +1881,7 @@
 				{
 					"id": "s16-16-0",
 					"text": "🚶 Menuju gedung Tokyo Metropolitan Government Building melalui jalan kaki atau Oedo Line ke Tochomae.",
-					"clock": "16 Jul · 19.25–19.55 JST · 30 menit",
+					"clock": "16 Jul · 19.25–19.49 JST · 24 menit",
 					"detail": "🚶 Menuju gedung Tokyo Metropolitan Government Building melalui jalan kaki atau Oedo Line ke Tochomae. Biaya: Gratis (Rp0)",
 					"links": [
 						{
@@ -1904,7 +1904,7 @@
 				{
 					"id": "s16-16-1-sub1",
 					"text": "⏳ Antre pemeriksaan keamanan dan lift menuju South Observatory lantai 45.",
-					"clock": "16 Jul · 19.55–20.10 JST · 15 menit",
+					"clock": "16 Jul · 19.49–20.00 JST · 11 menit",
 					"detail": "⏳ Antre pemeriksaan keamanan dan lift menuju South Observatory lantai 45. Main Building No.1, 1F; antre lift dan security. Tidak registrasi untuk kunjungan biasa. Prioritaskan datang lebih awal jika ramai. Biaya: Gratis (Rp0)",
 					"links": [],
 					"critical": false,
@@ -1944,7 +1944,7 @@
 					"ids": [
 						"s16-16-0"
 					],
-					"clock": "16 Jul · 19.25–19.55 JST · 30 menit",
+					"clock": "16 Jul · 19.25–19.49 JST · 24 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -1952,7 +1952,7 @@
 					"ids": [
 						"s16-16-1-sub1"
 					],
-					"clock": "16 Jul · 19.55–20.10 JST · 15 menit",
+					"clock": "16 Jul · 19.49–20.00 JST · 11 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -1961,7 +1961,7 @@
 						"s16-17-1",
 						"s16-17-1-sub1"
 					],
-					"clock": "16 Jul · 20.10–20.35 JST · 25 menit",
+					"clock": "16 Jul · 20.00–20.20 JST · 20 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -2059,7 +2059,7 @@
 				{
 					"id": "s16-18-0",
 					"text": "🚶 Jalan 3–5m dari lift. (Tokyo Metropolitan Government Building South Observatory → Tokyo Night and Light).",
-					"clock": "16 Jul · 20.35–20.40 JST · 5 menit",
+					"clock": "16 Jul · 20.35–20.41 JST · 6 menit",
 					"detail": "🚶 Jalan 3–5m dari lift. (Tokyo Metropolitan Government Building South Observatory → Tokyo Night and Light). Biaya: Gratis (Rp0)",
 					"links": [
 						{
@@ -2075,7 +2075,7 @@
 				{
 					"id": "s16-18-1",
 					"text": "🎆 Tonton proyeksi jika tersedia.",
-					"clock": "16 Jul · 20.40–21.00 JST · 20 menit",
+					"clock": "16 Jul · 20.41–21.05 JST · 24 menit",
 					"detail": "🎆 Tonton proyeksi jika tersedia.",
 					"links": [],
 					"critical": false,
@@ -2092,7 +2092,7 @@
 					"ids": [
 						"s16-18-0"
 					],
-					"clock": "16 Jul · 20.35–20.40 JST · 5 menit",
+					"clock": "16 Jul · 20.35–20.41 JST · 6 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -2100,7 +2100,7 @@
 					"ids": [
 						"s16-18-1"
 					],
-					"clock": "16 Jul · 20.40–21.00 JST · 20 menit",
+					"clock": "16 Jul · 20.41–21.05 JST · 24 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
@@ -2257,7 +2257,7 @@
 				{
 					"id": "s16-103-0",
 					"text": "🚶 Jalan 3–5 menit dari Godzilla Road. (Godzilla Head Shinjuku → Kabukicho Ichibangai Gate Shinjuku).",
-					"clock": "16 Jul · 21.30–21.35 JST · 5 menit",
+					"clock": "16 Jul · 21.30–21.40 JST · 10 menit",
 					"detail": "🚶 Jalan 3–5 menit dari Godzilla Road. (Godzilla Head Shinjuku → Kabukicho Ichibangai Gate Shinjuku). Biaya: Gratis (Rp0)",
 					"links": [
 						{
@@ -2273,7 +2273,7 @@
 				{
 					"id": "s16-103-1",
 					"text": "📷 Foto gerbang Kabukicho.",
-					"clock": "16 Jul · 21.35–21.40 JST · 5 menit",
+					"clock": "16 Jul · 21.40–21.50 JST · 10 menit",
 					"detail": "📷 Foto gerbang Kabukicho.",
 					"links": [],
 					"critical": false,
@@ -2290,7 +2290,7 @@
 					"ids": [
 						"s16-103-0"
 					],
-					"clock": "16 Jul · 21.30–21.35 JST · 5 menit",
+					"clock": "16 Jul · 21.30–21.40 JST · 10 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				},
@@ -2298,7 +2298,7 @@
 					"ids": [
 						"s16-103-1"
 					],
-					"clock": "16 Jul · 21.35–21.40 JST · 5 menit",
+					"clock": "16 Jul · 21.40–21.50 JST · 10 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-16"
 				}
