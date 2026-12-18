@@ -3001,7 +3001,30 @@
     }
   ],
   "narrative": {
-    "records": []
+    "records": [
+      {
+        "id": "source-singapore-transit-duration",
+        "type": "introduction",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Durasi transit antar-penerbangan di Singapura dalam rencana awal adalah sekitar 21 jam 35 menit, bukan waktu wisata bersih."
+          }
+        ]
+      },
+      {
+        "id": "source-singapore-budget-total",
+        "type": "historical",
+        "title": "Referensi total anggaran Singapura dari MD awal",
+        "status": "historical",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Perkiraan total wisata Singapura pada dokumen awal: S$287–492 (Rp4,08–6,99 juta), sebelum belanja pribadi dan taksi jika kereta terakhir terlewat. Ini ringkasan historis dari komponen biaya yang sudah ada, bukan biaya baru untuk ditambahkan sekali lagi."
+          }
+        ]
+      }
+    ]
   },
   "groups": [
     {
@@ -3022,7 +3045,43 @@
       },
       "activityIds": [
         "s19-tax-refund"
-      ]
+      ],
+      "checklist": {
+        "id": "vina-taxfree-preparation",
+        "title": "Checklist belanja dan Customs Vina",
+        "items": [
+          {
+            "id": "taxfree-prep-passport",
+            "taskId": "s19-0-0",
+            "noteIndex": 0
+          },
+          {
+            "id": "taxfree-prep-store",
+            "taskId": "s19-0-0",
+            "noteIndex": 1
+          },
+          {
+            "id": "taxfree-prep-receipts",
+            "taskId": "s19-0-0",
+            "noteIndex": 2
+          },
+          {
+            "id": "taxfree-prep-unused",
+            "taskId": "s19-0-0",
+            "noteIndex": 3
+          },
+          {
+            "id": "taxfree-prep-cosmetics",
+            "taskId": "s19-102-1",
+            "noteIndex": 2
+          },
+          {
+            "id": "taxfree-prep-customs",
+            "taskId": "s19-102-1",
+            "noteIndex": 3
+          }
+        ]
+      }
     },
     {
       "id": "day-7-group-3",
