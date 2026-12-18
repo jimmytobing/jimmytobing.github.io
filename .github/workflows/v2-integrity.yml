@@ -8,6 +8,7 @@ on:
       - 'v2/index.html'
       - 'v2/sw.js'
       - 'v2/manifest.webmanifest'
+      - 'v2/sources/itinerary-original.md'
       - 'v2/tests/**'
       - '.github/workflows/v2-integrity.yml'
   pull_request:
@@ -17,6 +18,7 @@ on:
       - 'v2/index.html'
       - 'v2/sw.js'
       - 'v2/manifest.webmanifest'
+      - 'v2/sources/itinerary-original.md'
       - 'v2/tests/**'
   workflow_dispatch:
 jobs:
@@ -31,5 +33,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Check JSON, chronology, photos, costs, and version
+      - name: Check no data lost against the V2 baseline
         run: node v2/tests/verify-no-loss.mjs
+      - name: Compare source Markdown headings, POI and narrative levels
+        run: node v2/tests/verify-md-coverage.mjs
