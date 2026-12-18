@@ -485,7 +485,8 @@
                   }
                 ]
               }
-            ]
+            ],
+            "status": "optional-photo-spot"
           },
           {
             "id": "source-village",
@@ -1712,6 +1713,18 @@
               {
                 "type": "paragraph",
                 "text": "Kawaguchiko dan Oishi Park tercantum dalam rencana Markdown awal, tetapi tidak dijadwalkan dalam itinerary aktif. Tidak ada tambahan perjalanan, tiket, atau biaya."
+              }
+            ]
+          },
+          {
+            "id": "md-original-kawaguchiko-context",
+            "type": "historical",
+            "title": "Akses Kawaguchiko pada rencana MD awal",
+            "status": "historical",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Dalam rencana awal, Red Line dari Stasiun Kawaguchiko menuju Natural Life Center diperkirakan sekitar 27 menit. Sambungan pulang dari Oishi Park harus diperiksa lagi sebelum membeli tiket bus kembali. Ini referensi rencana semula (16 Juli 2027), bukan jadwal aktif 15 Juli 2027."
               }
             ]
           }
