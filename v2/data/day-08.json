@@ -252,7 +252,8 @@
           "optional": false,
           "fixed": false,
           "photoSrc": "foto/thumb/chat-5b404fa9bf95ff7cc1a1961e.jpg.webp",
-          "photoMatch": "context"
+          "photoMatch": "context",
+          "stepCost": "Makanan opsional: sesuai kebutuhan"
         },
         {
           "id": "s20-4-2",
