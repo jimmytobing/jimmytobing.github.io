@@ -1,0 +1,33 @@
+name: V2 JSON Integrity
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'v2/data/**'
+      - 'v2/src/**'
+      - 'v2/index.html'
+      - 'v2/sw.js'
+      - 'v2/tests/**'
+      - '.github/workflows/v2-integrity.yml'
+  pull_request:
+    paths:
+      - 'v2/data/**'
+      - 'v2/src/**'
+      - 'v2/index.html'
+      - 'v2/sw.js'
+      - 'v2/tests/**'
+  workflow_dispatch:
+jobs:
+  no-information-loss:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check JSON, chronology, photos, costs, and version
+        run: node v2/tests/verify-no-loss.mjs
