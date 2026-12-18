@@ -63,6 +63,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-5500fb5a76361e5fdd3a6e06cbadea3716acd5caf3e780f12cfb08af40eecaf7.jpg.webp",
+										"full": "foto/baseline-5500fb5a76361e5fdd3a6e06cbadea3716acd5caf3e780f12cfb08af40eecaf7.jpg",
+										"alt": "[Singapore] Sarapan — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/sSbstzITELOJVG9yLRafggXA_05MjcKrpevDPsiWJZ4WDp5wwAEvfE4JFA89M8_ym5GPMrlYexBXx_pcyvhU2DzG_IiWPEHb37uslQ_bMPsQd5kk7-YTgZFRvCRzh24-Zr1UbLoOjMFMsTbpjMFHfkY2YOncbRxrMZXubSe1zoY?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Coba kaya toast, telur setengah matang dan kopi atau teh khas Singapura sebelum berangkat. Pilih kopitiam atau food court yang dekat."
 							},
@@ -372,6 +384,46 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-ad04d17220bb65dc848016d252307a23c24ffeb7815d7db3434087af9adb9f02.jpg.webp",
+										"full": "foto/baseline-ad04d17220bb65dc848016d252307a23c24ffeb7815d7db3434087af9adb9f02.jpg",
+										"alt": "[Changi] Terminal 1 — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/gnJXCz6S3NARyu_nUf5eDp0u3jpTmQRyJ2LuNbg7FiAthjGT39eQAkGMNvrRhutufORqQaq8uzyeNLk_P0_1ofUW3EudV-x4EL_mW42ORtU3BY3LqDyzKTtBuSDPaidF88EF4HKSjnyIR6vTptCQzjDWSeVozOTBN88IKWTUJSs?purpose=inline"
+									},
+									{
+										"src": "foto/thumb/baseline-1b655fb061ad0722bc42bfd8e79d91ea2d80d53899bd3dccbe521374ee4b3d6d.jpg.webp",
+										"full": "foto/baseline-1b655fb061ad0722bc42bfd8e79d91ea2d80d53899bd3dccbe521374ee4b3d6d.jpg",
+										"alt": "[Changi] Scoot Check-in — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/fl9JgZF0Vsmlz2OxTHjmmqaKiUPwm_A66z6WvTnrZYQYUYhknpfxpzv65YrbCB7Fd4Q7Uyq9cz4m8uytYvP2XmQYnh5kKiRcsWe7zdDd0uTh58Mj5GHD_mOh5zH2rZKPywyBhL-JtEZBZaE9HL6W1AJCeG9_7SpFfQMoZiiIuIg?purpose=inline"
+									},
+									{
+										"src": "foto/thumb/baseline-b5f8865f745f4aaaddb529ec0f472704515e38c93a864701e645bbeded4ad997.jpg.webp",
+										"full": "foto/baseline-b5f8865f745f4aaaddb529ec0f472704515e38c93a864701e645bbeded4ad997.jpg",
+										"alt": "[Changi] Departure Lounge — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/FOGe48S_S4lkNU-lVSlMQ9Yw_KBjcOPIWh59zXAnT2fHMmOyx_6XqREQ5HStbTY4KvEoMO7W4aFeflXbzrf1mzdNtEa2H23TDPElJCo3BVRsJgn2lHE7bK-cRedXks6hGZhszY7xuRTfQ-qSJ2WAGh9HNfEuX143351FYrl4MB0?purpose=inline"
+									},
+									{
+										"src": "foto/thumb/baseline-ad1c8ef5cf54add7f745bed3b3478241f3ac03676f86a6111bfbb2493db0a1c8.jpg.webp",
+										"full": "foto/baseline-ad1c8ef5cf54add7f745bed3b3478241f3ac03676f86a6111bfbb2493db0a1c8.jpg",
+										"alt": "[Penerbangan] Singapore–Jakarta — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/MNmtB86DPHjf2CwkD-yKOqf1ORoZaC-GybNAzTePEMqdcB_FTzfUDlMKmzcJ_s4KSxLLcjOvQaKPDUOBTNGj0wMJEat2xHGBm8QGkYhG0a6FGVNAZO9yedgcghDnDow4_OazBTTzlbH3KQnDCLAR56k96OD76Y-rXc1J8YIXdffYscTfuM4GBfilkPCQXHKj?purpose=inline"
+									},
+									{
+										"src": "foto/thumb/baseline-299766db7011f7c6bb2069cce33ac7c75e63b2f4f01323f2699c13d65483f1a6.jpg.webp",
+										"full": "foto/baseline-299766db7011f7c6bb2069cce33ac7c75e63b2f4f01323f2699c13d65483f1a6.jpg",
+										"alt": "[Jakarta] Terminal 3 — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/a_tquz0Nk5CJLXYf2WZ6FtszIRI9kOTKofR2S8qDXriu1ERSVwKojoSMkNb5XJIRM1zKShkLX8lVJAV7m4bVxMppZ8X1PxjcuO9Gfg96jsr8w189F2CVIyn0YcHECJlGQyy1qTpbv00ITYvaZPFHwtkBDBIh9hvsBnq1sJlnVto?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "photos",
 								"items": [

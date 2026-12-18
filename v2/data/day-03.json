@@ -219,6 +219,25 @@
 								"type": "photos",
 								"items": [
 									{
+										"src": "foto/thumb/baseline-022f889521c97c4bf9949a067febc99ec385077889f416f5a3c5f4216ee240f5.jpg.webp",
+										"full": "foto/baseline-022f889521c97c4bf9949a067febc99ec385077889f416f5a3c5f4216ee240f5.jpg",
+										"alt": "[Kōjiya] Apartemen Sho — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/t9embeNkckXtZ0SlNPj-diT6bWZRxuQVaMklWq44VgB7TgPTX37UeU5WJFby1Ra7jLIdmk6uNsXmgDSfLWAlKyWvEsRgf9bWvYJug2OpG-fj1I_ifahCCW7gkJ5V2w9bKFDDr5wLqMdfMW7TtL23MYsmWybXU0_LN5175Pt_Afo?purpose=inline"
+									},
+									{
+										"src": "foto/thumb/baseline-77be6811fd85d5539a9f6eabfed5119f888b4eb97e5ec33599821620fd1a23cf.jpg.webp",
+										"full": "foto/baseline-77be6811fd85d5539a9f6eabfed5119f888b4eb97e5ec33599821620fd1a23cf.jpg",
+										"alt": "[Shinjuku] Busta Shinjuku — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/92NWpcQO8XGhlSFHgF9NOo-fZjIEG6JgeR9ZlUojujVhklCq_qxxK5JxpESZ9_ZFHRpWbeRNSGNo4RD8uonO8Md4UAMvaayvMSk08jKOyjZhreG0jEFIiclbT4ohWEVYPEJNmtLcnre3mBzsr4Pkwp77DFpNKT6e4lFgBbAP8n4?purpose=inline"
+									}
+								]
+							},
+							{
+								"type": "photos",
+								"items": [
+									{
 										"src": "foto/thumb/029.jpg.webp",
 										"full": "foto/029.jpg",
 										"alt": "[Kōjiya → Shinjuku] Komuter",
