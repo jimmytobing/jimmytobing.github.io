@@ -609,7 +609,8 @@
           "critical": false,
           "optional": false,
           "fixed": false,
-          "photoSrc": "foto/thumb/chat-853ddefc577262513f685b63.jpg.webp"
+          "photoSrc": "foto/thumb/chat-853ddefc577262513f685b63.jpg.webp",
+          "stepCost": "Metro/taksi opsional: sesuai tarif aktual"
         },
         {
           "id": "s18-4-1",
