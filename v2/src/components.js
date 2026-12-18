@@ -113,7 +113,9 @@ export function Links({ items = [] }) {
 			</div>`
 		: null;
 }
+const onlinePhoto = (p) => typeof p === "string" && /^https:\/\/images\.openai\.com\/static-rsc-4\//.test(p);
 const photoUrl = (p) =>
+	onlinePhoto(p) ? p :
 	typeof p === "string" &&
 	/^foto\/[\w./%-]+$/i.test(p) &&
 	!p.split("/").includes("..")
@@ -124,7 +126,7 @@ export function Gallery({ photos = [], compact = false }) {
 		[isOpen, setOpen] = React.useState(false);
 	const [zoom, setZoom] = React.useState(false);
 	const dialog = React.useRef(null);
-	const items = photos.filter((p) => photoUrl(p.src));
+	const items = photos.map((p) => ({ ...p, src: photoUrl(p.src) ? p.src : p.url })).filter((p) => photoUrl(p.src));
 	const item = items[selected];
 	function open(i) {
 		setSelected(i);
@@ -157,6 +159,7 @@ export function Gallery({ photos = [], compact = false }) {
 									decoding="async"
 									src=${photoUrl(p.src)}
 									alt=${p.alt} />
+								${onlinePhoto(p.src) && html`<span className="photo-cloud" title="Foto online"><${Icon} name="Cloud" /></span>`}
 							</button>`,
 					)}
 				</div>
@@ -595,18 +598,24 @@ const emojiIcons = {
 	"☑": "SquareCheck",
 	"☐": "Square",
 };
+const familyIcons = {
+	Papa: "Crown",
+	Vina: "Flower",
+	Gracia: "Star",
+	Angel: "Rabbit",
+};
 export function IconText({ value }) {
 	if (typeof value !== "string") return value;
 	return value
-		.split(/(\p{Extended_Pictographic}\uFE0F?|[✓−☐])/gu)
+		.split(/((?:😎|🌸|🌷|🦋|🎀|⭐)\uFE0F?\s*(?:Papa|Vina|Gracia|Angel)\b|\b(?:Papa|Vina|Gracia|Angel)(?:\s*(?:😎|🌸|🌷|🦋|🎀|⭐)\uFE0F?)?|\p{Extended_Pictographic}\uFE0F?|[✓−☐])/gu)
 		.map((s, i) => {
+			const family = s.match(/\b(Papa|Vina|Gracia|Angel)\b/u)?.[1];
+			if (family && /^(?:(?:😎|🌸|🌷|🦋|🎀|⭐)\uFE0F?\s*)?(?:Papa|Vina|Gracia|Angel)(?:\s*(?:😎|🌸|🌷|🦋|🎀|⭐)\uFE0F?)?$/u.test(s)) {
+				return html`<span key=${i} className=${"family-identity family-" + family.toLowerCase()}><${Icon} name=${familyIcons[family]} />${family}</span>`;
+			}
 			const name = emojiIcons[s.replace(/\uFE0F/g, "")];
 			return name
-				? html`<span
-						key=${i}
-						className="inline-lucide"
-						><${Icon} name=${name}
-					/></span>`
+				? html`<span key=${i} className="inline-lucide"><${Icon} name=${name} /></span>`
 				: s;
 		});
 }

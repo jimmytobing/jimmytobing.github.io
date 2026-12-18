@@ -87,6 +87,10 @@
 		},
 		{
 			"type": "line",
+			"text": "**Nakau (なか卯)** — alternatif oyakodon (nasi ayam dan telur) serta udon. Cek menu dan harga 2027 di https://www.nakau.co.jp/. Prioritaskan rotasi Saizeriya, Nakau, Yoshinoya dan Matsuya sesuai lokasi dan anggaran."
+		},
+		{
+			"type": "line",
 			"text": "Harga resmi yang berhasil diverifikasi pada penyusunan ini adalah Yoshinoya ¥498, Matsuya ¥480, Hidakaya ¥430 dan Kake Udon Marugame ¥390. Sisanya merupakan referensi atau target anggaran yang perlu dicek pada cabang aktual.&#x20;"
 		},
 		{
@@ -591,6 +595,14 @@
 					"sourceArchive": "KREDIT_FOTO.csv"
 				}
 			]
+		},
+		{
+			"title": "Nakau — Oyakodon / udon",
+			"details": [
+				"Alternatif makan hemat: nasi ayam dan telur atau udon.",
+				"Harga dan jam buka perlu dicek menjelang Juli 2027. Menu resmi: https://www.nakau.co.jp/"
+			],
+			"photos": []
 		}
 	]
 }

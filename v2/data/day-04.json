@@ -28,7 +28,7 @@
 				{
 					"id": "s16-1-0",
 					"text": "🚆 Kereta menuju Hie Shrine. — Apartemen Sho (titik perkiraan) — Jalan 7 menit",
-					"clock": "16 Jul · 07.40–07.47 JST · 7 menit",
+					"clock": "16 Jul · 07.40–07.46 JST · 6 menit",
 					"detail": "🚆 Kereta menuju Hie Shrine. — Apartemen Sho (titik perkiraan) — Jalan 7 menit",
 					"links": [
 						{
@@ -48,7 +48,7 @@
 				{
 					"id": "s16-1-1",
 					"text": "📍 Kōjiya — Keikyu/Toei Asakusa",
-					"clock": "16 Jul · 07.47–08.02 JST · 15 menit",
+					"clock": "16 Jul · 07.46–07.59 JST · 13 menit",
 					"detail": "📍 Kōjiya — Keikyu/Toei Asakusa Keikyu/Toei Asakusa Line menuju Shimbashi, pindah Ginza Line menuju Tameike-Sanno. Pastikan kereta tidak berakhir di Shinagawa. IC dewasa/orang: Keikyu + Toei ¥400–550 (Rp45.600–62.700)",
 					"links": [],
 					"critical": false,
@@ -61,7 +61,7 @@
 				{
 					"id": "s16-1-2",
 					"text": "📍 Transit di Shimbashi ke Ginza Line dan turun di Tameike-Sanno.",
-					"clock": "16 Jul · 08.02–08.32 JST · 30 menit",
+					"clock": "16 Jul · 07.59–08.25 JST · 26 menit",
 					"detail": "📍 Transit di Shimbashi ke Ginza Line dan turun di Tameike-Sanno. IC dewasa/orang: Tokyo Metro ¥178 (Rp20.292)",
 					"links": [],
 					"critical": false,
@@ -73,7 +73,7 @@
 				{
 					"id": "s16-1-4",
 					"text": "🚶 Jalan 5–10 menit → Hie Shrine Tokyo",
-					"clock": "16 Jul · 08.32–08.40 JST · 8 menit",
+					"clock": "16 Jul · 08.25–08.31 JST · 6 menit",
 					"detail": "🚶 Jalan 5–10 menit → Hie Shrine Tokyo",
 					"links": [],
 					"critical": false,
@@ -84,7 +84,7 @@
 				{
 					"id": "s16-2-0",
 					"text": "🚶 Jalan 5–10 menit dalam kawasan. (Hie Shrine Tokyo → Hie Shrine Sanno Inari Tokyo).",
-					"clock": "16 Jul · 08.40–08.50 JST · 10 menit",
+					"clock": "16 Jul · 08.31–08.40 JST · 9 menit",
 					"detail": "🚶 Jalan 5–10 menit dalam kawasan. (Hie Shrine Tokyo → Hie Shrine Sanno Inari Tokyo). Biaya: Gratis (Rp0)",
 					"links": [
 						{
@@ -386,6 +386,19 @@
 									{
 										"url": "https://www.google.com/maps/search/?api=1&query=Hie%20Shrine%20Main%20Hall%20Tokyo",
 										"label": "Buka lokasi di Google Maps"
+									}
+								]
+							},
+							{
+								"type": "paragraph",
+								"text": "Referensi baseline MD (bukan tambahan jadwal aktif): Imperial Palace East Gardens, taman Ninomaru dan sisa benteng Edo. Alokasi baseline 80 menit, termasuk perjalanan dari Akasaka melalui Chiyoda Line ke Otemachi dan jalan 5–10 menit ke Otemon; waktu taman sekitar 40–50 menit. Tidak masuk istana kekaisaran."
+							},
+							{
+								"type": "links",
+								"items": [
+									{
+										"url": "https://www.google.com/maps/search/?api=1&query=Imperial+Palace+East+Gardens",
+										"label": "Imperial Palace East Gardens"
 									}
 								]
 							}
@@ -716,7 +729,7 @@
 				{
 					"id": "s16-6-1",
 					"text": "🛍️ Atrium, depachika dan belanja",
-					"clock": "16 Jul · 12.03–12.24 JST · 21 menit",
+					"clock": "16 Jul · 11.59–12.15 JST · 16 menit",
 					"detail": "🛍️ Atrium, depachika dan belanja",
 					"links": [],
 					"critical": false,
@@ -729,7 +742,7 @@
 				{
 					"id": "s16-6-1-sub1",
 					"text": "📍 matcha opsional.",
-					"clock": "16 Jul · 12.24–12.45 JST · 21 menit",
+					"clock": "16 Jul · 12.15–12.30 JST · 15 menit",
 					"detail": "📍 matcha opsional.",
 					"links": [],
 					"critical": false,
@@ -810,6 +823,19 @@
 									{
 										"url": "https://www.google.com/maps/search/?api=1&query=GINZA%20SIX",
 										"label": "Buka lokasi di Google Maps"
+									}
+								]
+							},
+							{
+								"type": "paragraph",
+								"text": "Referensi baseline MD: Nakamura Tokichi berada di GINZA SIX, menyajikan matcha Uji dan parfait premium. Alokasi baseline 40 menit; tidak ditambahkan sebagai blok jadwal baru."
+							},
+							{
+								"type": "links",
+								"items": [
+									{
+										"url": "https://www.google.com/maps/search/?api=1&query=Nakamura+Tokichi+Ginza+Six",
+										"label": "Nakamura Tokichi Ginza"
 									}
 								]
 							}
@@ -1265,7 +1291,7 @@
 				{
 					"id": "s16-11-0",
 					"text": "🚆 Metro menuju Zojoji. — 7-Eleven Ginza Chikagai — Higashi-Ginza",
-					"clock": "16 Jul · 16.00–16.08 JST · 8 menit",
+					"clock": "16 Jul · 16.00–16.07 JST · 7 menit",
 					"detail": "🚆 Metro menuju Zojoji. — 7-Eleven Ginza Chikagai — Higashi-Ginza Menuju Zojoji setelah panas mereda.",
 					"links": [
 						{
@@ -1285,7 +1311,7 @@
 				{
 					"id": "s16-11-1",
 					"text": "🚆 Naik Toei Asakusa Line dan turun di Daimon.",
-					"clock": "16 Jul · 16.08–16.24 JST · 16 menit",
+					"clock": "16 Jul · 16.07–16.22 JST · 15 menit",
 					"detail": "🚆 Naik Toei Asakusa Line dan turun di Daimon. IC dewasa/orang: Toei ¥178 (Rp20.292)",
 					"links": [],
 					"critical": false,
@@ -1298,7 +1324,7 @@
 				{
 					"id": "s16-11-3",
 					"text": "🚶 Berjalan dari Daimon menuju Zojoji Temple.",
-					"clock": "16 Jul · 16.24–16.40 JST · 16 menit",
+					"clock": "16 Jul · 16.22–16.36 JST · 14 menit",
 					"detail": "🚶 Berjalan dari Daimon menuju Zojoji Temple. Biaya: Gratis (Rp0)",
 					"links": [
 						{
@@ -1417,7 +1443,7 @@
 				{
 					"id": "s16-102-0",
 					"text": "🚶 Jalan 3–8 menit di pelataran.",
-					"clock": "16 Jul · 16.45–16.53 JST · 8 menit",
+					"clock": "16 Jul · 16.45–16.58 JST · 13 menit",
 					"detail": "🚶 Jalan 3–8 menit di pelataran. Biaya: Gratis (Rp0)",
 					"links": [],
 					"critical": false,
@@ -1429,7 +1455,7 @@
 				{
 					"id": "s16-102-1",
 					"text": "📷 Foto keluarga berlatar Tokyo Tower.",
-					"clock": "16 Jul · 16.53–17.00 JST · 7 menit",
+					"clock": "16 Jul · 16.58–17.10 JST · 12 menit",
 					"detail": "📷 Foto keluarga berlatar Tokyo Tower.",
 					"links": [],
 					"critical": false,
@@ -1630,7 +1656,7 @@
 				{
 					"id": "s16-14-0",
 					"text": "📍 Tokyo Tower FootTown — Akabanebashi 8–12 menit",
-					"clock": "16 Jul · 17.40–17.49 JST · 9 menit",
+					"clock": "16 Jul · 17.40–17.52 JST · 12 menit",
 					"detail": "📍 Tokyo Tower FootTown — Akabanebashi 8–12 menit Biaya: Gratis (Rp0)",
 					"links": [
 						{
@@ -1647,7 +1673,7 @@
 				{
 					"id": "s16-14-1",
 					"text": "📍 Naik Oedo Line menuju Roppongi.",
-					"clock": "16 Jul · 17.49–18.11 JST · 22 menit",
+					"clock": "16 Jul · 17.52–18.23 JST · 31 menit",
 					"detail": "📍 Naik Oedo Line menuju Roppongi.",
 					"links": [],
 					"critical": false,
@@ -1659,7 +1685,7 @@
 				{
 					"id": "s16-14-3",
 					"text": "🚶 Jalan 5–8 menit → Roppongi Hills Maman",
-					"clock": "16 Jul · 18.11–18.17 JST · 6 menit",
+					"clock": "16 Jul · 18.23–18.31 JST · 8 menit",
 					"detail": "🚶 Jalan 5–8 menit → Roppongi Hills Maman",
 					"links": [],
 					"critical": false,
@@ -1751,7 +1777,7 @@
 				{
 					"id": "s16-15-0",
 					"text": "📍 Naik Oedo Line dari Roppongi menuju Shinjuku-Nishiguchi.",
-					"clock": "16 Jul · 18.20–18.50 JST · 30 menit",
+					"clock": "16 Jul · 18.20–18.48 JST · 28 menit",
 					"detail": "📍 Naik Oedo Line dari Roppongi menuju Shinjuku-Nishiguchi. Biaya transport Oedo Line: tarif IC aktual (belum ditentukan)",
 					"links": [
 						{
@@ -1768,7 +1794,7 @@
 				{
 					"id": "s16-15-2",
 					"text": "🚶 Berjalan menuju Sushiro atau restoran hemat alternatif.",
-					"clock": "16 Jul · 18.50–19.05 JST · 15 menit",
+					"clock": "16 Jul · 18.48–19.02 JST · 14 menit",
 					"detail": "🚶 Berjalan menuju Sushiro atau restoran hemat alternatif.",
 					"links": [],
 					"critical": false,
@@ -1915,7 +1941,7 @@
 				{
 					"id": "s16-17-1",
 					"text": "📍 Nikmati panorama dari observatorium",
-					"clock": "16 Jul · 20.10–20.23 JST · 13 menit",
+					"clock": "16 Jul · 20.00–20.10 JST · 10 menit",
 					"detail": "📍 Nikmati panorama dari observatorium",
 					"links": [],
 					"critical": false,
@@ -1927,7 +1953,7 @@
 				{
 					"id": "s16-17-1-sub1",
 					"text": "📍 turun ke plaza.",
-					"clock": "16 Jul · 20.23–20.35 JST · 12 menit",
+					"clock": "16 Jul · 20.10–20.20 JST · 10 menit",
 					"detail": "📍 turun ke plaza.",
 					"links": [],
 					"critical": false,
