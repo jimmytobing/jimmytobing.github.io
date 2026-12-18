@@ -102,3 +102,16 @@ body{font-family:Quicksand,system-ui,sans-serif}
 @media print{.xp-itinerary-group{break-inside:auto}.xp-itinerary-group-title{break-after:avoid}.xp-referenced-photos{display:none}}
 
 .xp-task-flag{display:inline-block;margin-left:6px;padding:1px 6px;border:1px solid var(--color-base-300);border-radius:999px;font-size:10px;font-weight:700;vertical-align:middle}
+
+
+/* Canonical Markdown narratives and reference-based group checklist. */
+.xp-record-status{display:inline-flex;font-size:11px;line-height:1.4;font-weight:650;border:1px solid var(--color-base-300);border-radius:8px;padding:3px 7px;opacity:.85;margin:2px 0 8px}
+.xp-photo-attribution{display:flex;gap:5px;flex-wrap:wrap;align-items:center;font-size:10px;font-weight:400;opacity:.78;margin-top:4px;overflow-wrap:anywhere}
+.xp-photo-attribution a{text-decoration:underline;text-underline-offset:2px}
+.xp-group-checklist{padding:12px;border:1px solid var(--color-base-300);border-radius:12px;background:var(--color-base-100);display:grid;gap:8px;margin:12px 0}
+.xp-checklist-title{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:13px}
+.xp-checklist-title span{opacity:.7;font-size:12px}
+.xp-group-checklist-row{display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.5;cursor:pointer;min-height:30px}
+.xp-group-checklist-row input{width:18px;height:18px;flex:0 0 18px;margin-top:2px;accent-color:var(--color-primary)}
+.xp-group-checklist-row input:checked+span{text-decoration:line-through;opacity:.6}
+@media print{.xp-group-checklist-row input{appearance:auto}.xp-photo-attribution{display:none}}
