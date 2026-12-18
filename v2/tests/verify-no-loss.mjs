@@ -21,15 +21,15 @@ assert.equal(current.length,8);assert.equal(z.tasks.length,376);
 assert.equal(new Set(z.tasks.map(t=>t.id)).size,z.tasks.length);
 assert.equal(current.reduce((n,d)=>n+d.groups.length,0),34);
 for(const d of current){
- assert.deepEqual(d.groups.flatMap(g=>g.activityIds),d.activities.map(a=>a.id),'Group order day '+d.day);
- for(const g of d.groups)if(!g.activityIds.length)assert.ok(g.narrative?.records?.length,'Empty group '+g.id);
- for(const v of d.activities){
-  const refs=v.timelineGroups.flatMap(g=>g.ids);
-  assert.deepEqual(new Set(refs),new Set(v.tasks.map(t=>t.id)),'Timeline mismatch '+v.id);
-  assert.equal(refs.length,new Set(refs).size,'Duplicate task in '+v.id);
-  for(const g of v.timelineGroups)if(g.calendarDate)assert.equal(g.calendarDate,d.date,'Cross-day group '+v.id);
-  assert.ok(v.cost,'Missing activity cost '+v.id);
- }
+	assert.deepEqual(d.groups.flatMap(g=>g.activityIds),d.activities.map(a=>a.id),'Group order day '+d.day);
+	for(const g of d.groups)if(!g.activityIds.length)assert.ok(g.narrative?.records?.length,'Empty group '+g.id);
+	for(const v of d.activities){
+		const refs=v.timelineGroups.flatMap(g=>g.ids);
+		assert.deepEqual(new Set(refs),new Set(v.tasks.map(t=>t.id)),'Timeline mismatch '+v.id);
+		assert.equal(refs.length,new Set(refs).size,'Duplicate task in '+v.id);
+		for(const g of v.timelineGroups)if(g.calendarDate)assert.equal(g.calendarDate,d.date,'Cross-day group '+v.id);
+		assert.ok(v.cost,'Missing activity cost '+v.id);
+	}
 }
 const photos=new Set(z.photos.filter(p=>p.src).map(p=>p.src));
 for(const t of z.tasks){assert.ok(t.id&&t.text&&t.detail,'Missing task fields');if(t.photoSrc)assert.ok(photos.has(t.photoSrc),'Missing image '+t.id);for(const l of t.links||[])assert.ok(/^https?:\/\//.test(l.url)&&l.label,'Malformed task link '+t.id)}
