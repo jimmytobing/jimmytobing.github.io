@@ -388,6 +388,19 @@
 										"label": "Buka lokasi di Google Maps"
 									}
 								]
+							},
+							{
+								"type": "paragraph",
+								"text": "Referensi baseline MD (bukan tambahan jadwal aktif): Imperial Palace East Gardens, taman Ninomaru dan sisa benteng Edo. Alokasi baseline 80 menit, termasuk perjalanan dari Akasaka melalui Chiyoda Line ke Otemachi dan jalan 5–10 menit ke Otemon; waktu taman sekitar 40–50 menit. Tidak masuk istana kekaisaran."
+							},
+							{
+								"type": "links",
+								"items": [
+									{
+										"url": "https://www.google.com/maps/search/?api=1&query=Imperial+Palace+East+Gardens",
+										"label": "Imperial Palace East Gardens"
+									}
+								]
 							}
 						]
 					}
@@ -810,6 +823,19 @@
 									{
 										"url": "https://www.google.com/maps/search/?api=1&query=GINZA%20SIX",
 										"label": "Buka lokasi di Google Maps"
+									}
+								]
+							},
+							{
+								"type": "paragraph",
+								"text": "Referensi baseline MD: Nakamura Tokichi berada di GINZA SIX, menyajikan matcha Uji dan parfait premium. Alokasi baseline 40 menit; tidak ditambahkan sebagai blok jadwal baru."
+							},
+							{
+								"type": "links",
+								"items": [
+									{
+										"url": "https://www.google.com/maps/search/?api=1&query=Nakamura+Tokichi+Ginza+Six",
+										"label": "Nakamura Tokichi Ginza"
 									}
 								]
 							}
