@@ -76,7 +76,7 @@
 				{
 					"id": "s17-2-1",
 					"text": "📷 Foto patung Tora-san dan Sakura.",
-					"clock": "17 Jul · 08.38–08.45 JST · 7 menit",
+					"clock": "17 Jul · 08.35–08.45 JST · 10 menit",
 					"detail": "📷 Foto patung Tora-san dan Sakura.",
 					"links": [],
 					"critical": false,
@@ -102,7 +102,7 @@
 						"s17-1-1",
 						"s17-2-0"
 					],
-					"clock": "17 Jul · 07.15–08.38 JST · 1 jam 23 menit",
+					"clock": "17 Jul · 07.15–08.35 JST · 1 jam 20 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-17"
 				},
@@ -110,7 +110,7 @@
 					"ids": [
 						"s17-2-1"
 					],
-					"clock": "17 Jul · 08.38–08.45 JST · 7 menit",
+					"clock": "17 Jul · 08.35–08.45 JST · 10 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-17"
 				}
