@@ -1,7 +1,7 @@
 {
   "day": 8,
   "date": "2027-07-20",
-  "title": "Home sweet home",
+  "title": "Home sweet home ❤️",
   "activities": [
     {
       "id": "s20-0",
@@ -538,7 +538,18 @@
     }
   ],
   "narrative": {
-    "records": []
+    "records": [
+      {
+        "id": "source-farewell",
+        "type": "introduction",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Setelah menikmati Jepang dan malam di Singapura, waktunya kembali ke Indonesia dengan koper berisi oleh-oleh, kosmetik Vina, hadiah untuk anak-anak, dan kenangan perjalanan bersama."
+          }
+        ]
+      }
+    ]
   },
   "groups": [
     {
