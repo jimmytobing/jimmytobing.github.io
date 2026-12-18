@@ -1,7 +1,7 @@
 // Integrity regression gate. Run from a full Git checkout:
 // node v2/tests/verify-no-loss.mjs
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { dirname, resolve, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -35,10 +35,24 @@ const photos=new Set(z.photos.filter(p=>p.src).map(p=>p.src));
 for(const t of z.tasks){assert.ok(t.id&&t.text&&t.detail,'Missing task fields');if(t.photoSrc)assert.ok(photos.has(t.photoSrc),'Missing image '+t.id);for(const l of t.links||[])assert.ok(/^https?:\/\//.test(l.url)&&l.label,'Malformed task link '+t.id)}
 for(const p of z.photos)assert.ok(p.alt&&((p.src&&p.full)||/^https:\/\//.test(p.url||'')),'Incomplete photo');
 // Preserve every baseline photo metadata entry; allow additive enrichment.
-const currentPhotoMetadata=new Set(unique(z.photos));
-for(const photo of unique(a.photos)){
-	assert.ok(currentPhotoMetadata.has(photo),'Baseline photo metadata lost: '+photo.slice(0,160));
+const catalog=JSON.parse(readFileSync(join(root,'v2/data/xperince.json'),'utf8')).photos;
+const localByUrl=new Map(catalog.map(p=>[p.url,p]));
+function validLocal(p){
+	const known=localByUrl.get(p.url);
+	return known && p.path===known.path && p.thumb===known.thumb &&
+		[p.path,p.thumb].every(v=>typeof v==='string' && /^foto\/[\w./%-]+$/.test(v) && !v.split('/').includes('..') && existsSync(join(root,v)));
 }
+for(const photo of unique(a.photos)){
+	const expected=JSON.parse(photo);
+	assert.ok(z.photos.some(p=>{
+		if(JSON.stringify(p)===photo)return true;
+		if(!validLocal(p))return false;
+		const {path,thumb,...rest}=p;
+		return !('path' in expected) && !('thumb' in expected) && JSON.stringify(rest)===photo;
+	}),'Baseline photo metadata lost: '+photo.slice(0,160));
+}
+for(const p of catalog)assert.ok(validLocal(p),'Missing local catalog photo: '+p.url);
+for(const p of z.photos)if(localByUrl.has(p.url) && !p.src)assert.ok(validLocal(p),'Unlocalized narrative photo: '+p.url);
 containsAll(a.blocks,z.blocks,'Narrative text/link blocks lost');
 containsAll(a.titles,z.titles,'Narrative titles lost');
 same(a.headings,z.headings,'Group titles lost');
