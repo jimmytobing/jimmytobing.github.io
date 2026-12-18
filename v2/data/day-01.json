@@ -339,7 +339,7 @@
 						"s13-0-1",
 						"s13-0-2"
 					],
-					"clock": "13 Jul · 08.00–09.10 WIB · 1 jam 10 menit",
+					"clock": "13 Jul · 08.00–09.30 WIB · 1 jam 30 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-13"
 				},
@@ -348,7 +348,7 @@
 						"s13-0-3",
 						"s13-1-0"
 					],
-					"clock": "13 Jul · 09.10–10.15 WIB · 1 jam 5 menit",
+					"clock": "13 Jul · 09.30–10.15 WIB · 45 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-13"
 				},
