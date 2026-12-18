@@ -921,7 +921,8 @@
           "links": [],
           "critical": false,
           "optional": false,
-          "fixed": false
+          "fixed": false,
+          "stepCost": "Belanja opsional: sesuai kebutuhan"
         }
       ],
       "cost": "Total: Gratis (Rp0)",
