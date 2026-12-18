@@ -28,7 +28,7 @@
 				{
 					"id": "s15-1-0",
 					"text": "🚶 Jalan ke Kōjiya.",
-					"clock": "15 Jul · 06.40–06.47 JST · 7 menit",
+					"clock": "15 Jul · 06.40–06.46 JST · 6 menit",
 					"detail": "🚶 Jalan ke Kōjiya. Naik kereta reguler, bukan taksi, agar hemat. Vina🌷 menyimpan e-ticket bus.",
 					"links": [
 						{
@@ -49,7 +49,7 @@
 				{
 					"id": "s15-1-1",
 					"text": "🚆 Keikyu menuju Shinagawa, termasuk tunggu.",
-					"clock": "15 Jul · 06.47–07.10 JST · 23 menit",
+					"clock": "15 Jul · 06.46–07.06 JST · 20 menit",
 					"detail": "🚆 Keikyu menuju Shinagawa, termasuk tunggu. IC dewasa/orang: Keikyu ¥200–300 (Rp22.800–34.200)",
 					"links": [],
 					"critical": false,
@@ -62,7 +62,7 @@
 				{
 					"id": "s15-1-2",
 					"text": "🔁 Transit JR.",
-					"clock": "15 Jul · 07.10–07.15 JST · 5 menit",
+					"clock": "15 Jul · 07.06–07.10 JST · 4 menit",
 					"detail": "🔁 Transit JR.",
 					"links": [],
 					"critical": false,
@@ -74,7 +74,7 @@
 				{
 					"id": "s15-1-3",
 					"text": "🚆 JR Yamanote menuju Shinjuku.",
-					"clock": "15 Jul · 07.15–07.37 JST · 22 menit",
+					"clock": "15 Jul · 07.10–07.29 JST · 19 menit",
 					"detail": "🚆 JR Yamanote menuju Shinjuku. IC dewasa/orang: JR ¥253 (Rp28.842)",
 					"links": [],
 					"critical": false,
@@ -87,7 +87,7 @@
 				{
 					"id": "s15-1-4",
 					"text": "🚶 Keluar melalui JR New South Exit dan menuju terminal Busta Shinjuku lantai 4.",
-					"clock": "15 Jul · 07.37–07.55 JST · 18 menit",
+					"clock": "15 Jul · 07.29–07.45 JST · 16 menit",
 					"detail": "🚶 Keluar melalui JR New South Exit dan menuju terminal Busta Shinjuku lantai 4.",
 					"links": [
 						{

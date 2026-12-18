@@ -48,7 +48,7 @@
 				{
 					"id": "s17-1-1",
 					"text": "📍 Naik Keikyu/Toei/Keisei melalui Aoto jika perlu; pindah Kanamachi Line di Keisei-Takasago dan turun di Shibamata.",
-					"clock": "17 Jul · 07.28–08.35 JST · 1 jam 7 menit",
+					"clock": "17 Jul · 07.28–08.32 JST · 1 jam 4 menit",
 					"detail": "📍 Naik Keikyu/Toei/Keisei melalui Aoto jika perlu; pindah Kanamachi Line di Keisei-Takasago dan turun di Shibamata. Keikyu/Toei Asakusa → Keisei arah Aoto atau Takasago; ganti Kanamachi Line di Keisei-Takasago. Pilih kereta aktual. IC dewasa/orang: Keikyu + Toei + Keisei ¥650–850 (Rp74.100–96.900) (total perjalanan)",
 					"links": [],
 					"critical": false,
@@ -60,7 +60,7 @@
 				{
 					"id": "s17-2-0",
 					"text": "🚶 Jalan 1–3m. (Shibamata Station → Shibamata Station Tora san).",
-					"clock": "17 Jul · 08.35–08.38 JST · 3 menit",
+					"clock": "17 Jul · 08.32–08.35 JST · 3 menit",
 					"detail": "🚶 Jalan 1–3m. (Shibamata Station → Shibamata Station Tora san). Biaya: Gratis (Rp0)",
 					"links": [
 						{
@@ -721,7 +721,7 @@
 				{
 					"id": "s17-7-0",
 					"text": "🚆 Kereta menuju Oshiage. — Shibamata kusa dango — Jalan 7–10 menit",
-					"clock": "17 Jul · 10.35–10.46 JST · 11 menit",
+					"clock": "17 Jul · 10.35–10.45 JST · 10 menit",
 					"detail": "🚆 Kereta menuju Oshiage. — Shibamata kusa dango — Jalan 7–10 menit",
 					"links": [
 						{
@@ -741,7 +741,7 @@
 				{
 					"id": "s17-7-1",
 					"text": "📍 Naik Kanamachi Line ke Takasago, lanjut Keisei melalui Aoto menuju Oshiage dan keluar ke Skytree.",
-					"clock": "17 Jul · 10.46–11.30 JST · 44 menit",
+					"clock": "17 Jul · 10.45–11.25 JST · 40 menit",
 					"detail": "📍 Naik Kanamachi Line ke Takasago, lanjut Keisei melalui Aoto menuju Oshiage dan keluar ke Skytree. Kanamachi Line ke Takasago; Keisei melalui Aoto ke Oshiage. IC dewasa/orang: Keisei ¥200–300 (Rp22.800–34.200) (total sampai Oshiage)",
 					"links": [],
 					"critical": false,
@@ -754,7 +754,7 @@
 				{
 					"id": "s17-8-0",
 					"text": "🚶 Jalan 3–5m dari stasiun. (Tokyo Skytree Oshiage → Tokyo Solamachi Tabe Terrace).",
-					"clock": "17 Jul · 11.30–11.35 JST · 5 menit",
+					"clock": "17 Jul · 11.25–11.30 JST · 5 menit",
 					"detail": "🚶 Jalan 3–5m dari stasiun. (Tokyo Skytree Oshiage → Tokyo Solamachi Tabe Terrace).",
 					"links": [
 						{
@@ -2093,7 +2093,7 @@
 				{
 					"id": "s17-19-0",
 					"text": "🚆 Naik Ginza Line dari Asakusa ke Suehirocho.",
-					"clock": "17 Jul · 17.45–18.11 JST · 26 menit",
+					"clock": "17 Jul · 17.45–18.05 JST · 20 menit",
 					"detail": "🚆 Naik Ginza Line dari Asakusa ke Suehirocho. IC dewasa/orang: Tokyo Metro ¥178 (Rp20.292)",
 					"links": [
 						{
@@ -2115,7 +2115,7 @@
 				{
 					"id": "s17-19-2",
 					"text": "🚶 Berjalan dari Suehirocho menuju Radio Kaikan Akihabara.",
-					"clock": "17 Jul · 18.11–18.30 JST · 19 menit",
+					"clock": "17 Jul · 18.05–18.20 JST · 15 menit",
 					"detail": "🚶 Berjalan dari Suehirocho menuju Radio Kaikan Akihabara. Ginza Line ke Suehirocho, jalan ke Radio Kaikan; via Ueno/JR bila lebih praktis. Biaya: Gratis (Rp0) masuk",
 					"links": [],
 					"critical": false,
