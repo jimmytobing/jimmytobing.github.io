@@ -44,7 +44,15 @@ containsAll(a.titles,z.titles,'Narrative titles lost');
 same(a.headings,z.headings,'Group titles lost');
 for(const v of a.activities){const target=z.activities.find(x=>x.id===v.id);assert.ok(target,'Activity lost: '+v.id);if(v.cost!==target.cost)assert.equal(target.costBeforeCrossDayFix,v.cost,'Historical cost lost: '+v.id)}
 const normalized=z.tasks.map(t=>{const v={...t};if(migrated.has(t.id))delete v.stepCost;return v});
-same(a.tasks,normalized,'Original task content changed');
+// Timing is intentionally revised; all other task fields remain protected.
+function withoutClock(task){
+	const {clock,...rest}=task;
+	return rest;
+}
+same(a.tasks.map(withoutClock),normalized.map(withoutClock),'Original non-timing task content changed');
+for(const task of z.tasks){
+	assert.ok(typeof task.clock==='string'&&task.clock.trim(),'Missing task clock '+task.id);
+}
 const schedSource=readFileSync(join(root,'v2/src/scheduler.js'),'utf8');
 const sched=await import('data:text/javascript;base64,'+Buffer.from(schedSource).toString('base64'));
 assert.equal(sched.adjustDays(current,{}).length,8);
