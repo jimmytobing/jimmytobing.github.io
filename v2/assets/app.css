@@ -936,3 +936,62 @@ body {
 		display:none
 	}
 }
+
+/* Desktop phone shell; mobile and print retain the native layout. */
+.app-stage > .app-frame,
+.app-frame > .app-display {
+	display: contents;
+}
+.app-frame > .mockup-phone-camera {
+	display: none;
+}
+@media screen and (min-width: 768px) {
+	.app-stage {
+		min-height: 100dvh;
+		display: grid;
+		place-items: center;
+		padding: 12px;
+	}
+	.app-stage > .app-frame {
+		display: inline-grid;
+		border-color: #ff8938;
+	}
+	.app-frame > .mockup-phone-camera {
+		display: block;
+		z-index: 30;
+		pointer-events: none;
+	}
+	.app-frame > .app-display {
+		display: block;
+		position: relative;
+		transform: translateZ(0);
+		width: 430px;
+		height: min(845px, calc(100dvh - 58px));
+		background: var(--color-base-100);
+	}
+	.app-display > #root {
+		height: 100%;
+		overflow-y: auto;
+		overflow-x: hidden;
+		padding-top: 44px;
+		overscroll-behavior: contain;
+		container-type: inline-size;
+	}
+	.app-display .app-dock {
+		max-width: 100%;
+	}
+	.app-display .photo-collage {
+		grid-auto-rows: clamp(86px, 24cqw, 190px);
+	}
+	.app-display .collage-1 {
+		grid-auto-rows: clamp(170px, 50cqw, 390px);
+	}
+	.app-display .collage-2 {
+		grid-auto-rows: clamp(120px, 34cqw, 260px);
+	}
+}
+.family-papa { color: #176397; }
+.family-vina { color: #b72e6c; }
+.family-gracia { color: #7044aa; }
+.family-angel { color: #a15d08; }
+.family-identity { display: inline-flex; align-items: center; gap: .2em; }
