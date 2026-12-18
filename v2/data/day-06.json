@@ -8,65 +8,6 @@
       "title": "[Apartment Sho → Ueno] Check-out dan penitipan koper",
       "tasks": [
         {
-          "id": "s17-26-0",
-          "text": "🧳 Pulang Sho dan packing. — Don Quijote Keikyu Kamata — Keikyu-Kamata",
-          "clock": "17 Jul · 22.35–22.42 JST · 7 menit",
-          "detail": "🧳 Pulang Sho dan packing. — Don Quijote Keikyu Kamata — Keikyu-Kamata Kereta satu stasiun yang berhenti di Kōjiya. Packing kosmetik agar mudah diperiksa di Narita. Jika belanja terlambat, cek kereta terakhir.",
-          "links": [
-            {
-              "url": "https://www.google.com/maps/search/?api=1&query=35.554844%2C139.734501",
-              "label": "Buka lokasi di Google Maps"
-            },
-            {
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Don%20Quijote%20Keikyu%20Kamata&destination=35.554844%2C139.734501&travelmode=transit",
-              "label": "Buka navigasi Google Maps"
-            }
-          ],
-          "critical": false,
-          "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/092.jpg.webp",
-          "editorialNotes": [
-            "Setelah kembali, pisahkan pakaian kotor, oleh-oleh, kosmetik dan barang tax-free untuk check-out."
-          ]
-        },
-        {
-          "id": "s17-26-1",
-          "text": "🚆 Naik Keikyu Airport Line satu stasiun ke Kōjiya.",
-          "clock": "17 Jul · 22.42–22.56 JST · 14 menit",
-          "detail": "🚆 Naik Keikyu Airport Line satu stasiun ke Kōjiya. IC dewasa/orang: Keikyu ¥150–180 (Rp17.100–20.520)",
-          "links": [],
-          "critical": false,
-          "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/chat-ec9bab5f2382b7c6a85aaca7.jpg.webp",
-          "stepCost": "IC dewasa/orang: Keikyu ¥150–180 (Rp17.100–20.520)"
-        },
-        {
-          "id": "s17-26-3",
-          "text": "🚶 Jalan 7 menit → Apartemen Sho (titik perkiraan) — konfirmasi alamat Sho",
-          "clock": "17 Jul · 22.56–23.00 JST · 4 menit",
-          "detail": "🚶 Jalan 7 menit → Apartemen Sho (titik perkiraan) — konfirmasi alamat Sho",
-          "links": [],
-          "critical": false,
-          "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/007.jpg.webp",
-          "photoMatch": "category"
-        },
-        {
-          "id": "s17-26-booking",
-          "text": "H-1 · sebelum tidur — Cek tiket kereta Narita jika memilih layanan reservasi; kereta reguler tidak wajib pesan H-1. Konfirmasi shuttle hotel.",
-          "clock": "H-1 · sebelum tidur",
-          "detail": "Cek tiket kereta Narita jika memilih layanan reservasi; kereta reguler tidak wajib pesan H-1. Konfirmasi shuttle hotel.",
-          "links": [],
-          "critical": false,
-          "optional": false,
-          "fixed": false,
-          "photoSrc": "foto/thumb/110.jpg.webp",
-          "photoMatch": "category"
-        },
-        {
           "id": "s18-0-0",
           "text": "🔑 Bangun, periksa apartemen dan persiapkan check-out.",
           "clock": "18 Jul · 06.30–06.37 JST · 7 menit",
@@ -202,27 +143,9 @@
           "stepCost": "Biaya: ¥1.500–3.500 (Rp171.000–399.000)"
         }
       ],
-      "cost": "Total: ¥2.700–5.500 (Rp307.800–627.000) + IC ¥603–733 (Rp68.742–83.562) / dewasa",
+      "cost": "Total: ¥2.700–5.500 (Rp307.800–627.000) + IC ¥453–553 (Rp51.642–63.042) / dewasa",
       "optional": false,
       "timelineGroups": [
-        {
-          "ids": [
-            "s17-26-0",
-            "s17-26-1",
-            "s17-26-3"
-          ],
-          "clock": "17 Jul · 22.35–23.00 JST · 25 menit",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-17"
-        },
-        {
-          "ids": [
-            "s17-26-booking"
-          ],
-          "clock": "H-1 · sebelum tidur",
-          "timeStatus": "flexible",
-          "calendarDate": "2027-07-17"
-        },
         {
           "ids": [
             "s18-0-0",
@@ -259,8 +182,101 @@
         "defaultEnabled": true
       },
       "narrative": {
-        "records": []
-      }
+        "records": [
+          {
+            "id": "photo-relocated-grouping",
+            "type": "photography",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "src": "foto/thumb/094.jpg.webp",
+                    "full": "foto/094.jpg",
+                    "alt": "[Kōjiya → Ueno] Kereta & loker",
+                    "credit": "Okiraku Goraku — gerbang Keikyu Kōjiya",
+                    "source": "https://okiraku-goraku.com/img/141225_01.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/chat-ec9bab5f2382b7c6a85aaca7.jpg.webp",
+                    "full": "foto/chat-ec9bab5f2382b7c6a85aaca7.jpg",
+                    "alt": "Keikyu-railway-KK12-Kojiya-station-sign-20210621-115843.jpg",
+                    "credit": "LERK — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-sign-20210621-115843.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-63b8e20a95bc44f8fb443dc2.jpg.webp",
+                    "full": "foto/chat-63b8e20a95bc44f8fb443dc2.jpg",
+                    "alt": "Kojiya-Sta-Platform-201608.JPG",
+                    "credit": "Nyao148 — CC BY-SA 3.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Kojiya-Sta-Platform-201608.JPG"
+                  },
+                  {
+                    "src": "foto/thumb/chat-c6445f5fe36610e6c89af8f4.jpg.webp",
+                    "full": "foto/chat-c6445f5fe36610e6c89af8f4.jpg",
+                    "alt": "Keikyu-railway-KK13-Otorii-station-sign-20190122-132342.jpg",
+                    "credit": "LERK — CC BY-SA 4.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK13-Otorii-station-sign-20190122-132342.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-8a7a07c7195e9c1603349bbe.jpg.webp",
+                    "full": "foto/chat-8a7a07c7195e9c1603349bbe.jpg",
+                    "alt": "Kid's Holiday Packing List.jpg",
+                    "credit": "Familydestinationsguide.com Images — CC BY 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Kid%27s_Holiday_Packing_List.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-f64c096616f5e0d61cd85dcd.jpg.webp",
+                    "full": "foto/chat-f64c096616f5e0d61cd85dcd.jpg",
+                    "alt": "Packing for a Family Vacation.jpg",
+                    "credit": "Familydestinationsguide.com Images — CC BY 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Packing_for_a_Family_Vacation.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/chat-4aa0c60b95cdee71a3d41bf3.jpg.webp",
+                    "full": "foto/chat-4aa0c60b95cdee71a3d41bf3.jpg",
+                    "alt": "Father Packing Kid's Luggage for Holiday.jpg",
+                    "credit": "Familydestinationsguide.com Images — CC BY 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Father_Packing_Kid%27s_Luggage_for_Holiday.jpg"
+                  },
+                  {
+                    "src": "foto/thumb/external-abf73ee769908ed32ff4023f.jpg.webp",
+                    "full": "foto/external-abf73ee769908ed32ff4023f.jpg",
+                    "alt": "Loker Keisei-Ueno — Bigfang",
+                    "credit": "Loker Keisei-Ueno — Bigfang",
+                    "source": "https://www.bigfang.tw/blog/post/keisei-ueno-station"
+                  },
+                  {
+                    "src": "foto/thumb/007.jpg.webp",
+                    "full": "foto/007.jpg",
+                    "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
+                    "credit": "Wikimedia Commons — Kōjiya south station building",
+                    "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/028.jpg.webp",
+                    "full": "foto/028.jpg",
+                    "alt": "Contoh onigiri konbini untuk sarapan",
+                    "credit": "Wikimedia Commons: Onigiri at a convenience store by typester in Kamakura.jpg — typester from Kamakura , Kanagawa — CC BY-SA 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:Onigiri_at_a_convenience_store_by_typester_in_Kamakura.jpg",
+                    "sourceArchive": "KREDIT_FOTO.csv"
+                  },
+                  {
+                    "src": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
+                    "full": "foto/chat-ca6319cb73f10068e996169b.jpg",
+                    "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg",
+                    "credit": "othree — CC BY 2.0",
+                    "source": "https://commons.wikimedia.org/wiki/File:2013-04-04_Platforms_of_Shinagawa_Station_(Keikyu).jpg"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "costBeforeCrossDayFix": "Total: ¥2.700–5.500 (Rp307.800–627.000) + IC ¥603–733 (Rp68.742–83.562) / dewasa"
     },
     {
       "id": "s18-2",
@@ -366,102 +382,6 @@
                     "credit": "Referensi foto sebelumnya — commons.wikimedia.org",
                     "source": "https://commons.wikimedia.org/wiki/File:Lotus_Flower_(19989976003).jpg",
                     "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-                  },
-                  {
-                    "src": "foto/thumb/094.jpg.webp",
-                    "full": "foto/094.jpg",
-                    "alt": "[Kōjiya → Ueno] Kereta & loker",
-                    "credit": "Okiraku Goraku — gerbang Keikyu Kōjiya",
-                    "source": "https://okiraku-goraku.com/img/141225_01.jpg",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/chat-ec9bab5f2382b7c6a85aaca7.jpg.webp",
-                    "full": "foto/chat-ec9bab5f2382b7c6a85aaca7.jpg",
-                    "alt": "Keikyu-railway-KK12-Kojiya-station-sign-20210621-115843.jpg",
-                    "credit": "LERK — CC BY-SA 4.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-sign-20210621-115843.jpg"
-                  },
-                  {
-                    "src": "foto/thumb/chat-63b8e20a95bc44f8fb443dc2.jpg.webp",
-                    "full": "foto/chat-63b8e20a95bc44f8fb443dc2.jpg",
-                    "alt": "Kojiya-Sta-Platform-201608.JPG",
-                    "credit": "Nyao148 — CC BY-SA 3.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Kojiya-Sta-Platform-201608.JPG"
-                  },
-                  {
-                    "src": "foto/thumb/chat-c6445f5fe36610e6c89af8f4.jpg.webp",
-                    "full": "foto/chat-c6445f5fe36610e6c89af8f4.jpg",
-                    "alt": "Keikyu-railway-KK13-Otorii-station-sign-20190122-132342.jpg",
-                    "credit": "LERK — CC BY-SA 4.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK13-Otorii-station-sign-20190122-132342.jpg"
-                  },
-                  {
-                    "src": "foto/thumb/092.jpg.webp",
-                    "full": "foto/092.jpg",
-                    "alt": "[Kamata → Kōjiya] Pulang Sho",
-                    "credit": "Wikimedia Commons — papan Kōjiya",
-                    "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-sign-20150630.jpg",
-                    "sourceArchive": "Canonical Commons file page matched to legacy image URL"
-                  },
-                  {
-                    "src": "foto/thumb/chat-8a7a07c7195e9c1603349bbe.jpg.webp",
-                    "full": "foto/chat-8a7a07c7195e9c1603349bbe.jpg",
-                    "alt": "Kid's Holiday Packing List.jpg",
-                    "credit": "Familydestinationsguide.com Images — CC BY 2.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Kid%27s_Holiday_Packing_List.jpg"
-                  },
-                  {
-                    "src": "foto/thumb/chat-f64c096616f5e0d61cd85dcd.jpg.webp",
-                    "full": "foto/chat-f64c096616f5e0d61cd85dcd.jpg",
-                    "alt": "Packing for a Family Vacation.jpg",
-                    "credit": "Familydestinationsguide.com Images — CC BY 2.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Packing_for_a_Family_Vacation.jpg"
-                  },
-                  {
-                    "src": "foto/thumb/chat-4aa0c60b95cdee71a3d41bf3.jpg.webp",
-                    "full": "foto/chat-4aa0c60b95cdee71a3d41bf3.jpg",
-                    "alt": "Father Packing Kid's Luggage for Holiday.jpg",
-                    "credit": "Familydestinationsguide.com Images — CC BY 2.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Father_Packing_Kid%27s_Luggage_for_Holiday.jpg"
-                  },
-                  {
-                    "src": "foto/thumb/external-abf73ee769908ed32ff4023f.jpg.webp",
-                    "full": "foto/external-abf73ee769908ed32ff4023f.jpg",
-                    "alt": "Loker Keisei-Ueno — Bigfang",
-                    "credit": "Loker Keisei-Ueno — Bigfang",
-                    "source": "https://www.bigfang.tw/blog/post/keisei-ueno-station"
-                  },
-                  {
-                    "src": "foto/thumb/007.jpg.webp",
-                    "full": "foto/007.jpg",
-                    "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)",
-                    "credit": "Wikimedia Commons — Kōjiya south station building",
-                    "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK12-Kojiya-station-building-south-20210618-131616.jpg",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/110.jpg.webp",
-                    "full": "foto/110.jpg",
-                    "alt": "[Narita] Shuttle menuju T1",
-                    "credit": "Toyoko Inn — shuttle Narita",
-                    "source": "https://www.toyoko-inn.com/search/detail/00288/",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/028.jpg.webp",
-                    "full": "foto/028.jpg",
-                    "alt": "Contoh onigiri konbini untuk sarapan",
-                    "credit": "Wikimedia Commons: Onigiri at a convenience store by typester in Kamakura.jpg — typester from Kamakura , Kanagawa — CC BY-SA 2.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:Onigiri_at_a_convenience_store_by_typester_in_Kamakura.jpg",
-                    "sourceArchive": "KREDIT_FOTO.csv"
-                  },
-                  {
-                    "src": "foto/thumb/chat-ca6319cb73f10068e996169b.jpg.webp",
-                    "full": "foto/chat-ca6319cb73f10068e996169b.jpg",
-                    "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg",
-                    "credit": "othree — CC BY 2.0",
-                    "source": "https://commons.wikimedia.org/wiki/File:2013-04-04_Platforms_of_Shinagawa_Station_(Keikyu).jpg"
                   }
                 ]
               },
@@ -2352,42 +2272,6 @@
               {
                 "type": "paragraph",
                 "text": "Referensi jadwal awal: shuttle menuju bandara pukul 04.20, 04.50, 05.10 dan seterusnya. Kursi berdasarkan urutan kedatangan; tunggu di lobi sebelum keberangkatan dan konfirmasi jadwal hotel terpilih."
-              }
-            ]
-          },
-          {
-            "id": "relocated-s19-8-topic-2",
-            "type": "recommendation",
-            "title": "Tax-free kosmetik Jepang — sebelum keberangkatan dari Narita",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/r_nlVYPVnB7i71P5JVF0zTM_Ijs4kEWeu86hXxWyUT9pVOv63KfjqncsNB5IPi-1WIyoTh2MvcOYb0g_M94H3lhvZ9R2OU0nyoLdjAhGPAAiKLIyhssm4-suPAsXMSfVTaH81w-IpWNkfWcXLOoH3CyOklb9l-5pUnszK0gV87o?purpose=inline",
-                    "alt": "Japan Travel 2026 — Every Policy Change You Need to Know (Taxes, Tax-Free, JR Pass) | Awesomble"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/9iVJKYBRQh7a_pVLNowMUtM97RLRl-3z1Rqjkh-OL9lW_KKg9cymEvcBMY-YR6hODZJXbjFa4SdbJzmWyjrIw1pC8Dcm3PRPWa0dsFEraV7Z8ZrewmQEgewUIhdoIfEXkLCtKzwcncQuFcQoNBNjTvHYhLKURYJJPh2lirgoLEI?purpose=inline",
-                    "alt": "【一時帰国中】免税で買い物で節約上手！ドン・キホーテならクーポンでさらにお得 | うさみライフ"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/2P_3FfLSlt1XHqMgu8OsKUiWIeDsWYuBNMxtLDCg-wwmQH99SU2KmVU_463hZTPJYBADnNiftwVZU42iY7hnONIWK68WlWaYSoDVbRJXWxKAiPk7bsTDo7M13eW-04w0vneu8mktDMUicxmbRUNkHORpDaKDju7YE7gi8qvzTd4?purpose=inline",
-                    "alt": "Departure procedure: International flights | NARITA INTERNATIONAL AIRPORT"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/1NKPIpJG2U6mHYXRxdGRaP6ExNRNJ6NtxCgOgbq5FjeRt5G4TXOfQ7g2WEPejw-elq42kn1oKtk7dJ5t2l2gGXqKc4pXTDqVPnFh97H8V7dUr4DiASFkKzJU1A32ZRK_JBXyLWbXDMNJOMYgDmYbAoxxbSuJUj53lFx0bGxycNs?purpose=inline",
-                    "alt": "2026 日本退稅新制懶人包！11 月起全面改機場退稅，3 大流程、隱藏變動一次看 | 美食旅遊 | udn 女子漾"
-                  },
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/fjgFK0OO-zNPgv923p_X-3WbUry6QbVNE2bnhjVHHIbo39LaOz0FFOlM1t5PIQrFiaTPLx43ARokP1e9BBCMFhJZba9E2daNmDvm6G_t_dFbmIi5jCOGiY5RXZt9vvDcqGv171mjc1u5vlI8chjLQCLnnyfX6RooGC4Cv7qKcFs?purpose=inline",
-                    "alt": "海外在住者必見！一時帰国時に免税で買い物をするときの流れ | 旅と私とドイツ"
-                  }
-                ]
-              },
-              {
-                "type": "paragraph",
-                "text": "Sejak 1 November 2026, Jepang menerapkan metode pengembalian pajak yang baru. Ketika membeli kosmetik di toko tax-free yang berpartisipasi, Vina membayar harga termasuk pajak terlebih dahulu. Pengembalian diproses setelah Customs memastikan barang yang dibeli benar-benar dibawa keluar Jepang."
               }
             ]
           }
