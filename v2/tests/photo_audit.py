@@ -9,9 +9,9 @@ photos += extras['accommodation']['photos'] + extras['cover']['photos']
 unique={p['src']:p for p in photos}
 rows=[]
 for p in unique.values():
-    credit=p.get('credit','')
-    hint=bool(re.search(r'\b(?:CC\s*BY|CC0|public domain|by-nc-nd)\b',credit,re.I))
-    rows.append({'thumbnail':p['src'],'full':p.get('full',''),'credit':credit,'source':p.get('source',''),'license_hint':hint,'review_status':'unverified'})
+	credit=p.get('credit','')
+	hint=bool(re.search(r'\b(?:CC\s*BY|CC0|public domain|by-nc-nd)\b',credit,re.I))
+	rows.append({'thumbnail':p['src'],'full':p.get('full',''),'credit':credit,'source':p.get('source',''),'license_hint':hint,'review_status':'unverified'})
 report={'references':len(photos),'unique':len(rows),'missing_credit':sum(not r['credit'] for r in rows),'missing_source':sum(not r['source'] for r in rows),'license_hint':sum(r['license_hint'] for r in rows),'verified_permissions':0,'photos':rows}
 if __name__=='__main__':
-    print(json.dumps(report,ensure_ascii=False,indent=2))
+	print(json.dumps(report,ensure_ascii=False,indent=2))
