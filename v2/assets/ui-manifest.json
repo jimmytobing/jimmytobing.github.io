@@ -1,57 +1,57 @@
 {
-  "versions": {
-    "tailwind": "4.1.11",
-    "daisyui": "5.0.43",
-    "lucide": "0.468.0"
-  },
-  "files": {
-    "vendor/daisyui.css": {
-      "sha256": "903514adab62d1eb0c789a4a0fa72f6e34054f4206372843cdcc6bbf00177a97",
-      "bytes": 796110
-    },
-    "vendor/lucide.min.js": {
-      "sha256": "3411692820cb8d47543f69496aa25fd603a358f4498046f41c508a5a3342210e",
-      "bytes": 357796
-    },
-    "vendor/LICENSE-daisyui": {
-      "sha256": "8709e3ac65c84637c422dc8082b893d9997fce093751c77b2f1983bf29dbf9ea",
-      "bytes": 1071
-    },
-    "vendor/LICENSE-lucide": {
-      "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc",
-      "bytes": 880
-    },
-    "vendor/LICENSE-tailwind": {
-      "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985",
-      "bytes": 1071
-    },
-    "assets/tailwind.min.css": {
-      "sha256": "ab110fd397eb56314357d4b18bb629ab167f18e1fe3cde002121d0df9c985692",
-      "bytes": 10862
-    },
-    "assets/Quicksand.woff2": {
-      "sha256": "c9e5ca9e7ae93e715ddddaa4ffb04b984b22715f563a0d2ca41a7c155515f497",
-      "bytes": 52576
-    },
-    "assets/OFL-Quicksand.txt": {
-      "sha256": "14d28541780d90f6577bb7abcc6f005bf6969614294e75c82abb8758a696ad46",
-      "bytes": 4445
-    },
-    "assets/icon-192.png": {
-      "sha256": "9929dfab9440b9c097905d04bb4df3bfd08755198c985f47c8e4030ed80ad52f",
-      "bytes": 856
-    },
-    "assets/icon-512.png": {
-      "sha256": "ede03e3326f60bc26f3f3b0380113f94bb1ca96f60de3048f1f1ac1ae6d0bbca",
-      "bytes": 2950
-    },
-    "assets/icon-maskable-512.png": {
-      "sha256": "53f5ac7a674cfe2c6a75a3ea82fbafedce090ab3303955e9bc13929b48972872",
-      "bytes": 2553
-    },
-    "assets/apple-touch-icon.png": {
-      "sha256": "d21371a73a0762fa446351f11818da245a4fd988e6c5a22d08edd3464dcc057c",
-      "bytes": 818
-    }
-  }
+	"versions": {
+		"tailwind": "4.1.11",
+		"daisyui": "5.0.43",
+		"lucide": "0.468.0"
+	},
+	"files": {
+		"vendor/daisyui.css": {
+			"sha256": "903514adab62d1eb0c789a4a0fa72f6e34054f4206372843cdcc6bbf00177a97",
+			"bytes": 796110
+		},
+		"vendor/lucide.min.js": {
+			"sha256": "3411692820cb8d47543f69496aa25fd603a358f4498046f41c508a5a3342210e",
+			"bytes": 357796
+		},
+		"vendor/LICENSE-daisyui": {
+			"sha256": "8709e3ac65c84637c422dc8082b893d9997fce093751c77b2f1983bf29dbf9ea",
+			"bytes": 1071
+		},
+		"vendor/LICENSE-lucide": {
+			"sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc",
+			"bytes": 880
+		},
+		"vendor/LICENSE-tailwind": {
+			"sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985",
+			"bytes": 1071
+		},
+		"assets/tailwind.min.css": {
+			"sha256": "ab110fd397eb56314357d4b18bb629ab167f18e1fe3cde002121d0df9c985692",
+			"bytes": 10862
+		},
+		"assets/Quicksand.woff2": {
+			"sha256": "c9e5ca9e7ae93e715ddddaa4ffb04b984b22715f563a0d2ca41a7c155515f497",
+			"bytes": 52576
+		},
+		"assets/OFL-Quicksand.txt": {
+			"sha256": "14d28541780d90f6577bb7abcc6f005bf6969614294e75c82abb8758a696ad46",
+			"bytes": 4445
+		},
+		"assets/icon-192.png": {
+			"sha256": "9929dfab9440b9c097905d04bb4df3bfd08755198c985f47c8e4030ed80ad52f",
+			"bytes": 856
+		},
+		"assets/icon-512.png": {
+			"sha256": "ede03e3326f60bc26f3f3b0380113f94bb1ca96f60de3048f1f1ac1ae6d0bbca",
+			"bytes": 2950
+		},
+		"assets/icon-maskable-512.png": {
+			"sha256": "53f5ac7a674cfe2c6a75a3ea82fbafedce090ab3303955e9bc13929b48972872",
+			"bytes": 2553
+		},
+		"assets/apple-touch-icon.png": {
+			"sha256": "d21371a73a0762fa446351f11818da245a4fd988e6c5a22d08edd3464dcc057c",
+			"bytes": 818
+		}
+	}
 }
