@@ -13,10 +13,15 @@ ROOT.mkdir(exist_ok=True)
 Image.MAX_IMAGE_PIXELS = 50000000
 catalogs = [Path("v2/data/xperince.json")]
 docs = {p: json.loads(p.read_text(encoding="utf-8")) for p in catalogs}
+report_path = Path("v2/data/baseline-photo-report.json")
+previous = json.loads(report_path.read_text(encoding="utf-8")) if report_path.exists() else {}
 urls = sorted({p["url"] for d in docs.values() for p in d["photos"]
 	if p.get("url", "").startswith("https://images.openai.com/static-rsc-4/")})
 
 def localize(url):
+	old = previous.get(url, {})
+	if old.get("status") == "local" and Path(old.get("path", "__missing__")).is_file() and Path(old.get("thumb", "__missing__")).is_file():
+		return url, old
 	try:
 		with requests.get(url, stream=True, timeout=(8, 15)) as response:
 			response.raise_for_status()
