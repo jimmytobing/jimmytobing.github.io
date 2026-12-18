@@ -34,7 +34,11 @@ for(const d of current){
 const photos=new Set(z.photos.filter(p=>p.src).map(p=>p.src));
 for(const t of z.tasks){assert.ok(t.id&&t.text&&t.detail,'Missing task fields');if(t.photoSrc)assert.ok(photos.has(t.photoSrc),'Missing image '+t.id);for(const l of t.links||[])assert.ok(/^https?:\/\//.test(l.url)&&l.label,'Malformed task link '+t.id)}
 for(const p of z.photos)assert.ok(p.alt&&((p.src&&p.full)||/^https:\/\//.test(p.url||'')),'Incomplete photo');
-assert.deepEqual(unique(a.photos),unique(z.photos),'Unique photo metadata lost');
+// Preserve every baseline photo metadata entry; allow additive enrichment.
+const currentPhotoMetadata=new Set(unique(z.photos));
+for(const photo of unique(a.photos)){
+	assert.ok(currentPhotoMetadata.has(photo),'Baseline photo metadata lost: '+photo.slice(0,160));
+}
 containsAll(a.blocks,z.blocks,'Narrative text/link blocks lost');
 containsAll(a.titles,z.titles,'Narrative titles lost');
 same(a.headings,z.headings,'Group titles lost');
