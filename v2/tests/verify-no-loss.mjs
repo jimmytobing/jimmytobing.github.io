@@ -48,4 +48,6 @@ const html=readFileSync(join(root,'v2/index.html'),'utf8'),app=readFileSync(join
 const version=html.match(/<title>Family Adventure (\d+\.\d+)/)?.[1];assert.ok(version,'Missing version');
 assert.ok(app.includes('Family Adventure '+version),'Header version mismatch');
 assert.ok(sw.includes('family-trip-v2-preview-'+version.split('.')[1]),'Cache version mismatch');
+const manifest=JSON.parse(readFileSync(join(root,'v2/manifest.webmanifest'),'utf8'));
+assert.ok(manifest.name.includes('Family Adventure '+version),'Manifest version mismatch');
 console.log('PASS: '+JSON.stringify({version,days:8,groups:34,activities:z.activities.length,tasks:z.tasks.length,uniquePhotos:unique(z.photos).length,photoPlacements:z.photos.length,baselinePhotoPlacements:a.photos.length,migratedStepCosts:migrated.size,optionalScenarios:scenarios}));
