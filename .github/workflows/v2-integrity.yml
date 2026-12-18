@@ -7,6 +7,7 @@ on:
       - 'v2/src/**'
       - 'v2/index.html'
       - 'v2/sw.js'
+      - 'v2/manifest.webmanifest'
       - 'v2/tests/**'
       - '.github/workflows/v2-integrity.yml'
   pull_request:
@@ -15,6 +16,7 @@ on:
       - 'v2/src/**'
       - 'v2/index.html'
       - 'v2/sw.js'
+      - 'v2/manifest.webmanifest'
       - 'v2/tests/**'
   workflow_dispatch:
 jobs:
