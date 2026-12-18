@@ -25,7 +25,8 @@
           "critical": true,
           "optional": false,
           "fixed": false,
-          "photoSrc": "foto/thumb/001.jpg.webp"
+          "photoSrc": "foto/thumb/001.jpg.webp",
+          "stepCost": "Biaya antar bandara: sesuai kebutuhan"
         },
         {
           "id": "s13-0-1",
@@ -94,7 +95,8 @@
           "critical": false,
           "optional": false,
           "fixed": false,
-          "photoSrc": "foto/thumb/chat-dd1ab32b7041901197e11854.jpg.webp"
+          "photoSrc": "foto/thumb/chat-dd1ab32b7041901197e11854.jpg.webp",
+          "stepCost": "Biaya makan: sesuai kebutuhan"
         },
         {
           "id": "s13-1-2",
@@ -122,7 +124,8 @@
           "critical": true,
           "optional": false,
           "fixed": true,
-          "photoSrc": "foto/thumb/003.jpg.webp"
+          "photoSrc": "foto/thumb/003.jpg.webp",
+          "stepCost": "Tiket penerbangan: sudah dianggarkan"
         },
         {
           "id": "s13-2-1",
@@ -134,7 +137,8 @@
           "optional": false,
           "fixed": false,
           "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
-          "photoMatch": "context"
+          "photoMatch": "context",
+          "stepCost": "Snack/minuman opsional: sesuai kebutuhan"
         },
         {
           "id": "s13-2-2",
@@ -213,7 +217,8 @@
           "optional": false,
           "fixed": false,
           "photoSrc": "foto/thumb/chat-9f991b6993e9fc21d71cb463.jpg.webp",
-          "photoMatch": "context"
+          "photoMatch": "context",
+          "stepCost": "Snack opsional: sesuai kebutuhan"
         },
         {
           "id": "s13-3-5",
@@ -266,7 +271,8 @@
           "optional": false,
           "fixed": false,
           "photoSrc": "foto/thumb/chat-8a50c0c1ece2557d8287cbb1.jpg.webp",
-          "photoMatch": "category"
+          "photoMatch": "category",
+          "stepCost": "Makanan opsional: sesuai kebutuhan"
         },
         {
           "id": "s13-4-2",
