@@ -723,7 +723,8 @@
           "optional": false,
           "fixed": false,
           "photoSrc": "foto/thumb/051.jpg.webp",
-          "photoMatch": "context"
+          "photoMatch": "context",
+          "stepCost": "Belanja opsional: sesuai kebutuhan"
         },
         {
           "id": "s16-6-1-sub1",
@@ -1774,7 +1775,8 @@
           "optional": false,
           "fixed": false,
           "photoSrc": "foto/thumb/chat-acdf2bc66258ca5e967696a0.jpg.webp",
-          "photoMatch": "context"
+          "photoMatch": "context",
+          "stepCost": "IC Oedo Line: estimasi ¥178–220 / dewasa"
         },
         {
           "id": "s16-15-4",
