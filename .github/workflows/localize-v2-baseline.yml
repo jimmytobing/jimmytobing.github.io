@@ -1,6 +1,10 @@
 name: Localize V2 baseline photos
 on:
   workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - '.github/triggers/localize-v2-baseline.json'
 permissions:
   contents: write
 concurrency:
