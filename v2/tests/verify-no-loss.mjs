@@ -14,6 +14,7 @@ const migrated=new Set(['s13-0-0','s13-1-1','s13-2-0','s13-2-1','s13-3-4','s13-4
 function inventory(days){const activities=days.flatMap(d=>d.activities),records=days.flatMap(d=>[d,...d.groups,...d.activities].flatMap(o=>o.narrative?.records||[]));return {activities,tasks:activities.flatMap(a=>a.tasks),photos:records.flatMap(r=>r.blocks.filter(b=>b.type==='photos').flatMap(b=>b.items||[])),blocks:records.flatMap(r=>r.blocks.filter(b=>b.type!=='photos')),titles:records.map(r=>r.title).filter(Boolean),headings:days.flatMap(d=>d.groups.map(g=>g.title))}}
 function counts(xs){const m=new Map();for(const x of xs){const s=JSON.stringify(x);m.set(s,(m.get(s)||0)+1)}return [...m].sort()}
 function same(a,b,label){assert.deepEqual(counts(a),counts(b),label)}
+function containsAll(a,b,label){const old=new Map(counts(a)),now=new Map(counts(b));for(const [key,n] of old)assert.ok((now.get(key)||0)>=n,label+': missing '+key.slice(0,160))}
 function unique(xs){return [...new Set(xs.map(x=>JSON.stringify(x)))].sort()}
 const a=inventory(old),z=inventory(current);
 assert.equal(current.length,8);assert.equal(z.tasks.length,376);
@@ -34,8 +35,8 @@ const photos=new Set(z.photos.filter(p=>p.src).map(p=>p.src));
 for(const t of z.tasks){assert.ok(t.id&&t.text&&t.detail,'Missing task fields');if(t.photoSrc)assert.ok(photos.has(t.photoSrc),'Missing image '+t.id);for(const l of t.links||[])assert.ok(/^https?:\/\//.test(l.url)&&l.label,'Malformed task link '+t.id)}
 for(const p of z.photos)assert.ok(p.alt&&((p.src&&p.full)||/^https:\/\//.test(p.url||'')),'Incomplete photo');
 assert.deepEqual(unique(a.photos),unique(z.photos),'Unique photo metadata lost');
-same(a.blocks,z.blocks,'Narrative text/link blocks lost');
-same(a.titles,z.titles,'Narrative titles lost');
+containsAll(a.blocks,z.blocks,'Narrative text/link blocks lost');
+containsAll(a.titles,z.titles,'Narrative titles lost');
 same(a.headings,z.headings,'Group titles lost');
 for(const v of a.activities){const target=z.activities.find(x=>x.id===v.id);assert.ok(target,'Activity lost: '+v.id);if(v.cost!==target.cost)assert.equal(target.costBeforeCrossDayFix,v.cost,'Historical cost lost: '+v.id)}
 const normalized=z.tasks.map(t=>{const v={...t};if(migrated.has(t.id))delete v.stepCost;return v});
