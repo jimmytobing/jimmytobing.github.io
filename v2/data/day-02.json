@@ -2476,50 +2476,6 @@
                 "text": "Referensi awal: PARCO lantai 6 buka sampai pukul 21.00; periksa kembali jadwal 2027."
               }
             ]
-          },
-          {
-            "id": "shibuya-topic-8",
-            "type": "information",
-            "title": "[Shibuya] SHIBUYA109",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "30–45 menit. Fashion, aksesori dan tren remaja perempuan. Cocok untuk Gracia."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/OSHp4_YJ-JYUugFNQLHmkn4tfW1tapdVioWSNqOjGL1h6Fa-s7jbi-d-MEbTETpEgnyHhhFv8mh3YrzNieXAO3bSDqXLP4FfyHLk8MgGTBRzmi_MLWOJjq9Lels88OdQ8QRivxGqtmW9NCSApIrhMMegCwwKTZvZWscbAzyiLkg?purpose=inline",
-                    "alt": "ギャルの聖地から“推し活”の聖地へ　K-POPやアイドルのポップアップで活路を見出したSHIBUYA109と渋谷の今  | オリコンニュース（ORICON NEWS）"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "shibuya-topic-9",
-            "type": "information",
-            "title": "[Shibuya] MIYASHITA PARK",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "45–60 menit. Mall modern, fashion, restoran dan rooftop park."
-              },
-              {
-                "type": "paragraph",
-                "text": "Keduanya merupakan alternatif pengganti Omotesando Hills, HOKA, atau kafe sakura, bukan kunjungan wajib tambahan."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/Cl-yzDYAx1Zy9AuPHXMQRvqwT8aNQSJL7Al-QeyU-wCZdXKzpS59udhlZx8cmHLBxaq4Q7nd2yrzVezbhuCUZ2Op1-qv0B1ys30jzEVNka7C9WGsqq4YlgnS1OzVFq87_xqbKewG8BvWuG3iukbEvl-AefQQPAUPjO8v-OO20ZY?purpose=inline",
-                    "alt": "宮下公園が生まれ変わった！ 進化する渋谷の新たな魅力を探ってみた ｜ ガジェット通信 GetNews"
-                  }
-                ]
-              }
-            ]
           }
         ]
       }
@@ -2743,93 +2699,6 @@
                     "label": "Buka lokasi di Google Maps"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "topic-2",
-            "type": "recommendation",
-            "title": "Shopping guide khusus Vina",
-            "blocks": [
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/zq3fGmzdqZxOthi1UyX0C0l2LXLIDuGDD6Y10jd9FfcadlXVK2U_4LgwfL7QgYAuMiX2uKM0WlnAcWFWCoidFWZ-oo2YECOAsv4yN13itpQklHeK4SSclLHxo9vrDR6D_rc2rVWGUcDtxa3PJjOD0_Y6ogRoGIMWogv_utaa2q8?purpose=inline",
-                    "alt": "Matsumoto Kiyoshi Ginza 5th in Tokyo | Ask Anything"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-3",
-            "type": "recommendation",
-            "title": "Sunscreen Jepang",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Anessa Perfect UV, Biore UV Aqua Rich dan Skin Aqua. Bandingkan ukuran dan harga per mililiter, bukan sekadar harga satu botol."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/fB0bUINtxCGM9gPaS0BvVus1j_fdC0-WQ94eB0g5z_jLaf_DsBnf77INbtEf8MUdSxkQSA6zpm3FCo6SLxhkTkoe1DQV7-MWa5oQvpdCACTTFp-4RF5WzbKPdriP-zpazIROFlQPRTMTDcaDbDrBCb7l6Yt0gdtBJ3cYw9xy-6E?purpose=inline",
-                    "alt": "Shopee Brasil | Ofertas incríveis. Melhores preços do mercado"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-4",
-            "type": "recommendation",
-            "title": "Skincare",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Hada Labo, Melano CC, Senka dan produk yang sulit ditemukan di Indonesia."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/G0NuMLR34jieWLWt1XssZmicsx7fhr-cZiK6A0-NjLwWtxAfNwd2ZxCLhbOyKvP6lLSZldqrQAF-l4rx2en6FBmhAMYb-iDZoDKXYjX55-ElB5No-zgjZM5Hoj-6MiTfwIrwXdrqoR4kwdq5jHxDSRodZG1fPbSypNuCEOb0D5Y?purpose=inline",
-                    "alt": "【キャンメイク・セザンヌ】この夏発売の新作を一挙見せ！スウォッチ付き【新作コスメニュース】｜美容メディアVOCE（ヴォーチェ）"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "topic-5",
-            "type": "recommendation",
-            "title": "Makeup",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Canmake, Cezanne dan KATE. Cari warna yang cocok, periksa tester jika tersedia, dan foto harga untuk perbandingan."
-              },
-              {
-                "type": "photos",
-                "items": [
-                  {
-                    "url": "https://images.openai.com/static-rsc-4/crvnZCoR4tkznlSN98NUjx_SEIHaZYer9SGx91P5Itcfnq4l56dtumokQTYVZVG9qOybptIS5ObViMHhVAJ-_tJtjnGZjcKtzcQ799FbTbT8AT1DO_DpXRL8l-w_qr1ZCzvXuyS8Mj7hg2hmhW0Ucz2qhjlWCvDw2CuxRebXOvk?purpose=inline",
-                    "alt": "MEGA Don Quijote Shibuya Honten: Tokyo's Largest One-Stop Shop for All Your Needs | BringYou"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "shibuya-topic-6",
-            "type": "recommendation",
-            "title": "Oleh-oleh",
-            "blocks": [
-              {
-                "type": "paragraph",
-                "text": "KitKat berbagai rasa, Pocky, snack khas Jepang serta hadiah kecil untuk keluarga di Indonesia."
               }
             ]
           }
@@ -3190,7 +3059,146 @@
       "id": "day-2-group-5",
       "title": "Malam: Shibuya, special for Vina, Gracia & Angel",
       "narrative": {
-        "records": []
+        "records": [
+          {
+            "id": "shibuya-topic-8",
+            "type": "information",
+            "title": "[Shibuya] SHIBUYA109",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "30–45 menit. Fashion, aksesori dan tren remaja perempuan. Cocok untuk Gracia."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/OSHp4_YJ-JYUugFNQLHmkn4tfW1tapdVioWSNqOjGL1h6Fa-s7jbi-d-MEbTETpEgnyHhhFv8mh3YrzNieXAO3bSDqXLP4FfyHLk8MgGTBRzmi_MLWOJjq9Lels88OdQ8QRivxGqtmW9NCSApIrhMMegCwwKTZvZWscbAzyiLkg?purpose=inline",
+                    "alt": "ギャルの聖地から“推し活”の聖地へ　K-POPやアイドルのポップアップで活路を見出したSHIBUYA109と渋谷の今  | オリコンニュース（ORICON NEWS）"
+                  }
+                ]
+              }
+            ],
+            "status": "alternative"
+          },
+          {
+            "id": "shibuya-topic-9",
+            "type": "information",
+            "title": "[Shibuya] MIYASHITA PARK",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "45–60 menit. Mall modern, fashion, restoran dan rooftop park."
+              },
+              {
+                "type": "paragraph",
+                "text": "Keduanya merupakan alternatif pengganti Omotesando Hills, HOKA, atau kafe sakura, bukan kunjungan wajib tambahan."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/Cl-yzDYAx1Zy9AuPHXMQRvqwT8aNQSJL7Al-QeyU-wCZdXKzpS59udhlZx8cmHLBxaq4Q7nd2yrzVezbhuCUZ2Op1-qv0B1ys30jzEVNka7C9WGsqq4YlgnS1OzVFq87_xqbKewG8BvWuG3iukbEvl-AefQQPAUPjO8v-OO20ZY?purpose=inline",
+                    "alt": "宮下公園が生まれ変わった！ 進化する渋谷の新たな魅力を探ってみた ｜ ガジェット通信 GetNews"
+                  }
+                ]
+              }
+            ],
+            "status": "alternative"
+          },
+          {
+            "id": "topic-2",
+            "type": "recommendation",
+            "title": "Shopping guide khusus Vina",
+            "blocks": [
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/zq3fGmzdqZxOthi1UyX0C0l2LXLIDuGDD6Y10jd9FfcadlXVK2U_4LgwfL7QgYAuMiX2uKM0WlnAcWFWCoidFWZ-oo2YECOAsv4yN13itpQklHeK4SSclLHxo9vrDR6D_rc2rVWGUcDtxa3PJjOD0_Y6ogRoGIMWogv_utaa2q8?purpose=inline",
+                    "alt": "Matsumoto Kiyoshi Ginza 5th in Tokyo | Ask Anything"
+                  }
+                ]
+              }
+            ],
+            "status": "shopping-guide"
+          },
+          {
+            "id": "topic-3",
+            "type": "recommendation",
+            "title": "Sunscreen Jepang",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Anessa Perfect UV, Biore UV Aqua Rich dan Skin Aqua. Bandingkan ukuran dan harga per mililiter, bukan sekadar harga satu botol."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/fB0bUINtxCGM9gPaS0BvVus1j_fdC0-WQ94eB0g5z_jLaf_DsBnf77INbtEf8MUdSxkQSA6zpm3FCo6SLxhkTkoe1DQV7-MWa5oQvpdCACTTFp-4RF5WzbKPdriP-zpazIROFlQPRTMTDcaDbDrBCb7l6Yt0gdtBJ3cYw9xy-6E?purpose=inline",
+                    "alt": "Shopee Brasil | Ofertas incríveis. Melhores preços do mercado"
+                  }
+                ]
+              }
+            ],
+            "status": "shopping-guide"
+          },
+          {
+            "id": "topic-4",
+            "type": "recommendation",
+            "title": "Skincare",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Hada Labo, Melano CC, Senka dan produk yang sulit ditemukan di Indonesia."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/G0NuMLR34jieWLWt1XssZmicsx7fhr-cZiK6A0-NjLwWtxAfNwd2ZxCLhbOyKvP6lLSZldqrQAF-l4rx2en6FBmhAMYb-iDZoDKXYjX55-ElB5No-zgjZM5Hoj-6MiTfwIrwXdrqoR4kwdq5jHxDSRodZG1fPbSypNuCEOb0D5Y?purpose=inline",
+                    "alt": "【キャンメイク・セザンヌ】この夏発売の新作を一挙見せ！スウォッチ付き【新作コスメニュース】｜美容メディアVOCE（ヴォーチェ）"
+                  }
+                ]
+              }
+            ],
+            "status": "shopping-guide"
+          },
+          {
+            "id": "topic-5",
+            "type": "recommendation",
+            "title": "Makeup",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Canmake, Cezanne dan KATE. Cari warna yang cocok, periksa tester jika tersedia, dan foto harga untuk perbandingan."
+              },
+              {
+                "type": "photos",
+                "items": [
+                  {
+                    "url": "https://images.openai.com/static-rsc-4/crvnZCoR4tkznlSN98NUjx_SEIHaZYer9SGx91P5Itcfnq4l56dtumokQTYVZVG9qOybptIS5ObViMHhVAJ-_tJtjnGZjcKtzcQ799FbTbT8AT1DO_DpXRL8l-w_qr1ZCzvXuyS8Mj7hg2hmhW0Ucz2qhjlWCvDw2CuxRebXOvk?purpose=inline",
+                    "alt": "MEGA Don Quijote Shibuya Honten: Tokyo's Largest One-Stop Shop for All Your Needs | BringYou"
+                  }
+                ]
+              }
+            ],
+            "status": "shopping-guide"
+          },
+          {
+            "id": "shibuya-topic-6",
+            "type": "recommendation",
+            "title": "Oleh-oleh",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "KitKat berbagai rasa, Pocky, snack khas Jepang serta hadiah kecil untuk keluarga di Indonesia."
+              }
+            ],
+            "status": "shopping-guide"
+          }
+        ]
       },
       "activityIds": [
         "s14-105",
