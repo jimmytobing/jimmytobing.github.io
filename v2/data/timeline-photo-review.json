@@ -1,1128 +1,1128 @@
 {
-  "existing": 152,
-  "exact": 94,
-  "context": 130,
-  "reviewStatus": "metadata-only; visual review pending",
-  "assignments": [
-    {
-      "id": "s13-0-3",
-      "mode": "context",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s13-1-0",
-      "mode": "category",
-      "alt": "[Jakarta] Terminal 3 Soekarno-Hatta"
-    },
-    {
-      "id": "s13-1-2",
-      "mode": "metadata",
-      "alt": "[Jakarta] Terminal 3 Soekarno-Hatta"
-    },
-    {
-      "id": "s13-2-1",
-      "mode": "context",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s13-3-1",
-      "mode": "category",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s13-3-2",
-      "mode": "context",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s13-3-3",
-      "mode": "context",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s13-3-4",
-      "mode": "context",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s13-3-5",
-      "mode": "context",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s13-3-6",
-      "mode": "category",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s13-4-0",
-      "mode": "category",
-      "alt": "Singapore Changi Airport, Terminal 1, Transit Lounge, Dec 05.JPG"
-    },
-    {
-      "id": "s13-4-1",
-      "mode": "category",
-      "alt": "Onigiri Bought at a Convenience Store.jpg"
-    },
-    {
-      "id": "s13-4-2",
-      "mode": "context",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s13-4-3",
-      "mode": "context",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s13-4-4",
-      "mode": "context",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s13-4-5",
-      "mode": "category",
-      "alt": "Pangkalan taksi Haneda — NAVITIME"
-    },
-    {
-      "id": "s14-0-0",
-      "mode": "category",
-      "alt": "Pangkalan taksi Haneda — NAVITIME"
-    },
-    {
-      "id": "s14-0-1",
-      "mode": "context",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s14-0-2",
-      "mode": "context",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s14-0-3",
-      "mode": "category",
-      "alt": "Pangkalan taksi Haneda — NAVITIME"
-    },
-    {
-      "id": "s14-1-1",
-      "mode": "category",
-      "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
-    },
-    {
-      "id": "s14-1-2",
-      "mode": "context",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s14-101-0",
-      "mode": "category",
-      "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
-    },
-    {
-      "id": "s14-2-0",
-      "mode": "category",
-      "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
-    },
-    {
-      "id": "s14-2-1",
-      "mode": "category",
-      "alt": "[Shibuya → Kōjiya] Pulang Sho"
-    },
-    {
-      "id": "s14-2-1-detail1",
-      "mode": "category",
-      "alt": "[Shibuya → Kōjiya] Pulang Sho"
-    },
-    {
-      "id": "s14-3-0",
-      "mode": "category",
-      "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
-    },
-    {
-      "id": "s14-3-1",
-      "mode": "category",
-      "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg"
-    },
-    {
-      "id": "s14-3-2",
-      "mode": "category",
-      "alt": "JR Yamanote-Line Meguro Station Central Gates.jpg"
-    },
-    {
-      "id": "s14-3-3",
-      "mode": "category",
-      "alt": "[Meguro → Harajuku] Kereta dan bus"
-    },
-    {
-      "id": "s14-3-3-sub1",
-      "mode": "category",
-      "alt": "[Meguro → Harajuku] Kereta dan bus"
-    },
-    {
-      "id": "s14-4-1",
-      "mode": "context",
-      "alt": "[Meguro] Perjalanan taman bambu"
-    },
-    {
-      "id": "s14-102-1",
-      "mode": "context",
-      "alt": "Former Kuriyama House — NAVITIME"
-    },
-    {
-      "id": "s14-5-0",
-      "mode": "category",
-      "alt": "[Meguro → Harajuku] Kereta dan bus"
-    },
-    {
-      "id": "s14-5-0-sub1",
-      "mode": "category",
-      "alt": "[Meguro → Harajuku] Kereta dan bus"
-    },
-    {
-      "id": "s14-5-1",
-      "mode": "category",
-      "alt": "JR Yamanote-Line Meguro Station Central Gates.jpg"
-    },
-    {
-      "id": "s14-5-2",
-      "mode": "context",
-      "alt": "[Harajuku] Lunch hemat"
-    },
-    {
-      "id": "s14-6-0",
-      "mode": "category",
-      "alt": "[Shinjuku] Dinner Matsuya"
-    },
-    {
-      "id": "s14-6-1",
-      "mode": "context",
-      "alt": "[Harajuku] Lunch hemat"
-    },
-    {
-      "id": "s14-7-1",
-      "mode": "metadata",
-      "alt": "Harajuku harakado (53946033526).jpg"
-    },
-    {
-      "id": "s14-7-1-sub1",
-      "mode": "context",
-      "alt": "Harajuku harakado (53946033526).jpg"
-    },
-    {
-      "id": "s14-8-1",
-      "mode": "context",
-      "alt": "Omotesando Hills-1.jpg"
-    },
-    {
-      "id": "s14-9-1",
-      "mode": "context",
-      "alt": "Funassyi @ Kiddy Land Toy store @ Harajuku (11931783823).jpg"
-    },
-    {
-      "id": "s14-10-1",
-      "mode": "context",
-      "alt": "[Harajuku] HOKA / ABC-Mart"
-    },
-    {
-      "id": "s14-11-0",
-      "mode": "metadata",
-      "alt": "[Harajuku] Istirahat AC / sakura buatan"
-    },
-    {
-      "id": "s14-104-1",
-      "mode": "context",
-      "alt": "Meiji Jingu Stadium aerial view.jpg"
-    },
-    {
-      "id": "s14-104-1-sub1",
-      "mode": "context",
-      "alt": "Meiji Jingu Stadium aerial view.jpg"
-    },
-    {
-      "id": "s14-14-0",
-      "mode": "metadata",
-      "alt": "[Meguro → Harajuku] Kereta dan bus"
-    },
-    {
-      "id": "s14-14-1",
-      "mode": "category",
-      "alt": "JR Yamanote-Line Meguro Station Central Gates.jpg"
-    },
-    {
-      "id": "s14-14-2",
-      "mode": "category",
-      "alt": "[Meguro → Harajuku] Kereta dan bus"
-    },
-    {
-      "id": "s14-14-3",
-      "mode": "context",
-      "alt": "Patung Hachiko — foto arsip"
-    },
-    {
-      "id": "s14-105-0",
-      "mode": "context",
-      "alt": "Patung Hachiko — foto arsip"
-    },
-    {
-      "id": "s14-15-1",
-      "mode": "category",
-      "alt": "A bowl of tonkotsu ramen at Ichiran in Tokyo in July 2026.jpg"
-    },
-    {
-      "id": "s14-15-1-sub1",
-      "mode": "category",
-      "alt": "A bowl of tonkotsu ramen at Ichiran in Tokyo in July 2026.jpg"
-    },
-    {
-      "id": "s14-17-1",
-      "mode": "category",
-      "alt": "[Jewel] Pokémon Center Singapore"
-    },
-    {
-      "id": "s14-17-2",
-      "mode": "context",
-      "alt": "[Shibuya] PARCO 6F"
-    },
-    {
-      "id": "s14-18-1",
-      "mode": "context",
-      "alt": "Starbucks TSUTAYA 2F window"
-    },
-    {
-      "id": "s14-19-1",
-      "mode": "context",
-      "alt": "Tokyo Shibuya Matsumoto Kiyoshi - panoramio.jpg"
-    },
-    {
-      "id": "s14-20-0",
-      "mode": "context",
-      "alt": "Don Quixote in Akihabara.jpg"
-    },
-    {
-      "id": "s14-20-1",
-      "mode": "context",
-      "alt": "Don Quixote in Akihabara.jpg"
-    },
-    {
-      "id": "s14-21-0",
-      "mode": "context",
-      "alt": "[Shibuya → Kōjiya] Pulang Sho"
-    },
-    {
-      "id": "s14-21-1",
-      "mode": "category",
-      "alt": "JR Yamanote-Line Meguro Station Central Gates.jpg"
-    },
-    {
-      "id": "s14-21-2",
-      "mode": "category",
-      "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg"
-    },
-    {
-      "id": "s14-21-2-sub1",
-      "mode": "category",
-      "alt": "Keikyu-railway-KK12-Kojiya-station-sign-20210621-115843.jpg"
-    },
-    {
-      "id": "s14-21-3",
-      "mode": "category",
-      "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
-    },
-    {
-      "id": "s15-0-0",
-      "mode": "category",
-      "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
-    },
-    {
-      "id": "s15-1-0",
-      "mode": "context",
-      "alt": "[Shibuya → Kōjiya] Pulang Sho"
-    },
-    {
-      "id": "s15-1-1",
-      "mode": "category",
-      "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg"
-    },
-    {
-      "id": "s15-1-2",
-      "mode": "category",
-      "alt": "JR Yamanote-Line Meguro Station Central Gates.jpg"
-    },
-    {
-      "id": "s15-1-3",
-      "mode": "category",
-      "alt": "Shinjuku Station Yamanote Line platform (39081838475).jpg"
-    },
-    {
-      "id": "s15-2-1",
-      "mode": "category",
-      "alt": "Shinjuku Expressway Bus Terminal 2020.JPG"
-    },
-    {
-      "id": "s15-4-1",
-      "mode": "context",
-      "alt": "Wakuike Pond — foto lokasi sebenarnya"
-    },
-    {
-      "id": "s15-6-1",
-      "mode": "category",
-      "alt": "Zaru soba dan ikan bakar di Ikemoto Chaya"
-    },
-    {
-      "id": "s15-7-1",
-      "mode": "context",
-      "alt": "[Oshino] Local food shops"
-    },
-    {
-      "id": "s15-8-0",
-      "mode": "context",
-      "alt": "[Oshino] Fresh fruit hunting"
-    },
-    {
-      "id": "s15-8-1",
-      "mode": "context",
-      "alt": "[Oshino] Fresh fruit hunting"
-    },
-    {
-      "id": "s15-8-2",
-      "mode": "context",
-      "alt": "[Oshino] Fresh fruit hunting"
-    },
-    {
-      "id": "s15-9-0",
-      "mode": "context",
-      "alt": "[Oshino] Indoor rest"
-    },
-    {
-      "id": "s15-9-1",
-      "mode": "context",
-      "alt": "[Oshino] Indoor rest"
-    },
-    {
-      "id": "s15-9-2",
-      "mode": "context",
-      "alt": "[Oshino] Indoor rest"
-    },
-    {
-      "id": "s15-11-1",
-      "mode": "context",
-      "alt": "[Oshino] Deguchi Pond"
-    },
-    {
-      "id": "s15-13-0",
-      "mode": "category",
-      "alt": "[Oshino] Buffer bus pulang"
-    },
-    {
-      "id": "s15-15-0",
-      "mode": "category",
-      "alt": "[Shinjuku] Dinner Matsuya"
-    },
-    {
-      "id": "s15-15-1",
-      "mode": "context",
-      "alt": "[Shinjuku] Dinner Matsuya"
-    },
-    {
-      "id": "s15-16-3",
-      "mode": "category",
-      "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
-    },
-    {
-      "id": "s16-0-0",
-      "mode": "category",
-      "alt": "Contoh onigiri konbini untuk sarapan"
-    },
-    {
-      "id": "s16-1-1",
-      "mode": "category",
-      "alt": "Keikyu-railway-KK12-Kojiya-station-sign-20210621-115843.jpg"
-    },
-    {
-      "id": "s16-2-1",
-      "mode": "context",
-      "alt": "Torii, Hie Shrine, Nagatachō, Tokyo - Jun 24, 2013 (1).jpg"
-    },
-    {
-      "id": "s16-101-1",
-      "mode": "context",
-      "alt": "[Akasaka] Hie Shrine"
-    },
-    {
-      "id": "s16-4-1",
-      "mode": "context",
-      "alt": "[Tsukiji] Outer Market"
-    },
-    {
-      "id": "s16-5-0",
-      "mode": "metadata",
-      "alt": "Cheese Gyudon of Yoshinoya 01.jpg"
-    },
-    {
-      "id": "s16-5-1",
-      "mode": "context",
-      "alt": "Cheese Gyudon of Yoshinoya 01.jpg"
-    },
-    {
-      "id": "s16-6-1",
-      "mode": "context",
-      "alt": "[Ginza] GINZA SIX"
-    },
-    {
-      "id": "s16-6-1-sub1",
-      "mode": "context",
-      "alt": "[Ginza] GINZA SIX"
-    },
-    {
-      "id": "s16-7-1",
-      "mode": "context",
-      "alt": "[Ginza] UNIQLO Flagship"
-    },
-    {
-      "id": "s16-8-1",
-      "mode": "context",
-      "alt": "Muji Ginza Lithuania.jpg"
-    },
-    {
-      "id": "s16-9-1",
-      "mode": "context",
-      "alt": "[Ginza] Mitsukoshi"
-    },
-    {
-      "id": "s16-10-0",
-      "mode": "context",
-      "alt": "Green tea glass bottles.jpg"
-    },
-    {
-      "id": "s16-10-1",
-      "mode": "context",
-      "alt": "Green tea glass bottles.jpg"
-    },
-    {
-      "id": "s16-11-1",
-      "mode": "context",
-      "alt": "[Ginza → Daimon] Metro"
-    },
-    {
-      "id": "s16-12-1",
-      "mode": "context",
-      "alt": "Zojoji Temple from Tokyo Tower.jpg"
-    },
-    {
-      "id": "s16-102-0",
-      "mode": "context",
-      "alt": "Tokyo Tower and Zojoji temple (7475558188).jpg"
-    },
-    {
-      "id": "s16-102-1",
-      "mode": "context",
-      "alt": "Tokyo Tower and Zojoji temple (7475558188).jpg"
-    },
-    {
-      "id": "s16-13-1",
-      "mode": "metadata",
-      "alt": "[Minato] Tokyo Tower & FootTown"
-    },
-    {
-      "id": "s16-14-0",
-      "mode": "context",
-      "alt": "[Roppongi] Roppongi Hills"
-    },
-    {
-      "id": "s16-14-1",
-      "mode": "metadata",
-      "alt": "[Roppongi] Roppongi Hills"
-    },
-    {
-      "id": "s16-15-0",
-      "mode": "context",
-      "alt": "Sushiro Tsurumi store.jpg"
-    },
-    {
-      "id": "s16-15-2",
-      "mode": "context",
-      "alt": "Sushiro Tsurumi store.jpg"
-    },
-    {
-      "id": "s16-15-4",
-      "mode": "context",
-      "alt": "Sushiro Tsurumi store.jpg"
-    },
-    {
-      "id": "s16-17-1",
-      "mode": "context",
-      "alt": "Tokyo Metropolitan Government Building at night.jpg"
-    },
-    {
-      "id": "s16-17-1-sub1",
-      "mode": "context",
-      "alt": "Tokyo Metropolitan Government Building at night.jpg"
-    },
-    {
-      "id": "s16-18-1",
-      "mode": "context",
-      "alt": "[Shinjuku] TOKYO Night & Light"
-    },
-    {
-      "id": "s16-19-0",
-      "mode": "metadata",
-      "alt": "The iconic Godzilla in Shinjuku area, Tokyo, Japan.jpg"
-    },
-    {
-      "id": "s16-19-1-sub1",
-      "mode": "context",
-      "alt": "The iconic Godzilla in Shinjuku area, Tokyo, Japan.jpg"
-    },
-    {
-      "id": "s16-103-1",
-      "mode": "metadata",
-      "alt": "Kabukicho Gate — GOOD LUCK TRIP"
-    },
-    {
-      "id": "s16-20-0",
-      "mode": "category",
-      "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg"
-    },
-    {
-      "id": "s16-20-3",
-      "mode": "category",
-      "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
-    },
-    {
-      "id": "s16-20-booking",
-      "mode": "context",
-      "alt": "[Shibamata] Tora-san Statue"
-    },
-    {
-      "id": "s17-0-0",
-      "mode": "category",
-      "alt": "Contoh onigiri konbini untuk sarapan"
-    },
-    {
-      "id": "s17-4-0",
-      "mode": "metadata",
-      "alt": "[Shibamata] Yamamoto-Tei"
-    },
-    {
-      "id": "s17-4-1",
-      "mode": "context",
-      "alt": "[Shibamata] Yamamoto-Tei"
-    },
-    {
-      "id": "s17-5-1",
-      "mode": "context",
-      "alt": "Yamamoto-tei tatami"
-    },
-    {
-      "id": "s17-7-1",
-      "mode": "context",
-      "alt": "[Oshiage] Solamachi Tabe-Terrace 3F"
-    },
-    {
-      "id": "s17-8-1",
-      "mode": "context",
-      "alt": "[Oshiage] Solamachi Tabe-Terrace 3F"
-    },
-    {
-      "id": "s17-9-1",
-      "mode": "category",
-      "alt": "[Jewel] Pokémon Center Singapore"
-    },
-    {
-      "id": "s17-10-1",
-      "mode": "context",
-      "alt": "Gion Tsujiri Solamachi — Tabelog"
-    },
-    {
-      "id": "s17-101-1",
-      "mode": "context",
-      "alt": "[Oshiage] Solamachi Mall"
-    },
-    {
-      "id": "s17-101-1-sub1",
-      "mode": "context",
-      "alt": "[Oshiage] Solamachi Mall"
-    },
-    {
-      "id": "s17-11-1",
-      "mode": "context",
-      "alt": "Tokyo Skytree dari area Solamachi (referensi kawasan plaza)"
-    },
-    {
-      "id": "s17-12-3",
-      "mode": "context",
-      "alt": "Contoh yukata di Asakusa — Triple Guide"
-    },
-    {
-      "id": "s17-13-0",
-      "mode": "context",
-      "alt": "Contoh yukata di Asakusa — Triple Guide"
-    },
-    {
-      "id": "s17-13-1",
-      "mode": "context",
-      "alt": "Contoh yukata di Asakusa — Triple Guide"
-    },
-    {
-      "id": "s17-14-1",
-      "mode": "metadata",
-      "alt": "[Asakusa] Kaminarimon"
-    },
-    {
-      "id": "s17-15-1",
-      "mode": "metadata",
-      "alt": "Nakamise, Asakusa, Tokyo as seen from the Asakusa Culture Tourist Information Center 20190420 2.jpg"
-    },
-    {
-      "id": "s17-16-1",
-      "mode": "context",
-      "alt": "Hozomon — situs resmi Sensoji"
-    },
-    {
-      "id": "s17-102-1",
-      "mode": "context",
-      "alt": "[Asakusa] Hozomon & Sensoji"
-    },
-    {
-      "id": "s17-102-1-sub1",
-      "mode": "context",
-      "alt": "[Asakusa] Hozomon & Sensoji"
-    },
-    {
-      "id": "s17-17-1",
-      "mode": "context",
-      "alt": "[Asakusa] Denboin-dori"
-    },
-    {
-      "id": "s17-18-0",
-      "mode": "context",
-      "alt": "AKIHABARA New Radio Kaikan.jpg"
-    },
-    {
-      "id": "s17-18-1",
-      "mode": "context",
-      "alt": "AKIHABARA New Radio Kaikan.jpg"
-    },
-    {
-      "id": "s17-19-0",
-      "mode": "context",
-      "alt": "[Asakusa] Kembali yukata"
-    },
-    {
-      "id": "s17-20-1",
-      "mode": "context",
-      "alt": "AKIHABARA New Radio Kaikan.jpg"
-    },
-    {
-      "id": "s17-21-1",
-      "mode": "category",
-      "alt": "[Shibuya] Ichiran — dinner"
-    },
-    {
-      "id": "s17-22-1",
-      "mode": "context",
-      "alt": "Yodobashi-Akiba 2015.JPG"
-    },
-    {
-      "id": "s17-23-0",
-      "mode": "context",
-      "alt": "[Marunouchi] Tokyo Station & KITTE"
-    },
-    {
-      "id": "s17-23-1",
-      "mode": "metadata",
-      "alt": "[Marunouchi] Tokyo Station & KITTE"
-    },
-    {
-      "id": "s17-23-1-sub1",
-      "mode": "context",
-      "alt": "[Marunouchi] Tokyo Station & KITTE"
-    },
-    {
-      "id": "s17-104-1",
-      "mode": "context",
-      "alt": "KITTE Marunouchi — foto referensi"
-    },
-    {
-      "id": "s17-25-1",
-      "mode": "context",
-      "alt": "[Kamata] Don Quijote Keikyu-Kamata"
-    },
-    {
-      "id": "s17-25-1-sub1",
-      "mode": "context",
-      "alt": "[Kamata] Don Quijote Keikyu-Kamata"
-    },
-    {
-      "id": "s17-26-3",
-      "mode": "category",
-      "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
-    },
-    {
-      "id": "s17-26-booking",
-      "mode": "category",
-      "alt": "[Narita] Shuttle menuju T1"
-    },
-    {
-      "id": "s18-0-0",
-      "mode": "category",
-      "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
-    },
-    {
-      "id": "s18-0-1",
-      "mode": "category",
-      "alt": "Contoh onigiri konbini untuk sarapan"
-    },
-    {
-      "id": "s18-1-1",
-      "mode": "category",
-      "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg"
-    },
-    {
-      "id": "s18-1-2",
-      "mode": "category",
-      "alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg"
-    },
-    {
-      "id": "s18-1-3",
-      "mode": "context",
-      "alt": "[Ueno] Shinobazu Pond & Bentendo"
-    },
-    {
-      "id": "s18-101-1",
-      "mode": "context",
-      "alt": "Shinobazu pond Tokyo 2017.jpg"
-    },
-    {
-      "id": "s18-102-1",
-      "mode": "metadata",
-      "alt": "Bentendo dan lotus Shinobazu — Yebisu Beer Town"
-    },
-    {
-      "id": "s18-3-1",
-      "mode": "context",
-      "alt": "[Ueno] Hanazono Inari Shrine"
-    },
-    {
-      "id": "s18-4-1",
-      "mode": "context",
-      "alt": "Entrance to The Path of Torii in Nezu Shrine Tokyo.jpg"
-    },
-    {
-      "id": "s18-5-0",
-      "mode": "context",
-      "alt": "Gang Yanaka — NOHGA HOTEL"
-    },
-    {
-      "id": "s18-5-1",
-      "mode": "context",
-      "alt": "Gang Yanaka — NOHGA HOTEL"
-    },
-    {
-      "id": "s18-6-1",
-      "mode": "category",
-      "alt": "JREast-Yamanote-line-JY08-Nishi-nippori-station-sign-20170926-170810.jpg"
-    },
-    {
-      "id": "s18-7-0",
-      "mode": "context",
-      "alt": "Nishi Nippori Station, Tokyo.jpg"
-    },
-    {
-      "id": "s18-7-1",
-      "mode": "context",
-      "alt": "[Ueno] Lunch hemat"
-    },
-    {
-      "id": "s18-8-1",
-      "mode": "context",
-      "alt": "[Ueno] Ameyoko"
-    },
-    {
-      "id": "s18-104-2",
-      "mode": "category",
-      "alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
-    },
-    {
-      "id": "s18-10-1",
-      "mode": "context",
-      "alt": "[Narita] Loker & istirahat"
-    },
-    {
-      "id": "s18-105-1",
-      "mode": "context",
-      "alt": "[Narita] Loker & istirahat"
-    },
-    {
-      "id": "s18-11-1-sub1",
-      "mode": "context",
-      "alt": "Naritasan Shinshoji Temple.jpg"
-    },
-    {
-      "id": "s18-106-1",
-      "mode": "context",
-      "alt": "Naritasan Shinshoji Temple @ Narita (15243003766).jpg"
-    },
-    {
-      "id": "s18-12-0",
-      "mode": "category",
-      "alt": "[Narita] Omotesando"
-    },
-    {
-      "id": "s18-13-0",
-      "mode": "category",
-      "alt": "[Narita] Omotesando"
-    },
-    {
-      "id": "s18-13-1",
-      "mode": "context",
-      "alt": "Japanese Soba Noodles Tsuta.jpg"
-    },
-    {
-      "id": "s18-14-0",
-      "mode": "context",
-      "alt": "[Narita] Ke hotel airport"
-    },
-    {
-      "id": "s18-14-1",
-      "mode": "category",
-      "alt": "JREast-Yamanote-line-JY22-Meguro-station-platform-20200608-144654.jpg"
-    },
-    {
-      "id": "s18-14-3",
-      "mode": "category",
-      "alt": "Toyoko Inn Narita Airport Shinkan seen from Narita International Airport Terminal 3, April 2023.jpg"
-    },
-    {
-      "id": "s18-tax-h1",
-      "mode": "context",
-      "alt": "[Narita] Ke hotel airport"
-    },
-    {
-      "id": "s18-107-1",
-      "mode": "category",
-      "alt": "[Meguro → Harajuku] Kereta dan bus"
-    },
-    {
-      "id": "s18-15-0",
-      "mode": "context",
-      "alt": "[Narita] Ke hotel airport"
-    },
-    {
-      "id": "s18-15-1",
-      "mode": "category",
-      "alt": "[Shibuya → Kōjiya] Pulang Sho"
-    },
-    {
-      "id": "s18-15-2",
-      "mode": "context",
-      "alt": "[Narita] Ke hotel airport"
-    },
-    {
-      "id": "s18-15-3",
-      "mode": "context",
-      "alt": "[Narita] Ke hotel airport"
-    },
-    {
-      "id": "s18-15-booking",
-      "mode": "context",
-      "alt": "[Narita] Ke hotel airport"
-    },
-    {
-      "id": "s19-1-2",
-      "mode": "category",
-      "alt": "Departure lobby of Tokyo-Narita Airport Terminal 2.JPG"
-    },
-    {
-      "id": "s19-102-1",
-      "mode": "context",
-      "alt": "[Narita] Tax-free Customs Confirmation"
-    },
-    {
-      "id": "s19-4-boarding",
-      "mode": "category",
-      "alt": "[Penerbangan] TR895 Narita–Singapura"
-    },
-    {
-      "id": "s19-5-0",
-      "mode": "category",
-      "alt": "[Penerbangan] TR895 Narita–Singapura"
-    },
-    {
-      "id": "s19-5-1",
-      "mode": "category",
-      "alt": "Contoh onigiri konbini untuk sarapan"
-    },
-    {
-      "id": "s19-5-2",
-      "mode": "context",
-      "alt": "[Jewel] Rain Vortex & Forest Valley"
-    },
-    {
-      "id": "s19-5-3",
-      "mode": "context",
-      "alt": "[Jewel] Rain Vortex & Forest Valley"
-    },
-    {
-      "id": "s19-5-4",
-      "mode": "category",
-      "alt": "[Changi] Terminal 1 Arrival"
-    },
-    {
-      "id": "s19-6-1",
-      "mode": "metadata",
-      "alt": "[Narita] Security, imigrasi & gate"
-    },
-    {
-      "id": "s19-7-1",
-      "mode": "context",
-      "alt": "[Jewel] Rain Vortex & Forest Valley"
-    },
-    {
-      "id": "s19-104-1",
-      "mode": "context",
-      "alt": "Forest Valley — Moodie Davitt Report"
-    },
-    {
-      "id": "s19-9-1",
-      "mode": "category",
-      "alt": "Pokemon Center Singapore.jpg"
-    },
-    {
-      "id": "s19-10-2",
-      "mode": "context",
-      "alt": "Raffles Place MRT — SMRT (foto contoh pintu keluar)"
-    },
-    {
-      "id": "s19-105-0",
-      "mode": "context",
-      "alt": "Raffles Place MRT — SMRT (foto contoh pintu keluar)"
-    },
-    {
-      "id": "s19-12-1",
-      "mode": "metadata",
-      "alt": "Aerial photographs of The Fullerton Hotel of Singapore at night.jpg"
-    },
-    {
-      "id": "s19-15-0",
-      "mode": "metadata",
-      "alt": "[Marina Bay Sands] ArtScience exterior"
-    },
-    {
-      "id": "s19-15-1",
-      "mode": "context",
-      "alt": "[Marina Bay Sands] ArtScience exterior"
-    },
-    {
-      "id": "s19-16-1",
-      "mode": "context",
-      "alt": "Canal inside Marina Bay Sands.JPG"
-    },
-    {
-      "id": "s19-18-0",
-      "mode": "context",
-      "alt": "Spectra night show"
-    },
-    {
-      "id": "s19-19-0",
-      "mode": "metadata",
-      "alt": "Supertree night"
-    },
-    {
-      "id": "s19-20-0",
-      "mode": "metadata",
-      "alt": "Supertree night"
-    },
-    {
-      "id": "s19-106-0",
-      "mode": "context",
-      "alt": "Supertree Grove, Singapore, augusti 2023 04.jpg"
-    },
-    {
-      "id": "s19-106-1",
-      "mode": "metadata",
-      "alt": "Supertree Grove, Singapore, augusti 2023 04.jpg"
-    },
-    {
-      "id": "s19-21-0",
-      "mode": "category",
-      "alt": "Tunnel with infinity mirrors linking the Bayfront MRT station to Gardens By The Bay Singapore.jpg"
-    },
-    {
-      "id": "s19-22-1",
-      "mode": "context",
-      "alt": "[Downtown] Lau Pa Sat & Satay Street"
-    },
-    {
-      "id": "s19-107-1",
-      "mode": "context",
-      "alt": "Satay Street — Wikimedia Commons"
-    },
-    {
-      "id": "s19-24-1",
-      "mode": "context",
-      "alt": "Good morning Singapore - Ya Kun Kaya Toast, January 2025.jpg"
-    },
-    {
-      "id": "s19-108-0",
-      "mode": "context",
-      "alt": "[Singapore] Area hotel bandara (hotel belum dipilih)"
-    },
-    {
-      "id": "s19-108-booking",
-      "mode": "category",
-      "alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
-    },
-    {
-      "id": "s20-1-0",
-      "mode": "category",
-      "alt": "Contoh onigiri konbini untuk sarapan"
-    },
-    {
-      "id": "s20-1-1",
-      "mode": "category",
-      "alt": "Changi Airport Terminal 3 entrance Singapore May 2026.jpg"
-    },
-    {
-      "id": "s20-1-2",
-      "mode": "metadata",
-      "alt": "Changi Airport Terminal 3 entrance Singapore May 2026.jpg"
-    },
-    {
-      "id": "s20-2-1",
-      "mode": "context",
-      "alt": "Scoot 9V-OFC Boeing 787-8 Dreamliner Melbourne International Airport (MEL YMML) (43222163012).jpg"
-    },
-    {
-      "id": "s20-3-1",
-      "mode": "context",
-      "alt": "Terminal2cgk2.jpg"
-    },
-    {
-      "id": "s20-4-0",
-      "mode": "category",
-      "alt": "Changi Airport Terminal 3 entrance Singapore May 2026.jpg"
-    },
-    {
-      "id": "s20-4-1",
-      "mode": "context",
-      "alt": "Terminal2cgk2.jpg"
-    },
-    {
-      "id": "s20-4-2",
-      "mode": "context",
-      "alt": "Terminal2cgk2.jpg"
-    },
-    {
-      "id": "s20-5-0",
-      "mode": "category",
-      "alt": "[Jakarta] Terminal 3 Soekarno-Hatta"
-    },
-    {
-      "id": "s20-5-1",
-      "mode": "context",
-      "alt": "Terminal2cgk2.jpg"
-    }
-  ]
+	"existing": 152,
+	"exact": 94,
+	"context": 130,
+	"reviewStatus": "metadata-only; visual review pending",
+	"assignments": [
+		{
+			"id": "s13-0-3",
+			"mode": "context",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s13-1-0",
+			"mode": "category",
+			"alt": "[Jakarta] Terminal 3 Soekarno-Hatta"
+		},
+		{
+			"id": "s13-1-2",
+			"mode": "metadata",
+			"alt": "[Jakarta] Terminal 3 Soekarno-Hatta"
+		},
+		{
+			"id": "s13-2-1",
+			"mode": "context",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s13-3-1",
+			"mode": "category",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s13-3-2",
+			"mode": "context",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s13-3-3",
+			"mode": "context",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s13-3-4",
+			"mode": "context",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s13-3-5",
+			"mode": "context",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s13-3-6",
+			"mode": "category",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s13-4-0",
+			"mode": "category",
+			"alt": "Singapore Changi Airport, Terminal 1, Transit Lounge, Dec 05.JPG"
+		},
+		{
+			"id": "s13-4-1",
+			"mode": "category",
+			"alt": "Onigiri Bought at a Convenience Store.jpg"
+		},
+		{
+			"id": "s13-4-2",
+			"mode": "context",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s13-4-3",
+			"mode": "context",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s13-4-4",
+			"mode": "context",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s13-4-5",
+			"mode": "category",
+			"alt": "Pangkalan taksi Haneda — NAVITIME"
+		},
+		{
+			"id": "s14-0-0",
+			"mode": "category",
+			"alt": "Pangkalan taksi Haneda — NAVITIME"
+		},
+		{
+			"id": "s14-0-1",
+			"mode": "context",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s14-0-2",
+			"mode": "context",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s14-0-3",
+			"mode": "category",
+			"alt": "Pangkalan taksi Haneda — NAVITIME"
+		},
+		{
+			"id": "s14-1-1",
+			"mode": "category",
+			"alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
+		},
+		{
+			"id": "s14-1-2",
+			"mode": "context",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s14-101-0",
+			"mode": "category",
+			"alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
+		},
+		{
+			"id": "s14-2-0",
+			"mode": "category",
+			"alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
+		},
+		{
+			"id": "s14-2-1",
+			"mode": "category",
+			"alt": "[Shibuya → Kōjiya] Pulang Sho"
+		},
+		{
+			"id": "s14-2-1-detail1",
+			"mode": "category",
+			"alt": "[Shibuya → Kōjiya] Pulang Sho"
+		},
+		{
+			"id": "s14-3-0",
+			"mode": "category",
+			"alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
+		},
+		{
+			"id": "s14-3-1",
+			"mode": "category",
+			"alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg"
+		},
+		{
+			"id": "s14-3-2",
+			"mode": "category",
+			"alt": "JR Yamanote-Line Meguro Station Central Gates.jpg"
+		},
+		{
+			"id": "s14-3-3",
+			"mode": "category",
+			"alt": "[Meguro → Harajuku] Kereta dan bus"
+		},
+		{
+			"id": "s14-3-3-sub1",
+			"mode": "category",
+			"alt": "[Meguro → Harajuku] Kereta dan bus"
+		},
+		{
+			"id": "s14-4-1",
+			"mode": "context",
+			"alt": "[Meguro] Perjalanan taman bambu"
+		},
+		{
+			"id": "s14-102-1",
+			"mode": "context",
+			"alt": "Former Kuriyama House — NAVITIME"
+		},
+		{
+			"id": "s14-5-0",
+			"mode": "category",
+			"alt": "[Meguro → Harajuku] Kereta dan bus"
+		},
+		{
+			"id": "s14-5-0-sub1",
+			"mode": "category",
+			"alt": "[Meguro → Harajuku] Kereta dan bus"
+		},
+		{
+			"id": "s14-5-1",
+			"mode": "category",
+			"alt": "JR Yamanote-Line Meguro Station Central Gates.jpg"
+		},
+		{
+			"id": "s14-5-2",
+			"mode": "context",
+			"alt": "[Harajuku] Lunch hemat"
+		},
+		{
+			"id": "s14-6-0",
+			"mode": "category",
+			"alt": "[Shinjuku] Dinner Matsuya"
+		},
+		{
+			"id": "s14-6-1",
+			"mode": "context",
+			"alt": "[Harajuku] Lunch hemat"
+		},
+		{
+			"id": "s14-7-1",
+			"mode": "metadata",
+			"alt": "Harajuku harakado (53946033526).jpg"
+		},
+		{
+			"id": "s14-7-1-sub1",
+			"mode": "context",
+			"alt": "Harajuku harakado (53946033526).jpg"
+		},
+		{
+			"id": "s14-8-1",
+			"mode": "context",
+			"alt": "Omotesando Hills-1.jpg"
+		},
+		{
+			"id": "s14-9-1",
+			"mode": "context",
+			"alt": "Funassyi @ Kiddy Land Toy store @ Harajuku (11931783823).jpg"
+		},
+		{
+			"id": "s14-10-1",
+			"mode": "context",
+			"alt": "[Harajuku] HOKA / ABC-Mart"
+		},
+		{
+			"id": "s14-11-0",
+			"mode": "metadata",
+			"alt": "[Harajuku] Istirahat AC / sakura buatan"
+		},
+		{
+			"id": "s14-104-1",
+			"mode": "context",
+			"alt": "Meiji Jingu Stadium aerial view.jpg"
+		},
+		{
+			"id": "s14-104-1-sub1",
+			"mode": "context",
+			"alt": "Meiji Jingu Stadium aerial view.jpg"
+		},
+		{
+			"id": "s14-14-0",
+			"mode": "metadata",
+			"alt": "[Meguro → Harajuku] Kereta dan bus"
+		},
+		{
+			"id": "s14-14-1",
+			"mode": "category",
+			"alt": "JR Yamanote-Line Meguro Station Central Gates.jpg"
+		},
+		{
+			"id": "s14-14-2",
+			"mode": "category",
+			"alt": "[Meguro → Harajuku] Kereta dan bus"
+		},
+		{
+			"id": "s14-14-3",
+			"mode": "context",
+			"alt": "Patung Hachiko — foto arsip"
+		},
+		{
+			"id": "s14-105-0",
+			"mode": "context",
+			"alt": "Patung Hachiko — foto arsip"
+		},
+		{
+			"id": "s14-15-1",
+			"mode": "category",
+			"alt": "A bowl of tonkotsu ramen at Ichiran in Tokyo in July 2026.jpg"
+		},
+		{
+			"id": "s14-15-1-sub1",
+			"mode": "category",
+			"alt": "A bowl of tonkotsu ramen at Ichiran in Tokyo in July 2026.jpg"
+		},
+		{
+			"id": "s14-17-1",
+			"mode": "category",
+			"alt": "[Jewel] Pokémon Center Singapore"
+		},
+		{
+			"id": "s14-17-2",
+			"mode": "context",
+			"alt": "[Shibuya] PARCO 6F"
+		},
+		{
+			"id": "s14-18-1",
+			"mode": "context",
+			"alt": "Starbucks TSUTAYA 2F window"
+		},
+		{
+			"id": "s14-19-1",
+			"mode": "context",
+			"alt": "Tokyo Shibuya Matsumoto Kiyoshi - panoramio.jpg"
+		},
+		{
+			"id": "s14-20-0",
+			"mode": "context",
+			"alt": "Don Quixote in Akihabara.jpg"
+		},
+		{
+			"id": "s14-20-1",
+			"mode": "context",
+			"alt": "Don Quixote in Akihabara.jpg"
+		},
+		{
+			"id": "s14-21-0",
+			"mode": "context",
+			"alt": "[Shibuya → Kōjiya] Pulang Sho"
+		},
+		{
+			"id": "s14-21-1",
+			"mode": "category",
+			"alt": "JR Yamanote-Line Meguro Station Central Gates.jpg"
+		},
+		{
+			"id": "s14-21-2",
+			"mode": "category",
+			"alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg"
+		},
+		{
+			"id": "s14-21-2-sub1",
+			"mode": "category",
+			"alt": "Keikyu-railway-KK12-Kojiya-station-sign-20210621-115843.jpg"
+		},
+		{
+			"id": "s14-21-3",
+			"mode": "category",
+			"alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
+		},
+		{
+			"id": "s15-0-0",
+			"mode": "category",
+			"alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
+		},
+		{
+			"id": "s15-1-0",
+			"mode": "context",
+			"alt": "[Shibuya → Kōjiya] Pulang Sho"
+		},
+		{
+			"id": "s15-1-1",
+			"mode": "category",
+			"alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg"
+		},
+		{
+			"id": "s15-1-2",
+			"mode": "category",
+			"alt": "JR Yamanote-Line Meguro Station Central Gates.jpg"
+		},
+		{
+			"id": "s15-1-3",
+			"mode": "category",
+			"alt": "Shinjuku Station Yamanote Line platform (39081838475).jpg"
+		},
+		{
+			"id": "s15-2-1",
+			"mode": "category",
+			"alt": "Shinjuku Expressway Bus Terminal 2020.JPG"
+		},
+		{
+			"id": "s15-4-1",
+			"mode": "context",
+			"alt": "Wakuike Pond — foto lokasi sebenarnya"
+		},
+		{
+			"id": "s15-6-1",
+			"mode": "category",
+			"alt": "Zaru soba dan ikan bakar di Ikemoto Chaya"
+		},
+		{
+			"id": "s15-7-1",
+			"mode": "context",
+			"alt": "[Oshino] Local food shops"
+		},
+		{
+			"id": "s15-8-0",
+			"mode": "context",
+			"alt": "[Oshino] Fresh fruit hunting"
+		},
+		{
+			"id": "s15-8-1",
+			"mode": "context",
+			"alt": "[Oshino] Fresh fruit hunting"
+		},
+		{
+			"id": "s15-8-2",
+			"mode": "context",
+			"alt": "[Oshino] Fresh fruit hunting"
+		},
+		{
+			"id": "s15-9-0",
+			"mode": "context",
+			"alt": "[Oshino] Indoor rest"
+		},
+		{
+			"id": "s15-9-1",
+			"mode": "context",
+			"alt": "[Oshino] Indoor rest"
+		},
+		{
+			"id": "s15-9-2",
+			"mode": "context",
+			"alt": "[Oshino] Indoor rest"
+		},
+		{
+			"id": "s15-11-1",
+			"mode": "context",
+			"alt": "[Oshino] Deguchi Pond"
+		},
+		{
+			"id": "s15-13-0",
+			"mode": "category",
+			"alt": "[Oshino] Buffer bus pulang"
+		},
+		{
+			"id": "s15-15-0",
+			"mode": "category",
+			"alt": "[Shinjuku] Dinner Matsuya"
+		},
+		{
+			"id": "s15-15-1",
+			"mode": "context",
+			"alt": "[Shinjuku] Dinner Matsuya"
+		},
+		{
+			"id": "s15-16-3",
+			"mode": "category",
+			"alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
+		},
+		{
+			"id": "s16-0-0",
+			"mode": "category",
+			"alt": "Contoh onigiri konbini untuk sarapan"
+		},
+		{
+			"id": "s16-1-1",
+			"mode": "category",
+			"alt": "Keikyu-railway-KK12-Kojiya-station-sign-20210621-115843.jpg"
+		},
+		{
+			"id": "s16-2-1",
+			"mode": "context",
+			"alt": "Torii, Hie Shrine, Nagatachō, Tokyo - Jun 24, 2013 (1).jpg"
+		},
+		{
+			"id": "s16-101-1",
+			"mode": "context",
+			"alt": "[Akasaka] Hie Shrine"
+		},
+		{
+			"id": "s16-4-1",
+			"mode": "context",
+			"alt": "[Tsukiji] Outer Market"
+		},
+		{
+			"id": "s16-5-0",
+			"mode": "metadata",
+			"alt": "Cheese Gyudon of Yoshinoya 01.jpg"
+		},
+		{
+			"id": "s16-5-1",
+			"mode": "context",
+			"alt": "Cheese Gyudon of Yoshinoya 01.jpg"
+		},
+		{
+			"id": "s16-6-1",
+			"mode": "context",
+			"alt": "[Ginza] GINZA SIX"
+		},
+		{
+			"id": "s16-6-1-sub1",
+			"mode": "context",
+			"alt": "[Ginza] GINZA SIX"
+		},
+		{
+			"id": "s16-7-1",
+			"mode": "context",
+			"alt": "[Ginza] UNIQLO Flagship"
+		},
+		{
+			"id": "s16-8-1",
+			"mode": "context",
+			"alt": "Muji Ginza Lithuania.jpg"
+		},
+		{
+			"id": "s16-9-1",
+			"mode": "context",
+			"alt": "[Ginza] Mitsukoshi"
+		},
+		{
+			"id": "s16-10-0",
+			"mode": "context",
+			"alt": "Green tea glass bottles.jpg"
+		},
+		{
+			"id": "s16-10-1",
+			"mode": "context",
+			"alt": "Green tea glass bottles.jpg"
+		},
+		{
+			"id": "s16-11-1",
+			"mode": "context",
+			"alt": "[Ginza → Daimon] Metro"
+		},
+		{
+			"id": "s16-12-1",
+			"mode": "context",
+			"alt": "Zojoji Temple from Tokyo Tower.jpg"
+		},
+		{
+			"id": "s16-102-0",
+			"mode": "context",
+			"alt": "Tokyo Tower and Zojoji temple (7475558188).jpg"
+		},
+		{
+			"id": "s16-102-1",
+			"mode": "context",
+			"alt": "Tokyo Tower and Zojoji temple (7475558188).jpg"
+		},
+		{
+			"id": "s16-13-1",
+			"mode": "metadata",
+			"alt": "[Minato] Tokyo Tower & FootTown"
+		},
+		{
+			"id": "s16-14-0",
+			"mode": "context",
+			"alt": "[Roppongi] Roppongi Hills"
+		},
+		{
+			"id": "s16-14-1",
+			"mode": "metadata",
+			"alt": "[Roppongi] Roppongi Hills"
+		},
+		{
+			"id": "s16-15-0",
+			"mode": "context",
+			"alt": "Sushiro Tsurumi store.jpg"
+		},
+		{
+			"id": "s16-15-2",
+			"mode": "context",
+			"alt": "Sushiro Tsurumi store.jpg"
+		},
+		{
+			"id": "s16-15-4",
+			"mode": "context",
+			"alt": "Sushiro Tsurumi store.jpg"
+		},
+		{
+			"id": "s16-17-1",
+			"mode": "context",
+			"alt": "Tokyo Metropolitan Government Building at night.jpg"
+		},
+		{
+			"id": "s16-17-1-sub1",
+			"mode": "context",
+			"alt": "Tokyo Metropolitan Government Building at night.jpg"
+		},
+		{
+			"id": "s16-18-1",
+			"mode": "context",
+			"alt": "[Shinjuku] TOKYO Night & Light"
+		},
+		{
+			"id": "s16-19-0",
+			"mode": "metadata",
+			"alt": "The iconic Godzilla in Shinjuku area, Tokyo, Japan.jpg"
+		},
+		{
+			"id": "s16-19-1-sub1",
+			"mode": "context",
+			"alt": "The iconic Godzilla in Shinjuku area, Tokyo, Japan.jpg"
+		},
+		{
+			"id": "s16-103-1",
+			"mode": "metadata",
+			"alt": "Kabukicho Gate — GOOD LUCK TRIP"
+		},
+		{
+			"id": "s16-20-0",
+			"mode": "category",
+			"alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg"
+		},
+		{
+			"id": "s16-20-3",
+			"mode": "category",
+			"alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
+		},
+		{
+			"id": "s16-20-booking",
+			"mode": "context",
+			"alt": "[Shibamata] Tora-san Statue"
+		},
+		{
+			"id": "s17-0-0",
+			"mode": "category",
+			"alt": "Contoh onigiri konbini untuk sarapan"
+		},
+		{
+			"id": "s17-4-0",
+			"mode": "metadata",
+			"alt": "[Shibamata] Yamamoto-Tei"
+		},
+		{
+			"id": "s17-4-1",
+			"mode": "context",
+			"alt": "[Shibamata] Yamamoto-Tei"
+		},
+		{
+			"id": "s17-5-1",
+			"mode": "context",
+			"alt": "Yamamoto-tei tatami"
+		},
+		{
+			"id": "s17-7-1",
+			"mode": "context",
+			"alt": "[Oshiage] Solamachi Tabe-Terrace 3F"
+		},
+		{
+			"id": "s17-8-1",
+			"mode": "context",
+			"alt": "[Oshiage] Solamachi Tabe-Terrace 3F"
+		},
+		{
+			"id": "s17-9-1",
+			"mode": "category",
+			"alt": "[Jewel] Pokémon Center Singapore"
+		},
+		{
+			"id": "s17-10-1",
+			"mode": "context",
+			"alt": "Gion Tsujiri Solamachi — Tabelog"
+		},
+		{
+			"id": "s17-101-1",
+			"mode": "context",
+			"alt": "[Oshiage] Solamachi Mall"
+		},
+		{
+			"id": "s17-101-1-sub1",
+			"mode": "context",
+			"alt": "[Oshiage] Solamachi Mall"
+		},
+		{
+			"id": "s17-11-1",
+			"mode": "context",
+			"alt": "Tokyo Skytree dari area Solamachi (referensi kawasan plaza)"
+		},
+		{
+			"id": "s17-12-3",
+			"mode": "context",
+			"alt": "Contoh yukata di Asakusa — Triple Guide"
+		},
+		{
+			"id": "s17-13-0",
+			"mode": "context",
+			"alt": "Contoh yukata di Asakusa — Triple Guide"
+		},
+		{
+			"id": "s17-13-1",
+			"mode": "context",
+			"alt": "Contoh yukata di Asakusa — Triple Guide"
+		},
+		{
+			"id": "s17-14-1",
+			"mode": "metadata",
+			"alt": "[Asakusa] Kaminarimon"
+		},
+		{
+			"id": "s17-15-1",
+			"mode": "metadata",
+			"alt": "Nakamise, Asakusa, Tokyo as seen from the Asakusa Culture Tourist Information Center 20190420 2.jpg"
+		},
+		{
+			"id": "s17-16-1",
+			"mode": "context",
+			"alt": "Hozomon — situs resmi Sensoji"
+		},
+		{
+			"id": "s17-102-1",
+			"mode": "context",
+			"alt": "[Asakusa] Hozomon & Sensoji"
+		},
+		{
+			"id": "s17-102-1-sub1",
+			"mode": "context",
+			"alt": "[Asakusa] Hozomon & Sensoji"
+		},
+		{
+			"id": "s17-17-1",
+			"mode": "context",
+			"alt": "[Asakusa] Denboin-dori"
+		},
+		{
+			"id": "s17-18-0",
+			"mode": "context",
+			"alt": "AKIHABARA New Radio Kaikan.jpg"
+		},
+		{
+			"id": "s17-18-1",
+			"mode": "context",
+			"alt": "AKIHABARA New Radio Kaikan.jpg"
+		},
+		{
+			"id": "s17-19-0",
+			"mode": "context",
+			"alt": "[Asakusa] Kembali yukata"
+		},
+		{
+			"id": "s17-20-1",
+			"mode": "context",
+			"alt": "AKIHABARA New Radio Kaikan.jpg"
+		},
+		{
+			"id": "s17-21-1",
+			"mode": "category",
+			"alt": "[Shibuya] Ichiran — dinner"
+		},
+		{
+			"id": "s17-22-1",
+			"mode": "context",
+			"alt": "Yodobashi-Akiba 2015.JPG"
+		},
+		{
+			"id": "s17-23-0",
+			"mode": "context",
+			"alt": "[Marunouchi] Tokyo Station & KITTE"
+		},
+		{
+			"id": "s17-23-1",
+			"mode": "metadata",
+			"alt": "[Marunouchi] Tokyo Station & KITTE"
+		},
+		{
+			"id": "s17-23-1-sub1",
+			"mode": "context",
+			"alt": "[Marunouchi] Tokyo Station & KITTE"
+		},
+		{
+			"id": "s17-104-1",
+			"mode": "context",
+			"alt": "KITTE Marunouchi — foto referensi"
+		},
+		{
+			"id": "s17-25-1",
+			"mode": "context",
+			"alt": "[Kamata] Don Quijote Keikyu-Kamata"
+		},
+		{
+			"id": "s17-25-1-sub1",
+			"mode": "context",
+			"alt": "[Kamata] Don Quijote Keikyu-Kamata"
+		},
+		{
+			"id": "s17-26-3",
+			"mode": "category",
+			"alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
+		},
+		{
+			"id": "s17-26-booking",
+			"mode": "category",
+			"alt": "[Narita] Shuttle menuju T1"
+		},
+		{
+			"id": "s18-0-0",
+			"mode": "category",
+			"alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
+		},
+		{
+			"id": "s18-0-1",
+			"mode": "category",
+			"alt": "Contoh onigiri konbini untuk sarapan"
+		},
+		{
+			"id": "s18-1-1",
+			"mode": "category",
+			"alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg"
+		},
+		{
+			"id": "s18-1-2",
+			"mode": "category",
+			"alt": "2013-04-04 Platforms of Shinagawa Station (Keikyu).jpg"
+		},
+		{
+			"id": "s18-1-3",
+			"mode": "context",
+			"alt": "[Ueno] Shinobazu Pond & Bentendo"
+		},
+		{
+			"id": "s18-101-1",
+			"mode": "context",
+			"alt": "Shinobazu pond Tokyo 2017.jpg"
+		},
+		{
+			"id": "s18-102-1",
+			"mode": "metadata",
+			"alt": "Bentendo dan lotus Shinobazu — Yebisu Beer Town"
+		},
+		{
+			"id": "s18-3-1",
+			"mode": "context",
+			"alt": "[Ueno] Hanazono Inari Shrine"
+		},
+		{
+			"id": "s18-4-1",
+			"mode": "context",
+			"alt": "Entrance to The Path of Torii in Nezu Shrine Tokyo.jpg"
+		},
+		{
+			"id": "s18-5-0",
+			"mode": "context",
+			"alt": "Gang Yanaka — NOHGA HOTEL"
+		},
+		{
+			"id": "s18-5-1",
+			"mode": "context",
+			"alt": "Gang Yanaka — NOHGA HOTEL"
+		},
+		{
+			"id": "s18-6-1",
+			"mode": "category",
+			"alt": "JREast-Yamanote-line-JY08-Nishi-nippori-station-sign-20170926-170810.jpg"
+		},
+		{
+			"id": "s18-7-0",
+			"mode": "context",
+			"alt": "Nishi Nippori Station, Tokyo.jpg"
+		},
+		{
+			"id": "s18-7-1",
+			"mode": "context",
+			"alt": "[Ueno] Lunch hemat"
+		},
+		{
+			"id": "s18-8-1",
+			"mode": "context",
+			"alt": "[Ueno] Ameyoko"
+		},
+		{
+			"id": "s18-104-2",
+			"mode": "category",
+			"alt": "[Kōjiya] Lingkungan / stasiun dekat apartemen Sho (bukan foto apartemen)"
+		},
+		{
+			"id": "s18-10-1",
+			"mode": "context",
+			"alt": "[Narita] Loker & istirahat"
+		},
+		{
+			"id": "s18-105-1",
+			"mode": "context",
+			"alt": "[Narita] Loker & istirahat"
+		},
+		{
+			"id": "s18-11-1-sub1",
+			"mode": "context",
+			"alt": "Naritasan Shinshoji Temple.jpg"
+		},
+		{
+			"id": "s18-106-1",
+			"mode": "context",
+			"alt": "Naritasan Shinshoji Temple @ Narita (15243003766).jpg"
+		},
+		{
+			"id": "s18-12-0",
+			"mode": "category",
+			"alt": "[Narita] Omotesando"
+		},
+		{
+			"id": "s18-13-0",
+			"mode": "category",
+			"alt": "[Narita] Omotesando"
+		},
+		{
+			"id": "s18-13-1",
+			"mode": "context",
+			"alt": "Japanese Soba Noodles Tsuta.jpg"
+		},
+		{
+			"id": "s18-14-0",
+			"mode": "context",
+			"alt": "[Narita] Ke hotel airport"
+		},
+		{
+			"id": "s18-14-1",
+			"mode": "category",
+			"alt": "JREast-Yamanote-line-JY22-Meguro-station-platform-20200608-144654.jpg"
+		},
+		{
+			"id": "s18-14-3",
+			"mode": "category",
+			"alt": "Toyoko Inn Narita Airport Shinkan seen from Narita International Airport Terminal 3, April 2023.jpg"
+		},
+		{
+			"id": "s18-tax-h1",
+			"mode": "context",
+			"alt": "[Narita] Ke hotel airport"
+		},
+		{
+			"id": "s18-107-1",
+			"mode": "category",
+			"alt": "[Meguro → Harajuku] Kereta dan bus"
+		},
+		{
+			"id": "s18-15-0",
+			"mode": "context",
+			"alt": "[Narita] Ke hotel airport"
+		},
+		{
+			"id": "s18-15-1",
+			"mode": "category",
+			"alt": "[Shibuya → Kōjiya] Pulang Sho"
+		},
+		{
+			"id": "s18-15-2",
+			"mode": "context",
+			"alt": "[Narita] Ke hotel airport"
+		},
+		{
+			"id": "s18-15-3",
+			"mode": "context",
+			"alt": "[Narita] Ke hotel airport"
+		},
+		{
+			"id": "s18-15-booking",
+			"mode": "context",
+			"alt": "[Narita] Ke hotel airport"
+		},
+		{
+			"id": "s19-1-2",
+			"mode": "category",
+			"alt": "Departure lobby of Tokyo-Narita Airport Terminal 2.JPG"
+		},
+		{
+			"id": "s19-102-1",
+			"mode": "context",
+			"alt": "[Narita] Tax-free Customs Confirmation"
+		},
+		{
+			"id": "s19-4-boarding",
+			"mode": "category",
+			"alt": "[Penerbangan] TR895 Narita–Singapura"
+		},
+		{
+			"id": "s19-5-0",
+			"mode": "category",
+			"alt": "[Penerbangan] TR895 Narita–Singapura"
+		},
+		{
+			"id": "s19-5-1",
+			"mode": "category",
+			"alt": "Contoh onigiri konbini untuk sarapan"
+		},
+		{
+			"id": "s19-5-2",
+			"mode": "context",
+			"alt": "[Jewel] Rain Vortex & Forest Valley"
+		},
+		{
+			"id": "s19-5-3",
+			"mode": "context",
+			"alt": "[Jewel] Rain Vortex & Forest Valley"
+		},
+		{
+			"id": "s19-5-4",
+			"mode": "category",
+			"alt": "[Changi] Terminal 1 Arrival"
+		},
+		{
+			"id": "s19-6-1",
+			"mode": "metadata",
+			"alt": "[Narita] Security, imigrasi & gate"
+		},
+		{
+			"id": "s19-7-1",
+			"mode": "context",
+			"alt": "[Jewel] Rain Vortex & Forest Valley"
+		},
+		{
+			"id": "s19-104-1",
+			"mode": "context",
+			"alt": "Forest Valley — Moodie Davitt Report"
+		},
+		{
+			"id": "s19-9-1",
+			"mode": "category",
+			"alt": "Pokemon Center Singapore.jpg"
+		},
+		{
+			"id": "s19-10-2",
+			"mode": "context",
+			"alt": "Raffles Place MRT — SMRT (foto contoh pintu keluar)"
+		},
+		{
+			"id": "s19-105-0",
+			"mode": "context",
+			"alt": "Raffles Place MRT — SMRT (foto contoh pintu keluar)"
+		},
+		{
+			"id": "s19-12-1",
+			"mode": "metadata",
+			"alt": "Aerial photographs of The Fullerton Hotel of Singapore at night.jpg"
+		},
+		{
+			"id": "s19-15-0",
+			"mode": "metadata",
+			"alt": "[Marina Bay Sands] ArtScience exterior"
+		},
+		{
+			"id": "s19-15-1",
+			"mode": "context",
+			"alt": "[Marina Bay Sands] ArtScience exterior"
+		},
+		{
+			"id": "s19-16-1",
+			"mode": "context",
+			"alt": "Canal inside Marina Bay Sands.JPG"
+		},
+		{
+			"id": "s19-18-0",
+			"mode": "context",
+			"alt": "Spectra night show"
+		},
+		{
+			"id": "s19-19-0",
+			"mode": "metadata",
+			"alt": "Supertree night"
+		},
+		{
+			"id": "s19-20-0",
+			"mode": "metadata",
+			"alt": "Supertree night"
+		},
+		{
+			"id": "s19-106-0",
+			"mode": "context",
+			"alt": "Supertree Grove, Singapore, augusti 2023 04.jpg"
+		},
+		{
+			"id": "s19-106-1",
+			"mode": "metadata",
+			"alt": "Supertree Grove, Singapore, augusti 2023 04.jpg"
+		},
+		{
+			"id": "s19-21-0",
+			"mode": "category",
+			"alt": "Tunnel with infinity mirrors linking the Bayfront MRT station to Gardens By The Bay Singapore.jpg"
+		},
+		{
+			"id": "s19-22-1",
+			"mode": "context",
+			"alt": "[Downtown] Lau Pa Sat & Satay Street"
+		},
+		{
+			"id": "s19-107-1",
+			"mode": "context",
+			"alt": "Satay Street — Wikimedia Commons"
+		},
+		{
+			"id": "s19-24-1",
+			"mode": "context",
+			"alt": "Good morning Singapore - Ya Kun Kaya Toast, January 2025.jpg"
+		},
+		{
+			"id": "s19-108-0",
+			"mode": "context",
+			"alt": "[Singapore] Area hotel bandara (hotel belum dipilih)"
+		},
+		{
+			"id": "s19-108-booking",
+			"mode": "category",
+			"alt": "Scoot, Boeing 787-9 Dreamliner, 9V-OJC (20263290186).jpg"
+		},
+		{
+			"id": "s20-1-0",
+			"mode": "category",
+			"alt": "Contoh onigiri konbini untuk sarapan"
+		},
+		{
+			"id": "s20-1-1",
+			"mode": "category",
+			"alt": "Changi Airport Terminal 3 entrance Singapore May 2026.jpg"
+		},
+		{
+			"id": "s20-1-2",
+			"mode": "metadata",
+			"alt": "Changi Airport Terminal 3 entrance Singapore May 2026.jpg"
+		},
+		{
+			"id": "s20-2-1",
+			"mode": "context",
+			"alt": "Scoot 9V-OFC Boeing 787-8 Dreamliner Melbourne International Airport (MEL YMML) (43222163012).jpg"
+		},
+		{
+			"id": "s20-3-1",
+			"mode": "context",
+			"alt": "Terminal2cgk2.jpg"
+		},
+		{
+			"id": "s20-4-0",
+			"mode": "category",
+			"alt": "Changi Airport Terminal 3 entrance Singapore May 2026.jpg"
+		},
+		{
+			"id": "s20-4-1",
+			"mode": "context",
+			"alt": "Terminal2cgk2.jpg"
+		},
+		{
+			"id": "s20-4-2",
+			"mode": "context",
+			"alt": "Terminal2cgk2.jpg"
+		},
+		{
+			"id": "s20-5-0",
+			"mode": "category",
+			"alt": "[Jakarta] Terminal 3 Soekarno-Hatta"
+		},
+		{
+			"id": "s20-5-1",
+			"mode": "context",
+			"alt": "Terminal2cgk2.jpg"
+		}
+	]
 }

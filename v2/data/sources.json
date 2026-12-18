@@ -1,1 +1,100 @@
-{"data":[{"url":"https://www.airbnb.co.id/rooms/1621721066903718620?modal=PHOTO_TOUR_SCROLLABLE","label":"Apartemen Sho"},{"url":"https://oshino-navi.com/wp-content/uploads/2025/12/OshinoHakkaiAreaMap.pdf","label":"Oshino peta resmi (20m/1 km ke Deguchi)"},{"url":"https://fuji.highwaybus.com/en/oshino-hakkai/","label":"Highway bus Oshino"},{"url":"https://fuji.highwaybus.com/en/bus-stops/","label":"Halte dan tarif highway bus"},{"url":"https://bus.fujikyu.co.jp/highway/fujisan/shinjuku-kawaguchiko/","label":"Jadwal referensi highway bus"},{"url":"https://www.guidoor.jp/places/1346","label":"Deguchi Pond"},{"url":"https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=879","label":"Sushiro Shinjuku Nishiguchi"},{"url":"https://www.akindo-sushiro.co.jp/en/","label":"Sushiro app"},{"url":"https://en.ichiran.com/yusen-service.html","label":"Ichiran priority seating"},{"url":"https://gracery.com/shinjuku/page/godzilla/en/","label":"Godzilla official hotel"},{"url":"https://www.yokoso.metro.tokyo.lg.jp/tenbou/","label":"Government Observatory"},{"url":"https://www.donki.com/en/store/shop_detail.php?shop_id=672","label":"Donki Kamata"},{"url":"https://kyotokimonorental.com/en/shop/8/yukata","label":"Wargo yukata"},{"url":"https://www.customs.go.jp/kaigairyoko/taxrefund.htm","label":"Tax refund Japan Customs"},{"url":"https://www.customs.go.jp/kaigairyoko/taxrefund/vjw.html","label":"Visit Japan Web refund"},{"url":"https://www.toyoko-inn.com/eng/campaign/pickup/narita/","label":"Toyoko Inn shuttle"},{"url":"https://eservices.ica.gov.sg/sgarrivalcard/","label":"SG Arrival Card"},{"url":"https://www.marinabaysands.com/attractions/spectra.html","label":"Spectra"},{"url":"https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/garden-rhapsody.html","label":"Garden Rhapsody"},{"url":"https://www.matsuyafoods.co.jp/matsuya/menu/gyumeshi/","label":"Matsuya"},{"url":"https://www.yoshinoya.com/menu/gyudon/gyu-don/","label":"Yoshinoya"},{"url":"https://hidakaya.hiday.co.jp/hits/ja/menu/1/index.html","label":"Hidakaya"},{"url":"https://www.saizeriya.co.jp/menu-popular/","label":"Saizeriya"},{"url":"https://www.tokyo-haneda.com/en/access/taxi/index.html","label":"Haneda taxi"}]}
+{
+	"data": [
+		{
+			"url": "https://www.airbnb.co.id/rooms/1621721066903718620?modal=PHOTO_TOUR_SCROLLABLE",
+			"label": "Apartemen Sho"
+		},
+		{
+			"url": "https://oshino-navi.com/wp-content/uploads/2025/12/OshinoHakkaiAreaMap.pdf",
+			"label": "Oshino peta resmi (20m/1 km ke Deguchi)"
+		},
+		{
+			"url": "https://fuji.highwaybus.com/en/oshino-hakkai/",
+			"label": "Highway bus Oshino"
+		},
+		{
+			"url": "https://fuji.highwaybus.com/en/bus-stops/",
+			"label": "Halte dan tarif highway bus"
+		},
+		{
+			"url": "https://bus.fujikyu.co.jp/highway/fujisan/shinjuku-kawaguchiko/",
+			"label": "Jadwal referensi highway bus"
+		},
+		{
+			"url": "https://www.guidoor.jp/places/1346",
+			"label": "Deguchi Pond"
+		},
+		{
+			"url": "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=879",
+			"label": "Sushiro Shinjuku Nishiguchi"
+		},
+		{
+			"url": "https://www.akindo-sushiro.co.jp/en/",
+			"label": "Sushiro app"
+		},
+		{
+			"url": "https://en.ichiran.com/yusen-service.html",
+			"label": "Ichiran priority seating"
+		},
+		{
+			"url": "https://gracery.com/shinjuku/page/godzilla/en/",
+			"label": "Godzilla official hotel"
+		},
+		{
+			"url": "https://www.yokoso.metro.tokyo.lg.jp/tenbou/",
+			"label": "Government Observatory"
+		},
+		{
+			"url": "https://www.donki.com/en/store/shop_detail.php?shop_id=672",
+			"label": "Donki Kamata"
+		},
+		{
+			"url": "https://kyotokimonorental.com/en/shop/8/yukata",
+			"label": "Wargo yukata"
+		},
+		{
+			"url": "https://www.customs.go.jp/kaigairyoko/taxrefund.htm",
+			"label": "Tax refund Japan Customs"
+		},
+		{
+			"url": "https://www.customs.go.jp/kaigairyoko/taxrefund/vjw.html",
+			"label": "Visit Japan Web refund"
+		},
+		{
+			"url": "https://www.toyoko-inn.com/eng/campaign/pickup/narita/",
+			"label": "Toyoko Inn shuttle"
+		},
+		{
+			"url": "https://eservices.ica.gov.sg/sgarrivalcard/",
+			"label": "SG Arrival Card"
+		},
+		{
+			"url": "https://www.marinabaysands.com/attractions/spectra.html",
+			"label": "Spectra"
+		},
+		{
+			"url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/garden-rhapsody.html",
+			"label": "Garden Rhapsody"
+		},
+		{
+			"url": "https://www.matsuyafoods.co.jp/matsuya/menu/gyumeshi/",
+			"label": "Matsuya"
+		},
+		{
+			"url": "https://www.yoshinoya.com/menu/gyudon/gyu-don/",
+			"label": "Yoshinoya"
+		},
+		{
+			"url": "https://hidakaya.hiday.co.jp/hits/ja/menu/1/index.html",
+			"label": "Hidakaya"
+		},
+		{
+			"url": "https://www.saizeriya.co.jp/menu-popular/",
+			"label": "Saizeriya"
+		},
+		{
+			"url": "https://www.tokyo-haneda.com/en/access/taxi/index.html",
+			"label": "Haneda taxi"
+		}
+	]
+}
