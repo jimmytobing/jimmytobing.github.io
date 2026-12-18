@@ -1,0 +1,30 @@
+name: Localize V2 baseline photos
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: v2-baseline-photos
+  cancel-in-progress: false
+jobs:
+  localize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow
+      - run: python scripts/localize_v2_baseline.py
+      - name: Commit verified downloads and report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add foto v2/data/xperince.json v2/data/baseline-photo-report.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Localize V2 baseline photos"
+            git push origin HEAD:master
+          fi
