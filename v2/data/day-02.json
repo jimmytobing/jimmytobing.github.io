@@ -445,7 +445,7 @@
 						"s14-4-0",
 						"s14-4-1"
 					],
-					"clock": "14 Jul · 10.30–10.48 JST · 18 menit",
+					"clock": "14 Jul · 10.30–10.50 JST · 20 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				}
@@ -557,7 +557,7 @@
 				{
 					"id": "s14-102-1",
 					"text": "📍 Lihat tatami dan arsitektur rumah jika buka.",
-					"clock": "14 Jul · 10.51–11.00 JST · 9 menit",
+					"clock": "14 Jul · 10.51–11.03 JST · 12 menit",
 					"detail": "📍 Lihat tatami dan arsitektur rumah jika buka.",
 					"links": [],
 					"critical": false,
@@ -582,7 +582,7 @@
 					"ids": [
 						"s14-102-1"
 					],
-					"clock": "14 Jul · 10.51–11.00 JST · 9 menit",
+					"clock": "14 Jul · 10.51–11.03 JST · 12 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				}
@@ -722,7 +722,7 @@
 				{
 					"id": "s14-6-1",
 					"text": "🛍️ Pesan makanan dan makan siang.",
-					"clock": "14 Jul · 12.10–12.45 JST · 35 menit",
+					"clock": "14 Jul · 12.00–12.45 JST · 45 menit",
 					"detail": "🛍️ Pesan makanan dan makan siang. Biaya: ¥1.560–4.000 (Rp177.840–456.000)",
 					"links": [],
 					"critical": false,
@@ -745,7 +745,7 @@
 						"s14-5-2",
 						"s14-6-0"
 					],
-					"clock": "14 Jul · 11.00–12.10 JST · 1 jam 10 menit",
+					"clock": "14 Jul · 11.00–12.00 JST · 1 jam",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				},
@@ -753,7 +753,7 @@
 					"ids": [
 						"s14-6-1"
 					],
-					"clock": "14 Jul · 12.10–12.45 JST · 35 menit",
+					"clock": "14 Jul · 12.00–12.45 JST · 45 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				}
@@ -918,7 +918,7 @@
 						"s14-7-1",
 						"s14-7-1-sub1"
 					],
-					"clock": "14 Jul · 12.50–13.20 JST · 30 menit",
+					"clock": "14 Jul · 12.50–13.15 JST · 25 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				}
@@ -2003,7 +2003,7 @@
 				{
 					"id": "s14-105-1",
 					"text": "📷 Foto patung Hachiko.",
-					"clock": "14 Jul · 18.07–18.10 JST · 3 menit",
+					"clock": "14 Jul · 18.05–18.15 JST · 10 menit",
 					"detail": "📷 Foto patung Hachiko.",
 					"links": [],
 					"critical": false,
@@ -2023,7 +2023,7 @@
 						"s14-14-3",
 						"s14-105-0"
 					],
-					"clock": "14 Jul · 17.45–18.07 JST · 22 menit",
+					"clock": "14 Jul · 17.45–18.05 JST · 20 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				},
@@ -2031,7 +2031,7 @@
 					"ids": [
 						"s14-105-1"
 					],
-					"clock": "14 Jul · 18.07–18.10 JST · 3 menit",
+					"clock": "14 Jul · 18.05–18.15 JST · 10 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				}
@@ -2100,7 +2100,7 @@
 				{
 					"id": "s14-106-1",
 					"text": "🚶 Menyeberang di Shibuya Scramble Crossing dan foto dari trotoar.",
-					"clock": "14 Jul · 18.11–18.15 JST · 4 menit",
+					"clock": "14 Jul · 18.11–18.20 JST · 9 menit",
 					"detail": "🚶 Menyeberang di Shibuya Scramble Crossing dan foto dari trotoar.",
 					"links": [],
 					"critical": false,
@@ -2124,7 +2124,7 @@
 					"ids": [
 						"s14-106-1"
 					],
-					"clock": "14 Jul · 18.11–18.15 JST · 4 menit",
+					"clock": "14 Jul · 18.11–18.20 JST · 9 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				}
@@ -2273,7 +2273,7 @@
 						"s14-15-1-sub1",
 						"s14-16-1"
 					],
-					"clock": "14 Jul · 18.55–19.35 JST · 40 menit",
+					"clock": "14 Jul · 18.55–19.30 JST · 35 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				}
@@ -2373,7 +2373,7 @@
 				{
 					"id": "s14-17-1",
 					"text": "📍 Pokémon Center.",
-					"clock": "14 Jul · 19.45–20.05 JST · 20 menit",
+					"clock": "14 Jul · 19.45–20.02 JST · 17 menit",
 					"detail": "📍 Pokémon Center.",
 					"links": [],
 					"critical": false,
@@ -2385,7 +2385,7 @@
 				{
 					"id": "s14-17-2",
 					"text": "📍 Nintendo TOKYO / Capcom.",
-					"clock": "14 Jul · 20.05–20.20 JST · 15 menit",
+					"clock": "14 Jul · 20.02–20.15 JST · 13 menit",
 					"detail": "📍 Nintendo TOKYO / Capcom.",
 					"links": [],
 					"critical": false,
@@ -2410,7 +2410,7 @@
 					"ids": [
 						"s14-17-1"
 					],
-					"clock": "14 Jul · 19.45–20.05 JST · 20 menit",
+					"clock": "14 Jul · 19.45–20.02 JST · 17 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				},
@@ -2418,7 +2418,7 @@
 					"ids": [
 						"s14-17-2"
 					],
-					"clock": "14 Jul · 20.05–20.20 JST · 15 menit",
+					"clock": "14 Jul · 20.02–20.15 JST · 13 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				}
@@ -2503,7 +2503,7 @@
 				{
 					"id": "s14-18-1",
 					"text": "☕ Kopi dan menikmati pemandangan crossing dari 2F.",
-					"clock": "14 Jul · 20.30–20.55 JST · 25 menit",
+					"clock": "14 Jul · 20.30–21.00 JST · 30 menit",
 					"detail": "☕ Kopi dan menikmati pemandangan crossing dari 2F. Biaya: ¥1.800–3.000 (Rp205.200–342.000) untuk 4 minuman",
 					"links": [],
 					"critical": false,
@@ -2529,7 +2529,7 @@
 					"ids": [
 						"s14-18-1"
 					],
-					"clock": "14 Jul · 20.30–20.55 JST · 25 menit",
+					"clock": "14 Jul · 20.30–21.00 JST · 30 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				}
@@ -2619,7 +2619,7 @@
 				{
 					"id": "s14-19-1",
 					"text": "🛍️ Belanja kosmetik Vina sambil membandingkan harga dan ukuran.",
-					"clock": "14 Jul · 20.59–21.25 JST · 26 menit",
+					"clock": "14 Jul · 20.59–21.35 JST · 36 menit",
 					"detail": "🛍️ Belanja kosmetik Vina sambil membandingkan harga dan ukuran. Biaya: Belanja pribadi",
 					"links": [],
 					"critical": false,
@@ -2645,7 +2645,7 @@
 					"ids": [
 						"s14-19-1"
 					],
-					"clock": "14 Jul · 20.59–21.25 JST · 26 menit",
+					"clock": "14 Jul · 20.59–21.35 JST · 36 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				}
@@ -2729,7 +2729,7 @@
 				{
 					"id": "s14-20-1",
 					"text": "📍 Survei kosmetik dan souvenir.",
-					"clock": "14 Jul · 21.33–21.55 JST · 22 menit",
+					"clock": "14 Jul · 21.33–22.00 JST · 27 menit",
 					"detail": "📍 Survei kosmetik dan souvenir. Biaya: Belanja pribadi",
 					"links": [],
 					"critical": false,
@@ -2755,7 +2755,7 @@
 					"ids": [
 						"s14-20-1"
 					],
-					"clock": "14 Jul · 21.33–21.55 JST · 22 menit",
+					"clock": "14 Jul · 21.33–22.00 JST · 27 menit",
 					"timeStatus": "flexible",
 					"calendarDate": "2027-07-14"
 				}
