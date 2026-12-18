@@ -363,7 +363,8 @@
           "critical": true,
           "optional": false,
           "fixed": false,
-          "photoSrc": "foto/thumb/113.jpg.webp"
+          "photoSrc": "foto/thumb/113.jpg.webp",
+          "stepCost": "Sarapan: sesuai kebutuhan"
         },
         {
           "id": "s19-4-boarding",
@@ -404,7 +405,8 @@
           "optional": false,
           "fixed": false,
           "photoSrc": "foto/thumb/028.jpg.webp",
-          "photoMatch": "category"
+          "photoMatch": "category",
+          "stepCost": "Sarapan opsional: sesuai kebutuhan"
         },
         {
           "id": "s19-5-2",
@@ -428,7 +430,8 @@
           "optional": false,
           "fixed": false,
           "photoSrc": "foto/thumb/117.jpg.webp",
-          "photoMatch": "context"
+          "photoMatch": "context",
+          "stepCost": "Makanan opsional: sesuai kebutuhan"
         },
         {
           "id": "s19-5-4",
