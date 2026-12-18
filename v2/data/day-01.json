@@ -626,15 +626,21 @@
 						"items": [
 							{
 								"url": "https://images.openai.com/static-rsc-4/JT6dLmoZhFwTC0uxQM9HlMGzTOqqSOAv_pGmvtzd63RW9JPwXS-hMxj9ODHokHo9LpTFPAOQpiK_tNHotBOL-SQtfJIEuMj_4taInsS8O3EgOfbTWqtJjdspvJLpaqq5B0PXF1OJCj3O_227pX2_T4ZFKSgsOQZh16KhG6HAoDA?purpose=inline",
-								"alt": "Daftar Maskapai Penerbangan di Terminal 3 Bandara Soekarno-Hatta"
+								"alt": "Daftar Maskapai Penerbangan di Terminal 3 Bandara Soekarno-Hatta",
+								"path": "foto/baseline-b20d47712a7366a0734402faa67da0e42d3ecb13bf05ca5fc6125d3ec66aa08c.jpg",
+								"thumb": "foto/thumb/baseline-b20d47712a7366a0734402faa67da0e42d3ecb13bf05ca5fc6125d3ec66aa08c.jpg.webp"
 							},
 							{
 								"url": "https://images.openai.com/static-rsc-4/kfZo4FQIIr8oBd_GuDxZdNZhP4rie9Df3AkIpIFF3b6Lf5OgI15YfwhX-hh2vtvlGX-52qaSjTVSvLJgQaWviTCmKN-25k7IlJ5MECjPMaaJbkG_GWEki3HACr8GN90kvJbaGcXbk0As7Y2YA-7JDVyGupsBfvXrKFdnLlg23yE?purpose=inline",
-								"alt": "5 Best Low Cost Long-Haul Airlines for Budget Travellers"
+								"alt": "5 Best Low Cost Long-Haul Airlines for Budget Travellers",
+								"path": "foto/baseline-52469dadbdbff92fd50396a3d0c4ae2f90da84ed818b9b011a9ae6c5319960c7.jpg",
+								"thumb": "foto/thumb/baseline-52469dadbdbff92fd50396a3d0c4ae2f90da84ed818b9b011a9ae6c5319960c7.jpg.webp"
 							},
 							{
 								"url": "https://images.openai.com/static-rsc-4/Yj9VH2cOpMTB03vPC4R44Y-6iqeo9uleWrKYV4xaG5HtB6yscO4HF5ZFQPPrdtyHh4kPoT-ycGd1M_h7ZHxTi3-ymNsIIOIdzoRjDkLthwPyqJgUBbqV_DZRNSf3Cq1dCaSSAXmLFac8QVmwTWHuvAi9_uGDsT8_5HbobUAVFZU?purpose=inline",
-								"alt": "Changi Journeys"
+								"alt": "Changi Journeys",
+								"path": "foto/baseline-923389a2e6546d59d8d868fcfeb7e135d95fdf0bc97571992ba372c577a646f0.jpg",
+								"thumb": "foto/thumb/baseline-923389a2e6546d59d8d868fcfeb7e135d95fdf0bc97571992ba372c577a646f0.jpg.webp"
 							}
 						]
 					}

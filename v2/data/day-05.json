@@ -576,7 +576,9 @@
 								"items": [
 									{
 										"url": "https://images.openai.com/static-rsc-4/eIp4zGEzyaeipOjKZ7iQiHupbpn6wKshkoWkEkvuEjDhjF9uyDHXB-cUgBE_f7O_wFDMzvNINFRElPdlsCFzYAuzaPAnimmXY9iMNZteNkPPMtfA7s4J87qYr1-Jl-EioEBvq1lqOGR67MO3dWkh7ta44FrsyZ2cLziVQn5yJRw?purpose=inline",
-										"alt": "TOKYOふたりおでかけスポット"
+										"alt": "TOKYOふたりおでかけスポット",
+										"path": "foto/baseline-cba340f910e4f7449e0e27b77f6e1b2177c6ed3ceb91a9e2297d27e4d3ec35a2.jpg",
+										"thumb": "foto/thumb/baseline-cba340f910e4f7449e0e27b77f6e1b2177c6ed3ceb91a9e2297d27e4d3ec35a2.jpg.webp"
 									}
 								]
 							}
@@ -592,7 +594,9 @@
 								"items": [
 									{
 										"url": "https://images.openai.com/static-rsc-4/GF_TslzBtrAPoLUOx3nY7aXZ4PiuR9NVNHj5cZc3_wtXASvo-5u18z-vWP9vJMXHbPejphtMCDErizxEJrb-M_G0jpinILcsNkdHcsXC8sI0Ys8MVVLBiKnWjkhFKZ5WBVh9EUsmDTqGuh9rFv8-9caQdwBlEIbIiL7wghxWCA0?purpose=inline",
-										"alt": "日本庭園の美学を学ぶ＿「山本邸」庭と家とが一体となる穏やかな景観とともに｜T's Web 2023 WINTER"
+										"alt": "日本庭園の美学を学ぶ＿「山本邸」庭と家とが一体となる穏やかな景観とともに｜T's Web 2023 WINTER",
+										"path": "foto/baseline-553450feb2b532631a0457a4dcd70c83dfda7739c2926d1b208007c568b6723c.jpg",
+										"thumb": "foto/thumb/baseline-553450feb2b532631a0457a4dcd70c83dfda7739c2926d1b208007c568b6723c.jpg.webp"
 									}
 								]
 							}
@@ -881,35 +885,51 @@
 								"items": [
 									{
 										"url": "https://images.openai.com/static-rsc-4/hdTOXN5icARNR7g6oNMhucztJjEy_tOOBntXXMH9_FC63TPA-nFqkFWR5oeTOn_KI32A_-kD9eEVu0-BMX6rxkCpLIOV3CKNPy26CJ3CqGBVIg1mCUNUliC1OHyc6iKo4D-caO_S-s38l_rK5XaWjI1GuqWPjfFcnVb5leAKx-U?purpose=inline",
-										"alt": "現在地近くの最新のおトクな買い物情報をチェック｜くふう ショッピング"
+										"alt": "現在地近くの最新のおトクな買い物情報をチェック｜くふう ショッピング",
+										"path": "foto/baseline-d897eea2237fa7c223e4f4aa9ae048d41eb2b6031d8f8f45767ad3f3c211c84e.jpg",
+										"thumb": "foto/thumb/baseline-d897eea2237fa7c223e4f4aa9ae048d41eb2b6031d8f8f45767ad3f3c211c84e.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/aD3UJlZG0w33aKMxOngpr81ByFPPJ0dDn5PjozCUBSUlfCtOpHiBKkrvMP88dQgDriloPMi7uDRKzajOpmDnx4ZrLSg2oaTnTCGDyxG2YYoZXkExS_GlM0eAUSs5gbneZlAJZotr1SN1i5JuQXUFIw7XFvd7EuZnvTk_5tRKptA?purpose=inline",
-										"alt": "Tokyo Solamachi | Japanistry"
+										"alt": "Tokyo Solamachi | Japanistry",
+										"path": "foto/baseline-6d2d5e4a37763ec75d0e673d82caad2f7a314314ff4245b5e85cf8f10cb1e037.jpg",
+										"thumb": "foto/thumb/baseline-6d2d5e4a37763ec75d0e673d82caad2f7a314314ff4245b5e85cf8f10cb1e037.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/AgKOQLJqU4KO9t9ZPoxT8mph_Xc9FaBK8DEE4_FC_dxxipnVAWnGMOiQ0ZHGrF1-gGknvHE_T3CtMZopYqnomzQvmIkn0L3u5jaw9htNMKler4hFY_m9TnCVEZTZSAYLZsijhNhIpdXkBT76ln9QSpZ_imZVae6qIWyrADlJ68M?purpose=inline",
-										"alt": "Enjoy TOKYO SKYTREE TOWN to the fullest! Travel from Asakusa to Nikko, Tochigi Prefecture using the NIKKO PASS!│Tobu Railway Global Website"
+										"alt": "Enjoy TOKYO SKYTREE TOWN to the fullest! Travel from Asakusa to Nikko, Tochigi Prefecture using the NIKKO PASS!│Tobu Railway Global Website",
+										"path": "foto/baseline-90ce301468037612a54cf40ed5f05003cd4ec99a28e9593c3bffefc2a44b60ca.jpg",
+										"thumb": "foto/thumb/baseline-90ce301468037612a54cf40ed5f05003cd4ec99a28e9593c3bffefc2a44b60ca.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/ppQ0K_M0kNtdGFSwWB1eTrPHBl_gJV3b3E7GpY57gepul9kdRzNOujJWUe1DSDYSWnJR5SU_7uzEjxPAx1clCCdC0jLLURJSkcVlWz9idSK59CJXsOb1jrxLsRoYTmuknlbyNj-95M3zQ-0bs16q3se58cffB4SLa5BtzBnywgw?purpose=inline",
-										"alt": "｢再開発？金太郎飴ビルを作るだけでしょ｣と思われがちだが…\"東東京\"を｢吸引力のある街｣に変えた施設の実態 | ライフ | 東洋経済オンライン"
+										"alt": "｢再開発？金太郎飴ビルを作るだけでしょ｣と思われがちだが…\"東東京\"を｢吸引力のある街｣に変えた施設の実態 | ライフ | 東洋経済オンライン",
+										"path": "foto/baseline-18d883a5df62992330a60dbca43845c41775042ad46cc56712af295df0e5f909.jpg",
+										"thumb": "foto/thumb/baseline-18d883a5df62992330a60dbca43845c41775042ad46cc56712af295df0e5f909.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/--blIuzzYkUya_cS9iAnRlI38eZv7bfgtBgdwdcMhIp5_JUTTyICcgmJeR7q0Wz1vzxRucIYdee0r0-IbyawcdMv3NgQK9iD2tkS_zLyFb73W7d4rL12JydKfFTOUmq1oLkx4f-dTSYipxzlqsI_v_6rqDuyjmrImq-mhfXgPn0?purpose=inline",
-										"alt": "도쿄 스카이트리(R)라는 거대한 전파탑 밑에 위치한 소라마치(R)의 볼거리와 맛집 - LIVE JAPAN ( 일본여행·추천명소·지역정보 )"
+										"alt": "도쿄 스카이트리(R)라는 거대한 전파탑 밑에 위치한 소라마치(R)의 볼거리와 맛집 - LIVE JAPAN ( 일본여행·추천명소·지역정보 )",
+										"path": "foto/baseline-fffddff512234ed7bb386954501b29c15150b1d46bed141fd04724fd134deaba.jpg",
+										"thumb": "foto/thumb/baseline-fffddff512234ed7bb386954501b29c15150b1d46bed141fd04724fd134deaba.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/hPLtRuYo2eAYQRuW2Ll6byaTnsBSwgzyoSZWr_4obmfNdD2RE6dhDxiyQOr1k5Nim775eevqThO1Tu8WBX8UbTtMxabM3MNPwh7zJSQJHYC4tYmx4pHSJ3IG_HPj7YgTpOD6uRFV6J013lu7umTi7YIXO7NSK_eHt3kGg5kEfM0?purpose=inline",
-										"alt": "Tokyo Solamachi (R) Travel Guides (Tokyo Sumida-ku Oshiage 1-1-2)| Japan Travel by NAVITIME - Guides, Transit Search and Itinerary Planner"
+										"alt": "Tokyo Solamachi (R) Travel Guides (Tokyo Sumida-ku Oshiage 1-1-2)| Japan Travel by NAVITIME - Guides, Transit Search and Itinerary Planner",
+										"path": "foto/baseline-6bd904ea2fd0154ace7f1c187ac7973f824a6f11f4a6da624b7ce4634195e5f4.jpg",
+										"thumb": "foto/thumb/baseline-6bd904ea2fd0154ace7f1c187ac7973f824a6f11f4a6da624b7ce4634195e5f4.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/_nZrMlgRL2uHogQggAXOJFvsOrI792X34d-RQlaKaR12qsowycWmEmr-WFjd7VujiMxhh6rH6NhzDvsY8uL7ZLircfBXRgJm9Hd-aMVBIXt9ig0nGmAJGdIbIEEvKVAxpw3DDYyXmn3IL_x_5gA9tzlrY7zZpu5Xtov0uIBEiU0?purpose=inline",
-										"alt": "JAPANKURU: # Shopping ♪ Let's take a closer look at TOKYO SKYTREE! Tokyo SKYTREE TOWN and TOKYO SOLAMACHI  - TOUR PLAN"
+										"alt": "JAPANKURU: # Shopping ♪ Let's take a closer look at TOKYO SKYTREE! Tokyo SKYTREE TOWN and TOKYO SOLAMACHI  - TOUR PLAN",
+										"path": "foto/baseline-c399a0c737ed8eb784e8c7b42baa0d3cc95ebe684324d8e158e078bc6ab7d227.jpg",
+										"thumb": "foto/thumb/baseline-c399a0c737ed8eb784e8c7b42baa0d3cc95ebe684324d8e158e078bc6ab7d227.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/_Wj5AqakRGaBje2aV3wuIzdTHyLhojn8E5JC-mgA_i8qfAxJBLILGuB0gtDzijTcVMtg-wOEKMjxWP44RhHAh_ifeeT22LBXt6bOBMB8TU4hmJAfEcR7zwMJHPhoictUbcaHmM1_iIWQIOQw-BNkU_heT65fxhxsP1N_buF5YdM?purpose=inline",
-										"alt": "도쿄 소라마치"
+										"alt": "도쿄 소라마치",
+										"path": "foto/baseline-0f883618e9e1042409f0a25ee0b0d3bf7e243a91ea24ad2114353ea6a6359ba4.jpg",
+										"thumb": "foto/thumb/baseline-0f883618e9e1042409f0a25ee0b0d3bf7e243a91ea24ad2114353ea6a6359ba4.jpg.webp"
 									}
 								]
 							},
@@ -1039,11 +1059,15 @@
 								"items": [
 									{
 										"url": "https://images.openai.com/static-rsc-4/LGPbKkICMTZ9NPUrL1dQaLxf9mEjCehuVuMjjP1twafyL0exBIHCA561O1JuGtGyUuc9Dbv0BxwHoVrF21movcoqXlmZXcx_zpXhPkyxPK6SMWCMr2kioBvmegLMLO5kseUTRZqZTg7rhy8qd2DTd4yDZFdNZ47y3LDeykk51tg?purpose=inline",
-										"alt": "Pokemon Center SKYTREE TOWN | 잡화 & 패션 | 도쿄 소라마치"
+										"alt": "Pokemon Center SKYTREE TOWN | 잡화 & 패션 | 도쿄 소라마치",
+										"path": "foto/baseline-8552abe5a823f93b491914f48d4988d5054fb9964a0c92661b39d3978adc4b42.jpg",
+										"thumb": "foto/thumb/baseline-8552abe5a823f93b491914f48d4988d5054fb9964a0c92661b39d3978adc4b42.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/vrVVckizg9sgpYnjK-ZPDGeBSYA6LP-qZSU7L3EpkKBxUxpKoxJ4Q_EtHIlLE4poHeKCyVfGgtbkBIoE-9rJJILkHVrYsb8v12RIvwXQQSnBwTeX9wwmtEvHiA8vQFXKfXwr7MnHflASQTpFTs4502upthry9Ad8W_vYFyEXkSE?purpose=inline",
-										"alt": "『ソラマチに入っているポケモンセンター』by gardenia｜ポケモンセンタースカイツリータウンのクチコミ - フォートラベル"
+										"alt": "『ソラマチに入っているポケモンセンター』by gardenia｜ポケモンセンタースカイツリータウンのクチコミ - フォートラベル",
+										"path": "foto/baseline-fbe6925799f9ae6d574735c549d7a7f1b500972d45d6539fc1fed711d51e85a2.jpg",
+										"thumb": "foto/thumb/baseline-fbe6925799f9ae6d574735c549d7a7f1b500972d45d6539fc1fed711d51e85a2.jpg.webp"
 									}
 								]
 							},
@@ -1469,19 +1493,27 @@
 								"items": [
 									{
 										"url": "https://images.openai.com/static-rsc-4/aITP_Az9t-vSOBsc8eqErcPLainIaiwT4Si9XQj5T4cvCN4rKKTY0SksRUTaDuIy5kAGxSMU0DVUZ1-u7fY5rN6Lsz-17zQFsdAkLoqwc_vDL2p_ad-BFrI7cTLEadd58HMmURsH1i4Eqqg5L1F3US4ysTrHkJcAiT4ZZB5n9IA?purpose=inline",
-										"alt": "�y�󑐃����^�������a�y�z�A�N�Z�X�E�c�Ǝ��ԁE������� - ������net"
+										"alt": "�y�󑐃����^�������a�y�z�A�N�Z�X�E�c�Ǝ��ԁE������� - ������net",
+										"path": "foto/baseline-2880960747e736197e4fa228b6c413191ba2f448968a6790c632371bad3b7a12.jpg",
+										"thumb": "foto/thumb/baseline-2880960747e736197e4fa228b6c413191ba2f448968a6790c632371bad3b7a12.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/2P_DsSEJrqVekVkm43bPY-Pkq6fuP1sD9OZ-j5g0_UnoWF89SmNB-EWZb8C56N5KAapJMuanlMuumdA2U4ckSDJC-4A47thpNBmesYIQC5rM00_0h4AATAR3bf4btRH2bo5lqhlAoyvg33tWh7M6_uKkyvbz2SClQXy615Yxp6DYSnEuNSvyisA65wWohKEo?purpose=inline",
-										"alt": "Japanese woman choosing Yukata in rental kimono shop"
+										"alt": "Japanese woman choosing Yukata in rental kimono shop",
+										"path": "foto/baseline-27fa4ac194112607908f64a4810274bd16a4c62b8502051066984f383469fef2.jpg",
+										"thumb": "foto/thumb/baseline-27fa4ac194112607908f64a4810274bd16a4c62b8502051066984f383469fef2.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/FolfCM_R_ZkIJsbc_CIC6JClGhm1qBXILmasqzuQGwLaIh7gK5n1TEBXh1hAAuaOqZaTKn3Bs7Qx7s2k3Oe8cua2eQ8550RI6WMjGzNsxCFiY-noMGdHEvYOq-gbEQwUjVcC1y-ygn-uayhYodQU66hmVr6-HTL1I6qidxLUVBU?purpose=inline",
-										"alt": "Introducing Hairstyles and Hair Accessories That Go Well with Yukata! Make Your Summer Festival Even Cuter｜二十歳振袖館Az 横浜港南店"
+										"alt": "Introducing Hairstyles and Hair Accessories That Go Well with Yukata! Make Your Summer Festival Even Cuter｜二十歳振袖館Az 横浜港南店",
+										"path": "foto/baseline-fbaefad0f3d8a4b8b1e7aed2503bbf1ee0ddec09f37e5644f77673aedb2925bf.jpg",
+										"thumb": "foto/thumb/baseline-fbaefad0f3d8a4b8b1e7aed2503bbf1ee0ddec09f37e5644f77673aedb2925bf.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/mQFt2CrsVEIc7szM7X8k0XdS7mTDxZVVSelmXD0lWVRKG8juYeyu4am49OmaVAbyPDtnbtgtpCiLR4l--dHRqHW0UpHELJvKk0g4GKIaIJX74hzQi4Zr5rSu5Xednaubq2doTZs4TBekJoBuM5iSfnGQz_r3sRXT5hLjP_Ob8Oo?purpose=inline",
-										"alt": "Asakusa: Kimono Walk with Japanese Traditions & Street Food 2026 - Tokyo - BOOK NOW"
+										"alt": "Asakusa: Kimono Walk with Japanese Traditions & Street Food 2026 - Tokyo - BOOK NOW",
+										"path": "foto/baseline-7aa2d082fe63b3d985c337f2b333f1d0e8c99703aba6b9d31ed1409f7859aa12.jpg",
+										"thumb": "foto/thumb/baseline-7aa2d082fe63b3d985c337f2b333f1d0e8c99703aba6b9d31ed1409f7859aa12.jpg.webp"
 									}
 								]
 							},
@@ -1490,19 +1522,27 @@
 								"items": [
 									{
 										"url": "https://images.openai.com/static-rsc-4/TcozOuf-HA-ZKGq9Uw2b7A2ccyZ0dCm74WYZZm4xCgbDbLF_nHp1je_LjB7nU6h9EJenJ3SPB92kJs9--vD3sRhUVfjl95AbMUdY1j-iWDKyKYjEyyR60gBlsBgQ-IvRj6VZ5N2FHZzQhUPsE58hJMCVchYQxjR37iNVZfnWwoc?purpose=inline",
-										"alt": "Rexby"
+										"alt": "Rexby",
+										"path": "foto/baseline-5d1348aa015032c26f5552aa488d46eafbbaf26385136239d6cdfe7353aafe0c.jpg",
+										"thumb": "foto/thumb/baseline-5d1348aa015032c26f5552aa488d46eafbbaf26385136239d6cdfe7353aafe0c.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/3mYNOLVZkuxB895zQolGryBlS07NIlr6jYq537q3uZxAWI4kxoX_cumqnqiHwIxkl0n1t9R6566tt3zztkTVl_sFuWjmzQ6TQ_3s5FeoETsZ5cPT6ymd1xCC5CyIkAgOF-4ceTDuJlIQtCa8Y4XEjydu5xvbFzYjEy16QyqRick?purpose=inline",
-										"alt": "シアーフラワークリップ: 浴衣｜ハニーズ公式通販"
+										"alt": "シアーフラワークリップ: 浴衣｜ハニーズ公式通販",
+										"path": "foto/baseline-560a8c130af0413a3cb6a0423362cdca8d996a553d3c854ec2ccbb11c27ac54c.jpg",
+										"thumb": "foto/thumb/baseline-560a8c130af0413a3cb6a0423362cdca8d996a553d3c854ec2ccbb11c27ac54c.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/XlloVqPpD8x-1aI8yU6B8V_G_QQEQxlXk-2LDLuckFutbwfk7M4yDqrrHRnwWI81SP0VuCNd7sVursAeRuepppAgWaFWEuNWCJDYzqa8yMTnoV7hqyPOEty6fiunSopebPWi6XEJfTmDjCvSyeCncsYQH2a_v6zdmPgbpIZ6Flo?purpose=inline",
-										"alt": "Popular Kimono Rental Shops in Tokyo: Where to Rent Authentic Attire & How to Make It Unforgettable (Local Recommended) | LIVE JAPAN travel guide"
+										"alt": "Popular Kimono Rental Shops in Tokyo: Where to Rent Authentic Attire & How to Make It Unforgettable (Local Recommended) | LIVE JAPAN travel guide",
+										"path": "foto/baseline-e1949e0f1e91a7b7622fa139f7d5d23d303a9db0355b9d2d3212691a6aaf8f30.jpg",
+										"thumb": "foto/thumb/baseline-e1949e0f1e91a7b7622fa139f7d5d23d303a9db0355b9d2d3212691a6aaf8f30.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/QUAiiXgoAjItokZqimw-H5BNqIdp55tatxPMty0sSJKhDOB4tlgeiM5zjDRu4CtkBxV1naxAQRe9h9LlC17yCdftJBrlMiDZNVrQ3bvNgyJIFjX7WdWBRxHx9jxobo4SIxLFq8JJLpzTbVgr77MSlDoS9N_RDTEVx-vddZ-lytM?purpose=inline",
-										"alt": "Walk around Asakusa in a cute yukata! Same-day booking available | Get a student discount at Yui! | column | For kimonos in Asakusa, try Asakusa Kimono Rental Yui"
+										"alt": "Walk around Asakusa in a cute yukata! Same-day booking available | Get a student discount at Yui! | column | For kimonos in Asakusa, try Asakusa Kimono Rental Yui",
+										"path": "foto/baseline-e60f163d66b896bf96e9c0b35008091fefe45b6a1827ae4ec88ab56b4576be6d.jpg",
+										"thumb": "foto/thumb/baseline-e60f163d66b896bf96e9c0b35008091fefe45b6a1827ae4ec88ab56b4576be6d.jpg.webp"
 									}
 								]
 							},
@@ -1511,15 +1551,21 @@
 								"items": [
 									{
 										"url": "https://images.openai.com/static-rsc-4/NPa9wBQjo9uR7IXyF7P1CLAUBG2T5e6EB_4zP0UAT8PjngBGmOA7DFRCSc7kQC1x_JAGsetcA_fCay3RJh6NKzENOeFOWp8DjIcjYw0hFnr3W4pI7d01ZHItURlS_rOdgl0yVJjoevSvYi3rcFJRkr1_tqvkVJ_lx45ED3y59Pg?purpose=inline",
-										"alt": "【楽天市場】浴衣 > 青系浴衣：utatane"
+										"alt": "【楽天市場】浴衣 > 青系浴衣：utatane",
+										"path": "foto/baseline-05c29170f45e9c4068e17d8094b44c7a6667de3796a0a250c1373cefb41152bb.jpg",
+										"thumb": "foto/thumb/baseline-05c29170f45e9c4068e17d8094b44c7a6667de3796a0a250c1373cefb41152bb.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/Pp2AOBY2UWol5474UH_kmTvUCmtZbKb_6zmBMxwYUaT31cBIFF8Ime4FLMOiS1NXM2ptZagcVDbm9LTJB68wYUFb8fmIPEnlL2ys1mBv-ZrTe1zHtdq_Ig4RkPkOrS94QdIccbDEXYRUH1cbuM4RXR9fffcM9mkBMVXSPS2zJIs?purpose=inline",
-										"alt": "着物レンタルVASARA浅草本店2017年９月22日（金）グランドオープン | 株式会社バサラホールディングスのプレスリリース"
+										"alt": "着物レンタルVASARA浅草本店2017年９月22日（金）グランドオープン | 株式会社バサラホールディングスのプレスリリース",
+										"path": "foto/baseline-367e2e97fa3f4bd331d113765958e348b988155eb21e4b11ff463c58c81a6585.jpg",
+										"thumb": "foto/thumb/baseline-367e2e97fa3f4bd331d113765958e348b988155eb21e4b11ff463c58c81a6585.jpg.webp"
 									},
 									{
 										"url": "https://images.openai.com/static-rsc-4/nbki-O223z4xgjHmWPV2ZLdNbATX7EKCIsxFarPLhspU4tNVO4HhWXQyu8yKA2K1bUYv4zZ9Lfhxz1mU-sEKL4ibr7bkxqD9Swnk9JcbVOCdTz-rphU5dAgAiby1klxiM87LSRX-9d6J91jKJ5SyDCGedABijBB7Xvs0rh-b1y8?purpose=inline",
-										"alt": "Introducing Hairstyles and Hair Accessories That Go Well with Yukata! Make Your Summer Festival Even Cuter｜二十歳振袖館Az 横浜港南店"
+										"alt": "Introducing Hairstyles and Hair Accessories That Go Well with Yukata! Make Your Summer Festival Even Cuter｜二十歳振袖館Az 横浜港南店",
+										"path": "foto/baseline-bafb7b4b4ce59d561a9c4149e801ddd6d4d8f2fc9930673780ab1454ed235033.jpg",
+										"thumb": "foto/thumb/baseline-bafb7b4b4ce59d561a9c4149e801ddd6d4d8f2fc9930673780ab1454ed235033.jpg.webp"
 									}
 								]
 							},
@@ -1536,7 +1582,9 @@
 								"items": [
 									{
 										"url": "https://images.openai.com/static-rsc-4/LmsJF-BJ_C6Vb6PXmFnSbEdYMkvpWRAvB1_fku94E55IXU4ziEIemQqE6ZSW28LHQ_kxmq1Z2XUwgp5MtqHsoEJTR7lVloxzs62rV403iX_04crPSYCECjSIiY0eREYETLyo6pDIonNQQO5NBaKIiPe7aPC6P1saTUIzu1FoXC8?purpose=inline",
-										"alt": "Tokyo Asakusa: Traditional Kimono Rental Experience at Wargo"
+										"alt": "Tokyo Asakusa: Traditional Kimono Rental Experience at Wargo",
+										"path": "foto/baseline-5eacc274327a870687bc85581ca3dda7bba9aff73d55db2f3a181c7a176ad7fc.jpg",
+										"thumb": "foto/thumb/baseline-5eacc274327a870687bc85581ca3dda7bba9aff73d55db2f3a181c7a176ad7fc.jpg.webp"
 									}
 								]
 							}
@@ -1681,7 +1729,9 @@
 								"items": [
 									{
 										"url": "https://images.openai.com/static-rsc-4/VFuD05VmkZ4Q_YRa4JveJKyOD8VN9CS5jjLEgxV-72o296UIZIy7LS5b952CAQTxhSd7p7Js9TMCgmNDbAzOCktAlHHkeEsIWECO2vfvz3IsVYd8qcOCR4PqOoMj156baH6W95LLpPJMK6Sb0CEZvEyVTlvJvWVvE2gqRH9wZ1k?purpose=inline",
-										"alt": "HOTEL AMANEK ASAKUSA EKIMAE - Prices &  Reviews (Tokyo, Japan)"
+										"alt": "HOTEL AMANEK ASAKUSA EKIMAE - Prices &  Reviews (Tokyo, Japan)",
+										"path": "foto/baseline-91658e42916af6dd22bc66c43f94009c4d652f4ea91307e66ba7cff29e10c105.jpg",
+										"thumb": "foto/thumb/baseline-91658e42916af6dd22bc66c43f94009c4d652f4ea91307e66ba7cff29e10c105.jpg.webp"
 									},
 									{
 										"src": "foto/thumb/080.jpg.webp",
