@@ -154,6 +154,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-63c3c7f56574f8089b7e03d336225c7c2a2344be7ff3b8dc064a910a691aa77b.jpg.webp",
+										"full": "foto/baseline-63c3c7f56574f8089b7e03d336225c7c2a2344be7ff3b8dc064a910a691aa77b.jpg",
+										"alt": "[Akasaka] Hie Shrine — Sanno Inari — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/0aKqOmKp8ugWdud18wvO0gxXMa2utkGtpreLH5vaGy9Z85BOtOKM637XF26x2r6xHBPcyxGExoWW5lQRbSNlqb2hZ7nwNct6bK5FAvq24z3N7GU5bsC8r9xZjltdW81uzKUjNM7FC_vNsipA1fpYm3ne68wrnJe55nGKJCb5VzI?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Foto Vina🌷 dan anak-anak di tangga dengan deretan gerbang torii merah Sanno Inari. Alternatif Fushimi Inari di Kyoto."
 							},
@@ -357,6 +369,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-1c401ed54b37ae27149be689108374afd7820c788b4d816ec3d2c756e2ec4f98.jpg.webp",
+										"full": "foto/baseline-1c401ed54b37ae27149be689108374afd7820c788b4d816ec3d2c756e2ec4f98.jpg",
+										"alt": "[Akasaka] Hie Shrine Main Hall — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/Hz9Oy4NmEO7qcgtNf96OPeeE_bal2FGnRz9_7dSOxp4P4-RyAC6XpYVNfxNmrVqyUzgYLi_LyeoGbYeQEzZiNbnTHzUZYKN3Nh2xygH9DcWH3OpUZvXvcohCnd14Wa4bysDUFCyUTVPInshKSEH9TYSd4iL33p3TJy1L5A2X1BU?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Lihat bangunan kuil utama dan patung monyet yang menjadi simbol khas kuil ini. Hormati pengunjung yang beribadah."
 							},
@@ -515,6 +539,18 @@
 						"id": "topic-1",
 						"type": "information",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-eaa16a7e74341ef48697dd0d3dda4a870472bd406d3a0fcdfcf9f3abb7abd368.jpg.webp",
+										"full": "foto/baseline-eaa16a7e74341ef48697dd0d3dda4a870472bd406d3a0fcdfcf9f3abb7abd368.jpg",
+										"alt": "[Tsukiji] Outer Market — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/SYL1AmmvtcxR5c-uxtlyslRckRsULeLx1cwS1Mv50cJb7b6XQ37rp8P5LNhgeGnzj3RbpG_cDPTWbgPUPvf2xDd3C_jFqK9e2kgdXj9L0ozzZ6mI1cAx9ZS2JVbWg4fon0HhBWE8EOEivGRr7mA-ng3irVuL5jIqSNonA7prPS0?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "photos",
 								"items": [
@@ -804,6 +840,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-4a2c89f095b94d52d436ffaf896ff081e90fada84dc543c683ad85d203e9160b.jpg.webp",
+										"full": "foto/baseline-4a2c89f095b94d52d436ffaf896ff081e90fada84dc543c683ad85d203e9160b.jpg",
+										"alt": "[Ginza] GINZA SIX — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/1HBW9v4X4FVRUM2tBwqis82Z6-9wmgDRHqX9MwxoTUvIkrDa-A-vopKNzuUA00J0YcdAithcauNLmso4y8ceUiCNQrS_idul1hA63qakLGeB1BfF61TxtI-ndWnEycoxvsjEC52GRQ7SF0M8NxEPOaSaq1N6aOlIglzoxcCbXHM?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Ginza merupakan kawasan belanja kelas atas Tokyo, tetapi kita tidak harus berbelanja barang mahal. Vina bisa melihat kosmetik premium dan menikmati suasana mall."
 							},
@@ -948,6 +996,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-7a31bb876a38a9ae95c6cbd15cd74df625d2d3c7ff47226289b601da4e88d757.jpg.webp",
+										"full": "foto/baseline-7a31bb876a38a9ae95c6cbd15cd74df625d2d3c7ff47226289b601da4e88d757.jpg",
+										"alt": "[Ginza] UNIQLO Flagship — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/pKTcMle4Y9ClnT5i3Wna29MV6AONaDuLUq71DBhrXrKS2QOeVIYWNv1X5_JPhpsRi0bJpcE2ysxKAtkaGPtpVyif2-m5YuUkNKYmTtPMJ75XuIKNwlSVgyNktPswpKQim-XiLuQD16nX9kRGCMsZE7sK6X2rM2Ch55QBURhe0uo?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Vina🌷 dan Gracia🦋 mencari AIRism, pakaian musim panas dan koleksi Jepang di flagship 12 lantai. Bandingkan harga dengan Indonesia sebelum membeli."
 							},
@@ -1051,6 +1111,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-a081a862178b2586fd39b7985b496cc5f66d5310f5610aa4502b654205078404.jpg.webp",
+										"full": "foto/baseline-a081a862178b2586fd39b7985b496cc5f66d5310f5610aa4502b654205078404.jpg",
+										"alt": "[Ginza] MUJI Ginza — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/TE6s6gOp1rWw0Qa7u5sunhtwfFJpxCd5JW4A3WPTynjdvWbZ4_rVVmQ1WHLRqHoInenLDchhTtLksplAPM9HO4x5Ls2jffSQlQTHEEkjRo2ztdkJ8tPtFpAGm8VGApFjWLKJeHsKt8sckZazlhdGQGh1qmh4wwfPU0ni57LHGXw?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Stationery, perlengkapan rumah, pakaian sederhana dan snack Jepang. Angel⭐ bisa melihat alat tulis yang unik."
@@ -1422,6 +1494,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-510cbe2feee773c41d18b2889bf325e9fd0348992c845ccff4f05b65d19fba0c.jpg.webp",
+										"full": "foto/baseline-510cbe2feee773c41d18b2889bf325e9fd0348992c845ccff4f05b65d19fba0c.jpg",
+										"alt": "[Minato] Zojoji Temple — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/effDuyceDaywFGCm-JKEkN1MoAaz4T63xk4LpL4GwnCm_wES5GmFHdX4N9lzD6h6dXWlsTfHioYKZvIh15f-5rEFxSFZ8PmqAyhXSibE1LhCWYmvP-iqkVE5ApoiV4EF1DFb-CNWP_nlBSsObBtvmiC7nasByxWzyiae7ODms68?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Kuil Buddha bersejarah dengan gerbang kayu besar. Lihat bangunan tradisional dan pelataran kuil; perhatikan jam tutup bangunan."
 							},
@@ -1528,6 +1612,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-1c6814e0ea22245a56a56e3783d589b136b3ac5291042ceda53c0fc01ee98136.jpg.webp",
+										"full": "foto/baseline-1c6814e0ea22245a56a56e3783d589b136b3ac5291042ceda53c0fc01ee98136.jpg",
+										"alt": "[Minato] Zojoji–Tokyo Tower Photo Spot — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/6MJ2XnRjwM824DvYmNaGVgb0I5_FeiEuyqRBLQAAiv6XLpiUJ0GCY9lgVbuKrqINVCwUPmsxZeZVHQEA9eC7wHA6RB-6LVeFJbFXex3RddLkmMpVAmzoLM7KlXFF-MCXYBhCEeRCucxQv1XYzc82-IwE_G1yg9TDfWvI8NzlE-s?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Salah satu lokasi foto keluarga terbaik, memperlihatkan Jepang tradisional dan modern dalam satu frame. Foto Vina🌷 , Gracia🦋 dan Angel⭐ dengan kuil dan Tokyo Tower di belakang."
 							},
@@ -1628,6 +1724,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-d0360bf1d9f730b8668552137cd496943776c19f56b241c7000fa51b8c597d07.jpg.webp",
+										"full": "foto/baseline-d0360bf1d9f730b8668552137cd496943776c19f56b241c7000fa51b8c597d07.jpg",
+										"alt": "[Minato] Tokyo Tower & FootTown — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/g-N2qwkipP7eAjz3RnS4_2eCTUKiM-QefU1QgXQCunuNw124j4K38Tj8A7LR8LNVNB0xdf9YTRhEOFT2NJJddhvMPjA3Jh53BXziurG4wpzurUhwzxetcpVZq2Rzo8lROglamhA0amt8ibepNh2jnUOSjbVjxiuaYBXE6g8FXdM?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Foto dari bawah menara merah-putih dan lihat toko souvenir FootTown. Tidak perlu membayar observatorium karena malam nanti ada observatorium gratis."
@@ -1777,6 +1885,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-daf34562b51e1dc131a5b13ea57fc5276bdb169f146205765cbe346b36b7c4b0.jpg.webp",
+										"full": "foto/baseline-daf34562b51e1dc131a5b13ea57fc5276bdb169f146205765cbe346b36b7c4b0.jpg",
+										"alt": "[Roppongi] Roppongi Hills — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/DWUz-_FiOZtYKGu_dvWhRV1QQj6zvY8-rzm2DK48JxGUWzcOPH8u5abzygJpAdZAHyWTY_qV59878RZuwwmN_xsqok1sXkep0tv3T3uP8ITCEsDHy_uDc9dWXaBduxuXkJd0Okv5CiFiDmkVuh9fNKYcYyV-OeU3WLmBz9PEbrQ?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Foto patung laba-laba raksasa Maman, Mori Tower dan plaza modern. Lewati jika perpindahan terlalu lama agar tidak terlambat ke observatorium."
@@ -2181,6 +2301,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-dbf6ed5144391416820ca14cd184103b590b936b569e5b95db79c531690666e9.jpg.webp",
+										"full": "foto/baseline-dbf6ed5144391416820ca14cd184103b590b936b569e5b95db79c531690666e9.jpg",
+										"alt": "[Shinjuku] TOKYO Night & Light — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/t6HTDWL_vhF3ZyKsIWWi8ya7mqAX7nATqBepN7leUntgPgP_gmIHt9CKY3T0kWsKhwNvvpuAOR1n2Kzv1YL3XpTR5zU426NA9hGDo0Ab8ORYFz1q4n8QDi2aJsKJL8g68p_CxsNoVoIMptkslutPpPpse49HTxdxCc-o87_ugFQ?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Saksikan pertunjukan proyeksi cahaya dan animasi pada gedung pemerintahan dari Citizens’ Plaza jika ada jadwal yang sesuai."
 							},
@@ -2269,6 +2401,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-a15a27a653d27c1536b7b2fce6f54dfe811992412470fa8a44dd817230bae7e4.jpg.webp",
+										"full": "foto/baseline-a15a27a653d27c1536b7b2fce6f54dfe811992412470fa8a44dd817230bae7e4.jpg",
+										"alt": "[Shinjuku] Godzilla Head — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/1ZKuRRnmvOpSTI65HPCTPG-Vpnz_xBJdnCrOqCxjwcvojOfTldvRq1S7N-A8AZB-5r7cpeO61aRB5lVJB8A4cAVLulkGLMSeVW2YiOLQiQaovYg9MwAjdvTGHyqgsn05pneXOvvPyqKjHcIZlbsvHe-8cNexPWNgn1agjHIQ9xM?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Foto kepala Godzilla di atas gedung Toho Cinemas/Hotel Gracery dari jalan utama. Gracia🦋 dan Angel⭐ dapat mengambil foto tanpa perlu masuk hotel; akses teras tidak dijamin."
@@ -2378,6 +2522,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-944f0f0a4f9a19dba02cf9375c425b8ed540f8883e18d1a7f19789090d17bdc6.jpg.webp",
+										"full": "foto/baseline-944f0f0a4f9a19dba02cf9375c425b8ed540f8883e18d1a7f19789090d17bdc6.jpg",
+										"alt": "[Shinjuku] Kabukicho Gate — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/v3WZnt7wZxrAl-6sR3scSxHnHTgMCv7ecqWUmZEZzu7tSvM4QDrvXESv8rnvYlJWOgKAjvObrkHbasszw4Gf3vNtmyzEtJKt7hPu6jU_-tw9wKL0AVtMDDrZVcY_QWhsSKxBedU4ATMr1TmDWLKosLw4PhtnE-hvKH6WWlp3iXg?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Foto lampu kota dan gerbang merah Kabukicho dari jalan utama. Tidak masuk gang hiburan dewasa atau mengikuti orang yang menawarkan bar."

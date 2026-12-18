@@ -599,6 +599,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-6333391b1e3b9905b5ac1e93e39710ed0de12fedae1ebe8a53853aa4d563a62f.jpg.webp",
+										"full": "foto/baseline-6333391b1e3b9905b5ac1e93e39710ed0de12fedae1ebe8a53853aa4d563a62f.jpg",
+										"alt": "[Meguro] Former Kuriyama House — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/IpA1KJHVxDFj1DJ8raG96Uh9wbdels2oHXaOrWYUZ_k4taOaHfyAMssfD8ThH_sLKF3UqWBCp-zKmpgeUq7j_ArpUpg08Y_K45vhZkxCweNRAoD-69JuheL1KUjgJCPF5ad-1cTwgUXhsshbwda3L1Es4uaPaX378eUH6baJDtM?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Rumah tradisional Jepang yang dipertahankan di dalam taman. Lihat tatami, pintu geser dan arsitektur kayunya jika buka. Nikmati suasana rumah Jepang tempo dulu tanpa harus pergi ke Kyoto."
 							},
@@ -935,6 +947,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-6c1c8e5dbcb25abb825b2fe97328903199a15e73b9968a451390467ab6151fbb.jpg.webp",
+										"full": "foto/baseline-6c1c8e5dbcb25abb825b2fe97328903199a15e73b9968a451390467ab6151fbb.jpg",
+										"alt": "[Harajuku] Harakado Mall — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/S-FAMtjWAMco8KgHcHnGGTp2CzRUbmVRfxT1q6IMkL0AxSWPrqUj9Br-0Gs-MMx1q1vR2VOmibXHpd0AbYKGROBcnJYOAHeD0vrCtAK9RjULK64mBPjJESJel3ExWmyB44uZ-gfX25CKq01SXr8AEpS6ehpUnN3CrGWLE3wawRc?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Lihat interior modern Tokyu Plaza Harakado, fasad bersudut, toko kreatif dan area bersantai. Vina🌷 dan anak-anak bisa beristirahat di ruangan ber-AC sebelum wisata sore."
 							},
@@ -1058,6 +1082,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-3dedd3d87f7a368104525bfdc0faec2dbeb26850dbd9d945f0697381c37bcb49.jpg.webp",
+										"full": "foto/baseline-3dedd3d87f7a368104525bfdc0faec2dbeb26850dbd9d945f0697381c37bcb49.jpg",
+										"alt": "[Omotesando] Omotesando Hills — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/mbo6W5rWgn-WbXw8MvfJS1eJ6UwDvCo-zvarfxtyl2NI0R_3UVABVWXROqougDPe-inM-4CdutR6emKdl2omMsvCnCHpudPYUgwtD-JrJO__NHTLjefuz4gLdgKMIpMYznAfbyuRxD4h0V61bdERaF8j_xOctCK6D6a6xtOKBjc?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Mall dengan arsitektur bertingkat dan atrium spiral karya Tadao Ando. Vina🌷 bisa melihat fashion dan produk Jepang tanpa harus membeli barang premium."
@@ -1190,6 +1226,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-13ac277bfeb2ac50bb2a829de127f2a64d5ce9d61453da198cd6ed46d3e9ee41.jpg.webp",
+										"full": "foto/baseline-13ac277bfeb2ac50bb2a829de127f2a64d5ce9d61453da198cd6ed46d3e9ee41.jpg",
+										"alt": "[Harajuku] Kiddy Land — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/VaQ8ZjzWNrNO3-JHiyAVc36l6sbd8ZfRO2Q_7mo311OZ8G6_Yz__SPZktW-JNiEB1jc8NaVK_VaT10GLPZnuo3cY0mGe3tgXsEW_jcP0B6CCpyQzLPR8Kmbp_oUpgBaSabRIQMhAI3EnbMSbzIyqcwgAAmeNiUk6v9uW7XJfLrw?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Gracia🦋 dan Angel⭐ mencari Hello Kitty, Sanrio, Snoopy, Rilakkuma, figurine dan karakter favorit lainnya. Tentukan batas belanja sebelum masuk."
@@ -1522,6 +1570,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-d54dd7c25581d9422494af2a90a7104797ead1587dc1c2be4f1bf53961658bb1.jpg.webp",
+										"full": "foto/baseline-d54dd7c25581d9422494af2a90a7104797ead1587dc1c2be4f1bf53961658bb1.jpg",
+										"alt": "[Harajuku] Meiji Jingu Entrance — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/5VA-K_eDdw5mGkf3D16xwQ77_dCEtgBQiSH--XpTAWDRfSRJLHIpZQzJlqAllS-1XpFwu91l12fizeY7-RIgh0gF7A--BEg02YdGf3sIYQoVqt9H1NnnxN1AYpuM4spTpbWTxB0FPG7Df_x6kJX274LEpidkUwLKkYCRgPK_gQM?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Menuju gerbang torii kayu raksasa dan menyusuri hutan Meiji Jingu. Mulai eksplorasi outdoor sekitar pukul 16.00 agar tidak terlalu panas."
 							},
@@ -1625,6 +1685,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-426c091226dce43b99da7bfe23218c0c6ea5862e0bb7e5b77508da1ef191cbfb.jpg.webp",
+										"full": "foto/baseline-426c091226dce43b99da7bfe23218c0c6ea5862e0bb7e5b77508da1ef191cbfb.jpg",
+										"alt": "[Meiji Jingu] Sake Barrels — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/arpG_NfA3UYbwWo45RLlTCoKCN52YAeaKc4W3zlDXxDFDBJaRjIMkaMVUl5jlSNN5ARsD5eLE9xgsrZCgtXbpPzT26h8t9La3QvKjlymF7JufYXSPn3tGz6iT8YllxWVEd4PxqeyP4HGbP_gz5k7ADrghojrKVbQTFNoGt5FETM?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Deretan tong sake tradisional dengan tulisan dan desain khas Jepang. Ambil foto keluarga di sepanjang jalur hutan."
@@ -1739,6 +1811,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-47c26cad3cf2d5fea89b5bd684b6eb0d67c5d74b1e14b543267e14db85ef8155.jpg.webp",
+										"full": "foto/baseline-47c26cad3cf2d5fea89b5bd684b6eb0d67c5d74b1e14b543267e14db85ef8155.jpg",
+										"alt": "[Meiji Jingu] Main Shrine — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/lsnDHT2txt0BrmY9YM8dT5lW4x7pzMZZ_mxjzXz3JENA6uTJBlOFFUQBV1X6RRttjiIPM9NnMTj-Dvo9aeHp5JQmm_vmpIPF_QNsXLEe6Jq9js5dlZvV7NtiTQ6NiyxJCCfW4Z3Y0stlziloN5U9VGBCKMAqi9XTDErU8o7jc2k?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Lihat bangunan kuil utama, pohon besar dan suasana sakral. Hormati aturan setempat dan pengunjung yang sedang beribadah, kemudian kembali ke pintu keluar."
@@ -1862,6 +1946,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-4464d056a52c4e4a5015df7570d8968ec5ca2401992c28b24844d260bf6319eb.jpg.webp",
+										"full": "foto/baseline-4464d056a52c4e4a5015df7570d8968ec5ca2401992c28b24844d260bf6319eb.jpg",
+										"alt": "[Harajuku] Takeshita Street — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/6k5BRaY8uPFl78wWxnZaJs0VQtKrgb7zqajfd5K7sFcHMP5m7pjHnKOhbv5m6vG8Q9b2xKZg0ofFQbiyqSy5lGx1tnbd-pX1aNlqE_9UCItaPz4ua_VemCyStC42lrjPpCwPt1f-6d11hTcmTa-9gk20AHWW_iBMkbWho15FfYU?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Foto gerbang terkenal, lihat fashion remaja untuk Gracia🦋 , toko aksesori, Daiso dan crepes yang disukai Angel⭐ . Nikmati suasana khas Harajuku."
@@ -2048,6 +2144,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-bf948f9282a95880bb52c779861b38ed3894f6953e1efa70d264d93c60cb58c2.jpg.webp",
+										"full": "foto/baseline-bf948f9282a95880bb52c779861b38ed3894f6953e1efa70d264d93c60cb58c2.jpg",
+										"alt": "[Shibuya] Hachiko Statue — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/UunXdGXjbjU8eC-bgu6bapcuMR2aotA1OJWJ-wtUm-LaOD9zUGVqnH_qIPUACmr2YL0pmpDb8C18TiUkGW50oRNg_ZTKCcd-QMK1cLG4S1rxhV7i0Xi_FJU_eH4RTJWJvCT430Uw5UqGQCrgYn0rffuNv6-OzmelMpd-Tt232-I?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Foto keluarga bersama patung anjing legendaris yang terkenal karena kesetiaannya kepada sang pemilik."
 							},
@@ -2140,6 +2248,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-f9150532dc3a6b9667e8e9e0beb71e14c10b21ece00b8899b404de24f0bbee82.jpg.webp",
+										"full": "foto/baseline-f9150532dc3a6b9667e8e9e0beb71e14c10b21ece00b8899b404de24f0bbee82.jpg",
+										"alt": "[Shibuya] Scramble Crossing — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/69eLWF7cc3CYbGSwG4-9xPeC7npqcOzdIcIM5dDGu5lbMoUW_er5QexWIFfcXNhd3sC0MP0P5-GYw_Vy61lMwSXEvTf7mIfprLCRCtCFlU8Fp6ullw5ju5bOstPoYbV4ydpGC85lIIwmf9JTw3aGv_R_ubUrlIRHQVG-_cf9QuM?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Ikut menyeberangi persimpangan ikonik Shibuya. Ambil foto dan video dari trotoar; jangan berhenti di tengah penyeberangan."
@@ -2798,6 +2918,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-dda77ac948d19bab9158ddb97908d440763787ee505d665e1360d51c47e9f755.jpg.webp",
+										"full": "foto/baseline-dda77ac948d19bab9158ddb97908d440763787ee505d665e1360d51c47e9f755.jpg",
+										"alt": "[Shibuya] MEGA Don Quijote — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/hEjjtl7qTl1IZZE0lFYW2PRDG5gzcLrOeCANSfwt3G_n_i49QucHXqB8szmtvv8u-WVEGkM-KoDDOS6mqGNtpVbUW5k_NPE1GB9zRHo_29QNixXjsELRfcEzMLLZizSznmoCz38ESvUIqv42O3BSOq4kun6StCEAEhq_EFz10L4?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Lihat kosmetik, skincare, KitKat, snack Jepang dan souvenir. Bandingkan harga dengan Matsukiyo dan catat produk yang akan dibeli saat belanja utama di Donki Kamata."

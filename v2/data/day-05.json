@@ -274,6 +274,25 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-1850e56b043b131e7f5f8c17ecfd452c6d2f583b33138e2b19a35664d587f141.jpg.webp",
+										"full": "foto/baseline-1850e56b043b131e7f5f8c17ecfd452c6d2f583b33138e2b19a35664d587f141.jpg",
+										"alt": "[Shibamata] Taishakuten Sando — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/erlIqEa_-PQyJeA-DeNDTV8Ij4raCAdoxvzfi4opl7lfjef1JQ5OMfN7L-msah5qhwHOZGIFB_nME-PkuMsXZALqP0aWUVW4Vbwp79hW_NnfNeILSgP1Fwt_QNacnWeSDjrkZhUXLtuXhI8Nz3_7Ur5YLjFTysyWTjW8Otn8n1M?purpose=inline"
+									},
+									{
+										"src": "foto/thumb/baseline-91cb4bb81cd193c230b6f3ef24ede7e0e172acea2cccf212b9d7846688b6278b.jpg.webp",
+										"full": "foto/baseline-91cb4bb81cd193c230b6f3ef24ede7e0e172acea2cccf212b9d7846688b6278b.jpg",
+										"alt": "[Shibamata] Taishakuten Sando — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/IQTCI7NXKb7X-VDdtQfB1lrP9HkuAFybbZG6HQg9kLEZtG0FX9KMgiiE3f9jw0Y2-p7p6FUCpf6bTpBNwPsjOKJK41Ro31cffsvg6OZe_Nazoht6dI0g33jvSdW52UvuFe-nqw3z9M1R5r1Ro15AKXzBqD7RFINCG4MseBQ3kno?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Jalan kecil dengan toko-toko kayu, papan nama Jepang, lentera dan bangunan tradisional. Cari sudut yang belum ramai untuk foto keluarga; sebagian toko mungkin belum buka."
 							},
@@ -398,6 +417,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-c4bf765d0fb0b6728f17146fd2a5a5b22cc04e78a8db5fe92b1b71d0dd9291e8.jpg.webp",
+										"full": "foto/baseline-c4bf765d0fb0b6728f17146fd2a5a5b22cc04e78a8db5fe92b1b71d0dd9291e8.jpg",
+										"alt": "[Shibamata] Taishakuten Temple — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/8dQW-irhh-x-fKeYzDqh6-n00GrjHumPV7pggG_EH-K356QZDaBYVKL455dD_zQJMaFwFgMpbIhj_tsFkSuZiIAUCTL-DeVtHDF5ccfeLkAbDQq6XvEtTuaSETVGuW4Y_IUVESi679W80p5Nl3vLaXPHZj7kqHR2FGcst2_kp8M?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Lihat gerbang Nitenmon, ukiran kayu dan kuil utama. Tidak perlu masuk galeri ukiran berbayar."
 							},
@@ -497,6 +528,25 @@
 						"id": "topic-1",
 						"type": "information",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-a0863d741963d4a9da08cf62a5db61f3ff531e88b039ea5ee3045e9567acb7cd.jpg.webp",
+										"full": "foto/baseline-a0863d741963d4a9da08cf62a5db61f3ff531e88b039ea5ee3045e9567acb7cd.jpg",
+										"alt": "[Shibamata] Yamamoto-Tei — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/GC3mbP3C8zZwwKLF-WbppFnZWc-zS2a1bOjXFsWv1Y4W4y8QgJkNNp7y1pIjUFBRMPptK3TZIgmUkwR-_gwAlqMfGm6Yxtjq2lMFBRaY2WUoJVIc8YoDHQy40WDJ8ZxjYF9CXpxVP83m1ISJnxO8RLqcf656zZQlpQUaYHQcGg4?purpose=inline"
+									},
+									{
+										"src": "foto/thumb/baseline-7cf4a9f40ab73b8dac3072e17c4e641dc299df22f3e85eb3a00a801ed3f6f587.jpg.webp",
+										"full": "foto/baseline-7cf4a9f40ab73b8dac3072e17c4e641dc299df22f3e85eb3a00a801ed3f6f587.jpg",
+										"alt": "[Shibamata] Yamamoto-Tei — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/7NoT6jMl6sN8flkY5LmI8i7GReyqFFzgwKvaCL9AMVIqkGW7N9wZfTgHqp1GwnTfB6xOskceHjaXawEBkcv4oiVjeeMqUr2B6RphpOeQMZOz03UQTPNjr1vRHuK0LwCPxpnHlDKyX_wP0pnQ7SVQOlQVcgGwKfJpL8NZ1HQ6IfY?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Shibamata bukan museum atau kawasan replika. Di sini terdapat kuil, toko keluarga, jalan tradisional dan bangunan bersejarah yang masih dipertahankan."
@@ -683,6 +733,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-abaf18e71f34ce6d46f185bbb86965487a0ba0654abec0e8619bb20db4369615.jpg.webp",
+										"full": "foto/baseline-abaf18e71f34ce6d46f185bbb86965487a0ba0654abec0e8619bb20db4369615.jpg",
+										"alt": "[Shibamata] Kusa dango — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/r2-_Er90B5ThWgyPkeVOL78WVbjc6NyFbZmJsB2t1qFa7l8FZF1Jt5ffVoxI66RF4CoH4zq3869URlk9cwFkhSNhZpuAtV2CxSx8HfWB-zFcU3U9RTBoSksfMfvJ8Ul7ssBHDuG5NqUoBvzrpP_VwdpelYBlNUK1x0DcRnfAnIU?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Cicipi mochi mugwort tradisional Jepang dengan pasta kacang merah. Cek toko yang sudah buka."
@@ -956,6 +1018,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-ccc2d5e0a8a83cd7a4ae508e536a5e4403bbe9a8d40208c279698fbf616bc8e2.jpg.webp",
+										"full": "foto/baseline-ccc2d5e0a8a83cd7a4ae508e536a5e4403bbe9a8d40208c279698fbf616bc8e2.jpg",
+										"alt": "[Oshiage] Pokémon Center Skytree Town — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/x4SK1BFOwIwE9zLYvx31FbvDTPPItl5o5VH2gt12fGxe0Eoc_nepjyPnnyZRvsHcG8WwPM_DRtPEJR5uG6Smo6W8Ouv_Jd-85B2t1aygmmmLB8uWZaYsLy-6DQBUPZtcOMLn0Pc7P45e9Tvm9CniCNeREIonQ1bu19LwlGO-GcY?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Cari Pokémon bertema Skytree, plush toys dan merchandise eksklusif. Waktu khusus Gracia🦋 dan Angel⭐ ; cek pembatasan masuk jika ramai."
@@ -1255,6 +1329,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-6376f4c85884d63d655a6c420a5a2037189eb85516db47f5a6c6ee7b575193c2.jpg.webp",
+										"full": "foto/baseline-6376f4c85884d63d655a6c420a5a2037189eb85516db47f5a6c6ee7b575193c2.jpg",
+										"alt": "[Oshiage] Skytree Plaza — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/SZcfyY_gKIl7SIZzQyYH2Vn-33wUN5wCoFZtAiRfWESL5g6K2M1O8mCwHDgAFt4gHsYrqmTuWKwkUcF3uBrfQXZ_3KotOIMEnkb69vIW1p-l9Hl4nf3Gs8p7bx1SCVPjWyj1zGLRzhfq4zqHmc-gPYZUIJ1ZRIo_NS6iWh63qYk?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Kita cukup menikmati menara dari area dasar tanpa membeli tiket observatorium."
@@ -1697,6 +1783,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-c755cc05b044be020f74b71a9b0734e84144465dc65c8e4ead105bc0027a7ae2.jpg.webp",
+										"full": "foto/baseline-c755cc05b044be020f74b71a9b0734e84144465dc65c8e4ead105bc0027a7ae2.jpg",
+										"alt": "[Asakusa] Nakamise-dori — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/up6-ffECvRe8SkI7RYim1wZg19n_xx2ge69SZz77wtsgwYoxKu1tr1KYyRYSJ75odUJpxeedIH4sWKJhERbWOvqCWUOlDTqRsAL6VvH6QihgXG5b_DKKhRVuAFfhRUm4Q9KcqW2yuGkQxr9x8ZQvPXizJAgPjld7tRlOULWvRoU?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Foto berjalan bersama melewati toko tradisional, lihat souvenir dan cicipi ningyo-yaki atau senbei."
 							},
@@ -1820,6 +1918,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-b9fefd17d0eb7b38cc99d9cfcb5557fa9d6519b085ab9bc73f175a0e94ed362f.jpg.webp",
+										"full": "foto/baseline-b9fefd17d0eb7b38cc99d9cfcb5557fa9d6519b085ab9bc73f175a0e94ed362f.jpg",
+										"alt": "[Asakusa] Hozomon Gate — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/QpmLHwAQfAuB0nxwMrraAPVTatn-B-dL84rKQNopDdh4bjS_vnEEfUnWoz6-6FTnO-NYzyLUJ0iYsWkYfGFG-PUwJ91kbPpLkYYlKaDZAa7j4ssaM473B9igucxV4_sbJhiJdvF2vHzfSK8vMOrELf2e-IMqTchM1jK-Bfh42ZM?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Foto pagoda lima tingkat, gerbang besar dan sandal jerami raksasa dengan yukata."
 							},
@@ -1927,6 +2037,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-7c1b835f8455dadfd9ec37ee3a50dea2831d72aca5a5672bee6d23f218623653.jpg.webp",
+										"full": "foto/baseline-7c1b835f8455dadfd9ec37ee3a50dea2831d72aca5a5672bee6d23f218623653.jpg",
+										"alt": "[Asakusa] Sensoji Main Hall — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/97oxtmGDAlGYrr908Eo1SqzPNBSQOIqV0ndZD6wzsNBoUAxs48zL_YlEosmLCbYQFB3PjipdUBd3QoUPuCo5QlKAV-Ug7Yu3ebmkfiF3rQLGewlbivdg6hSG3KO4O6lGbmZF-bIb8TFiUf4NIaSXanN3BbImo8_Z1m8mdph8KoE?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Foto keluarga, lihat bangunan kuil, dupa dan arsitektur Jepang. Jika ingin masuk ruang utama, usahakan sebelum pukul 17.00 dan perhatikan jam tutup."
 							},
@@ -2021,6 +2143,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-068abadac6ac8c8cbad5940e0deffc656d35b2051d66e83628c4b17ae3e42a02.jpg.webp",
+										"full": "foto/baseline-068abadac6ac8c8cbad5940e0deffc656d35b2051d66e83628c4b17ae3e42a02.jpg",
+										"alt": "[Asakusa] Denboin-dori — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/94RiLHNq7gj8uaUAwy02O5HEL1CKfXA9uu_qiHN4sqi-gmrpQaU51vBXcQYCklw_fLVhsBD_8ZHYRUviF4EJoP0-5TordrQfkXr8K1n3hQYka3x5mG93j72Ih30bILpg0jcQLUfW1x7iwTz1y_jC2_uCdFwaJ2qq3ianQGq0p_Q?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Foto tambahan berlatar toko dan jalan bernuansa Edo sebelum kembali ke tempat sewa yukata."
@@ -2184,6 +2318,18 @@
 						"id": "topic-1",
 						"type": "information",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-d2c5a08b0662818e7ad25d05ada662ffea59c44069f89b856a8889953ebd208e.jpg.webp",
+										"full": "foto/baseline-d2c5a08b0662818e7ad25d05ada662ffea59c44069f89b856a8889953ebd208e.jpg",
+										"alt": "[Akihabara] Radio Kaikan — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/8o8fy_LDE_gcZ9ZMPr77w32M3AdYB5uyeVMzu6usKf_NZTyXZ5DnsmjLFHqtR0ONDijkLNykJe2c2UkDJ9nRAgLO4uhd3wzoFbPiXHXssUjb_faex68nCkGyOWw4lm3jrcdXKYQPelNLJ5Tw4QBUtVlsSxPopM3SeGdZiF-X-Cw?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Setelah menikmati Jepang tradisional, sekarang giliran anak-anak menjelajahi kawasan teknologi, anime dan game Jepang."
@@ -2438,6 +2584,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-c326f30f5903413497ab0d86f8dc973fb638bf5b49b406b1ea2b47ff0b8755bd.jpg.webp",
+										"full": "foto/baseline-c326f30f5903413497ab0d86f8dc973fb638bf5b49b406b1ea2b47ff0b8755bd.jpg",
+										"alt": "[Akihabara] Yodobashi Akiba — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/63jLqvYfxqZNj4pz1VGLM5Q5tAWl8ZS44C9dI1bUJmcYCi_RcXb8Lf-8CwFuotTjzhrBlrI-gHkMMBp3rmettozmqzmCbUpYWHeeHU9dtgD2xt1VgnkgoUUYEGTL4PByqwvitF-5dANuo0X1E9bNV-RG6oEiAUhHNLaeLjMUZO4?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Lihat kamera, headphone, gadget, mainan, LEGO dan peralatan elektronik. Periksa kompatibilitas sebelum membeli."
 							},
@@ -2554,6 +2712,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-d42ba305ba9a30ab9ef605bf82ed7f906778a9fa6eb33e7618bb28b6f8a9d0fa.jpg.webp",
+										"full": "foto/baseline-d42ba305ba9a30ab9ef605bf82ed7f906778a9fa6eb33e7618bb28b6f8a9d0fa.jpg",
+										"alt": "[Akihabara] Electric Town Night View — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/ADLpSm1ew-uqJFxdKc7jqoi-NXzhtSMendjEybJcznFdsEHOYHcpRf9gaDSLbJmPeNwJtnVtynK0nkd7y_CbqeQQih4DCu113WQMqXjO9unOY-AMACXMfYfM3rLpdcoOgRr-C_1IN4ELHnk5fnpqiJpO1x7-iOtToadN0SuJTAk?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Foto papan iklan anime dan jalan penuh lampu di kawasan Electric Town dan Chuo-dori."
 							},
@@ -2664,6 +2834,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-83683cc22aab81de969de6e7bcbe8b5fc40fc429e82c0e05b9f5c97c2d1ffe7b.jpg.webp",
+										"full": "foto/baseline-83683cc22aab81de969de6e7bcbe8b5fc40fc429e82c0e05b9f5c97c2d1ffe7b.jpg",
+										"alt": "[Marunouchi] Tokyo Station — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/mt3WB6-PBpTdM_MN0FNZ_BEYE4_diDL7jQUu6hUSfglqPsOZozuTOWiNa3GX7-VT7CFUEOSWW5uMstqbIESb_PBVG3euCytY2IDl5escUhi0pwepSgdD-Jn5SzxtE2puvuTrjbeHw9JNRq4JQ3RZJn3aOWzr-705_CLX6Wlr_QQ?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Foto stasiun bata merah yang bersejarah dan Marunouchi Plaza. Nikmati arsitektur Tokyo pada malam hari."
 							},
@@ -2759,6 +2941,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-4af09d429d402c4f1aa0a41c056baf52d02b1dba77f694cadda7207b3aec44af.jpg.webp",
+										"full": "foto/baseline-4af09d429d402c4f1aa0a41c056baf52d02b1dba77f694cadda7207b3aec44af.jpg",
+										"alt": "[Marunouchi] KITTE Building & Plaza — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/4WJlC01R7qpBzoj8j47vl_9F3SdbuJlCaUiYI_hZKOlrcIHFKoZooaeigtRsqFyrBeZ34wOhpw8xPs7GIgbd9fMKaPFBEEyYBOA394r-KGjvd2Iut0FjwPOH-n1nXCbXqelj-JAk83rHuQ9hVuDcQ38oVxcpkSffCuqVH0Mee_A?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Foto arsitektur gedung KITTE dan suasana Tokyo malam. Tidak perlu masuk jika toko sudah tutup."

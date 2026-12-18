@@ -341,6 +341,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-8013c2e0215371402e33b53998f8c23d26f72333737a223570a2a1e36e5b9089.jpg.webp",
+										"full": "foto/baseline-8013c2e0215371402e33b53998f8c23d26f72333737a223570a2a1e36e5b9089.jpg",
+										"alt": "[Ueno] Shinobazu Pond — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/CmDnsWsq2c8QG_z4heQdkalrYd7jZWPpITA56YyN8RrXrQT0tKKXIRf_2hVolrzXw_JSVLB_sjUxDzZZYOCyh7OBj2vrdsfNqHjsHknOKe8LAJx9N5hWolj9tmo989_vN8Tug8d066FUjiMIgPnWbuGOTGI7kkkJqXxorIawZAk?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Lihat bunga lotus merah muda jika sedang mekar. Ini alternatif bunga musim panas yang nyata karena sakura tidak mekar pada Juli."
 							},
@@ -464,6 +476,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-7a4feb5c886e28cb41708f9b24c39dce6b33a6b0c61e2783174edffbea882571.jpg.webp",
+										"full": "foto/baseline-7a4feb5c886e28cb41708f9b24c39dce6b33a6b0c61e2783174edffbea882571.jpg",
+										"alt": "[Ueno] Bentendo Temple — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/OYXa3GU8r7sk3-xfA2LUtqSsbVMR99KM_GYk2UQAFf_lBAc-152vyKPXyLWtS2Dg9PuG_tRane4NiWkeP9npbuuPrBNSmkaZOYxkJH-VVFEU8Ru2O1y-yjXS2wIhRu15PjLbAw7QV2OZLER-PDjMh8aaJfvC34SPAUl7dAXrbms?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Foto kuil Bentendo yang terletak di tengah kawasan kolam Shinobazu, dengan latar bunga lotus jika mekar."
 							},
@@ -561,6 +585,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-f70a61217b49df1e0e0eb81d3c4c6723e1037e5b4ae95e7a4264ac1900380c4a.jpg.webp",
+										"full": "foto/baseline-f70a61217b49df1e0e0eb81d3c4c6723e1037e5b4ae95e7a4264ac1900380c4a.jpg",
+										"alt": "[Ueno] Hanazono Inari Shrine — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/74jvL-LpgEdZqjp90Yb8u9WZDQp0t0WXU0F1Oct82WNqRhR2nTrrD_ET5vJArLmGua7OP2rcR6WMEdc3uIL8gEnB947ALcnhRwkX6yr7WeTbmpEazKuwd234cKkovmp0So_vVMDT97M77la9pX2Z8HCQVSFeOR83fPLXqiL1WYo?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Deretan torii merah dalam skala kecil di Ueno Park. Tambahan nuansa Fushimi Inari Kyoto; boleh dilewati jika panas atau terlambat."
 							},
@@ -656,6 +692,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-451c5ae6bcea1fc31ef8c3206e5afe1daacd05497fd8f5eea7a8d402e8860188.jpg.webp",
+										"full": "foto/baseline-451c5ae6bcea1fc31ef8c3206e5afe1daacd05497fd8f5eea7a8d402e8860188.jpg",
+										"alt": "[Nezu] Nezu Shrine — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/fWBq5GphEvvrNMWdlGu1uAXS2so-_CDO3bmr7X3Wa1kzP8A0Xvg_fMECjpDZB41lSA6cYEKXeBEUV-Oz3PAYxwei7iTl1-LE-D88S58o1wExwNlnsHl9D3lFKbni_aLzkVTAncSiDRa8oiZBkZX6zJYx1FB1Ph0fgfjFwTIdws0?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Foto Vina🌷 , Gracia🦋 dan Angel⭐ di jalur torii Otome Inari, taman dan jembatan kuil. Pendekkan rute jika cuaca terlalu panas."
@@ -774,6 +822,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-4aff96ad4eb8762e0e629442024a89378bc3602f8bdb5eb28b48f5a0959e5f1f.jpg.webp",
+										"full": "foto/baseline-4aff96ad4eb8762e0e629442024a89378bc3602f8bdb5eb28b48f5a0959e5f1f.jpg",
+										"alt": "[Yanaka] Traditional Residential Alleys — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/kKRk86mtcX8X_A86vzlUmFj1NuYBFs9fCF_rhevk6jusntSwDdG1iIXsbiBK9n2dpVSGFg-pkl7kYA_YrMUCDtYok7llyVORsoG7BgIF2aV9DjFo9Q4fuVyTr1D6VYBrR7xQNqutosoUNDGYCrFz8HSiae9gSgxGesF91N8Anw0?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Lihat rumah kayu, tanaman di depan rumah dan gang-gang kecil Jepang yang masih dihuni. Ambil foto dari jalan publik dan hormati privasi warga."
 							},
@@ -866,6 +926,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-6d55eb2610332279d8dbdb3135bfc1d7ce73f39980c4562cd73ff98b1e117553.jpg.webp",
+										"full": "foto/baseline-6d55eb2610332279d8dbdb3135bfc1d7ce73f39980c4562cd73ff98b1e117553.jpg",
+										"alt": "[Yanaka] Yanaka Ginza — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/hoNuWyTHrezU7ykSOhSZe_zu34FlSmnAHmV2_qSX6LFuEAschxbzZJ-9q7QKCgT1AIgRdrWnS-peJrf72dD7oKYzTAMQSmi6Mnx3pz5lr1zjAgJ39PKdJyDYOrWF5zuVoUs-eXiiQGzGBb6jVrC7goM3l5xzooSXlk-0DvpL7Qc?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Foto tangga Yuyake Dandan dan jalan toko lokal. Coba snack dari toko yang sudah buka."
@@ -1456,6 +1528,18 @@
 						"type": "overview",
 						"blocks": [
 							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-b4f5963fef86eebbcb76bc9208c20b90519303f98e60b67ef3f11d2d5f0be38a.jpg.webp",
+										"full": "foto/baseline-b4f5963fef86eebbcb76bc9208c20b90519303f98e60b67ef3f11d2d5f0be38a.jpg",
+										"alt": "[Narita] Café break — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/zbKQqf_ytkpjC0okRddd4rkYAcgkLR9-hjVdQfN4gyvw60KO3GNv0yOXtgaissVCwagF6ISxqQHTlp8VeeuXML4CfsQZe7C8kx0ace8ek5JHoz3H0ym4declHjPj_f5X4EUrOzy4RdNp3Rn1L3CARVKwtYpADV7QBwAVo48K4RI?purpose=inline"
+									}
+								]
+							},
+							{
 								"type": "paragraph",
 								"text": "Istirahat dalam ruangan sambil menunggu panas mulai berkurang. Pesan minuman sederhana dan siapkan tenaga menuju Naritasan."
 							},
@@ -1698,6 +1782,18 @@
 						"id": "overview",
 						"type": "overview",
 						"blocks": [
+							{
+								"type": "photos",
+								"items": [
+									{
+										"src": "foto/thumb/baseline-174c3ba67964fdfa3b713d6dedf3e335f3deca286f2b2f571d004190fb90bad4.jpg.webp",
+										"full": "foto/baseline-174c3ba67964fdfa3b713d6dedf3e335f3deca286f2b2f571d004190fb90bad4.jpg",
+										"alt": "[Narita] Main Hall & Three-Story Pagoda — referensi baseline MD",
+										"credit": "Referensi baseline MD; hak penggunaan belum diverifikasi",
+										"source": "https://images.openai.com/static-rsc-4/cEVJPZQPyBjBEsroKjXe_zCMhINnyalWlpBJkEa5F-m-4Xw-bjvUl-oLulmh2xE1SM7voNsFZQ9SlfVnLfx_1c8AiuTr-oz_UzYAPw-_7f6Zp8OxTLDWs0dT4LMrQQSs7AO8blmVdh0yOO5bftVNhwF0q3vUKDb8ZMpuKMw2OW0?purpose=inline"
+									}
+								]
+							},
 							{
 								"type": "paragraph",
 								"text": "Foto arsitektur Jepang, pagoda tiga tingkat, gerbang dan pelataran kuil. Perhatikan jam tutup bangunan utama."
