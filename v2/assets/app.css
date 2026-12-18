@@ -100,3 +100,5 @@ body{font-family:Quicksand,system-ui,sans-serif}
 .xp-referenced-photos figcaption{font-size:11px;line-height:1.4;opacity:.75}
 @media(min-width:640px){.xp-referenced-photos{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media print{.xp-itinerary-group{break-inside:auto}.xp-itinerary-group-title{break-after:avoid}.xp-referenced-photos{display:none}}
+
+.xp-task-flag{display:inline-block;margin-left:6px;padding:1px 6px;border:1px solid var(--color-base-300);border-radius:999px;font-size:10px;font-weight:700;vertical-align:middle}
