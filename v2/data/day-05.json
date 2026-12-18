@@ -1511,6 +1511,17 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "source-rental-per-person",
+            "type": "budget-detail",
+            "title": "Estimasi sewa per orang dari MD awal",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Untuk Vina, Gracia dan Angel, anggaran awal masing-masing ¥3.300–4.500 (Rp376–513 ribu). Ayah tidak menyewa yukata. Rincian ini merupakan dasar perhitungan total tiga orang pada timeline, bukan biaya tambahan."
+              }
+            ]
           }
         ]
       }
@@ -1601,16 +1612,7 @@
           {
             "id": "topic-2",
             "type": "information",
-            "title": "[Asakusa] Azumabashi & Sumida River — tambahan jika waktu cukup",
             "blocks": [
-              {
-                "type": "paragraph",
-                "text": "Jalan sekitar 5–10 menit dari Kaminarimon untuk melihat Tokyo Skytree, sungai dan Asahi Golden Flame."
-              },
-              {
-                "type": "paragraph",
-                "text": "Durasi foto 15–20 menit. Jika kunjungan ini mengganggu pengembalian yukata, lakukan setelah mengembalikannya atau dilewati."
-              },
               {
                 "type": "paragraph",
                 "text": "Foto Vina🌷 , Gracia🦋 dan Angel⭐ dengan yukata di depan lentera merah besar Kaminarimon."
@@ -3120,7 +3122,24 @@
       "id": "day-5-group-4",
       "title": "Sore: photo session Asakusa",
       "narrative": {
-        "records": []
+        "records": [
+          {
+            "id": "asakusa-azumabashi-option",
+            "type": "alternative",
+            "title": "[Asakusa] Azumabashi & Sumida River — tambahan jika waktu cukup",
+            "status": "optional",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Jalan sekitar 5–10 menit dari Kaminarimon untuk melihat Tokyo Skytree, sungai dan Asahi Golden Flame."
+              },
+              {
+                "type": "paragraph",
+                "text": "Durasi foto 15–20 menit. Jika kunjungan ini mengganggu pengembalian yukata, lakukan setelah mengembalikannya atau dilewati."
+              }
+            ]
+          }
+        ]
       },
       "activityIds": [
         "s17-14",
