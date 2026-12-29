@@ -348,6 +348,7 @@ export function Activity({
 	expanded = true,
 }) {
 	const grouped = timelineTasks(activity);
+	const isJourney = activity.id === 'day1-journey';
 	const done = grouped.filter((t) => groupDone(t, progress)).length;
 	return html`<article
 		className="card bg-base-100 shadow-sm border border-base-300">
@@ -364,7 +365,7 @@ export function Activity({
 			html`<p className="text-sm leading-relaxed">
 				${html`<${IconText} value=${activity.description} />`}
 			</p>`}<${Links} items=${activity.links} /><${Gallery}
-				photos=${activity.photos} />${activity.cost &&
+				photos=${isJourney ? activity.photos.filter(p => /Terminal 3 Soekarno-Hatta — referensi baseline MD|Jakarta–Singapore — referensi baseline MD|Terminal 1 — referensi baseline MD|Singapore–Haneda — referensi baseline MD|Haneda International Airport International Terminal no5/.test(p.alt || '')) : activity.photos} />${activity.cost &&
 			html`<div className="alert text-sm">
 				${html`<${IconText} value=${activity.cost} />`}
 			</div>`}${activity.tasks.length > 0 &&
@@ -382,7 +383,7 @@ export function Activity({
 						html`<${Task}
 							key=${t.id}
 							task=${t}
-							photo=${activity.photos.find(
+							photo=${!isJourney && activity.photos?.find(
 								(p) => p.src === t.photoSrc,
 							)}
 							progress=${progress}
