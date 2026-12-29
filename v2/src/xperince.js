@@ -207,7 +207,7 @@ function NarrativeBlocks({ blocks = [] }) {
 }
 function Photo({ p, alt }) {
 	const local = [p.path, p.thumb].filter((v) => typeof v === "string" && /^foto\/[\w./%-]+$/i.test(v) && !v.split("/").includes(".."));
-	const candidates = [...new Set(local)].map((v) => ({ src: "../" + v + "?v=2.77", online: false }));
+	const candidates = [...new Set(local)].map((v) => ({ src: "../" + v + "?v=2.78", online: false }));
 	if (/^https:\/\/images\.openai\.com\/static-rsc-4\//.test(p.url || ""))
 		candidates.push({ src: p.url, online: true });
 	const [stage, setStage] = useState(0);
@@ -249,7 +249,22 @@ function displayActivities(day, originalDays, choices) {
 function stepCost(t) {
 	return t.stepCost || "";
 }
+// Keep canonical photo records intact; curate the visible travel gallery only.
+function visibleNarrative(a) {
+	const records = a.narrative?.records;
+	if (a.id !== "day1-journey" || !records) return records;
+	const all = records.flatMap(r => r.blocks || []).filter(b => b.type === "photos").flatMap(b => b.items);
+	const picks = [0, 2, 3, 4, 18].map(i => all[i]).filter(Boolean);
+	let shown = false;
+	return records.map(r => ({...r, blocks: (r.blocks || []).flatMap(b => {
+		if (b.type !== "photos") return [b];
+		if (shown) return [];
+		shown = true;
+		return [{...b, items: picks}];
+	})}));
+}
 function relatedPhotos(a, days) {
+	if (a.id === "day1-journey") return [];
 	const own = new Set(),
 		catalog = new Map();
 	for (const rec of a.narrative?.records || [])
@@ -381,9 +396,7 @@ function ExperienceDays({
 															className="xp-destination-narrative">
 															${a.narrative
 																? html`<${Narrative}
-																		records=${a
-																			.narrative
-																			.records}
+																		records=${visibleNarrative(a)}
 																		blocks=${a
 																			.narrative
 																			.blocks} />`
