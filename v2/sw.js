@@ -1,5 +1,5 @@
-const CACHE='family-trip-v2-preview-76';
-const THUMBS='family-trip-v2-thumbnails-1';
+const CACHE='family-trip-v2-preview-77';
+const THUMBS='family-trip-v2-thumbnails-2';
 const CORE = [
 	'./',
 	'./index.html',
@@ -72,7 +72,7 @@ async function thumbnail(request){
 	}
 	const fallback=await caches.match(new URL('assets/photo-unavailable.svg',base).href,{cacheName:CACHE});
 	if(!fallback)return new Response('Thumbnail unavailable',{status:503});
-	return new Response(await fallback.blob(),{status:200,headers:{'Content-Type':'image/svg+xml','X-Family-Photo-Fallback':'1','Cache-Control':'no-store'}});
+	return new Response(await fallback.blob(),{status:503,headers:{'Content-Type':'image/svg+xml','X-Family-Photo-Fallback':'1','Cache-Control':'no-store'}});
 }
 self.addEventListener('fetch',event=>{
 	const request=event.request,u=new URL(request.url);
