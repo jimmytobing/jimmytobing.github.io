@@ -206,8 +206,8 @@ function NarrativeBlocks({ blocks = [] }) {
 	);
 }
 function Photo({ p, alt }) {
-	const local = [p.thumb, p.path].filter((v) => typeof v === "string" && /^foto\/[\w./%-]+$/i.test(v) && !v.split("/").includes(".."));
-	const candidates = [...new Set(local)].map((v) => ({ src: "../" + v, online: false }));
+	const local = [p.path, p.thumb].filter((v) => typeof v === "string" && /^foto\/[\w./%-]+$/i.test(v) && !v.split("/").includes(".."));
+	const candidates = [...new Set(local)].map((v) => ({ src: "../" + v + "?v=2.77", online: false }));
 	if (/^https:\/\/images\.openai\.com\/static-rsc-4\//.test(p.url || ""))
 		candidates.push({ src: p.url, online: true });
 	const [stage, setStage] = useState(0);
@@ -216,7 +216,7 @@ function Photo({ p, alt }) {
 		${!current
 			? html`<div className="xp-missing"><${Icon} name="ImageOff" /><small>Foto tidak tersedia</small></div>`
 			: html`<a className="photo-online-anchor" href=${current.src} target="_blank" rel="noopener noreferrer">
-				<img key=${stage} loading="lazy" decoding="async" referrerpolicy="no-referrer"
+				<img key=${stage} loading="eager" decoding="async" referrerpolicy="no-referrer"
 					src=${current.src} alt=${alt} onError=${() => setStage((v) => v + 1)} />
 				${current.online && html`<span className="photo-cloud" title="Foto online"><${Icon} name="Cloud" /></span>`}
 			</a>`}
